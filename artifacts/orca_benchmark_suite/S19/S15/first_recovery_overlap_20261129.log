@@ -1,0 +1,21 @@
+Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: 4bd23cdb19d24900ace944988d82a8d5
+available=5834516 required=5451220 pressure=0.0
+s15 admitted available=5853320 required=5451220 pressure=0.0
+Starting registered training ['scripts/run_s19_s15_matrix.py', '--repeat', '1', '--method', 'recovery']
+START /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base
+Training yielded safely available=3718328 pressure=0.29 charged=1209446400
+Peak charged bytes 1213579264
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 1243250688
+memory.swap.current 0
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 39min 51.376s
+CPU time consumed: 40min 18.027s
+Memory peak: 1.1G
+Memory swap peak: 0B

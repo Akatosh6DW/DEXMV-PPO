@@ -1,0 +1,232 @@
+{
+  "test_seeds": [
+    176000,
+    176001,
+    176002,
+    176003,
+    176004,
+    176005,
+    176006,
+    176007,
+    176008,
+    176009,
+    176010,
+    176011,
+    176012,
+    176013,
+    176014,
+    176015,
+    176016,
+    176017,
+    176018,
+    176019,
+    176020,
+    176021,
+    176022,
+    176023,
+    176024,
+    176025,
+    176026,
+    176027,
+    176028,
+    176029,
+    176030,
+    176031,
+    176032,
+    176033,
+    176034,
+    176035,
+    176036,
+    176037,
+    176038,
+    176039,
+    176040,
+    176041,
+    176042,
+    176043,
+    176044,
+    176045,
+    176046,
+    176047,
+    176048,
+    176049,
+    176050,
+    176051,
+    176052,
+    176053,
+    176054,
+    176055,
+    176056,
+    176057,
+    176058,
+    176059,
+    176060,
+    176061,
+    176062,
+    176063
+  ],
+  "physical_gate": "F01",
+  "protocol_hash_verified": true,
+  "eval_cases": 1152,
+  "hand": {
+    "matched_source_sha256": {
+      "S07": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+      "S09": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+      "S10": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128"
+    },
+    "hand_joints": 17,
+    "hand_actuators": 17,
+    "hand_geoms": 73,
+    "pinky_actuators": [
+      "right_p-abd_actuator",
+      "right_p-mcp_actuator",
+      "right_p-pip_actuator"
+    ]
+  },
+  "results": {
+    "bc_base": {
+      "weight_sha256": "28fd7334dbb29a4ea4298ce57d7ea7d0329e72ff00d31973ff66f6494ce992d1",
+      "nominal": {
+        "delivery": 61,
+        "lifted": 64,
+        "strict_hold": 64,
+        "full_quality": 61,
+        "sustained": 0
+      },
+      "single": {
+        "delivery": 23,
+        "lifted": 64,
+        "strict_hold": 25,
+        "full_quality": 42,
+        "sustained": 41
+      },
+      "compound_effective": {
+        "delivery": 45,
+        "lifted": 56,
+        "strict_hold": 56,
+        "full_quality": 45,
+        "sustained": 45
+      }
+    },
+    "bc_push": {
+      "weight_sha256": "7b89338036b31e3fd4283216674057d5d0945433408b22665e74d04fec913b59",
+      "nominal": {
+        "delivery": 61,
+        "lifted": 64,
+        "strict_hold": 64,
+        "full_quality": 61,
+        "sustained": 0
+      },
+      "single": {
+        "delivery": 22,
+        "lifted": 64,
+        "strict_hold": 24,
+        "full_quality": 42,
+        "sustained": 41
+      },
+      "compound_effective": {
+        "delivery": 43,
+        "lifted": 54,
+        "strict_hold": 53,
+        "full_quality": 43,
+        "sustained": 43
+      }
+    },
+    "geometry_direct": {
+      "weight_sha256": "e6a4f490df70af728f83c9bddebf537af9adf038c8b08eb7330947bcf74a7f35",
+      "nominal": {
+        "delivery": 60,
+        "lifted": 64,
+        "strict_hold": 64,
+        "full_quality": 60,
+        "sustained": 0
+      },
+      "single": {
+        "delivery": 35,
+        "lifted": 64,
+        "strict_hold": 39,
+        "full_quality": 53,
+        "sustained": 52
+      },
+      "compound_effective": {
+        "delivery": 45,
+        "lifted": 59,
+        "strict_hold": 59,
+        "full_quality": 45,
+        "sustained": 45
+      }
+    },
+    "geometry_direct_push": {
+      "weight_sha256": "39caafb164fcbc4f220466f7ee563d97e1b5a16af285f2257c60826da3b2fa34",
+      "nominal": {
+        "delivery": 56,
+        "lifted": 63,
+        "strict_hold": 63,
+        "full_quality": 56,
+        "sustained": 0
+      },
+      "single": {
+        "delivery": 44,
+        "lifted": 63,
+        "strict_hold": 49,
+        "full_quality": 54,
+        "sustained": 54
+      },
+      "compound_effective": {
+        "delivery": 41,
+        "lifted": 57,
+        "strict_hold": 57,
+        "full_quality": 41,
+        "sustained": 41
+      }
+    },
+    "geometry_course": {
+      "weight_sha256": "563884d7e896cbda9ec984020e604db1eeaa60e88457dec49d84fb09c81b2b5d",
+      "nominal": {
+        "delivery": 60,
+        "lifted": 64,
+        "strict_hold": 64,
+        "full_quality": 60,
+        "sustained": 0
+      },
+      "single": {
+        "delivery": 23,
+        "lifted": 64,
+        "strict_hold": 25,
+        "full_quality": 41,
+        "sustained": 40
+      },
+      "compound_effective": {
+        "delivery": 42,
+        "lifted": 58,
+        "strict_hold": 58,
+        "full_quality": 42,
+        "sustained": 42
+      }
+    },
+    "geometry_course_push": {
+      "weight_sha256": "87853641286178f9977e9422cd2b0514a674159a0a0a3fbc26a18d3b05fa8ffa",
+      "nominal": {
+        "delivery": 62,
+        "lifted": 64,
+        "strict_hold": 64,
+        "full_quality": 62,
+        "sustained": 0
+      },
+      "single": {
+        "delivery": 26,
+        "lifted": 64,
+        "strict_hold": 28,
+        "full_quality": 46,
+        "sustained": 46
+      },
+      "compound_effective": {
+        "delivery": 35,
+        "lifted": 52,
+        "strict_hold": 52,
+        "full_quality": 35,
+        "sustained": 35
+      }
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "condition": "stiff20kpa",
+  "checkpoint_steps": 51200,
+  "seeds": [
+    263000,
+    263001,
+    263002,
+    263003,
+    263004,
+    263005,
+    263006,
+    263007
+  ],
+  "covered": 8,
+  "expected": 16,
+  "batch_sha256": {
+    "episodes.json": "9e94bd8350ea428d18db57cbf2268044db0a11a2be91961cb95a02551ae7531c",
+    "evaluation_config.json": "b6fce0a37ed25354bfd8497632f2d3c645671b4790ab776914d3831e6efc4795",
+    "evaluation_progress.json": "1dc1ec6588359ea112b26bcffeb955cb0b5fe7ba662a4ead9d509c030e699dbb"
+  },
+  "matched_initial_offsets": true,
+  "strict": 0,
+  "physical": 0,
+  "quality": {
+    "failed": 8,
+    "physical_hold": 0,
+    "ended_before_support_retracted": [
+      263000,
+      263001,
+      263002,
+      263003,
+      263004,
+      263005,
+      263006,
+      263007
+    ],
+    "forbidden_limit_exceeded": [
+      263001,
+      263002,
+      263003,
+      263004,
+      263005,
+      263006,
+      263007
+    ],
+    "strain_limit_exceeded": [
+      263000,
+      263001
+    ],
+    "depth_limit_exceeded": [],
+    "force_limit_exceeded": []
+  },
+  "references": {
+    "reference_original": {
+      "first_eight_strict": 3,
+      "all_sixteen_strict": 4,
+      "source_sha256": "fac5953ea48d654676342d68ad37ad07d2d8c8225bffcedd09587c3e5d2db444"
+    },
+    "reference_R1": {
+      "first_eight_strict": 5,
+      "all_sixteen_strict": 9,
+      "source_sha256": "714576cea2cb1b24c07ccb0f7cddb2331426e4a878dd9865a9a80d4ffc67b836"
+    }
+  }
+}

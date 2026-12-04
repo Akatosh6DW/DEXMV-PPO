@@ -1,0 +1,182 @@
+{
+  "binding": {
+    "protocol_sha256": "5a7d20f094517da2e27b2c2a964a00f6893490a3fce7b697c0019dffa707e53f",
+    "case": "P09_probe"
+  },
+  "mujoco_version": "3.5.0",
+  "observations": {
+    "original": {
+      "episodes": [
+        {
+          "seed": 6101,
+          "hold_sec": 36.25,
+          "final_valid": false,
+          "reset_depth_m": 0.0,
+          "success30": false,
+          "duration_sec": 40.0,
+          "max_penetration_m": 0.0009454775623528155,
+          "peak_force_n": 4.751771656587718,
+          "final_good": [
+            4.7517595537573385,
+            2.727549914852357,
+            2.707220714643727
+          ],
+          "final_bad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 6102,
+          "hold_sec": 37.050000000000004,
+          "final_valid": true,
+          "reset_depth_m": 0.0,
+          "success30": true,
+          "duration_sec": 40.0,
+          "max_penetration_m": 0.0009487189234902611,
+          "peak_force_n": 4.801768854464974,
+          "final_good": [
+            4.7533528908095555,
+            2.8070830352215963,
+            2.6300757332414832
+          ],
+          "final_bad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 6103,
+          "hold_sec": 37.050000000000004,
+          "final_valid": true,
+          "reset_depth_m": 0.0,
+          "success30": true,
+          "duration_sec": 40.0,
+          "max_penetration_m": 0.001010078579821977,
+          "peak_force_n": 5.317150136847042,
+          "final_good": [
+            4.754712551519712,
+            2.8714393023838785,
+            2.5663466716469814
+          ],
+          "final_bad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 6104,
+          "hold_sec": 37.050000000000004,
+          "final_valid": true,
+          "reset_depth_m": 0.0,
+          "success30": true,
+          "duration_sec": 40.0,
+          "max_penetration_m": 0.0009786470722455915,
+          "peak_force_n": 4.904164711522106,
+          "final_good": [
+            4.753512689979108,
+            2.8148032291843266,
+            2.6224912282438835
+          ],
+          "final_bad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "controls": {}
+    },
+    "recovery": {
+      "episodes": [
+        {
+          "seed": 6101,
+          "hold_sec": 0.0,
+          "final_valid": false,
+          "reset_depth_m": 0.0,
+          "success30": false,
+          "duration_sec": 1.75,
+          "max_penetration_m": 0.005983526865635714,
+          "peak_force_n": 28.09547326551699,
+          "final_good": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "final_bad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 6102,
+          "hold_sec": 17.400000000000002,
+          "final_valid": false,
+          "reset_depth_m": 0.0,
+          "success30": false,
+          "duration_sec": 40.0,
+          "max_penetration_m": 0.0012850878406222583,
+          "peak_force_n": 9.441887939170725,
+          "final_good": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "final_bad": [
+            4.351867065069469,
+            4.659054538490744,
+            0.0
+          ]
+        },
+        {
+          "seed": 6103,
+          "hold_sec": 0.0,
+          "final_valid": false,
+          "reset_depth_m": 0.0,
+          "success30": false,
+          "duration_sec": 1.2000000000000002,
+          "max_penetration_m": 0.0005115960934520061,
+          "peak_force_n": 4.101313026644983,
+          "final_good": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "final_bad": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        {
+          "seed": 6104,
+          "hold_sec": 17.85,
+          "final_valid": false,
+          "reset_depth_m": 0.0,
+          "success30": false,
+          "duration_sec": 40.0,
+          "max_penetration_m": 0.001251739373405533,
+          "peak_force_n": 9.170532773032877,
+          "final_good": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "final_bad": [
+            5.4833407705432,
+            5.860795059198956,
+            0.0
+          ]
+        }
+      ],
+      "controls": {}
+    }
+  },
+  "mean_hold_original": 36.85000000000001,
+  "mean_hold_recovery": 8.8125,
+  "archived_hold_replay_max_delta_sec": 0.0
+}

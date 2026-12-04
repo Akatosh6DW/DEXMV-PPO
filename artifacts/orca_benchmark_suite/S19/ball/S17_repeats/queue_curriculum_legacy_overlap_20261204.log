@@ -1,0 +1,370 @@
+START ablation available=6048648 required=4685036 pressure=0.0
+{'training': 10, 'heldout': 0}
+START rigid/early_smoke
+DONE rigid/early_smoke [1.0, 1.0]
+START soft/early_smoke
+DONE soft/early_smoke [1.0, 1.0]
+START soft/hold_only
+DONE soft/hold_only [0.75, 0.75, 0.75]
+START soft/phase_bc
+DONE soft/phase_bc [0.5, 0.75, 1.0]
+START rigid/recovery_early_smoke
+DONE rigid/recovery_early_smoke [1.0, 1.0]
+START soft/recovery_early_smoke
+DONE soft/recovery_early_smoke [1.0, 1.0]
+START soft/recovery_hold_only
+DONE soft/recovery_hold_only [0.75, 0.75, 0.75]
+START soft/recovery_phase_bc
+DONE soft/recovery_phase_bc [1.0, 0.5, 0.5]
+START soft/phase_bc_retry
+DONE soft/phase_bc_retry [0.5, 0.5]
+START soft/recovery_phase_bc_retry
+DONE soft/recovery_phase_bc_retry [1.0, 1.0]
+memory.peak 1039466496
+memory.swap.current 0
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+START legacy available=5524420 required=4996572 pressure=0.0
+{'training': 61, 'heldout': 104}
+START rigid/bc_s0_base
+DONE rigid/bc_s0_base [0.0, 1.0, 1.0, 1.0, 1.0]
+START rigid/bc_s1_base
+DONE rigid/bc_s1_base [0.0, 0.0, 0.0, 1.0, 0.3333333333333333]
+START rigid/bc_s2_base
+DONE rigid/bc_s2_base [0.0, 1.0, 1.0, 1.0, 1.0]
+START rigid/curriculum_s0_near
+DONE rigid/curriculum_s0_near [0.0, 0.0, 0.0]
+START rigid/curriculum_s1_near
+DONE rigid/curriculum_s1_near [0.0, 0.0, 0.0]
+START rigid/curriculum_s2_near
+DONE rigid/curriculum_s2_near [0.0, 0.0, 0.0]
+START rigid/pure_s0_base
+DONE rigid/pure_s0_base [0.0, 0.0, 0.0, 0.0, 0.0]
+START rigid/pure_s1_base
+DONE rigid/pure_s1_base [0.0, 0.0, 0.0, 0.0, 0.0]
+START rigid/pure_s2_base
+DONE rigid/pure_s2_base [0.0, 0.0, 0.0, 0.0, 0.0]
+START rigid/residual_s0_base
+DONE rigid/residual_s0_base [1.0, 1.0, 1.0, 1.0, 1.0]
+START rigid/residual_s1_base
+DONE rigid/residual_s1_base [1.0, 1.0, 1.0, 1.0, 1.0]
+START rigid/residual_s2_base
+DONE rigid/residual_s2_base [1.0, 1.0, 1.0, 1.0, 1.0]
+START soft/bc_s0_base
+DONE soft/bc_s0_base [0.0, 0.0, 0.0]
+START soft/bc_s1_base
+DONE soft/bc_s1_base [0.0, 0.0, 0.0]
+START soft/pure_s0_base
+DONE soft/pure_s0_base [0.0, 0.0, 0.0]
+START soft/pure_s1_base
+DONE soft/pure_s1_base [0.0, 0.0, 0.0]
+START soft/residual_s0_base
+DONE soft/residual_s0_base [1.0, 1.0, 1.0]
+START soft/residual_s1_base
+DONE soft/residual_s1_base [1.0, 1.0, 1.0]
+START rigid/recovery_residual_s0_base
+DONE rigid/recovery_residual_s0_base [1.0, 1.0, 1.0, 1.0, 1.0]
+START rigid/recovery_residual_s1_base
+DONE rigid/recovery_residual_s1_base [1.0, 1.0, 1.0, 1.0, 1.0]
+START rigid/recovery_residual_s2_base
+DONE rigid/recovery_residual_s2_base [1.0, 1.0, 1.0, 1.0, 1.0]
+START soft/recovery_residual_s0_base
+DONE soft/recovery_residual_s0_base [1.0, 1.0, 1.0]
+START soft/recovery_residual_s1_base
+DONE soft/recovery_residual_s1_base [1.0, 1.0, 1.0]
+START rigid/recovery_curriculum_s0_near
+DONE rigid/recovery_curriculum_s0_near [1.0, 1.0, 1.0]
+START rigid/recovery_flat_restart_s0_start
+DONE rigid/recovery_flat_restart_s0_start [1.0, 1.0, 1.0]
+START rigid/recovery_curriculum_s1_near
+DONE rigid/recovery_curriculum_s1_near [1.0, 1.0, 1.0]
+START rigid/recovery_flat_restart_s1_start
+DONE rigid/recovery_flat_restart_s1_start [1.0, 1.0, 1.0]
+START rigid/recovery_curriculum_s2_near
+DONE rigid/recovery_curriculum_s2_near [1.0, 1.0, 1.0]
+START rigid/recovery_flat_restart_s2_start
+DONE rigid/recovery_flat_restart_s2_start [1.0, 1.0, 1.0]
+START rigid/reference_0.0
+DONE rigid/reference_0.0 [1.0]
+START rigid/reference_0.0_same_dt
+DONE rigid/reference_0.0_same_dt [1.0]
+START rigid/reference_0.8_same_dt
+DONE rigid/reference_0.8_same_dt [1.0]
+START rigid/reference_3.75
+DONE rigid/reference_3.75 [0.5833333333333334]
+START soft/reference_0.0
+DONE soft/reference_0.0 [0.875]
+START soft/reference_0.8
+DONE soft/reference_0.8 [0.4583333333333333]
+START rigid/recovery_reference_0.0
+DONE rigid/recovery_reference_0.0 [1.0]
+START rigid/recovery_reference_0.0_same_dt
+DONE rigid/recovery_reference_0.0_same_dt [1.0]
+START rigid/recovery_reference_0.8_same_dt
+DONE rigid/recovery_reference_0.8_same_dt [1.0]
+START rigid/recovery_reference_3.75
+DONE rigid/recovery_reference_3.75 [0.7916666666666666]
+START soft/recovery_reference_0.0
+DONE soft/recovery_reference_0.0 [1.0]
+START soft/recovery_reference_0.8
+DONE soft/recovery_reference_0.8 [0.8333333333333334]
+START rigid/bc_s0_push
+DONE rigid/bc_s0_push [0.3333333333333333, 0.5, 0.5, 1.0, 1.0]
+START rigid/bc_s1_push
+DONE rigid/bc_s1_push [0.16666666666666666, 0.16666666666666666, 0.16666666666666666, 0.0, 0.0]
+START rigid/bc_s2_push
+DONE rigid/bc_s2_push [0.3333333333333333, 0.3333333333333333, 1.0, 1.0, 1.0]
+START rigid/curriculum_s0_full
+DONE rigid/curriculum_s0_full [0.0, 0.0, 0.0]
+START rigid/curriculum_s1_full
+DONE rigid/curriculum_s1_full [0.0, 0.0, 0.0]
+START rigid/curriculum_s2_full
+DONE rigid/curriculum_s2_full [0.0, 0.0, 0.0]
+START rigid/flat_restart_s0_full
+DONE rigid/flat_restart_s0_full [0.0, 0.0, 0.0]
+START rigid/flat_restart_s1_full
+DONE rigid/flat_restart_s1_full [0.0, 0.0, 0.0]
+START rigid/flat_restart_s2_full
+DONE rigid/flat_restart_s2_full [0.0, 0.0, 0.0]
+START rigid/pure_s0_push
+DONE rigid/pure_s0_push [0.0, 0.0, 0.0, 0.0, 0.0]
+START rigid/pure_s1_push
+DONE rigid/pure_s1_push [0.0, 0.0, 0.0, 0.0, 0.0]
+START rigid/pure_s2_push
+DONE rigid/pure_s2_push [0.0, 0.0, 0.0, 0.0, 0.0]
+START rigid/residual_s0_push
+DONE rigid/residual_s0_push [0.6666666666666666, 0.6666666666666666, 0.6666666666666666, 0.6666666666666666, 0.6666666666666666]
+START rigid/residual_s1_push
+DONE rigid/residual_s1_push [0.6666666666666666, 0.6666666666666666, 0.5, 0.5, 0.3333333333333333]
+START rigid/residual_s2_push
+DONE rigid/residual_s2_push [0.6666666666666666, 0.6666666666666666, 0.6666666666666666, 0.8333333333333334, 0.6666666666666666]
+START soft/bc_s0_push
+DONE soft/bc_s0_push [0.0, 0.0, 0.0]
+START soft/bc_s1_push
+DONE soft/bc_s1_push [0.0, 0.0, 0.0]
+START soft/pure_s0_push
+DONE soft/pure_s0_push [0.0, 0.0, 0.0]
+START soft/pure_s1_push
+DONE soft/pure_s1_push [0.0, 0.0, 0.0]
+START soft/residual_s0_push
+DONE soft/residual_s0_push [0.75, 0.5, 0.75]
+START soft/residual_s1_push
+DONE soft/residual_s1_push [0.75, 0.75, 0.75]
+START rigid/recovery_residual_s0_push
+DONE rigid/recovery_residual_s0_push [1.0, 0.8333333333333334, 0.8333333333333334, 0.8333333333333334, 1.0]
+START rigid/recovery_residual_s1_push
+DONE rigid/recovery_residual_s1_push [0.8333333333333334, 0.8333333333333334, 0.8333333333333334, 0.8333333333333334, 0.8333333333333334]
+START rigid/recovery_residual_s2_push
+DONE rigid/recovery_residual_s2_push [1.0, 1.0, 1.0, 1.0, 1.0]
+START soft/recovery_residual_s0_push
+DONE soft/recovery_residual_s0_push [0.75, 0.75, 0.75]
+START soft/recovery_residual_s1_push
+DONE soft/recovery_residual_s1_push [0.75, 0.75, 0.75]
+START rigid/recovery_curriculum_s0_full
+DONE rigid/recovery_curriculum_s0_full [1.0, 1.0, 1.0]
+START rigid/recovery_flat_restart_s0_full
+DONE rigid/recovery_flat_restart_s0_full [1.0, 1.0, 1.0]
+START rigid/recovery_curriculum_s1_full
+DONE rigid/recovery_curriculum_s1_full [1.0, 1.0, 1.0]
+START rigid/recovery_flat_restart_s1_full
+DONE rigid/recovery_flat_restart_s1_full [1.0, 1.0, 1.0]
+START rigid/recovery_curriculum_s2_full
+DONE rigid/recovery_curriculum_s2_full [1.0, 1.0, 1.0]
+START rigid/recovery_flat_restart_s2_full
+DONE rigid/recovery_flat_restart_s2_full [1.0, 1.0, 1.0]
+START rigid/heldout_bc_s0_base_test0.0
+DONE rigid/heldout_bc_s0_base_test0.0 [1.0]
+START rigid/heldout_bc_s0_base_test3.75
+DONE rigid/heldout_bc_s0_base_test3.75 [0.5833333333333334]
+START rigid/heldout_bc_s1_base_test0.0
+DONE rigid/heldout_bc_s1_base_test0.0 [0.4166666666666667]
+START rigid/heldout_bc_s1_base_test3.75
+DONE rigid/heldout_bc_s1_base_test3.75 [0.20833333333333334]
+START rigid/heldout_bc_s2_base_test0.0
+DONE rigid/heldout_bc_s2_base_test0.0 [1.0]
+START rigid/heldout_bc_s2_base_test3.75
+DONE rigid/heldout_bc_s2_base_test3.75 [0.5416666666666666]
+START rigid/heldout_pure_s0_base_test0.0
+DONE rigid/heldout_pure_s0_base_test0.0 [0.0]
+START rigid/heldout_pure_s0_base_test3.75
+DONE rigid/heldout_pure_s0_base_test3.75 [0.0]
+START rigid/heldout_pure_s1_base_test0.0
+DONE rigid/heldout_pure_s1_base_test0.0 [0.0]
+START rigid/heldout_pure_s1_base_test3.75
+DONE rigid/heldout_pure_s1_base_test3.75 [0.0]
+START rigid/heldout_pure_s2_base_test0.0
+DONE rigid/heldout_pure_s2_base_test0.0 [0.0]
+START rigid/heldout_pure_s2_base_test3.75
+DONE rigid/heldout_pure_s2_base_test3.75 [0.0]
+START rigid/heldout_residual_s0_base_test0.0
+DONE rigid/heldout_residual_s0_base_test0.0 [1.0]
+START rigid/heldout_residual_s0_base_test3.75
+DONE rigid/heldout_residual_s0_base_test3.75 [0.5416666666666666]
+START rigid/heldout_residual_s1_base_test0.0
+DONE rigid/heldout_residual_s1_base_test0.0 [1.0]
+START rigid/heldout_residual_s1_base_test3.75
+DONE rigid/heldout_residual_s1_base_test3.75 [0.5]
+START rigid/heldout_residual_s2_base_test0.0
+DONE rigid/heldout_residual_s2_base_test0.0 [1.0]
+START rigid/heldout_residual_s2_base_test3.75
+DONE rigid/heldout_residual_s2_base_test3.75 [0.6666666666666666]
+START soft/heldout_bc_s0_base_test0.0
+DONE soft/heldout_bc_s0_base_test0.0 [0.0]
+START soft/heldout_bc_s0_base_test0.8
+DONE soft/heldout_bc_s0_base_test0.8 [0.0]
+START soft/heldout_bc_s1_base_test0.0
+DONE soft/heldout_bc_s1_base_test0.0 [0.0]
+START soft/heldout_bc_s1_base_test0.8
+DONE soft/heldout_bc_s1_base_test0.8 [0.0]
+START soft/heldout_pure_s0_base_test0.0
+DONE soft/heldout_pure_s0_base_test0.0 [0.0]
+START soft/heldout_pure_s0_base_test0.8
+DONE soft/heldout_pure_s0_base_test0.8 [0.0]
+START soft/heldout_pure_s1_base_test0.0
+DONE soft/heldout_pure_s1_base_test0.0 [0.0]
+START soft/heldout_pure_s1_base_test0.8
+DONE soft/heldout_pure_s1_base_test0.8 [0.0]
+START soft/heldout_residual_s0_base_test0.0
+DONE soft/heldout_residual_s0_base_test0.0 [0.9166666666666666]
+START soft/heldout_residual_s0_base_test0.8
+DONE soft/heldout_residual_s0_base_test0.8 [0.5833333333333334]
+START soft/heldout_residual_s1_base_test0.0
+DONE soft/heldout_residual_s1_base_test0.0 [1.0]
+START soft/heldout_residual_s1_base_test0.8
+DONE soft/heldout_residual_s1_base_test0.8 [0.6666666666666666]
+START rigid/recovery_heldout_residual_s0_base_test0.0
+DONE rigid/recovery_heldout_residual_s0_base_test0.0 [1.0]
+START rigid/recovery_heldout_residual_s0_base_test3.75
+DONE rigid/recovery_heldout_residual_s0_base_test3.75 [0.8333333333333334]
+START rigid/recovery_heldout_residual_s1_base_test0.0
+DONE rigid/recovery_heldout_residual_s1_base_test0.0 [1.0]
+START rigid/recovery_heldout_residual_s1_base_test3.75
+DONE rigid/recovery_heldout_residual_s1_base_test3.75 [0.7916666666666666]
+START rigid/recovery_heldout_residual_s2_base_test0.0
+DONE rigid/recovery_heldout_residual_s2_base_test0.0 [1.0]
+START rigid/recovery_heldout_residual_s2_base_test3.75
+DONE rigid/recovery_heldout_residual_s2_base_test3.75 [0.7916666666666666]
+START soft/recovery_heldout_residual_s0_base_test0.0
+DONE soft/recovery_heldout_residual_s0_base_test0.0 [1.0]
+START soft/recovery_heldout_residual_s0_base_test0.8
+DONE soft/recovery_heldout_residual_s0_base_test0.8 [0.8333333333333334]
+START soft/recovery_heldout_residual_s1_base_test0.0
+DONE soft/recovery_heldout_residual_s1_base_test0.0 [1.0]
+START soft/recovery_heldout_residual_s1_base_test0.8
+DONE soft/recovery_heldout_residual_s1_base_test0.8 [0.8333333333333334]
+START rigid/heldout_bc_s0_push_test0.0
+DONE rigid/heldout_bc_s0_push_test0.0 [1.0]
+START rigid/heldout_bc_s0_push_test3.75
+DONE rigid/heldout_bc_s0_push_test3.75 [1.0]
+START rigid/heldout_bc_s1_push_test0.0
+DONE rigid/heldout_bc_s1_push_test0.0 [0.0]
+START rigid/heldout_bc_s1_push_test3.75
+DONE rigid/heldout_bc_s1_push_test3.75 [0.0]
+START rigid/heldout_bc_s2_push_test0.0
+DONE rigid/heldout_bc_s2_push_test0.0 [1.0]
+START rigid/heldout_bc_s2_push_test3.75
+DONE rigid/heldout_bc_s2_push_test3.75 [1.0]
+START rigid/heldout_curriculum_s0
+DONE rigid/heldout_curriculum_s0 [0.0]
+START rigid/heldout_curriculum_s1
+DONE rigid/heldout_curriculum_s1 [0.0]
+START rigid/heldout_curriculum_s2
+DONE rigid/heldout_curriculum_s2 [0.0]
+START rigid/heldout_pure_s0_push_test0.0
+DONE rigid/heldout_pure_s0_push_test0.0 [0.0]
+START rigid/heldout_pure_s0_push_test3.75
+DONE rigid/heldout_pure_s0_push_test3.75 [0.0]
+START rigid/heldout_pure_s1_push_test0.0
+DONE rigid/heldout_pure_s1_push_test0.0 [0.0]
+START rigid/heldout_pure_s1_push_test3.75
+DONE rigid/heldout_pure_s1_push_test3.75 [0.0]
+START rigid/heldout_pure_s2_push_test0.0
+DONE rigid/heldout_pure_s2_push_test0.0 [0.0]
+START rigid/heldout_pure_s2_push_test3.75
+DONE rigid/heldout_pure_s2_push_test3.75 [0.0]
+START rigid/heldout_residual_s0_push_test0.0
+DONE rigid/heldout_residual_s0_push_test0.0 [1.0]
+START rigid/heldout_residual_s0_push_test3.75
+DONE rigid/heldout_residual_s0_push_test3.75 [0.5833333333333334]
+START rigid/heldout_residual_s1_push_test0.0
+DONE rigid/heldout_residual_s1_push_test0.0 [1.0]
+START rigid/heldout_residual_s1_push_test3.75
+DONE rigid/heldout_residual_s1_push_test3.75 [0.2916666666666667]
+START rigid/heldout_residual_s2_push_test0.0
+DONE rigid/heldout_residual_s2_push_test0.0 [1.0]
+START rigid/heldout_residual_s2_push_test3.75
+DONE rigid/heldout_residual_s2_push_test3.75 [0.6666666666666666]
+START soft/heldout_bc_s0_push_test0.0
+DONE soft/heldout_bc_s0_push_test0.0 [0.0]
+START soft/heldout_bc_s0_push_test0.8
+DONE soft/heldout_bc_s0_push_test0.8 [0.0]
+START soft/heldout_bc_s1_push_test0.0
+DONE soft/heldout_bc_s1_push_test0.0 [0.0]
+START soft/heldout_bc_s1_push_test0.8
+DONE soft/heldout_bc_s1_push_test0.8 [0.0]
+START soft/heldout_pure_s0_push_test0.0
+DONE soft/heldout_pure_s0_push_test0.0 [0.0]
+START soft/heldout_pure_s0_push_test0.8
+DONE soft/heldout_pure_s0_push_test0.8 [0.0]
+START soft/heldout_pure_s1_push_test0.0
+DONE soft/heldout_pure_s1_push_test0.0 [0.0]
+START soft/heldout_pure_s1_push_test0.8
+DONE soft/heldout_pure_s1_push_test0.8 [0.0]
+START soft/heldout_residual_s0_push_test0.0
+DONE soft/heldout_residual_s0_push_test0.0 [1.0]
+START soft/heldout_residual_s0_push_test0.8
+DONE soft/heldout_residual_s0_push_test0.8 [0.5]
+START soft/heldout_residual_s1_push_test0.0
+DONE soft/heldout_residual_s1_push_test0.0 [1.0]
+START soft/heldout_residual_s1_push_test0.8
+DONE soft/heldout_residual_s1_push_test0.8 [0.75]
+START rigid/recovery_heldout_residual_s0_push_test0.0
+DONE rigid/recovery_heldout_residual_s0_push_test0.0 [1.0]
+START rigid/recovery_heldout_residual_s0_push_test3.75
+DONE rigid/recovery_heldout_residual_s0_push_test3.75 [0.875]
+START rigid/recovery_heldout_residual_s1_push_test0.0
+DONE rigid/recovery_heldout_residual_s1_push_test0.0 [1.0]
+START rigid/recovery_heldout_residual_s1_push_test3.75
+DONE rigid/recovery_heldout_residual_s1_push_test3.75 [0.7083333333333334]
+START rigid/recovery_heldout_residual_s2_push_test0.0
+DONE rigid/recovery_heldout_residual_s2_push_test0.0 [1.0]
+START rigid/recovery_heldout_residual_s2_push_test3.75
+DONE rigid/recovery_heldout_residual_s2_push_test3.75 [0.7916666666666666]
+START soft/recovery_heldout_residual_s0_push_test0.0
+DONE soft/recovery_heldout_residual_s0_push_test0.0 [1.0]
+START soft/recovery_heldout_residual_s0_push_test0.8
+DONE soft/recovery_heldout_residual_s0_push_test0.8 [0.75]
+START soft/recovery_heldout_residual_s1_push_test0.0
+DONE soft/recovery_heldout_residual_s1_push_test0.0 [0.9166666666666666]
+START soft/recovery_heldout_residual_s1_push_test0.8
+DONE soft/recovery_heldout_residual_s1_push_test0.8 [0.5833333333333334]
+START rigid/recovery_heldout_curriculum_s0
+DONE rigid/recovery_heldout_curriculum_s0 [1.0]
+START rigid/heldout_flat_restart_s0
+DONE rigid/heldout_flat_restart_s0 [0.0]
+START rigid/recovery_heldout_flat_restart_s0
+DONE rigid/recovery_heldout_flat_restart_s0 [1.0]
+START rigid/recovery_heldout_curriculum_s1
+DONE rigid/recovery_heldout_curriculum_s1 [1.0]
+START rigid/heldout_flat_restart_s1
+DONE rigid/heldout_flat_restart_s1 [0.0]
+START rigid/recovery_heldout_flat_restart_s1
+DONE rigid/recovery_heldout_flat_restart_s1 [1.0]
+START rigid/recovery_heldout_curriculum_s2
+DONE rigid/recovery_heldout_curriculum_s2 [1.0]
+START rigid/heldout_flat_restart_s2
+DONE rigid/heldout_flat_restart_s2 [0.0]
+START rigid/recovery_heldout_flat_restart_s2
+DONE rigid/recovery_heldout_flat_restart_s2 [1.0]
+memory.peak 1259151360
+memory.swap.current 0
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0

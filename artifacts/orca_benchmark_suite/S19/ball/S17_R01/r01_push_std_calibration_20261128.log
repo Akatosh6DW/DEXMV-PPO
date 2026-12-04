@@ -1,0 +1,29 @@
+Trying geo_direct_push at std=0.35
+Trying geo_direct_push at std=0.35
+Traceback (most recent call last):
+  File "/tmp/dexmv_s19_r01_push_calibration_20261128.py", line 67, in <module>
+    direct = probe('geo_direct_push', CANDIDATES)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/dexmv_s19_r01_push_calibration_20261128.py", line 51, in probe
+    geometry.main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/train_s17_soft_geometric.py", line 298, in main
+    args.output.mkdir(parents=True, exist_ok=args.resume)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/pathlib.py", line 1116, in mkdir
+    os.mkdir(self, mode)
+FileExistsError: [Errno 17] File exists: '/tmp/dexmv_s19_r01_push_std_calibration_20261128/geo_direct_push/std_0.35'
+Trying geo_direct_push at std=0.35
+Compiled the geometry PPO update without advancing the optimizer
+{'batch': 0, 'total_rollouts': 0, 'course': 1.0, 'training_mean_return': None, 'action_mean': [2.139491558074951, -0.6053630113601685], 'nominal_delivery': 0, 'single_sustained': 0}
+Committed geometry PPO batch 1/3, mean return 12.146140
+Committed geometry PPO batch 2/3, mean return 12.334390
+Committed geometry PPO batch 3/3, mean return 13.157792
+{'batch': 3, 'total_rollouts': 72, 'course': 1.0, 'training_mean_return': 13.157791887485098, 'action_mean': [2.2731151580810547, -0.7224434614181519], 'nominal_delivery': 0, 'single_sustained': 0}
+geo_direct_push std=0.35 weight_delta=0.00000000 return_delta=0 match=True
+Trying geo_course_push at std=0.35
+Compiled the geometry PPO update without advancing the optimizer
+{'batch': 0, 'total_rollouts': 0, 'course': 1.0, 'training_mean_return': None, 'action_mean': [1.571159839630127, -0.1241341382265091], 'nominal_delivery': 0, 'single_sustained': 0}
+Committed geometry PPO batch 1/3, mean return 11.652136
+Committed geometry PPO batch 2/3, mean return 11.725299
+Committed geometry PPO batch 3/3, mean return 12.288457
+{'batch': 3, 'total_rollouts': 72, 'course': 1.0, 'training_mean_return': 12.288457022672224, 'action_mean': [1.7509961128234863, -0.10696651041507721], 'nominal_delivery': 0, 'single_sustained': 0}
+geo_course_push std=0.35 weight_delta=0.00000000 return_delta=0 match=True

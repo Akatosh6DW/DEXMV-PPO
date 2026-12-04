@@ -1,0 +1,25 @@
+nominal 40000 20
+WAIT S02 low-friction reference comparison memory 6361012 < 6500000 KiB
+2026-11-27T13:57:32+08:00 RESUME from the verified block with admission before compilation
+Failed to start transient service unit: Unit dexmv-s19-s02-friction-selection.service was already loaded or has a fragment file.
+nominal 40020 20
+nominal 40040 20
+nominal 40060 20
+nominal 40080 20
+nominal 40100 20
+nominal 40120 20
+nominal 40140 20
+nominal 40160 20
+nominal 40180 20
+{'complete': False, 'protocol_sha256': '73ccae6b3807aa49a1e080f65142651c9946a5e8b59f02a0f6ec8c6042be2806', 'cases': 200, 'arms': {'nominal': {'verified': 200, 'outcomes': {np.str_('success'): 195, np.str_('hold_under_30s'): 5}}, 'recovery': {'verified': 0, 'outcomes': {}}}, 'nominal_outcomes_reproduced': 200, 'recovery_vs_nominal': None}
+recovery 40000 20
+recovery 40020 20
+recovery 40040 20
+recovery 40060 20
+recovery 40080 20
+recovery 40100 20
+recovery 40120 20
+recovery 40140 20
+recovery 40160 20
+recovery 40180 20
+{'complete': True, 'protocol_sha256': '73ccae6b3807aa49a1e080f65142651c9946a5e8b59f02a0f6ec8c6042be2806', 'cases': 200, 'arms': {'nominal': {'verified': 200, 'outcomes': {np.str_('success'): 195, np.str_('hold_under_30s'): 5}}, 'recovery': {'verified': 200, 'outcomes': {np.str_('success'): 192, np.str_('hold_under_30s'): 8}}}, 'nominal_outcomes_reproduced': 200, 'recovery_vs_nominal': {'cases': 200, 'net_difference': -0.015, 'gained': 3, 'lost': 6, 'case_bootstrap_95': [-0.045, 0.015]}}

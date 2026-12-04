@@ -1,0 +1,344 @@
+{
+  "version": "S19-same-Orca-hand-1",
+  "models": {
+    "B0_nominal": {
+      "model": "artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+      "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+      "mount_position_m": [
+        0.09363,
+        0.00332,
+        0.058
+      ],
+      "mount_quaternion": [
+        0.7071052811843601,
+        0.707108281185553,
+        0.0,
+        0.0
+      ],
+      "hand_counts": {
+        "body": 21,
+        "geom": 73,
+        "joint": 17,
+        "actuator": 17
+      },
+      "xml_differences_from_B0": {
+        "body": {},
+        "geom": {},
+        "joint": {},
+        "actuator": {}
+      },
+      "compiled_fields_equal_to_B0": {
+        "geom": {
+          "geom_type": true,
+          "geom_size": true,
+          "geom_pos": true,
+          "geom_quat": true,
+          "geom_contype": true,
+          "geom_conaffinity": true,
+          "geom_condim": true,
+          "geom_friction": true
+        },
+        "joint": {
+          "jnt_type": true,
+          "jnt_range": true,
+          "jnt_pos": true,
+          "jnt_axis": true,
+          "jnt_limited": true
+        },
+        "actuator": {
+          "actuator_ctrlrange": true,
+          "actuator_forcerange": true,
+          "actuator_gainprm": true,
+          "actuator_biasprm": true,
+          "actuator_dynprm": true,
+          "actuator_gear": true
+        }
+      },
+      "timestep_sec": 0.005,
+      "pinky_actuators": [
+        "right_p-abd_actuator",
+        "right_p-mcp_actuator",
+        "right_p-pip_actuator"
+      ],
+      "hand_parent_topology_matches_B0": true
+    },
+    "X_cuboid": {
+      "model": "artifacts/orca_benchmark_suite/S19/cube/s21001/s03_recovery_transfer/X_cuboid_655360_73000/evaluation_model.xml",
+      "model_sha256": "b93437cf0933dd8b46393d26d0d252f1956bcf5463569e74ab880b41c66076c2",
+      "mount_position_m": [
+        0.09363,
+        0.00332,
+        0.058
+      ],
+      "mount_quaternion": [
+        0.7071052811843601,
+        0.707108281185553,
+        0.0,
+        0.0
+      ],
+      "hand_counts": {
+        "body": 21,
+        "geom": 73,
+        "joint": 17,
+        "actuator": 17
+      },
+      "xml_differences_from_B0": {
+        "body": {},
+        "geom": {},
+        "joint": {},
+        "actuator": {}
+      },
+      "compiled_fields_equal_to_B0": {
+        "geom": {
+          "geom_type": true,
+          "geom_size": true,
+          "geom_pos": true,
+          "geom_quat": true,
+          "geom_contype": true,
+          "geom_conaffinity": true,
+          "geom_condim": true,
+          "geom_friction": true
+        },
+        "joint": {
+          "jnt_type": true,
+          "jnt_range": true,
+          "jnt_pos": true,
+          "jnt_axis": true,
+          "jnt_limited": true
+        },
+        "actuator": {
+          "actuator_ctrlrange": true,
+          "actuator_forcerange": true,
+          "actuator_gainprm": true,
+          "actuator_biasprm": true,
+          "actuator_dynprm": true,
+          "actuator_gear": true
+        }
+      },
+      "timestep_sec": 0.005,
+      "pinky_actuators": [
+        "right_p-abd_actuator",
+        "right_p-mcp_actuator",
+        "right_p-pip_actuator"
+      ],
+      "hand_parent_topology_matches_B0": true,
+      "cuboid_dimensions_mm": [
+        53.0,
+        42.0,
+        60.0
+      ]
+    },
+    "X_sphere": {
+      "model": "artifacts/orca_benchmark_suite/S19/cube/s21001/s03_recovery_transfer/X_sphere_655360_73000/evaluation_model.xml",
+      "model_sha256": "7319619b065035f04f98bcde8a27fddc63882e389d69bb39a2fced5d4b0ebff5",
+      "mount_position_m": [
+        0.09363,
+        0.00332,
+        0.058
+      ],
+      "mount_quaternion": [
+        0.7071052811843601,
+        0.707108281185553,
+        0.0,
+        0.0
+      ],
+      "hand_counts": {
+        "body": 21,
+        "geom": 73,
+        "joint": 17,
+        "actuator": 17
+      },
+      "xml_differences_from_B0": {
+        "body": {},
+        "geom": {},
+        "joint": {},
+        "actuator": {}
+      },
+      "compiled_fields_equal_to_B0": {
+        "geom": {
+          "geom_type": true,
+          "geom_size": true,
+          "geom_pos": true,
+          "geom_quat": true,
+          "geom_contype": true,
+          "geom_conaffinity": true,
+          "geom_condim": true,
+          "geom_friction": true
+        },
+        "joint": {
+          "jnt_type": true,
+          "jnt_range": true,
+          "jnt_pos": true,
+          "jnt_axis": true,
+          "jnt_limited": true
+        },
+        "actuator": {
+          "actuator_ctrlrange": true,
+          "actuator_forcerange": true,
+          "actuator_gainprm": true,
+          "actuator_biasprm": true,
+          "actuator_dynprm": true,
+          "actuator_gear": true
+        }
+      },
+      "timestep_sec": 0.005,
+      "pinky_actuators": [
+        "right_p-abd_actuator",
+        "right_p-mcp_actuator",
+        "right_p-pip_actuator"
+      ],
+      "hand_parent_topology_matches_B0": true,
+      "ball_diameter_mm": 53.0
+    },
+    "S17_rigid": {
+      "model": "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s0_base/model.xml",
+      "model_sha256": "e4cca7f48850f85e7cc29b2b91aca4f24064226b69b36e9949635ccc7e0d9c69",
+      "mount_position_m": [
+        0.0980867901445,
+        -0.00715552962116,
+        0.680616995084
+      ],
+      "mount_quaternion": [
+        -0.843392585596236,
+        0.5372978192411503,
+        0.0,
+        0.0
+      ],
+      "hand_counts": {
+        "body": 21,
+        "geom": 73,
+        "joint": 17,
+        "actuator": 17
+      },
+      "xml_differences_from_B0": {
+        "body": {
+          "right_mount": [
+            "pos",
+            "quat"
+          ]
+        },
+        "geom": {},
+        "joint": {},
+        "actuator": {}
+      },
+      "compiled_fields_equal_to_B0": {
+        "geom": {
+          "geom_type": true,
+          "geom_size": true,
+          "geom_pos": true,
+          "geom_quat": true,
+          "geom_contype": true,
+          "geom_conaffinity": true,
+          "geom_condim": true,
+          "geom_friction": true
+        },
+        "joint": {
+          "jnt_type": true,
+          "jnt_range": true,
+          "jnt_pos": true,
+          "jnt_axis": true,
+          "jnt_limited": true
+        },
+        "actuator": {
+          "actuator_ctrlrange": true,
+          "actuator_forcerange": true,
+          "actuator_gainprm": true,
+          "actuator_biasprm": true,
+          "actuator_dynprm": true,
+          "actuator_gear": true
+        }
+      },
+      "timestep_sec": 0.001,
+      "pinky_actuators": [
+        "right_p-abd_actuator",
+        "right_p-mcp_actuator",
+        "right_p-pip_actuator"
+      ],
+      "hand_parent_topology_matches_B0": true,
+      "same_xml_for_recovery_base_and_adaptation": [
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s0_adapt/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s0_base/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s1_adapt/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s1_base/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s2_adapt/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/rigid/recovery_s2_base/model.xml"
+      ],
+      "nominal_ball_diameter_mm": 50
+    },
+    "S17_soft": {
+      "model": "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s0_base/model.xml",
+      "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+      "mount_position_m": [
+        0.0980867901445,
+        -0.00715552962116,
+        0.680616995084
+      ],
+      "mount_quaternion": [
+        -0.843392585596236,
+        0.5372978192411503,
+        0.0,
+        0.0
+      ],
+      "hand_counts": {
+        "body": 21,
+        "geom": 73,
+        "joint": 17,
+        "actuator": 17
+      },
+      "xml_differences_from_B0": {
+        "body": {
+          "right_mount": [
+            "pos",
+            "quat"
+          ]
+        },
+        "geom": {},
+        "joint": {},
+        "actuator": {}
+      },
+      "compiled_fields_equal_to_B0": {
+        "geom": {
+          "geom_type": true,
+          "geom_size": true,
+          "geom_pos": true,
+          "geom_quat": true,
+          "geom_contype": true,
+          "geom_conaffinity": true,
+          "geom_condim": true,
+          "geom_friction": true
+        },
+        "joint": {
+          "jnt_type": true,
+          "jnt_range": true,
+          "jnt_pos": true,
+          "jnt_axis": true,
+          "jnt_limited": true
+        },
+        "actuator": {
+          "actuator_ctrlrange": true,
+          "actuator_forcerange": true,
+          "actuator_gainprm": true,
+          "actuator_biasprm": true,
+          "actuator_dynprm": true,
+          "actuator_gear": true
+        }
+      },
+      "timestep_sec": 0.001,
+      "pinky_actuators": [
+        "right_p-abd_actuator",
+        "right_p-mcp_actuator",
+        "right_p-pip_actuator"
+      ],
+      "hand_parent_topology_matches_B0": true,
+      "same_xml_for_recovery_base_and_adaptation": [
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s0_adapt/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s0_base/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s1_adapt/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s1_base/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s2_adapt/model.xml",
+        "artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/recovery_s2_base/model.xml"
+      ],
+      "nominal_ball_diameter_mm": 50
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "verified_steps": 480,
+  "source_seed": 260016,
+  "input": "registered recorded controls",
+  "runtime": "original native worker without JAX",
+  "source_trace_sha256": "437f0afd7a162307913e3fb98d59217cf1857f07470a5b35156ca374a206ce03",
+  "source_model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+  "source_policy_sha256": "1366dbdb8a186094635476495ea28d274fee9ab3716c4fb3b1d2c7d6a0a97e84",
+  "compared_fields": [
+    "qpos",
+    "qvel",
+    "ctrl",
+    "mocap",
+    "mocap_quat",
+    "vertices",
+    "penetration_m",
+    "peak_force_n",
+    "support_force_n",
+    "forbidden_force_n",
+    "max_principal_strain",
+    "min_volume_ratio",
+    "loads",
+    "alive"
+  ]
+}

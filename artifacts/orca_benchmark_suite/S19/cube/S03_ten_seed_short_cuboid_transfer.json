@@ -1,0 +1,464 @@
+{
+  "condition": "X_cuboid",
+  "online_steps": 163840,
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010
+  ],
+  "cases_per_seed": 200,
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "exact_common_initial_qpos": true,
+  "duration_cap_seconds": 30,
+  "totals": {
+    "pure": {
+      "acquired": 1957,
+      "held_30": 843,
+      "strict": 842
+    },
+    "guided": {
+      "acquired": 1594,
+      "held_30": 306,
+      "strict": 256
+    },
+    "original": {
+      "acquired": 1838,
+      "held_30": 489,
+      "strict": 472
+    },
+    "recovery_R1": {
+      "acquired": 1876,
+      "held_30": 381,
+      "strict": 361
+    }
+  },
+  "per_seed": {
+    "pure": {
+      "21001": {
+        "cases": 200,
+        "weight_sha256": "516eff26126fc82a313d98cbddc793e4bd4a1922d501f620022013ad5180e3f0",
+        "acquired": 200,
+        "held_30": 200,
+        "strict": 200,
+        "mean_capped_hold": 30.0
+      },
+      "21002": {
+        "cases": 200,
+        "weight_sha256": "34cc5f2b8604e4130bafa1d8bdcaea586bb8ac6f1357d5b5db9cc7c9b41f2321",
+        "acquired": 200,
+        "held_30": 150,
+        "strict": 149,
+        "mean_capped_hold": 22.888999999999996
+      },
+      "21003": {
+        "cases": 200,
+        "weight_sha256": "25601571f931a75c745ad589d130777501588257d45872a4e1b86eed0c251670",
+        "acquired": 200,
+        "held_30": 157,
+        "strict": 157,
+        "mean_capped_hold": 24.0475
+      },
+      "21004": {
+        "cases": 200,
+        "weight_sha256": "721a463f753b07233f96c0e8f693805ce35ac0d22dd8c692912b9644b818d28e",
+        "acquired": 200,
+        "held_30": 19,
+        "strict": 19,
+        "mean_capped_hold": 5.355
+      },
+      "21005": {
+        "cases": 200,
+        "weight_sha256": "05c949a1fcef149b8acbdbb56f35e4fba8d285907354436a033d469163fa25c7",
+        "acquired": 157,
+        "held_30": 0,
+        "strict": 0,
+        "mean_capped_hold": 2.24625
+      },
+      "21006": {
+        "cases": 200,
+        "weight_sha256": "acb574b8ba248d469f80d390a288cf9109e9e83fc2d37306f017a4c198024aad",
+        "acquired": 200,
+        "held_30": 6,
+        "strict": 6,
+        "mean_capped_hold": 2.3155
+      },
+      "21007": {
+        "cases": 200,
+        "weight_sha256": "d1b8e4ae1e4c4f78f3c0e4c49015275914ec662e6ebb653588f202fdf1dcc8ee",
+        "acquired": 200,
+        "held_30": 199,
+        "strict": 199,
+        "mean_capped_hold": 29.863000000000003
+      },
+      "21008": {
+        "cases": 200,
+        "weight_sha256": "03a74a3d898309a4d1c60305a478b02949183a5ce6b88584502cb39e65e9c355",
+        "acquired": 200,
+        "held_30": 0,
+        "strict": 0,
+        "mean_capped_hold": 2.2680000000000002
+      },
+      "21009": {
+        "cases": 200,
+        "weight_sha256": "df5235ade9d65d148c176ead5aafdc59eb2115fe8f376ad2e63d9a84d0ba05b4",
+        "acquired": 200,
+        "held_30": 34,
+        "strict": 34,
+        "mean_capped_hold": 6.735250000000001
+      },
+      "21010": {
+        "cases": 200,
+        "weight_sha256": "d2678e0e1fee1805ecbee33a9d39e210ec82b992c58020fb93268fbe4b46ef40",
+        "acquired": 200,
+        "held_30": 78,
+        "strict": 78,
+        "mean_capped_hold": 12.999749999999999
+      }
+    },
+    "guided": {
+      "21001": {
+        "cases": 200,
+        "weight_sha256": "15facf43216aad749fa8f2975c983a3da6d2483a2b911cfb3783d538c0f98fb5",
+        "acquired": 170,
+        "held_30": 39,
+        "strict": 3,
+        "mean_capped_hold": 10.99825
+      },
+      "21002": {
+        "cases": 200,
+        "weight_sha256": "8dc164eefebdcb901d47230e9f797700d4c12dbebf26ed04d17a798aa1a3382d",
+        "acquired": 165,
+        "held_30": 42,
+        "strict": 35,
+        "mean_capped_hold": 6.565499999999999
+      },
+      "21003": {
+        "cases": 200,
+        "weight_sha256": "0c35291ff86408821c1d3c5e7004b349f867d6e8641247da55d808b8b8876b29",
+        "acquired": 200,
+        "held_30": 46,
+        "strict": 46,
+        "mean_capped_hold": 7.28675
+      },
+      "21004": {
+        "cases": 200,
+        "weight_sha256": "758f48b4ada600bb7335760ad8aa09ee07341a8b95212561d89a7cc23603fd70",
+        "acquired": 5,
+        "held_30": 0,
+        "strict": 0,
+        "mean_capped_hold": 0.045250000000000005
+      },
+      "21005": {
+        "cases": 200,
+        "weight_sha256": "c0a8d85e4c934d2373eb55ef3814533d275160dd12ef96e85785df255e7b536f",
+        "acquired": 200,
+        "held_30": 48,
+        "strict": 48,
+        "mean_capped_hold": 8.974
+      },
+      "21006": {
+        "cases": 200,
+        "weight_sha256": "8a119301ecc9f082759d4e2b5b1944173eb4bd0eea41bab5877712d1d17b69b7",
+        "acquired": 200,
+        "held_30": 57,
+        "strict": 57,
+        "mean_capped_hold": 8.83825
+      },
+      "21007": {
+        "cases": 200,
+        "weight_sha256": "70db9a774560790d60d21145eaa833911c4dab83c0d7491d1e3fef321c85a363",
+        "acquired": 113,
+        "held_30": 0,
+        "strict": 0,
+        "mean_capped_hold": 0.105
+      },
+      "21008": {
+        "cases": 200,
+        "weight_sha256": "7e94ef5d2f627d00cb000c71810b7ed3ad5983771f94e51a61c2bee3aca5926c",
+        "acquired": 179,
+        "held_30": 44,
+        "strict": 42,
+        "mean_capped_hold": 7.889749999999999
+      },
+      "21009": {
+        "cases": 200,
+        "weight_sha256": "a8c4f4855396d7f17bc1ba94b93ab777a1ced940a32729e1b5de3e4a18d5f0a3",
+        "acquired": 177,
+        "held_30": 4,
+        "strict": 4,
+        "mean_capped_hold": 3.2505000000000006
+      },
+      "21010": {
+        "cases": 200,
+        "weight_sha256": "25dab9983fe8695807ceb6f36737fccc24aac580d685e366fe03c2476a43b1fc",
+        "acquired": 185,
+        "held_30": 26,
+        "strict": 21,
+        "mean_capped_hold": 6.80475
+      }
+    },
+    "original": {
+      "21001": {
+        "cases": 200,
+        "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+        "acquired": 184,
+        "held_30": 31,
+        "strict": 31,
+        "mean_capped_hold": 12.43825
+      },
+      "21002": {
+        "cases": 200,
+        "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+        "acquired": 172,
+        "held_30": 52,
+        "strict": 49,
+        "mean_capped_hold": 13.35225
+      },
+      "21003": {
+        "cases": 200,
+        "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+        "acquired": 189,
+        "held_30": 61,
+        "strict": 57,
+        "mean_capped_hold": 15.9925
+      },
+      "21004": {
+        "cases": 200,
+        "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+        "acquired": 184,
+        "held_30": 59,
+        "strict": 56,
+        "mean_capped_hold": 18.00225
+      },
+      "21005": {
+        "cases": 200,
+        "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+        "acquired": 187,
+        "held_30": 54,
+        "strict": 52,
+        "mean_capped_hold": 14.2485
+      },
+      "21006": {
+        "cases": 200,
+        "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+        "acquired": 185,
+        "held_30": 51,
+        "strict": 48,
+        "mean_capped_hold": 14.950499999999998
+      },
+      "21007": {
+        "cases": 200,
+        "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+        "acquired": 190,
+        "held_30": 53,
+        "strict": 51,
+        "mean_capped_hold": 15.58125
+      },
+      "21008": {
+        "cases": 200,
+        "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+        "acquired": 171,
+        "held_30": 28,
+        "strict": 28,
+        "mean_capped_hold": 12.139249999999999
+      },
+      "21009": {
+        "cases": 200,
+        "weight_sha256": "505c6352d0f323ad1a3941fc96df932cf08afa560f9399bf20e6cccbf98f5945",
+        "acquired": 188,
+        "held_30": 49,
+        "strict": 49,
+        "mean_capped_hold": 14.691999999999998
+      },
+      "21010": {
+        "cases": 200,
+        "weight_sha256": "5399909a1d9dad6a7ec5fd4c6258b2ea0654531a30f14cb40be4826e376519ea",
+        "acquired": 188,
+        "held_30": 51,
+        "strict": 51,
+        "mean_capped_hold": 15.237000000000002
+      }
+    },
+    "recovery_R1": {
+      "21001": {
+        "cases": 200,
+        "weight_sha256": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "acquired": 185,
+        "held_30": 34,
+        "strict": 33,
+        "mean_capped_hold": 13.408499999999998
+      },
+      "21002": {
+        "cases": 200,
+        "weight_sha256": "fb834ba1e3eac152edd59f8a7fd7ced01aa73b8d88e7d07e9d42e67bdfe68191",
+        "acquired": 194,
+        "held_30": 41,
+        "strict": 40,
+        "mean_capped_hold": 13.906500000000001
+      },
+      "21003": {
+        "cases": 200,
+        "weight_sha256": "4d051a437bfe878d4c96667b4724f965a75c8fb362e7b215202aef8be0d0eae7",
+        "acquired": 189,
+        "held_30": 42,
+        "strict": 41,
+        "mean_capped_hold": 13.937000000000003
+      },
+      "21004": {
+        "cases": 200,
+        "weight_sha256": "59f78ce2ac20777fd036a57382bfa85c5dd9c9640a2017f6dcd5d6d5a05facfe",
+        "acquired": 184,
+        "held_30": 31,
+        "strict": 29,
+        "mean_capped_hold": 13.2585
+      },
+      "21005": {
+        "cases": 200,
+        "weight_sha256": "2d987a80ac6c113d51afde7c2f09a747f32032216940a8a0acee0ee59d520f91",
+        "acquired": 191,
+        "held_30": 37,
+        "strict": 37,
+        "mean_capped_hold": 13.57325
+      },
+      "21006": {
+        "cases": 200,
+        "weight_sha256": "fdbfa48869aca30bf5ec975e51502b4b5086cd7b01391b0f7a357935342263b3",
+        "acquired": 189,
+        "held_30": 33,
+        "strict": 32,
+        "mean_capped_hold": 12.656750000000002
+      },
+      "21007": {
+        "cases": 200,
+        "weight_sha256": "227637f444eafb16aa84ed66f10fd101b2437cc7d81c034c25f81b5601b4fcc0",
+        "acquired": 185,
+        "held_30": 31,
+        "strict": 30,
+        "mean_capped_hold": 13.149000000000001
+      },
+      "21008": {
+        "cases": 200,
+        "weight_sha256": "38a4084e805dd13e5d2ce3f425e872f3629f2ad60aeb0a3b16d09a2787c7ce70",
+        "acquired": 183,
+        "held_30": 42,
+        "strict": 40,
+        "mean_capped_hold": 15.48625
+      },
+      "21009": {
+        "cases": 200,
+        "weight_sha256": "d7d99f3f43285e67e395b4f3c83a81d77f17d9e8388e3cda8efb4806aefb3a47",
+        "acquired": 192,
+        "held_30": 50,
+        "strict": 45,
+        "mean_capped_hold": 13.823
+      },
+      "21010": {
+        "cases": 200,
+        "weight_sha256": "ab4b4927c29d6ad507029d490beeb34857bdf5628055961ef169706ed9479bc8",
+        "acquired": 184,
+        "held_30": 40,
+        "strict": 34,
+        "mean_capped_hold": 16.38775
+      }
+    }
+  },
+  "recovery_vs_controls": {
+    "pure": {
+      "acquired": {
+        "difference": -0.0405,
+        "crossed_bootstrap_95": [
+          -0.08549999999999999,
+          0.01751249999999982
+        ]
+      },
+      "held_30": {
+        "difference": -0.231,
+        "crossed_bootstrap_95": [
+          -0.49250000000000005,
+          0.0255
+        ]
+      },
+      "strict": {
+        "difference": -0.2405,
+        "crossed_bootstrap_95": [
+          -0.501525,
+          0.013000000000000005
+        ]
+      },
+      "capped_hold_seconds": {
+        "difference": 0.08672499999999991,
+        "crossed_bootstrap_95": [
+          -7.2308125,
+          7.206199375000001
+        ]
+      }
+    },
+    "guided": {
+      "acquired": {
+        "difference": 0.141,
+        "crossed_bootstrap_95": [
+          -0.0005000000000000013,
+          0.3350124999999998
+        ]
+      },
+      "held_30": {
+        "difference": 0.0375,
+        "crossed_bootstrap_95": [
+          -0.045512500000000004,
+          0.11750000000000001
+        ]
+      },
+      "strict": {
+        "difference": 0.0525,
+        "crossed_bootstrap_95": [
+          -0.02799999999999999,
+          0.1285
+        ]
+      },
+      "capped_hold_seconds": {
+        "difference": 7.88285,
+        "crossed_bootstrap_95": [
+          5.1351425000000015,
+          10.286681875
+        ]
+      }
+    },
+    "original": {
+      "acquired": {
+        "difference": 0.019,
+        "crossed_bootstrap_95": [
+          -0.011000000000000001,
+          0.049
+        ]
+      },
+      "held_30": {
+        "difference": -0.054,
+        "crossed_bootstrap_95": [
+          -0.1015125,
+          -0.006500000000000004
+        ]
+      },
+      "strict": {
+        "difference": -0.0555,
+        "crossed_bootstrap_95": [
+          -0.1005,
+          -0.011000000000000001
+        ]
+      },
+      "capped_hold_seconds": {
+        "difference": -0.7047249999999999,
+        "crossed_bootstrap_95": [
+          -2.20760375,
+          0.8007093749999981
+        ]
+      }
+    }
+  }
+}

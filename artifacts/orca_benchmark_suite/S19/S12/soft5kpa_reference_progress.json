@@ -1,0 +1,164 @@
+{
+  "condition": "soft5kpa",
+  "seeds": [
+    262000,
+    262001,
+    262002,
+    262003,
+    262004,
+    262005,
+    262006,
+    262007,
+    262008,
+    262009,
+    262010,
+    262011,
+    262012,
+    262013,
+    262014,
+    262015
+  ],
+  "registered_total": 16,
+  "model_sha256": "d7d612a141ed454314b44eb896ffdfa5fd0be14fdaf6398957e24bdd777013d9",
+  "archived_config_sha256": "8c95e46a079d4ca64617e569e9b83c83f0c1f130ed29fb850d14a6f5ecb00dfa",
+  "arms": {
+    "reference_original": {
+      "strict": {
+        "262000": 1,
+        "262001": 1,
+        "262002": 1,
+        "262003": 1,
+        "262004": 1,
+        "262005": 0,
+        "262006": 0,
+        "262007": 0,
+        "262008": 1,
+        "262009": 1,
+        "262010": 1,
+        "262011": 1,
+        "262012": 1,
+        "262013": 0,
+        "262014": 1,
+        "262015": 0
+      },
+      "physical": 16,
+      "mean_hold_sec": 14.862499952316284,
+      "peak_strain": 0.2854267656803131,
+      "failed_episode_quality": {
+        "failed": 5,
+        "physical_hold": 5,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          262005,
+          262006,
+          262007,
+          262013,
+          262015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/soft5kpa/reference_original/step_000000000/batches/seed_262000",
+          "episodes_sha256": "14b1efbe4566c531001def6844916d37edaf0fa931d00542c3ffb1957086aede"
+        },
+        {
+          "path": "heldout/soft5kpa/reference_original/step_000000000/batches/seed_262008",
+          "episodes_sha256": "0f9e52fa1a23a02867921d875a21b6cabdd0452536e91adbff92247a85f0e230"
+        }
+      ]
+    },
+    "reference_R1": {
+      "strict": {
+        "262000": 1,
+        "262001": 1,
+        "262002": 1,
+        "262003": 1,
+        "262004": 1,
+        "262005": 0,
+        "262006": 0,
+        "262007": 1,
+        "262008": 1,
+        "262009": 1,
+        "262010": 0,
+        "262011": 1,
+        "262012": 1,
+        "262013": 1,
+        "262014": 1,
+        "262015": 1
+      },
+      "physical": 16,
+      "mean_hold_sec": 16.206250309944153,
+      "peak_strain": 0.2393069714307785,
+      "failed_episode_quality": {
+        "failed": 3,
+        "physical_hold": 3,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          262005,
+          262006,
+          262010
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/soft5kpa/reference_R1/step_000000000/batches/seed_262000",
+          "episodes_sha256": "eaf07ea8a488dbf67be35889ee019acc17a979876a102a09041a30bac6d903bb"
+        },
+        {
+          "path": "heldout/soft5kpa/reference_R1/step_000000000/batches/seed_262008",
+          "episodes_sha256": "4d45a54345f9c57b7e72c57e7ab94413177627a7de9b953ddc9aa4af4df97d8a"
+        }
+      ]
+    }
+  },
+  "paired": {
+    "cases": 16,
+    "net_difference": 0.125,
+    "gained": 3,
+    "lost": 1,
+    "case_bootstrap_95": [
+      -0.125,
+      0.375
+    ]
+  },
+  "gained_case_contact": [
+    {
+      "seed": 262007,
+      "original_forbidden_peak_n": 0.021834662184119225,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 262013,
+      "original_forbidden_peak_n": 0.020093955099582672,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 262015,
+      "original_forbidden_peak_n": 0.0796959400177002,
+      "recovery_forbidden_peak_n": 0.0
+    }
+  ],
+  "lost_case_contact": [
+    {
+      "seed": 262010,
+      "original_forbidden_peak_n": 0.0,
+      "recovery_forbidden_peak_n": 0.16955862939357758
+    }
+  ],
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "scope": "S02 and S04 independent nominal checkpoints, restricted steps through a two-point confirmation",
+  "threshold": 0.75,
+  "horizon": 163840,
+  "by_study": {
+    "S02": {
+      "1001": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1002": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1003": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1004": {
+        "r1": 122880,
+        "original": 163840,
+        "r1_confirmed": true,
+        "original_confirmed": false
+      },
+      "1005": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": true,
+        "original_confirmed": false
+      },
+      "1006": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1007": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1008": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1009": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      },
+      "1010": {
+        "r1": 163840,
+        "original": 163840,
+        "r1_confirmed": false,
+        "original_confirmed": false
+      }
+    },
+    "S04": {
+      "21001": {
+        "r1": 81920,
+        "original": 122880,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21002": {
+        "r1": 122880,
+        "original": 122880,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21003": {
+        "r1": 81920,
+        "original": 163840,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21004": {
+        "r1": 81920,
+        "original": 163840,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21005": {
+        "r1": 122880,
+        "original": 122880,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21006": {
+        "r1": 81920,
+        "original": 122880,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21007": {
+        "r1": 122880,
+        "original": 122880,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21008": {
+        "r1": 81920,
+        "original": 122880,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21009": {
+        "r1": 81920,
+        "original": 163840,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      },
+      "21010": {
+        "r1": 81920,
+        "original": 81920,
+        "r1_confirmed": true,
+        "original_confirmed": true
+      }
+    }
+  },
+  "shared_mapping": {
+    "shared_across_training_seeds": true,
+    "fit_sha256": "7f6fa197a74c32cf32234ce1d693a9b79a1a669e5dfeddad4882432f6754a2ad",
+    "control_steps": {
+      "training": 319104,
+      "validation": 159552
+    },
+    "label_evaluation_seconds": {
+      "training": 330.95450471599906,
+      "validation": 173.93745791499532
+    },
+    "fit_elapsed_sec": 0.9670594689960126
+  },
+  "reference_sha256": "80261cf060a829f1da8d2dc624dd81d9021cc7177d618866d0a39b4607288a39",
+  "online_totals_by_study": {
+    "S02": {
+      "r1": 1597440,
+      "original": 1638400
+    },
+    "S04": {
+      "r1": 942080,
+      "original": 1310720
+    }
+  },
+  "source_sha256": {
+    "cube_matrix.json": "368fd7b43a7ffefb17c082937b07e2b96e2cb52e69ab750526c79ea0593b8c1f",
+    "s04_all_training_seeds.json": "e3abce71a8c01eeffe1a840e659fb6f0eae8c0da0f123709e225effb7f55249c"
+  },
+  "online_control_steps_saved": 409600,
+  "net_control_steps_saved_with_training_labels": 90496,
+  "net_control_steps_saved_with_training_and_validation": -69056,
+  "net_saved_paired_seed_bootstrap_95": [
+    -273856,
+    176704
+  ]
+}

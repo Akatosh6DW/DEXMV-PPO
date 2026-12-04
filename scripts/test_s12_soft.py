@@ -8,11 +8,21 @@ import unittest
 import mujoco
 import numpy as np
 
-from s12_soft import SoftConfig, SoftGrasp, tetra_cylinder, tetra_metrics
+from s12_soft import SoftConfig, SoftGrasp, gradient_metrics, tetra_cylinder, tetra_metrics
 from render_s12_soft import load_snapshot
 
 
 class SoftTests(unittest.TestCase):
+    def test_substep_strain_bounds_keep_exact_extrema(self):
+        rng = np.random.default_rng(709)
+        for scale in (1e-10, .01, .4, 2.):
+            gradient = np.eye(3) + scale*rng.normal(size=(7, 29, 3, 3))
+            gradient[0, 0] = np.diag([1.05, .04, 1.12])
+            gradient[0, 1] = np.diag([-1., .3, 1.])
+            determinant = np.linalg.det(gradient)
+            strain = np.max(np.abs(np.linalg.svd(gradient, compute_uv=False)-1.))
+            self.assertEqual(gradient_metrics(gradient), (strain, determinant.min(), determinant[-1].mean()))
+
     def test_render_reconstructs_cached_geometry_after_fast_motion(self):
         sim = SoftGrasp(SoftConfig(timestep=.0002))
         sim.reset()

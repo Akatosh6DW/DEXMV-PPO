@@ -1,0 +1,278 @@
+{
+  "mode": "recovery",
+  "training_seed": 501,
+  "case_ids": [
+    176000,
+    176001,
+    176002,
+    176003,
+    176004,
+    176005,
+    176006,
+    176007,
+    176008,
+    176009,
+    176010,
+    176011,
+    176012,
+    176013,
+    176014,
+    176015,
+    176016,
+    176017,
+    176018,
+    176019,
+    176020,
+    176021,
+    176022,
+    176023,
+    176024,
+    176025,
+    176026,
+    176027,
+    176028,
+    176029,
+    176030,
+    176031,
+    176032,
+    176033,
+    176034,
+    176035,
+    176036,
+    176037,
+    176038,
+    176039,
+    176040,
+    176041,
+    176042,
+    176043,
+    176044,
+    176045,
+    176046,
+    176047,
+    176048,
+    176049,
+    176050,
+    176051,
+    176052,
+    176053,
+    176054,
+    176055,
+    176056,
+    176057,
+    176058,
+    176059,
+    176060,
+    176061,
+    176062,
+    176063
+  ],
+  "metrics": {
+    "nominal_delivery": {
+      "before": 59,
+      "after": 53,
+      "cases": 64,
+      "net_difference": -0.09375,
+      "gained": 2,
+      "lost": 8,
+      "case_bootstrap_95": [
+        -0.1875,
+        0.0
+      ]
+    },
+    "nominal_lifted": {
+      "before": 64,
+      "after": 63,
+      "cases": 64,
+      "net_difference": -0.015625,
+      "gained": 0,
+      "lost": 1,
+      "case_bootstrap_95": [
+        -0.046875,
+        0.0
+      ]
+    },
+    "nominal_strict_hold": {
+      "before": 64,
+      "after": 63,
+      "cases": 64,
+      "net_difference": -0.015625,
+      "gained": 0,
+      "lost": 1,
+      "case_bootstrap_95": [
+        -0.046875,
+        0.0
+      ]
+    },
+    "nominal_full_quality": {
+      "before": 59,
+      "after": 53,
+      "cases": 64,
+      "net_difference": -0.09375,
+      "gained": 2,
+      "lost": 8,
+      "case_bootstrap_95": [
+        -0.1875,
+        0.0
+      ]
+    },
+    "nominal_sustained": {
+      "before": 0,
+      "after": 0,
+      "cases": 64,
+      "net_difference": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "case_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "single_delivery": {
+      "before": 46,
+      "after": 52,
+      "cases": 64,
+      "net_difference": 0.09375,
+      "gained": 11,
+      "lost": 5,
+      "case_bootstrap_95": [
+        -0.03125,
+        0.21875
+      ]
+    },
+    "single_lifted": {
+      "before": 64,
+      "after": 63,
+      "cases": 64,
+      "net_difference": -0.015625,
+      "gained": 0,
+      "lost": 1,
+      "case_bootstrap_95": [
+        -0.046875,
+        0.0
+      ]
+    },
+    "single_strict_hold": {
+      "before": 51,
+      "after": 62,
+      "cases": 64,
+      "net_difference": 0.171875,
+      "gained": 11,
+      "lost": 0,
+      "case_bootstrap_95": [
+        0.078125,
+        0.265625
+      ]
+    },
+    "single_full_quality": {
+      "before": 59,
+      "after": 53,
+      "cases": 64,
+      "net_difference": -0.09375,
+      "gained": 2,
+      "lost": 8,
+      "case_bootstrap_95": [
+        -0.1875,
+        0.0
+      ]
+    },
+    "single_sustained": {
+      "before": 59,
+      "after": 53,
+      "cases": 64,
+      "net_difference": -0.09375,
+      "gained": 2,
+      "lost": 8,
+      "case_bootstrap_95": [
+        -0.1875,
+        0.0
+      ]
+    },
+    "compound_effective_delivery": {
+      "before": 50,
+      "after": 38,
+      "cases": 64,
+      "net_difference": -0.1875,
+      "gained": 5,
+      "lost": 17,
+      "case_bootstrap_95": [
+        -0.328125,
+        -0.046875
+      ]
+    },
+    "compound_effective_lifted": {
+      "before": 62,
+      "after": 61,
+      "cases": 64,
+      "net_difference": -0.015625,
+      "gained": 2,
+      "lost": 3,
+      "case_bootstrap_95": [
+        -0.09375,
+        0.046875
+      ]
+    },
+    "compound_effective_strict_hold": {
+      "before": 62,
+      "after": 60,
+      "cases": 64,
+      "net_difference": -0.03125,
+      "gained": 2,
+      "lost": 4,
+      "case_bootstrap_95": [
+        -0.109375,
+        0.046875
+      ]
+    },
+    "compound_effective_full_quality": {
+      "before": 50,
+      "after": 38,
+      "cases": 64,
+      "net_difference": -0.1875,
+      "gained": 5,
+      "lost": 17,
+      "case_bootstrap_95": [
+        -0.328125,
+        -0.046875
+      ]
+    },
+    "compound_effective_sustained": {
+      "before": 50,
+      "after": 38,
+      "cases": 64,
+      "net_difference": -0.1875,
+      "gained": 5,
+      "lost": 17,
+      "case_bootstrap_95": [
+        -0.328125,
+        -0.046875
+      ]
+    }
+  },
+  "strain": {
+    "nominal": {
+      "before_overstrain": 5,
+      "after_overstrain": 11,
+      "before_post_release_overstrain": 0,
+      "after_post_release_overstrain": 0,
+      "delivery_losses_with_overstrain": 8,
+      "delivery_losses_that_still_hold": 7
+    },
+    "single": {
+      "before_overstrain": 5,
+      "after_overstrain": 11,
+      "before_post_release_overstrain": 0,
+      "after_post_release_overstrain": 0,
+      "delivery_losses_with_overstrain": 5,
+      "delivery_losses_that_still_hold": 5
+    },
+    "compound_effective": {
+      "before_overstrain": 14,
+      "after_overstrain": 26,
+      "before_post_release_overstrain": 0,
+      "after_post_release_overstrain": 1,
+      "delivery_losses_with_overstrain": 17,
+      "delivery_losses_that_still_hold": 14
+    }
+  }
+}

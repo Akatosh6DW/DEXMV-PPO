@@ -1,0 +1,151 @@
+{
+  "expected_conditions": 5,
+  "verified_conditions": 5,
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  },
+  "conditions": {
+    "nominal": {
+      "count": 64,
+      "arms": {
+        "reference_original": {
+          "strict": 32,
+          "physical": 64,
+          "strain_max": 0.23677244782447815,
+          "penetration_max": 0.0009235732723027468
+        },
+        "reference_R1": {
+          "strict": 51,
+          "physical": 64,
+          "strain_max": 0.14527806639671326,
+          "penetration_max": 0.0007598582305945456
+        }
+      },
+      "paired": {
+        "cases": 64,
+        "net_difference": 0.296875,
+        "gained": 19,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.1875,
+          0.40625
+        ]
+      }
+    },
+    "position5mm": {
+      "count": 16,
+      "arms": {
+        "reference_original": {
+          "strict": 8,
+          "physical": 15,
+          "strain_max": 0.9995643496513367,
+          "penetration_max": 0.0011324479710310698
+        },
+        "reference_R1": {
+          "strict": 12,
+          "physical": 15,
+          "strain_max": 0.999751627445221,
+          "penetration_max": 0.0012665675021708012
+        }
+      },
+      "paired": {
+        "cases": 16,
+        "net_difference": 0.25,
+        "gained": 4,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0625,
+          0.5
+        ]
+      }
+    },
+    "soft5kpa": {
+      "count": 16,
+      "arms": {
+        "reference_original": {
+          "strict": 11,
+          "physical": 16,
+          "strain_max": 0.2854267656803131,
+          "penetration_max": 0.0007743925089016557
+        },
+        "reference_R1": {
+          "strict": 13,
+          "physical": 16,
+          "strain_max": 0.2393069714307785,
+          "penetration_max": 0.0006648178678005934
+        }
+      },
+      "paired": {
+        "cases": 16,
+        "net_difference": 0.125,
+        "gained": 3,
+        "lost": 1,
+        "case_bootstrap_95": [
+          -0.125,
+          0.375
+        ]
+      }
+    },
+    "stiff20kpa": {
+      "count": 16,
+      "arms": {
+        "reference_original": {
+          "strict": 4,
+          "physical": 16,
+          "strain_max": 0.1489885300397873,
+          "penetration_max": 0.0009490025113336742
+        },
+        "reference_R1": {
+          "strict": 9,
+          "physical": 16,
+          "strain_max": 0.09204540401697159,
+          "penetration_max": 0.0009076346759684384
+        }
+      },
+      "paired": {
+        "cases": 16,
+        "net_difference": 0.3125,
+        "gained": 6,
+        "lost": 1,
+        "case_bootstrap_95": [
+          0.0,
+          0.625
+        ]
+      }
+    },
+    "fine": {
+      "count": 8,
+      "arms": {
+        "reference_original": {
+          "strict": 4,
+          "physical": 8,
+          "strain_max": 0.1987617313861847,
+          "penetration_max": 0.0010236026719212532
+        },
+        "reference_R1": {
+          "strict": 5,
+          "physical": 8,
+          "strain_max": 0.13336166739463806,
+          "penetration_max": 0.000863291323184967
+        }
+      },
+      "paired": {
+        "cases": 8,
+        "net_difference": 0.125,
+        "gained": 1,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.375
+        ]
+      }
+    }
+  }
+}

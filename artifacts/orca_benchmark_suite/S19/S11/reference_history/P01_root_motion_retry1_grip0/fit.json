@@ -1,0 +1,83 @@
+{
+  "protocol": {
+    "probe": "P01_root_motion_retry1",
+    "grip_time": 0.0,
+    "report_sha256": "832289492b08c928740042c6e856acea5cfbda8e74c2f13268589a627c8e9b61",
+    "model_sha256": "028a998366fc3e2b653db2741270e3f1e477a07fb697701ce134d7aba1c9b408",
+    "source_sha256": "96085c363ea08af8d707455702bf337e73495e2f0a21ef443a9e2020f84b0599",
+    "fit_sha256": null,
+    "script_sha256": "6e6ffb253f75147d118d7dc218573a6e058392fdd6afec0e4703523281e01574",
+    "calibration_sha256": "6c38682dd954f5b87721d33613698cf1cb3051b3d1e5ff45a60e5159713f1630",
+    "physics_sha256": "7d6ea5c18b65af2b20509224a6e31ac9edc2d79e331634f72afff0aae839c09d",
+    "original_seeds": [
+      240000
+    ],
+    "train": [
+      240010,
+      240011,
+      240012,
+      240013
+    ],
+    "validation": [
+      240020,
+      240021
+    ],
+    "scales": [
+      0.0,
+      -0.5,
+      0.5,
+      1.0
+    ],
+    "pulses": [
+      0,
+      2,
+      5
+    ],
+    "pulse_start": 45
+  },
+  "methods": {
+    "nominal": {
+      "candidate": 3,
+      "scale": 1.0,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.6288925409317017
+        },
+        {
+          "epoch": 100,
+          "loss": 0.007672186940908432
+        }
+      ],
+      "validation": [
+        2,
+        2,
+        2
+      ],
+      "informative_labels": true
+    },
+    "recovery": {
+      "candidate": 3,
+      "scale": 1.0,
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.6682239174842834
+        },
+        {
+          "epoch": 100,
+          "loss": 0.008207994513213634
+        }
+      ],
+      "validation": [
+        2,
+        2,
+        2
+      ],
+      "informative_labels": true
+    }
+  },
+  "labels": 72,
+  "train_controls": 23040,
+  "validation_controls": 11520
+}

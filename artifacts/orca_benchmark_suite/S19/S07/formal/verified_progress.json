@@ -1,0 +1,1152 @@
+{
+  "task": "S07",
+  "online_steps": [
+    0,
+    20480,
+    40960,
+    61440,
+    81920,
+    102400,
+    122880,
+    143360,
+    163840
+  ],
+  "selection_sha256": "5b99de4935aead18a86cc3f3bf2a706ab71fc8b25abcdf3c63d0009a76de5c17",
+  "archived_eval_panels": 86,
+  "panels": {
+    "development": {
+      "pure_s7101": {
+        "cases": {
+          "0": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          }
+        },
+        "selected_step": 163840,
+        "learning_curve": {
+          "success_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0
+        }
+      },
+      "guided_s7101": {
+        "cases": {
+          "0": {
+            "successes": 2,
+            "episodes": 8,
+            "mean_hold_sec": 17.268749713897705
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 11.681250214576721
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.8375000255182385
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.6625000089406967
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.10000000149011612
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.02500000037252903
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.07500000298023224
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.3250000150874257
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.6375000178813934
+          }
+        },
+        "selected_step": 20480,
+        "learning_curve": {
+          "success_rates": [
+            0.25,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.015625
+        }
+      },
+      "original_s7101": {
+        "cases": {
+          "0": {
+            "successes": 4,
+            "episodes": 8,
+            "mean_hold_sec": 27.481249809265137
+          },
+          "20480": {
+            "successes": 3,
+            "episodes": 8,
+            "mean_hold_sec": 22.94374990463257
+          },
+          "40960": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 31.77500009536743
+          },
+          "61440": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 22.618749618530273
+          },
+          "81920": {
+            "successes": 6,
+            "episodes": 8,
+            "mean_hold_sec": 36.69374942779541
+          },
+          "102400": {
+            "successes": 6,
+            "episodes": 8,
+            "mean_hold_sec": 31.306249380111694
+          },
+          "122880": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 23.156249523162842
+          },
+          "143360": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 27.774999618530273
+          },
+          "163840": {
+            "successes": 6,
+            "episodes": 8,
+            "mean_hold_sec": 27.781249523162842
+          }
+        },
+        "selected_step": 81920,
+        "learning_curve": {
+          "success_rates": [
+            0.5,
+            0.375,
+            0.625,
+            0.625,
+            0.75,
+            0.75,
+            0.625,
+            0.625,
+            0.75
+          ],
+          "sustained_75_percent_step": 81920,
+          "normalized_auc": 0.625
+        }
+      },
+      "recovery_R1_s7101": {
+        "cases": {
+          "0": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 9.681249976158142
+          },
+          "20480": {
+            "successes": 2,
+            "episodes": 8,
+            "mean_hold_sec": 14.49374982714653
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 19.975000143051147
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 10.175000041723251
+          },
+          "81920": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 11.812500059604645
+          },
+          "102400": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 14.862500116229057
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 13.168750151991844
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 6.925000123679638
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 5.206250071525574
+          }
+        },
+        "selected_step": 20480,
+        "learning_curve": {
+          "success_rates": [
+            0.125,
+            0.25,
+            0.0,
+            0.0,
+            0.125,
+            0.125,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0703125
+        }
+      },
+      "pure_s7102": {
+        "cases": {
+          "0": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          }
+        },
+        "selected_step": 163840,
+        "learning_curve": {
+          "success_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0
+        }
+      },
+      "guided_s7102": {
+        "cases": {
+          "0": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 22.531249523162842
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.4625000059604645
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 1.3250000476837158
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          }
+        },
+        "selected_step": 102400,
+        "learning_curve": {
+          "success_rates": [
+            0.625,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0390625
+        }
+      },
+      "original_s7102": {
+        "cases": {
+          "0": {
+            "successes": 4,
+            "episodes": 8,
+            "mean_hold_sec": 27.481249809265137
+          },
+          "20480": {
+            "successes": 2,
+            "episodes": 8,
+            "mean_hold_sec": 13.862499713897705
+          },
+          "40960": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 27.387499809265137
+          },
+          "61440": {
+            "successes": 7,
+            "episodes": 8,
+            "mean_hold_sec": 36.55000019073486
+          },
+          "81920": {
+            "successes": 6,
+            "episodes": 8,
+            "mean_hold_sec": 36.59375
+          },
+          "102400": {
+            "successes": 4,
+            "episodes": 8,
+            "mean_hold_sec": 22.25
+          },
+          "122880": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 23.143749713897705
+          },
+          "143360": {
+            "successes": 4,
+            "episodes": 8,
+            "mean_hold_sec": 27.59375
+          },
+          "163840": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 23.156249523162842
+          }
+        },
+        "selected_step": 61440,
+        "learning_curve": {
+          "success_rates": [
+            0.5,
+            0.25,
+            0.625,
+            0.875,
+            0.75,
+            0.5,
+            0.625,
+            0.5,
+            0.625
+          ],
+          "sustained_75_percent_step": 61440,
+          "normalized_auc": 0.5859375
+        }
+      },
+      "recovery_R1_s7102": {
+        "cases": {
+          "0": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 9.681249976158142
+          },
+          "20480": {
+            "successes": 3,
+            "episodes": 8,
+            "mean_hold_sec": 21.74999986588955
+          },
+          "40960": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 16.725000143051147
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 7.531249970197678
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 11.506250321865082
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 17.418750077486038
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 12.043750271201134
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 15.58750033378601
+          },
+          "163840": {
+            "successes": 2,
+            "episodes": 8,
+            "mean_hold_sec": 11.043749809265137
+          }
+        },
+        "selected_step": 20480,
+        "learning_curve": {
+          "success_rates": [
+            0.125,
+            0.375,
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.25
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0859375
+        }
+      },
+      "pure_s7103": {
+        "cases": {
+          "0": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.0
+          }
+        },
+        "selected_step": 163840,
+        "learning_curve": {
+          "success_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0
+        }
+      },
+      "guided_s7103": {
+        "cases": {
+          "0": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 23.156249523162842
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 2.2687500417232513
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 0.06875000102445483
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 1.0812500193715096
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 7.643749982118607
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 3.7437500171363354
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 3.1875000838190317
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 8.450000238604844
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 3.28125
+          }
+        },
+        "selected_step": 143360,
+        "learning_curve": {
+          "success_rates": [
+            0.625,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0390625
+        }
+      },
+      "original_s7103": {
+        "cases": {
+          "0": {
+            "successes": 4,
+            "episodes": 8,
+            "mean_hold_sec": 27.481249809265137
+          },
+          "20480": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 27.274999618530273
+          },
+          "40960": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 32.32499980926514
+          },
+          "61440": {
+            "successes": 5,
+            "episodes": 8,
+            "mean_hold_sec": 27.55625009536743
+          },
+          "81920": {
+            "successes": 6,
+            "episodes": 8,
+            "mean_hold_sec": 27.63124942779541
+          },
+          "102400": {
+            "successes": 4,
+            "episodes": 8,
+            "mean_hold_sec": 23.143749713897705
+          },
+          "122880": {
+            "successes": 7,
+            "episodes": 8,
+            "mean_hold_sec": 32.41874933242798
+          },
+          "143360": {
+            "successes": 7,
+            "episodes": 8,
+            "mean_hold_sec": 32.41874933242798
+          },
+          "163840": {
+            "successes": 7,
+            "episodes": 8,
+            "mean_hold_sec": 32.41874933242798
+          }
+        },
+        "selected_step": 163840,
+        "learning_curve": {
+          "success_rates": [
+            0.5,
+            0.625,
+            0.625,
+            0.625,
+            0.75,
+            0.5,
+            0.875,
+            0.875,
+            0.875
+          ],
+          "sustained_75_percent_step": 122880,
+          "normalized_auc": 0.6953125
+        }
+      },
+      "recovery_R1_s7103": {
+        "cases": {
+          "0": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 9.681249976158142
+          },
+          "20480": {
+            "successes": 1,
+            "episodes": 8,
+            "mean_hold_sec": 12.712500184774399
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 16.96250033378601
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 11.543750286102295
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 5.931250125169754
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 7.712499976158142
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 7.743750154972076
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 4.656250178813934
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 8,
+            "mean_hold_sec": 3.5000000596046448
+          }
+        },
+        "selected_step": 20480,
+        "learning_curve": {
+          "success_rates": [
+            0.125,
+            0.125,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0234375
+        }
+      }
+    },
+    "independent": {
+      "pure_s7101": {
+        "cases": {
+          "0": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.0
+          }
+        },
+        "selected_step": 163840,
+        "learning_curve": {
+          "success_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.0
+        }
+      },
+      "guided_s7101": {
+        "cases": {
+          "0": {
+            "successes": 38,
+            "episodes": 64,
+            "mean_hold_sec": 25.799218475818634
+          },
+          "20480": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 8.418750119395554
+          },
+          "40960": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 1.5250000279629603
+          },
+          "61440": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.7828125093365088
+          },
+          "81920": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.5031250086030923
+          },
+          "102400": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.1460937518859282
+          },
+          "122880": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.09765625221189111
+          },
+          "143360": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 0.34453125461004674
+          },
+          "163840": {
+            "successes": 0,
+            "episodes": 64,
+            "mean_hold_sec": 1.492968785809353
+          }
+        },
+        "selected_step": 20480,
+        "learning_curve": {
+          "success_rates": [
+            0.59375,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.037109375
+        }
+      },
+      "original_s7101": {
+        "cases": {
+          "0": {
+            "successes": 37,
+            "episodes": 64,
+            "mean_hold_sec": 26.835937291383743
+          },
+          "20480": {
+            "successes": 35,
+            "episodes": 64,
+            "mean_hold_sec": 28.45468732714653
+          },
+          "40960": {
+            "successes": 34,
+            "episodes": 64,
+            "mean_hold_sec": 25.699999768286943
+          },
+          "61440": {
+            "successes": 40,
+            "episodes": 64,
+            "mean_hold_sec": 30.12578111886978
+          },
+          "81920": {
+            "successes": 39,
+            "episodes": 64,
+            "mean_hold_sec": 24.770312130451202
+          },
+          "102400": {
+            "successes": 43,
+            "episodes": 64,
+            "mean_hold_sec": 26.348437160253525
+          },
+          "122880": {
+            "successes": 47,
+            "episodes": 64,
+            "mean_hold_sec": 27.53515589237213
+          },
+          "143360": {
+            "successes": 47,
+            "episodes": 64,
+            "mean_hold_sec": 26.97578078508377
+          },
+          "163840": {
+            "successes": 50,
+            "episodes": 64,
+            "mean_hold_sec": 29.173437029123306
+          }
+        },
+        "selected_step": 81920,
+        "learning_curve": {
+          "success_rates": [
+            0.578125,
+            0.546875,
+            0.53125,
+            0.625,
+            0.609375,
+            0.671875,
+            0.734375,
+            0.734375,
+            0.78125
+          ],
+          "sustained_75_percent_step": null,
+          "normalized_auc": 0.6416015625
+        }
+      },
+      "recovery_R1_s7101": {
+        "cases": {},
+        "selected_step": 20480
+      },
+      "pure_s7102": {
+        "cases": {},
+        "selected_step": 163840
+      },
+      "guided_s7102": {
+        "cases": {},
+        "selected_step": 102400
+      },
+      "original_s7102": {
+        "cases": {},
+        "selected_step": 61440
+      },
+      "recovery_R1_s7102": {
+        "cases": {},
+        "selected_step": 20480
+      },
+      "pure_s7103": {
+        "cases": {},
+        "selected_step": 163840
+      },
+      "guided_s7103": {
+        "cases": {},
+        "selected_step": 143360
+      },
+      "original_s7103": {
+        "cases": {},
+        "selected_step": 163840
+      },
+      "recovery_R1_s7103": {
+        "cases": {},
+        "selected_step": 20480
+      }
+    }
+  },
+  "matched_effects": {
+    "development": {
+      "pure": {
+        "seeds": [
+          7101,
+          7102,
+          7103
+        ],
+        "cases_per_seed": 8,
+        "effects": {
+          "initial": {
+            "difference": 0.125,
+            "crossed_bootstrap_95": [
+              0.0,
+              0.375
+            ]
+          },
+          "terminal": {
+            "difference": 0.08333333333333333,
+            "crossed_bootstrap_95": [
+              0.0,
+              0.3333333333333333
+            ]
+          },
+          "auc": {
+            "difference": 0.059895833333333336,
+            "crossed_bootstrap_95": [
+              0.0078125,
+              0.11458333333333333
+            ]
+          },
+          "auc_above_initial": {
+            "difference": -0.06510416666666667,
+            "crossed_bootstrap_95": [
+              -0.3046875,
+              0.08860677083333239
+            ]
+          }
+        }
+      },
+      "guided": {
+        "seeds": [
+          7101,
+          7102,
+          7103
+        ],
+        "cases_per_seed": 8,
+        "effects": {
+          "initial": {
+            "difference": -0.375,
+            "crossed_bootstrap_95": [
+              -0.7916666666666666,
+              0.12500000000000003
+            ]
+          },
+          "terminal": {
+            "difference": 0.08333333333333333,
+            "crossed_bootstrap_95": [
+              0.0,
+              0.3333333333333333
+            ]
+          },
+          "auc": {
+            "difference": 0.028645833333333332,
+            "crossed_bootstrap_95": [
+              -0.03125,
+              0.08860677083333239
+            ]
+          },
+          "auc_above_initial": {
+            "difference": 0.4036458333333333,
+            "crossed_bootstrap_95": [
+              -0.0859375,
+              0.8072916666666666
+            ]
+          }
+        }
+      },
+      "original": {
+        "seeds": [
+          7101,
+          7102,
+          7103
+        ],
+        "cases_per_seed": 8,
+        "effects": {
+          "initial": {
+            "difference": -0.375,
+            "crossed_bootstrap_95": [
+              -0.75,
+              -0.125
+            ]
+          },
+          "terminal": {
+            "difference": -0.6666666666666666,
+            "crossed_bootstrap_95": [
+              -0.9583333333333333,
+              -0.3333333333333333
+            ]
+          },
+          "auc": {
+            "difference": -0.5755208333333334,
+            "crossed_bootstrap_95": [
+              -0.6796875,
+              -0.45052083333333326
+            ]
+          },
+          "auc_above_initial": {
+            "difference": -0.20052083333333334,
+            "crossed_bootstrap_95": [
+              -0.5104817708333333,
+              0.1354817708333324
+            ]
+          }
+        }
+      }
+    },
+    "independent": {}
+  }
+}

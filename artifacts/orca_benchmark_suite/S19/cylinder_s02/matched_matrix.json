@@ -1,0 +1,2338 @@
+{
+  "complete": false,
+  "frozen_protocol_sha256": "53284796cbf32e6bc0ee827be4f1dc60e9bc3ac7cb249ea29cadc449de747678",
+  "cases_per_checkpoint": 200,
+  "training_seeds": [
+    1001,
+    1002,
+    1003,
+    1004,
+    1005,
+    1006,
+    1007,
+    1008,
+    1009,
+    1010
+  ],
+  "convergence_steps": [
+    0,
+    40960,
+    81920,
+    122880,
+    163840
+  ],
+  "mapped_label_control_steps": {
+    "fit_sha256": "3476673a6d52e7416abea733d4b93f82b03d02cae6e7f8fffa6e273d047943d5",
+    "train": 319104,
+    "validation": 79776
+  },
+  "verified_heldout_panels": 112,
+  "expected_heldout_panels": 694,
+  "development_training": {
+    "pure/s1001": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 0,
+        "40960": 0,
+        "81920": 1,
+        "122880": 1,
+        "163840": 2
+      },
+      "checkpoint_sha256": {
+        "0": "e0f473057b6f3b435732ae3da46af4e333cda0a8c143741c633e8298e6c910ad",
+        "40960": "dd0eed12485f83951718dbf627422bdbfb67d2bef0c632d5ce0318ecf5a44b43",
+        "81920": "cfb0959cb835101b92a718afb7617676278c3baaee321849f5e84048c951d789",
+        "122880": "08ffb3d3f91a82ec10444bb235ce7c4116c791b6b28479b7526a882c93e477a4",
+        "163840": "be4df84ed12a13500dd2530df8beac6e7edf28426d6d4532b356a7fe8f54303a"
+      },
+      "durable_ppo_state": true
+    },
+    "guided/s1001": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 5,
+        "40960": 3,
+        "81920": 3,
+        "122880": 0,
+        "163840": 0
+      },
+      "checkpoint_sha256": {
+        "0": "8afcc40b44d8aff0743890dfc72866e134b7cd9dea094be5f5d55fb7e1cdf959",
+        "40960": "39f4dccdea3455e7ba93b5b791391143b3b2c4b0092e0ca877c46ea57f09fea4",
+        "81920": "4cea13c39574305aaab9c6aef11c099443c66acc4013a106b22832183b6df554",
+        "122880": "ba8e5b9b3a652d14eb24076b52513bad06f27e357a23505872b146bbdc74e591",
+        "163840": "d190239e469d07d97135bbc9bd7013f684e5ca18a7a057bb8a692b42d2933da1"
+      },
+      "durable_ppo_state": true
+    },
+    "original/s1001": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 2,
+        "40960": 3,
+        "81920": 4,
+        "122880": 3,
+        "163840": 4
+      },
+      "checkpoint_sha256": {
+        "0": "99962e9d7f7e0e0050ffc02449ae75705de23d73583b93b34f6ad2407ce18080",
+        "40960": "979d8a395a98b92a1f0653041e724bdcd84c1365e0b5379eb17d6cbf8217caf5",
+        "81920": "7ee02938e7d73f6fe309154d1b5ab2e334fb825ca3e0b3699cc41527ab601122",
+        "122880": "5e2ee68d2a540c3191fd70893abea39fe4b3c39557779cbb431c8190227e6053",
+        "163840": "0794b7ae0fd1c8e391a91530606654a1a98302c60f67d6fe246857e7bc43be2a"
+      },
+      "durable_ppo_state": true
+    },
+    "recovery_R1/s1001": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 7,
+        "40960": 7,
+        "81920": 6,
+        "122880": 6,
+        "163840": 6
+      },
+      "checkpoint_sha256": {
+        "0": "99962e9d7f7e0e0050ffc02449ae75705de23d73583b93b34f6ad2407ce18080",
+        "40960": "3a5c1b6785a65e447836f0faad44c05727907e87358b3ceed94927db96a5c104",
+        "81920": "a192ef3d3ac68eee6d3f7d997d1836fb303d2b21c116820fb9712b024cef6482",
+        "122880": "1e4cecd98788643212698b6fd10152837ba9ab295fecbe59325d99295a036c8b",
+        "163840": "1d4a34d740d6745f6b7a45941b25fa4415065e24daa8b051bfad712d82d16c85"
+      },
+      "durable_ppo_state": true
+    },
+    "linear/s1001": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 8,
+        "40960": 8,
+        "81920": 8,
+        "122880": 8,
+        "163840": 8
+      },
+      "checkpoint_sha256": {
+        "0": "99962e9d7f7e0e0050ffc02449ae75705de23d73583b93b34f6ad2407ce18080",
+        "40960": "39ece438fe1a34c54d894ffc5ee82df057a6f7a5d6fb1f7a6e2b8a4618fee67a",
+        "81920": "13bee79e8ab7030c399a6915f44c71619fd42d76c23e3cd64f2955ae0372d9e1",
+        "122880": "ec9fc53aa7cbbfce7b7007795f08e4a440e9104987f2e042bd7cde2a6cbb2a14",
+        "163840": "416d1800c6b85f21d10bf145c6c54f02fbd18c8c26352451ab256b61c248e94d"
+      },
+      "durable_ppo_state": true
+    },
+    "unrefined/s1001": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 0,
+        "40960": 1,
+        "81920": 0,
+        "122880": 2,
+        "163840": 1
+      },
+      "checkpoint_sha256": {
+        "0": "99962e9d7f7e0e0050ffc02449ae75705de23d73583b93b34f6ad2407ce18080",
+        "40960": "f0c66ccb06d68b4e446ab74507af56319968a7039faa17280e12d48828754b65",
+        "81920": "c446ab9a614b7fffece05c317edce4470338f76cbf9ba31361a6d2e25f9d9543",
+        "122880": "2a008446d9de12677146f7c74f2599439dd6bacd7fd0066d776ef88f3e071a5b",
+        "163840": "e658d6ca9a7d0d545fed110661d52be16919588ab54f0d95e011a683076da813"
+      },
+      "durable_ppo_state": true
+    },
+    "original/s1002": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 2,
+        "40960": 4,
+        "81920": 3,
+        "122880": 4,
+        "163840": 4
+      },
+      "checkpoint_sha256": {
+        "0": "bb7421638a684763c5beda5ef2b0f328490260ff5b396a516d383e66664f749c",
+        "40960": "b63d63b8cd8ab6075fb6f7bfda20274c28c1879726f98a1529755a0d24238fb1",
+        "81920": "d916420ccf410e8909da85fc351193c256b6416fb04da127fd961b539b2821cb",
+        "122880": "9f27ea3be30ab73a224e8f5fc8b483b0dd1e736ce470e1e79773173dd5f8605b",
+        "163840": "fa196c1543ad66918d6763fa64b462029e4624b54c17aa490de03898daf38862"
+      },
+      "durable_ppo_state": true
+    },
+    "recovery_R1/s1002": {
+      "complete": true,
+      "expected_steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "dev_cases": 8,
+      "successes": {
+        "0": 7,
+        "40960": 6,
+        "81920": 6,
+        "122880": 6,
+        "163840": 6
+      },
+      "checkpoint_sha256": {
+        "0": "bb7421638a684763c5beda5ef2b0f328490260ff5b396a516d383e66664f749c",
+        "40960": "397b459d50d27d6c33497700b62d073a180f83fc1358187b0ccdf40aa1c7c5ad",
+        "81920": "62cedf5dd45368a4c68d4478b6bddf7df0ecb2869f8a52a3361d54b204385610",
+        "122880": "d6e108e9c8a061ca379b040a9b8108ee244b785591c0effabeafaa917a4dc5e1",
+        "163840": "ebb74d066933e45911aaf93ad9429efcc6e8a19b0092b74a622feba02eb16d46"
+      },
+      "durable_ppo_state": true
+    }
+  },
+  "verified_archived_endpoints": {
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1001": 8,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1001": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1001": 85,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1001": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1001": 48,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1001": 88,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1002": 107,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1002": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1002": 63,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1002": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1002": 41,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1002": 114,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1003": 96,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1003": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1003": 50,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1003": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1003": 24,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1003": 20,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1004": 42,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1004": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1004": 71,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1004": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1004": 36,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1004": 15,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1005": 134,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1005": 51,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1005": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1005": 35,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1005": 30,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1006": 143,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1006": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1006": 76,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1006": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1006": 65,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1006": 62,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1007": 104,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1007": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1007": 84,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1007": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1007": 72,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1007": 96,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1008": 87,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1008": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1008": 43,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1008": 24,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1009": 115,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1009": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1009": 38,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1009": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1009": 43,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1009": 46,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/ppo_s1010": 63,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/guided_s1010": 0,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/residual_s1010": 62,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/linear_s1010": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/unrefined_s1010": 42,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/bc_s1010": 67,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/zero_video": 37,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/zero_linear": 200,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/zero_unrefined": 11,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1001": 6,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1001": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1001": 113,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1001": 155,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1001": 99,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1001": 108,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1002": 89,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1002": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1002": 113,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1002": 159,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1002": 100,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1002": 113,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1003": 98,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1003": 6,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1003": 103,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1003": 152,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1003": 89,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1003": 72,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1004": 68,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1004": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1004": 111,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1004": 160,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1004": 94,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1004": 61,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1005": 90,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1005": 104,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1005": 158,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1005": 89,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1005": 39,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1006": 107,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1006": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1006": 110,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1006": 155,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1006": 107,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1006": 99,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1007": 84,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1007": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1007": 115,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1007": 154,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1007": 108,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1007": 110,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1008": 4,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1008": 115,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1008": 160,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1008": 100,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1008": 64,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1009": 79,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1009": 0,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1009": 99,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1009": 156,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1009": 100,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1009": 88,
+    "artifacts/orca_cylinder_s02/eval/B1_position/ppo_s1010": 105,
+    "artifacts/orca_cylinder_s02/eval/B1_position/guided_s1010": 5,
+    "artifacts/orca_cylinder_s02/eval/B1_position/residual_s1010": 105,
+    "artifacts/orca_cylinder_s02/eval/B1_position/linear_s1010": 155,
+    "artifacts/orca_cylinder_s02/eval/B1_position/unrefined_s1010": 98,
+    "artifacts/orca_cylinder_s02/eval/B1_position/bc_s1010": 99,
+    "artifacts/orca_cylinder_s02/eval/B1_position/zero_video": 100,
+    "artifacts/orca_cylinder_s02/eval/B1_position/zero_linear": 156,
+    "artifacts/orca_cylinder_s02/eval/B1_position/zero_unrefined": 80,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1001": 8,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1001": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1001": 92,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1001": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1001": 42,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1001": 88,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1002": 110,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1002": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1002": 63,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1002": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1002": 49,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1002": 114,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1003": 93,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1003": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1003": 46,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1003": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1003": 27,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1003": 24,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1004": 43,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1004": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1004": 68,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1004": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1004": 30,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1004": 10,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1005": 132,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1005": 57,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1005": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1005": 35,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1005": 27,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1006": 143,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1006": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1006": 74,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1006": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1006": 58,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1006": 70,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1007": 103,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1007": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1007": 84,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1007": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1007": 78,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1007": 98,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1008": 1,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1008": 87,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1008": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1008": 54,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1008": 21,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1009": 112,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1009": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1009": 45,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1009": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1009": 51,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1009": 53,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/ppo_s1010": 63,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/guided_s1010": 0,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/residual_s1010": 63,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/linear_s1010": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/unrefined_s1010": 51,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/bc_s1010": 69,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/zero_video": 34,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/zero_linear": 200,
+    "artifacts/orca_cylinder_s02/eval/B2_yaw/zero_unrefined": 14,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1001": 3,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1001": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1001": 101,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1001": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1001": 76,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1001": 74,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1002": 86,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1002": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1002": 123,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1002": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1002": 84,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1002": 105,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1003": 78,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1003": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1003": 77,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1003": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1003": 60,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1003": 11,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1004": 24,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1004": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1004": 95,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1004": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1004": 75,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1004": 3,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1005": 133,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1005": 69,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1005": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1005": 56,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1006": 143,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1006": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1006": 95,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1006": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1006": 91,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1006": 72,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1007": 119,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1007": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1007": 113,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1007": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1007": 103,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1007": 105,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1008": 106,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1008": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1008": 70,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1008": 9,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1009": 48,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1009": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1009": 65,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1009": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1009": 67,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1009": 36,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/ppo_s1010": 50,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/guided_s1010": 0,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/residual_s1010": 84,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/linear_s1010": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/unrefined_s1010": 81,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/bc_s1010": 74,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/zero_video": 94,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/zero_linear": 200,
+    "artifacts/orca_cylinder_s02/eval/B3_friction/zero_unrefined": 50,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1001": 20,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1001": 19,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1001": 75,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1001": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1001": 25,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1001": 113,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1002": 60,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1002": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1002": 66,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1002": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1002": 34,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1002": 120,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1003": 86,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1003": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1003": 40,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1003": 199,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1003": 15,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1003": 22,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1004": 23,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1004": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1004": 62,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1004": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1004": 21,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1004": 42,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1005": 131,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1005": 47,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1005": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1005": 19,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1006": 143,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1006": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1006": 64,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1006": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1006": 36,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1006": 44,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1007": 105,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1007": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1007": 74,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1007": 199,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1007": 35,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1007": 117,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1008": 1,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1008": 79,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1008": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1008": 31,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1008": 22,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1009": 73,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1009": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1009": 35,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1009": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1009": 20,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1009": 53,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/ppo_s1010": 51,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/guided_s1010": 0,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/residual_s1010": 53,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/linear_s1010": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/unrefined_s1010": 29,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/bc_s1010": 49,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/zero_video": 30,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/zero_linear": 200,
+    "artifacts/orca_cylinder_s02/eval/B4_mass/zero_unrefined": 3,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1001": 7,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1001": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1001": 86,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1001": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1001": 50,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1001": 91,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1002": 109,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1002": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1002": 62,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1002": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1002": 43,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1002": 113,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1003": 91,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1003": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1003": 50,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1003": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1003": 22,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1003": 20,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1004": 41,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1004": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1004": 71,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1004": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1004": 34,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1004": 15,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1005": 134,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1005": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1005": 51,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1005": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1005": 36,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1005": 24,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1006": 143,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1006": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1006": 77,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1006": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1006": 63,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1006": 62,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1007": 105,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1007": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1007": 85,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1007": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1007": 72,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1007": 97,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1008": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1008": 88,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1008": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1008": 44,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1008": 24,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1009": 111,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1009": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1009": 41,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1009": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1009": 43,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1009": 47,
+    "artifacts/orca_cylinder_s02/eval/B5_push/ppo_s1010": 63,
+    "artifacts/orca_cylinder_s02/eval/B5_push/guided_s1010": 0,
+    "artifacts/orca_cylinder_s02/eval/B5_push/residual_s1010": 63,
+    "artifacts/orca_cylinder_s02/eval/B5_push/linear_s1010": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/unrefined_s1010": 41,
+    "artifacts/orca_cylinder_s02/eval/B5_push/bc_s1010": 68,
+    "artifacts/orca_cylinder_s02/eval/B5_push/zero_video": 36,
+    "artifacts/orca_cylinder_s02/eval/B5_push/zero_linear": 200,
+    "artifacts/orca_cylinder_s02/eval/B5_push/zero_unrefined": 13,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1001": 56,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1002": 53,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1003": 43,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1004": 53,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1005": 47,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1006": 55,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1007": 56,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1008": 58,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1009": 42,
+    "artifacts/orca_cylinder_s02/eval/B0_nominal/half_residual_s1010": 53
+  },
+  "cpu_reruns": {
+    "pure/s1001/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B0_nominal/40960": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B0_nominal/81920": {
+          "successes": 13,
+          "numerical_invalid": 0,
+          "upper_successes": 13
+        },
+        "B0_nominal/122880": {
+          "successes": 4,
+          "numerical_invalid": 0,
+          "upper_successes": 4
+        },
+        "B0_nominal/163840": {
+          "successes": 50,
+          "numerical_invalid": 0,
+          "upper_successes": 50
+        },
+        "B1_position/163840": {
+          "successes": 50,
+          "numerical_invalid": 0,
+          "upper_successes": 50
+        },
+        "B2_yaw/163840": {
+          "successes": 48,
+          "numerical_invalid": 0,
+          "upper_successes": 48
+        },
+        "B3_friction/163840": {
+          "successes": 55,
+          "numerical_invalid": 0,
+          "upper_successes": 55
+        },
+        "B4_mass/163840": {
+          "successes": 38,
+          "numerical_invalid": 0,
+          "upper_successes": 38
+        },
+        "B5_push/163840": {
+          "successes": 50,
+          "numerical_invalid": 0,
+          "upper_successes": 50
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.0,
+        "last": 0.25,
+        "max": 0.25,
+        "best_step": 163840,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.052500000000000005
+      }
+    },
+    "guided/s1001/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 89,
+          "numerical_invalid": 0,
+          "upper_successes": 89
+        },
+        "B0_nominal/40960": {
+          "successes": 47,
+          "numerical_invalid": 0,
+          "upper_successes": 47
+        },
+        "B0_nominal/81920": {
+          "successes": 40,
+          "numerical_invalid": 0,
+          "upper_successes": 40
+        },
+        "B0_nominal/122880": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B0_nominal/163840": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B1_position/0": {
+          "successes": 103,
+          "numerical_invalid": 0,
+          "upper_successes": 103
+        },
+        "B1_position/163840": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B2_yaw/0": {
+          "successes": 90,
+          "numerical_invalid": 0,
+          "upper_successes": 90
+        },
+        "B2_yaw/163840": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B3_friction/0": {
+          "successes": 75,
+          "numerical_invalid": 0,
+          "upper_successes": 75
+        },
+        "B3_friction/163840": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B4_mass/0": {
+          "successes": 112,
+          "numerical_invalid": 0,
+          "upper_successes": 112
+        },
+        "B4_mass/163840": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        },
+        "B5_push/0": {
+          "successes": 91,
+          "numerical_invalid": 0,
+          "upper_successes": 91
+        },
+        "B5_push/163840": {
+          "successes": 0,
+          "numerical_invalid": 0,
+          "upper_successes": 0
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.445,
+        "last": 0.0,
+        "max": 0.445,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.164375
+      }
+    },
+    "original/s1001/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 33,
+          "numerical_invalid": 0,
+          "upper_successes": 33
+        },
+        "B0_nominal/40960": {
+          "successes": 57,
+          "numerical_invalid": 0,
+          "upper_successes": 57
+        },
+        "B0_nominal/81920": {
+          "successes": 58,
+          "numerical_invalid": 0,
+          "upper_successes": 58
+        },
+        "B0_nominal/122880": {
+          "successes": 55,
+          "numerical_invalid": 0,
+          "upper_successes": 55
+        },
+        "B0_nominal/163840": {
+          "successes": 62,
+          "numerical_invalid": 0,
+          "upper_successes": 62
+        },
+        "B1_position/163840": {
+          "successes": 111,
+          "numerical_invalid": 0,
+          "upper_successes": 111
+        },
+        "B2_yaw/163840": {
+          "successes": 64,
+          "numerical_invalid": 0,
+          "upper_successes": 64
+        },
+        "B3_friction/163840": {
+          "successes": 108,
+          "numerical_invalid": 0,
+          "upper_successes": 108
+        },
+        "B4_mass/163840": {
+          "successes": 57,
+          "numerical_invalid": 0,
+          "upper_successes": 57
+        },
+        "B5_push/163840": {
+          "successes": 61,
+          "numerical_invalid": 0,
+          "upper_successes": 61
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.165,
+        "last": 0.31,
+        "max": 0.31,
+        "best_step": 163840,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.271875
+      }
+    },
+    "recovery_R1/s1001/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 129,
+          "numerical_invalid": 0,
+          "upper_successes": 129
+        },
+        "B0_nominal/40960": {
+          "successes": 126,
+          "numerical_invalid": 0,
+          "upper_successes": 126
+        },
+        "B0_nominal/81920": {
+          "successes": 119,
+          "numerical_invalid": 0,
+          "upper_successes": 119
+        },
+        "B0_nominal/122880": {
+          "successes": 103,
+          "numerical_invalid": 0,
+          "upper_successes": 103
+        },
+        "B0_nominal/163840": {
+          "successes": 101,
+          "numerical_invalid": 0,
+          "upper_successes": 101
+        },
+        "B1_position/163840": {
+          "successes": 110,
+          "numerical_invalid": 0,
+          "upper_successes": 110
+        },
+        "B2_yaw/163840": {
+          "successes": 103,
+          "numerical_invalid": 0,
+          "upper_successes": 103
+        },
+        "B3_friction/163840": {
+          "successes": 196,
+          "numerical_invalid": 0,
+          "upper_successes": 196
+        },
+        "B4_mass/163840": {
+          "successes": 77,
+          "numerical_invalid": 0,
+          "upper_successes": 77
+        },
+        "B5_push/163840": {
+          "successes": 101,
+          "numerical_invalid": 0,
+          "upper_successes": 101
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.645,
+        "last": 0.505,
+        "max": 0.645,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.57875
+      }
+    },
+    "linear/s1001/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B0_nominal/40960": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B0_nominal/81920": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B0_nominal/122880": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B0_nominal/163840": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B1_position/163840": {
+          "successes": 154,
+          "numerical_invalid": 0,
+          "upper_successes": 154
+        },
+        "B2_yaw/163840": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B3_friction/163840": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B4_mass/163840": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B5_push/163840": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        }
+      },
+      "nominal_convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "n_checkpoints": 5,
+        "auc": 1.0
+      }
+    },
+    "unrefined/s1001/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 13,
+          "numerical_invalid": 0,
+          "upper_successes": 13
+        },
+        "B0_nominal/40960": {
+          "successes": 20,
+          "numerical_invalid": 0,
+          "upper_successes": 20
+        },
+        "B0_nominal/81920": {
+          "successes": 18,
+          "numerical_invalid": 0,
+          "upper_successes": 18
+        },
+        "B0_nominal/122880": {
+          "successes": 27,
+          "numerical_invalid": 0,
+          "upper_successes": 27
+        },
+        "B0_nominal/163840": {
+          "successes": 28,
+          "numerical_invalid": 0,
+          "upper_successes": 28
+        },
+        "B1_position/163840": {
+          "successes": 84,
+          "numerical_invalid": 0,
+          "upper_successes": 84
+        },
+        "B2_yaw/163840": {
+          "successes": 34,
+          "numerical_invalid": 0,
+          "upper_successes": 34
+        },
+        "B3_friction/163840": {
+          "successes": 54,
+          "numerical_invalid": 0,
+          "upper_successes": 54
+        },
+        "B4_mass/163840": {
+          "successes": 19,
+          "numerical_invalid": 0,
+          "upper_successes": 19
+        },
+        "B5_push/163840": {
+          "successes": 28,
+          "numerical_invalid": 0,
+          "upper_successes": 28
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.065,
+        "last": 0.14,
+        "max": 0.14,
+        "best_step": 163840,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.10687500000000001
+      }
+    },
+    "pure/s1002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1002/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 33,
+          "numerical_invalid": 0,
+          "upper_successes": 33
+        },
+        "B0_nominal/40960": {
+          "successes": 56,
+          "numerical_invalid": 0,
+          "upper_successes": 56
+        },
+        "B0_nominal/81920": {
+          "successes": 68,
+          "numerical_invalid": 0,
+          "upper_successes": 68
+        },
+        "B0_nominal/122880": {
+          "successes": 61,
+          "numerical_invalid": 0,
+          "upper_successes": 61
+        },
+        "B0_nominal/163840": {
+          "successes": 61,
+          "numerical_invalid": 0,
+          "upper_successes": 61
+        },
+        "B1_position/163840": {
+          "successes": 107,
+          "numerical_invalid": 0,
+          "upper_successes": 107
+        },
+        "B2_yaw/163840": {
+          "successes": 67,
+          "numerical_invalid": 0,
+          "upper_successes": 67
+        },
+        "B3_friction/163840": {
+          "successes": 100,
+          "numerical_invalid": 0,
+          "upper_successes": 100
+        },
+        "B4_mass/163840": {
+          "successes": 54,
+          "numerical_invalid": 0,
+          "upper_successes": 54
+        },
+        "B5_push/163840": {
+          "successes": 61,
+          "numerical_invalid": 0,
+          "upper_successes": 61
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.165,
+        "last": 0.305,
+        "max": 0.34,
+        "best_step": 81920,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.29000000000000004
+      }
+    },
+    "recovery_R1/s1002/gain1": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 129,
+          "numerical_invalid": 0,
+          "upper_successes": 129
+        },
+        "B0_nominal/40960": {
+          "successes": 129,
+          "numerical_invalid": 0,
+          "upper_successes": 129
+        },
+        "B0_nominal/81920": {
+          "successes": 123,
+          "numerical_invalid": 0,
+          "upper_successes": 123
+        },
+        "B0_nominal/122880": {
+          "successes": 125,
+          "numerical_invalid": 0,
+          "upper_successes": 125
+        },
+        "B0_nominal/163840": {
+          "successes": 104,
+          "numerical_invalid": 0,
+          "upper_successes": 104
+        },
+        "B1_position/163840": {
+          "successes": 112,
+          "numerical_invalid": 0,
+          "upper_successes": 112
+        },
+        "B2_yaw/163840": {
+          "successes": 100,
+          "numerical_invalid": 0,
+          "upper_successes": 100
+        },
+        "B3_friction/163840": {
+          "successes": 198,
+          "numerical_invalid": 0,
+          "upper_successes": 198
+        },
+        "B4_mass/163840": {
+          "successes": 78,
+          "numerical_invalid": 0,
+          "upper_successes": 78
+        },
+        "B5_push/163840": {
+          "successes": 104,
+          "numerical_invalid": 0,
+          "upper_successes": 104
+        }
+      },
+      "nominal_convergence": {
+        "first": 0.645,
+        "last": 0.52,
+        "max": 0.645,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.616875
+      }
+    },
+    "linear/s1002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1004/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1004/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1004/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1004/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1004/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1004/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1005/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1005/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1005/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1005/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1005/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1005/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1006/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1006/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1006/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1006/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1006/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1006/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1007/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1007/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1007/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1007/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1007/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1007/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1008/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1008/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1008/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1008/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1008/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1008/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1009/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1009/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1009/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1009/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1009/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1009/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s1010/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s1010/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1010/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1010/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "linear/s1010/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "unrefined/s1010/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1001/gain0": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 33,
+          "numerical_invalid": 0,
+          "upper_successes": 33
+        },
+        "B1_position/0": {
+          "successes": 98,
+          "numerical_invalid": 0,
+          "upper_successes": 98
+        },
+        "B2_yaw/0": {
+          "successes": 34,
+          "numerical_invalid": 0,
+          "upper_successes": 34
+        },
+        "B3_friction/0": {
+          "successes": 89,
+          "numerical_invalid": 0,
+          "upper_successes": 89
+        },
+        "B4_mass/0": {
+          "successes": 30,
+          "numerical_invalid": 0,
+          "upper_successes": 30
+        },
+        "B5_push/0": {
+          "successes": 32,
+          "numerical_invalid": 0,
+          "upper_successes": 32
+        }
+      }
+    },
+    "recovery_R1/s1001/gain0": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 129,
+          "numerical_invalid": 0,
+          "upper_successes": 129
+        },
+        "B1_position/0": {
+          "successes": 118,
+          "numerical_invalid": 0,
+          "upper_successes": 118
+        },
+        "B2_yaw/0": {
+          "successes": 128,
+          "numerical_invalid": 0,
+          "upper_successes": 128
+        },
+        "B3_friction/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B4_mass/0": {
+          "successes": 102,
+          "numerical_invalid": 0,
+          "upper_successes": 102
+        },
+        "B5_push/0": {
+          "successes": 130,
+          "numerical_invalid": 0,
+          "upper_successes": 130
+        }
+      }
+    },
+    "linear/s1001/gain0": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B1_position/0": {
+          "successes": 156,
+          "numerical_invalid": 0,
+          "upper_successes": 156
+        },
+        "B2_yaw/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B3_friction/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B4_mass/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        },
+        "B5_push/0": {
+          "successes": 200,
+          "numerical_invalid": 0,
+          "upper_successes": 200
+        }
+      }
+    },
+    "unrefined/s1001/gain0": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/0": {
+          "successes": 13,
+          "numerical_invalid": 0,
+          "upper_successes": 13
+        },
+        "B1_position/0": {
+          "successes": 79,
+          "numerical_invalid": 0,
+          "upper_successes": 79
+        },
+        "B2_yaw/0": {
+          "successes": 11,
+          "numerical_invalid": 0,
+          "upper_successes": 11
+        },
+        "B3_friction/0": {
+          "successes": 37,
+          "numerical_invalid": 0,
+          "upper_successes": 37
+        },
+        "B4_mass/0": {
+          "successes": 5,
+          "numerical_invalid": 0,
+          "upper_successes": 5
+        },
+        "B5_push/0": {
+          "successes": 13,
+          "numerical_invalid": 0,
+          "upper_successes": 13
+        }
+      }
+    },
+    "original/s1001/gain0.5": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/163840": {
+          "successes": 48,
+          "numerical_invalid": 0,
+          "upper_successes": 48
+        }
+      }
+    },
+    "recovery_R1/s1001/gain0.5": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/163840": {
+          "successes": 118,
+          "numerical_invalid": 0,
+          "upper_successes": 118
+        }
+      }
+    },
+    "original/s1002/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1002/gain0.5": {
+      "complete": true,
+      "checkpoints": {
+        "B0_nominal/163840": {
+          "successes": 117,
+          "numerical_invalid": 0,
+          "upper_successes": 117
+        }
+      }
+    },
+    "original/s1003/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1003/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1004/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1004/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1005/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1005/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1006/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1006/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1007/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1007/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1008/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1008/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1009/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1009/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s1010/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s1010/gain0.5": {
+      "complete": false,
+      "checkpoints": {}
+    }
+  },
+  "paired_checkpoint_differences": {
+    "pure/gain1/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.645,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B0_nominal/40960": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.63,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B0_nominal/81920": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.53,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B0_nominal/122880": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.495,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B0_nominal/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.255,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B1_position/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.3,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B2_yaw/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.275,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B3_friction/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.705,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B4_mass/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.195,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "pure/gain1/B5_push/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.255,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.2,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B0_nominal/40960": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.395,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B0_nominal/81920": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.395,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B0_nominal/122880": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.515,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B0_nominal/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.505,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B1_position/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.55,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B2_yaw/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.515,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B3_friction/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.98,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B4_mass/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.385,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "guided/gain1/B5_push/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.505,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain1/B0_nominal/0": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.48,
+      "crossed_bootstrap_95": [
+        0.41000000000000003,
+        0.55
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B0_nominal/40960": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.355,
+      "crossed_bootstrap_95": [
+        0.29000000000000004,
+        0.42000000000000004
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B0_nominal/81920": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.29,
+      "crossed_bootstrap_95": [
+        0.22500000000000003,
+        0.355
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B0_nominal/122880": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.28,
+      "crossed_bootstrap_95": [
+        0.2,
+        0.365
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B0_nominal/163840": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.205,
+      "crossed_bootstrap_95": [
+        0.15,
+        0.265
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B1_position/163840": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.01,
+      "crossed_bootstrap_95": [
+        -0.030000000000000002,
+        0.0475
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B2_yaw/163840": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.18,
+      "crossed_bootstrap_95": [
+        0.125,
+        0.2375
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B3_friction/163840": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.465,
+      "crossed_bootstrap_95": [
+        0.39,
+        0.5425
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B4_mass/163840": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.11,
+      "crossed_bootstrap_95": [
+        0.06,
+        0.16499999999999998
+      ],
+      "seed_test_p": null
+    },
+    "original/gain1/B5_push/163840": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "difference": 0.2075,
+      "crossed_bootstrap_95": [
+        0.15000000000000002,
+        0.265
+      ],
+      "seed_test_p": null
+    },
+    "linear/gain1/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.355,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B0_nominal/40960": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.37,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B0_nominal/81920": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.405,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B0_nominal/122880": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.485,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B0_nominal/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.495,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B1_position/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.22,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B2_yaw/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.485,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B3_friction/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.02,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B4_mass/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.615,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain1/B5_push/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.495,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.58,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B0_nominal/40960": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.53,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B0_nominal/81920": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.505,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B0_nominal/122880": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.38,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B0_nominal/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.365,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B1_position/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.13,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B2_yaw/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.345,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B3_friction/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.71,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B4_mass/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.29,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain1/B5_push/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.365,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.48,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0/B1_position/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.1,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0/B2_yaw/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.47,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0/B3_friction/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.555,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0/B4_mass/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.36,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0/B5_push/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.49,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain0/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.355,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain0/B1_position/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.19,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain0/B2_yaw/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.36,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain0/B3_friction/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.0,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain0/B4_mass/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.49,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "linear/gain0/B5_push/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": -0.35,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain0/B0_nominal/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.58,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain0/B1_position/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.195,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain0/B2_yaw/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.585,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain0/B3_friction/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.815,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain0/B4_mass/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.485,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "unrefined/gain0/B5_push/0": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.585,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    },
+    "original/gain0.5/B0_nominal/163840": {
+      "seeds": [
+        1001
+      ],
+      "difference": 0.35,
+      "crossed_bootstrap_95": null,
+      "seed_test_p": null
+    }
+  },
+  "paired_nominal_convergence": {
+    "pure": {
+      "1001": {
+        "recovery_first_confirmed_step": null,
+        "control_first_confirmed_step": null,
+        "paired_steps": null,
+        "paired_normalized_auc": 0.52625,
+        "paired_normalized_auc_above_initial": -0.11875000000000004
+      }
+    },
+    "guided": {
+      "1001": {
+        "recovery_first_confirmed_step": null,
+        "control_first_confirmed_step": null,
+        "paired_steps": null,
+        "paired_normalized_auc": 0.414375,
+        "paired_normalized_auc_above_initial": 0.21437499999999998
+      }
+    },
+    "original": {
+      "1001": {
+        "recovery_first_confirmed_step": null,
+        "control_first_confirmed_step": null,
+        "paired_steps": null,
+        "paired_normalized_auc": 0.306875,
+        "paired_normalized_auc_above_initial": -0.173125
+      },
+      "1002": {
+        "recovery_first_confirmed_step": null,
+        "control_first_confirmed_step": null,
+        "paired_steps": null,
+        "paired_normalized_auc": 0.3268749999999999,
+        "paired_normalized_auc_above_initial": -0.1531250000000001
+      }
+    },
+    "linear": {
+      "1001": {
+        "recovery_first_confirmed_step": null,
+        "control_first_confirmed_step": 0,
+        "paired_steps": null,
+        "paired_normalized_auc": -0.42125,
+        "paired_normalized_auc_above_initial": -0.06625000000000003
+      }
+    },
+    "unrefined": {
+      "1001": {
+        "recovery_first_confirmed_step": null,
+        "control_first_confirmed_step": null,
+        "paired_steps": null,
+        "paired_normalized_auc": 0.471875,
+        "paired_normalized_auc_above_initial": -0.10812500000000004
+      }
+    }
+  },
+  "paired_nominal_curve_effects": {
+    "pure": {
+      "seeds": [
+        1001
+      ],
+      "auc": {
+        "difference": 0.52625,
+        "crossed_bootstrap_95": null
+      },
+      "auc_above_initial": {
+        "difference": -0.11875,
+        "crossed_bootstrap_95": null
+      }
+    },
+    "guided": {
+      "seeds": [
+        1001
+      ],
+      "auc": {
+        "difference": 0.414375,
+        "crossed_bootstrap_95": null
+      },
+      "auc_above_initial": {
+        "difference": 0.214375,
+        "crossed_bootstrap_95": null
+      }
+    },
+    "original": {
+      "seeds": [
+        1001,
+        1002
+      ],
+      "auc": {
+        "difference": 0.316875,
+        "crossed_bootstrap_95": [
+          0.2625,
+          0.3731328124999999
+        ]
+      },
+      "auc_above_initial": {
+        "difference": -0.163125,
+        "crossed_bootstrap_95": [
+          -0.20625,
+          -0.12125
+        ]
+      }
+    },
+    "linear": {
+      "seeds": [
+        1001
+      ],
+      "auc": {
+        "difference": -0.42125,
+        "crossed_bootstrap_95": null
+      },
+      "auc_above_initial": {
+        "difference": -0.06625,
+        "crossed_bootstrap_95": null
+      }
+    },
+    "unrefined": {
+      "seeds": [
+        1001
+      ],
+      "auc": {
+        "difference": 0.471875,
+        "crossed_bootstrap_95": null
+      },
+      "auc_above_initial": {
+        "difference": -0.108125,
+        "crossed_bootstrap_95": null
+      }
+    }
+  }
+}

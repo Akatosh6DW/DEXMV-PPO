@@ -1,0 +1,158 @@
+{
+  "complete": true,
+  "expected_checkpoints": 5,
+  "checkpoints": {
+    "0": {
+      "recovery": {
+        "deliveries": 59,
+        "starts": 64,
+        "weight_sha256": "30bb2eaf9687ac91de0aefd5acc6efce55f857a4779c90369be5856bc201178d",
+        "run": "recovery/geo_direct_learning_curve/batch_000"
+      },
+      "original": {
+        "deliveries": 0,
+        "starts": 64,
+        "weight_sha256": "b274fdcbe266e5eed0eb2dbfafe46524a8b13fa37ffdc02488427acf1b1e3700",
+        "run": "original/geo_direct_learning_curve/batch_000"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": 0.921875,
+        "gained": 59,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.859375,
+          0.984375
+        ]
+      }
+    },
+    "72": {
+      "recovery": {
+        "deliveries": 62,
+        "starts": 64,
+        "weight_sha256": "3f17d4d0b079a9323a6be9b4f09dd1ee7eb529893e91ab6bd2c1510721d85bab",
+        "run": "recovery/geo_course_learning_curve/batch_003"
+      },
+      "original": {
+        "deliveries": 14,
+        "starts": 64,
+        "weight_sha256": "256869b6a513f6fa1968de9e41501fb10d7f7d2909d9ec7891175a619567f994",
+        "run": "original/geo_course_learning_curve/batch_003"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": 0.75,
+        "gained": 48,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.640625,
+          0.84375
+        ]
+      }
+    },
+    "144": {
+      "recovery": {
+        "deliveries": 62,
+        "starts": 64,
+        "weight_sha256": "4d53f0452aeb7a19a18ecf3b52cce9f07f241512b39db726654c32e568de78aa",
+        "run": "recovery/geo_course_learning_curve/batch_006"
+      },
+      "original": {
+        "deliveries": 61,
+        "starts": 64,
+        "weight_sha256": "0a9691dca34d0cd945769b6d058f74ab98463f7d66cbc0d2c8562175b2f18565",
+        "run": "original/geo_course_learning_curve/batch_006"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": 0.015625,
+        "gained": 1,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.046875
+        ]
+      }
+    },
+    "216": {
+      "recovery": {
+        "deliveries": 60,
+        "starts": 64,
+        "weight_sha256": "ed01eae2cd3f09d329a85d5c74e4271a6d18e9e540268c8c04c0f224386060d2",
+        "run": "recovery/geo_course_learning_curve/batch_009"
+      },
+      "original": {
+        "deliveries": 59,
+        "starts": 64,
+        "weight_sha256": "a6395427d945e4938eed2b331eefc0ff24a6470702a3725d0eb1630403a9538c",
+        "run": "original/geo_course_learning_curve/batch_009"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": 0.015625,
+        "gained": 3,
+        "lost": 2,
+        "case_bootstrap_95": [
+          -0.046875,
+          0.078125
+        ]
+      }
+    },
+    "288": {
+      "recovery": {
+        "deliveries": 59,
+        "starts": 64,
+        "weight_sha256": "9891ef9d066e4e3643465c798e9aa12ada537985378af6ee65618319d2626c09",
+        "run": "recovery/geo_course_heldout"
+      },
+      "original": {
+        "deliveries": 60,
+        "starts": 64,
+        "weight_sha256": "bb70b2708339419460984d8871adc92260955c489cf2ace72620adeae7911464",
+        "run": "original/geo_course_heldout"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": -0.015625,
+        "gained": 2,
+        "lost": 3,
+        "case_bootstrap_95": [
+          -0.07851562499999964,
+          0.046875
+        ]
+      }
+    }
+  },
+  "convergence": {
+    "recovery": {
+      "first": 0.921875,
+      "last": 0.921875,
+      "max": 0.96875,
+      "best_step": 72,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 72,
+      "n_checkpoints": 5,
+      "auc": 0.94921875
+    },
+    "original": {
+      "first": 0.0,
+      "last": 0.9375,
+      "max": 0.953125,
+      "best_step": 144,
+      "first_confirmed_step": 144,
+      "first_threshold_step": 144,
+      "sustained_onset_step": 144,
+      "confirmation_step": 216,
+      "n_checkpoints": 5,
+      "auc": 0.640625
+    }
+  },
+  "paired_convergence": {
+    "auc_delta": 0.30859375,
+    "above_start_auc_delta": -0.61328125,
+    "original_confirmation": 216,
+    "recovery_confirmation": 72
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "verified_training": 5,
+  "expected_training": 14,
+  "verified_heldout": 13,
+  "expected_heldout": 57,
+  "routes": {
+    "direct_bridge_comparison": {
+      "smoke": {
+        "training": {
+          "original": {
+            "steps": [
+              2048
+            ],
+            "train_horizon": 64,
+            "final_weight_sha256": "8d9078008897316d1e27ea124837d6138d46e3843a514239505cec9242ba9a53"
+          },
+          "recovery": {
+            "steps": [
+              2048
+            ],
+            "train_horizon": 64,
+            "final_weight_sha256": "6fb0ecc7b35476c728ab221ffedf2fcc58690707c9be7fa44cddfd39c625f6d7"
+          }
+        },
+        "heldout": {
+          "original/0": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          },
+          "recovery/0": {
+            "cases": 16,
+            "held_30s": 16,
+            "holding_at_end": 10,
+            "longest_hold_sec": 38.45000076293945
+          },
+          "archived/0": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          },
+          "original/2048": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          },
+          "recovery/2048": {
+            "cases": 16,
+            "held_30s": 16,
+            "holding_at_end": 11,
+            "longest_hold_sec": 38.45000076293945
+          },
+          "archived/2048": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          }
+        },
+        "expected_heldout": 6
+      }
+    },
+    "bridge_bridge_comparison": {
+      "smoke": {
+        "training": {
+          "original": {
+            "steps": [
+              2048
+            ],
+            "train_horizon": 64,
+            "final_weight_sha256": "5fd877963f3bc7de79f9e0190a6c7dabd7465b54c0c11e933c64b73d3f15415b"
+          },
+          "recovery": {
+            "steps": [
+              2048
+            ],
+            "train_horizon": 64,
+            "final_weight_sha256": "d14efcc7419cd58d1ee517bb0156afc597358eb4538e054474cf0f85f61007fb"
+          }
+        },
+        "heldout": {
+          "original/0": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          },
+          "recovery/0": {
+            "cases": 16,
+            "held_30s": 16,
+            "holding_at_end": 0,
+            "longest_hold_sec": 38.45000076293945
+          },
+          "archived/0": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          },
+          "original/2048": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          },
+          "recovery/2048": {
+            "cases": 16,
+            "held_30s": 16,
+            "holding_at_end": 15,
+            "longest_hold_sec": 38.45000076293945
+          },
+          "archived/2048": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 0.0
+          }
+        },
+        "expected_heldout": 6
+      }
+    },
+    "direct_long_comparison": {
+      "D01": {
+        "training": {
+          "original": {
+            "steps": [
+              0,
+              65536,
+              131072
+            ],
+            "train_horizon": 128,
+            "final_weight_sha256": "fa3a1afb3aa0623e49b71d03a0c28fc617ec0fa10f6c9c58bd7ce3f788b8fc89"
+          }
+        },
+        "heldout": {},
+        "expected_heldout": 9
+      },
+      "D02": {
+        "training": {},
+        "heldout": {
+          "archived/131072": {
+            "cases": 16,
+            "held_30s": 0,
+            "holding_at_end": 0,
+            "longest_hold_sec": 3.1500000953674316
+          }
+        },
+        "expected_heldout": 9
+      },
+      "D03b": {
+        "training": {},
+        "heldout": {},
+        "expected_heldout": 9
+      },
+      "D04": {
+        "training": {},
+        "heldout": {},
+        "expected_heldout": 9
+      },
+      "D05": {
+        "training": {},
+        "heldout": {},
+        "expected_heldout": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+run,method,stage,seed,condition,metric,first,last,max,best_step,normalized_auc,normalized_gain_auc,threshold,threshold_step,threshold_confirmed_at,reached_sustained_threshold,budget,threshold_rule
+base_ppo_s16011,ppo,base,16011,nominal,success30,0.0,0.0,0.0,0,0.0,0.0,0.75,,,False,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_ppo_s16012,ppo,base,16012,nominal,success30,0.0,0.0,0.0,0,0.0,0.0,0.75,,,False,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_ppo_s16013,ppo,base,16013,nominal,success30,0.0,0.0,0.0,0,0.0,0.0,0.75,,,False,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_guided_s16011,guided,base,16011,nominal,success30,1.0,0.0,1.0,0,0.8046875,-0.1953125,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_guided_s16012,guided,base,16012,nominal,success30,0.375,0.0,1.0,10240,0.25390625,-0.12109375,0.75,10240,20480,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_guided_s16013,guided,base,16013,nominal,success30,1.0,1.0,1.0,0,0.53125,-0.46875,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_residual_s16011,residual,base,16011,nominal,success30,1.0,1.0,1.0,0,1.0,0.0,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_residual_s16012,residual,base,16012,nominal,success30,1.0,1.0,1.0,0,1.0,0.0,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_residual_s16013,residual,base,16013,nominal,success30,1.0,1.0,1.0,0,1.0,0.0,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_ppo_s16011,ppo,base,16011,push960,clean_sustained_post_event_success,0.0,0.0,0.0,0,0.0,0.0,0.75,,,False,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_ppo_s16012,ppo,base,16012,push960,clean_sustained_post_event_success,0.0,0.0,0.0,0,0.0,0.0,0.75,,,False,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_ppo_s16013,ppo,base,16013,push960,clean_sustained_post_event_success,0.0,0.0,0.0,0,0.0,0.0,0.75,,,False,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_guided_s16011,guided,base,16011,push960,clean_sustained_post_event_success,0.875,0.0,1.0,30720,0.77734375,-0.09765625,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_guided_s16012,guided,base,16012,push960,clean_sustained_post_event_success,0.25,0.0,0.875,10240,0.21875,-0.03125,0.75,10240,20480,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_guided_s16013,guided,base,16013,push960,clean_sustained_post_event_success,0.875,1.0,1.0,163840,0.51171875,-0.36328125,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_residual_s16011,residual,base,16011,push960,clean_sustained_post_event_success,0.875,0.875,0.875,0,0.875,0.0,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_residual_s16012,residual,base,16012,push960,clean_sustained_post_event_success,0.875,0.875,0.875,0,0.875,0.0,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence
+base_residual_s16013,residual,base,16013,push960,clean_sustained_post_event_success,0.875,0.875,0.875,0,0.875,0.0,0.75,0,10240,True,163840,two consecutive scheduled evaluations; not mathematical convergence

@@ -1,0 +1,38 @@
+{
+  "cases": 48,
+  "condition": "push960",
+  "online_step": 10240,
+  "same_zero_weight_sha256": "af5d57d77db850893bb8c22a10cea9b7f8ee0b47348097f3c4967b79bbbaeef4",
+  "same_hand_model_sha256": "6299a444a9a6a54e57a9bda2e21b1e5c33ded276d897ef45b96a69be08a07b78",
+  "reference_sha256": {
+    "residual": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+    "recovery": "9f013fc77c1790812d4b28e39a5460041e908a4b11ba36ff8fbe74939997b8f9"
+  },
+  "exact_common_initial_qpos": true,
+  "results": {
+    "residual/open": {
+      "zero": 35,
+      "after": 34,
+      "gained": 0,
+      "lost": 1
+    },
+    "residual/curriculum": {
+      "zero": 35,
+      "after": 35,
+      "gained": 1,
+      "lost": 1
+    },
+    "recovery/curriculum": {
+      "zero": 48,
+      "after": 47,
+      "gained": 0,
+      "lost": 1
+    },
+    "recovery/open": {
+      "zero": 48,
+      "after": 48,
+      "gained": 0,
+      "lost": 0
+    }
+  }
+}

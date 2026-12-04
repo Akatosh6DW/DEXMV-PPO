@@ -1,0 +1,898 @@
+{
+  "status": "passed",
+  "checks": [
+    {
+      "check": "runtime_is_frozen_3.5",
+      "passed": true,
+      "detail": {
+        "mujoco": "3.5.0",
+        "mujoco-mjx": "3.5.0",
+        "jax": "0.9.0.1",
+        "jaxlib": "0.9.0.1",
+        "brax": "0.14.1",
+        "flax": "0.12.4",
+        "optax": "0.2.6"
+      }
+    },
+    {
+      "check": "full_state_replay",
+      "passed": true,
+      "detail": {
+        "snapshots": 16
+      }
+    },
+    {
+      "check": "frozen_controller_evaluations",
+      "passed": true,
+      "detail": "2 tasks x 4 controllers x 4 audit seeds"
+    },
+    {
+      "check": "corrected_actual_tactile_flag",
+      "passed": true,
+      "detail": "Actual snapshots and OrcaAcquisitionGrasp, not base-class defaults"
+    },
+    {
+      "check": "original_protocol_lineage",
+      "passed": true,
+      "detail": "E1/disturbance_protocol_metadata_v1.yaml"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1/disturbance_calibration.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1/throughput.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension/disturbance_calibration.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension/throughput.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension2/disturbance_calibration.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension2/throughput.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension3/disturbance_calibration.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension3/throughput.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension4/disturbance_calibration.csv"
+    },
+    {
+      "check": "calibration_input_hash",
+      "passed": true,
+      "detail": "E1_push_extension4/throughput.csv"
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E0",
+        "control_steps": 25391
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E0_update_timing",
+        "control_steps": 160
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E1",
+        "control_steps": 72902
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E1_push_extension",
+        "control_steps": 24059
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E1_push_extension2",
+        "control_steps": 9265
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E1_push_extension3",
+        "control_steps": 6400
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E1_push_extension4",
+        "control_steps": 9600
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E2",
+        "control_steps": 51731
+      }
+    },
+    {
+      "check": "cost_accounting",
+      "passed": true,
+      "detail": {
+        "stage": "E2_validation",
+        "control_steps": 20711
+      }
+    },
+    {
+      "check": "actual_isolated_ppo_update_timing",
+      "passed": true,
+      "detail": {
+        "status": "passed",
+        "task": "S08",
+        "purpose": "E0 isolated timing, not E3",
+        "control_steps": 160,
+        "physics_substeps": 1600,
+        "ppo_updates": 8,
+        "cycles": 2,
+        "sequential_envs_per_batch": 4,
+        "unroll_length": 20,
+        "updates_per_batch": 4,
+        "observations": "frozen normalization, unchanged actor/critic channels",
+        "changed_parameter_l2": {
+          "policy": 0.11489935219287872,
+          "value": 0.14607112109661102
+        },
+        "checkpoint_sha256": "37d56c6d8f8f4561827f75d9a506d49f168833cb8de5426dd36e40e8733bbec6",
+        "parameters_discarded": true,
+        "production_policy_unchanged": true,
+        "seed_range": [
+          136000,
+          136999
+        ],
+        "source_sha256": "ae839d3a599c68e04ff19e7960977b078c4ecee5b0d78057ca7eb1795d107902",
+        "limitation": "Microbatch arithmetic/collection timing only; not 32-env production throughput or policy improvement."
+      }
+    },
+    {
+      "check": "ppo_update_cost_separate",
+      "passed": true,
+      "detail": "Eight synchronized updates, no simulation steps charged to gradients"
+    },
+    {
+      "check": "complete_anchor_manifest",
+      "passed": true,
+      "detail": "E2"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_04"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_05"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_06"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_normal_07"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_04"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_05"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_06"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_07"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_08"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_09"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_10"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_slip_11"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_04"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_05"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_06"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_07"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_08"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_09"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_10"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_primary_post_push_11"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_04"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_05"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_06"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_normal_07"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_04"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_05"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_06"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_07"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_08"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_09"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_10"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_slip_11"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_04"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_05"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_06"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_07"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_08"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_09"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_10"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_primary_post_push_11"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_normal_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_normal_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_slip_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_slip_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_slip_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_post_push_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_post_push_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_post_push_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_normal_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_normal_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_slip_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_slip_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_slip_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_post_push_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_post_push_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_post_push_02"
+    },
+    {
+      "check": "source_hash",
+      "passed": true,
+      "detail": "run_s13_e2.py"
+    },
+    {
+      "check": "source_hash",
+      "passed": true,
+      "detail": "s13_runtime.py"
+    },
+    {
+      "check": "branch_and_prefix_completeness",
+      "passed": true,
+      "detail": "E2"
+    },
+    {
+      "check": "prefixes_not_double_charged",
+      "passed": true,
+      "detail": {
+        "stage": "E2",
+        "direct": 23589,
+        "charged": 23589
+      }
+    },
+    {
+      "check": "complete_anchor_manifest",
+      "passed": true,
+      "detail": "E2_validation"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_normal_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_normal_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_normal_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_normal_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_slip_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_slip_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_slip_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_slip_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_post_push_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_post_push_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_post_push_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S07_independent_extra_post_push_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_normal_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_normal_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_normal_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_normal_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_slip_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_slip_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_slip_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_slip_03"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_post_push_00"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_post_push_01"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_post_push_02"
+    },
+    {
+      "check": "snapshot_hash",
+      "passed": true,
+      "detail": "S08_independent_extra_post_push_03"
+    },
+    {
+      "check": "source_hash",
+      "passed": true,
+      "detail": "run_s13_e2_validation.py"
+    },
+    {
+      "check": "source_hash",
+      "passed": true,
+      "detail": "run_s13_e2.py"
+    },
+    {
+      "check": "source_hash",
+      "passed": true,
+      "detail": "s13_runtime.py"
+    },
+    {
+      "check": "branch_and_prefix_completeness",
+      "passed": true,
+      "detail": "E2_validation"
+    },
+    {
+      "check": "prefixes_not_double_charged",
+      "passed": true,
+      "detail": {
+        "stage": "E2_validation",
+        "direct": 7938,
+        "charged": 7938
+      }
+    },
+    {
+      "check": "64_primary_anchors",
+      "passed": true,
+      "detail": 64
+    },
+    {
+      "check": "independent_seed_separation",
+      "passed": true,
+      "detail": {
+        "primary_unique": 24,
+        "independent_unique": 21
+      }
+    },
+    {
+      "check": "final_held_out_untouched",
+      "passed": true,
+      "detail": "Final evaluation not run or used in tuning"
+    },
+    {
+      "check": "independent_long_validation",
+      "passed": true,
+      "detail": [
+        {
+          "task": "S07",
+          "primary_anchors": 32,
+          "independent_anchors": 20,
+          "independent_unique_initial_seeds": 17,
+          "measurable_fraction": 1.0,
+          "median_direction_score_range": 0.00017909519374365,
+          "physical_amplitude_asymmetry_fraction": 0.0,
+          "mixed_benefit_harm_fraction": 0.4567307692307692,
+          "repeat_spearman": 0.0373134328358209,
+          "repeat_mae": 0.0003327826658884522,
+          "horizon_spearman": {
+            "8_20": 0.740840735098229,
+            "8_40": 0.5025949618123298,
+            "20_40": 0.7668879369268475
+          },
+          "disjoint_tail_spearman": 0.8530204131136991,
+          "long_validation_split": "independent",
+          "independent_spearman": -0.24085003681642,
+          "independent_mse": 0.0036087129258745654,
+          "isotropic_direction_baseline_mse": 0.0036089717311568515,
+          "mse_gain_cluster_ci95": [
+            -1.105798189512262e-07,
+            1.066924220503151e-06
+          ],
+          "selected_diagnostic": {
+            "task": "S07",
+            "kind": "diagonal",
+            "alpha": 10.0,
+            "cv_mse": 2.363324599569402e-06
+          },
+          "decision": "not_yet_supported",
+          "limit": "This pilot diagnostic does not establish impossibility; correlated anchors are grouped by acquisition seed."
+        },
+        {
+          "task": "S08",
+          "primary_anchors": 32,
+          "independent_anchors": 20,
+          "independent_unique_initial_seeds": 15,
+          "measurable_fraction": 1.0,
+          "median_direction_score_range": 0.0011210739612578999,
+          "physical_amplitude_asymmetry_fraction": 0.0,
+          "mixed_benefit_harm_fraction": 0.5913461538461539,
+          "repeat_spearman": 0.7213126720104948,
+          "repeat_mae": 0.0002526938915252585,
+          "horizon_spearman": {
+            "8_20": 0.8744051266593572,
+            "8_40": 0.8631605797173786,
+            "20_40": 0.9929258737853032
+          },
+          "disjoint_tail_spearman": 0.9712031291496963,
+          "long_validation_split": "independent",
+          "independent_spearman": 0.016649276481236566,
+          "independent_mse": 1.9862173311671196e-06,
+          "isotropic_direction_baseline_mse": 1.7466819303870947e-06,
+          "mse_gain_cluster_ci95": [
+            -4.1228218375735044e-07,
+            -1.1155403765414113e-07
+          ],
+          "selected_diagnostic": {
+            "task": "S08",
+            "kind": "quadratic",
+            "alpha": 1.0,
+            "cv_mse": 3.5229278703196434e-06
+          },
+          "decision": "not_yet_supported",
+          "limit": "This pilot diagnostic does not establish impossibility; correlated anchors are grouped by acquisition seed."
+        }
+      ]
+    },
+    {
+      "check": "required_E0_E2_plot_or_table",
+      "passed": true,
+      "detail": "E1/analysis/exploration_scale.png"
+    },
+    {
+      "check": "required_E0_E2_plot_or_table",
+      "passed": true,
+      "detail": "E1/analysis/event_timeseries.png"
+    },
+    {
+      "check": "required_E0_E2_plot_or_table",
+      "passed": true,
+      "detail": "E2/analysis/direction_validation.png"
+    },
+    {
+      "check": "required_E0_E2_plot_or_table",
+      "passed": true,
+      "detail": "E2/horizon_validation.csv"
+    }
+  ],
+  "control_steps": 220219,
+  "physics_substeps": 2202190,
+  "excluded_cost": "Initial E0 smoke and standalone unit tests are separate development overhead, not silently billed as training.",
+  "mechanism_ppo_updates": 0,
+  "isolated_timing_ppo_updates": 8,
+  "scope": "E0-E2 first-batch requirements; E3-E5 conditional on research evidence, not automatically complete"
+}

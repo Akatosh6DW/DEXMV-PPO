@@ -1,0 +1,17 @@
+--repeat 3 --method recovery --adapt-only available=5257020 required=5238196 pressure=0.0
+--repeat 3 --method recovery --adapt-only available=5258488 required=5238196 pressure=0.0
+--repeat 3 --method recovery --adapt-only available=5101676 required=5071168 pressure=0.0
+Training admitted alongside the active S16 reservation available=5101676 required=5071168 pressure=0.0
+Starting registered training ['scripts/run_s19_s15_matrix.py', '--repeat', '3', '--method', 'recovery', '--adapt-only']
+VERIFIED PARENT /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/base/step_000163840/params.pkl
+START /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/adapt
+COMPLETE /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/adapt
+Peak charged bytes 1278705664
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 1309687808
+memory.swap.current 0

@@ -1,0 +1,472 @@
+2026-11-23T00:58:11+08:00 Waiting for retarget labels and the serial S19 PPO queue
+2026-11-23T01:28:43+08:00 Waiting for F01 and the completed retarget labels on the GPU queue
+2026-11-23T03:21:25+08:00 Start P01, C01, and L01 with matched GPU PPO controls
+AUDITED P01 12 4 163840 3
+AUDITED C01 30 10 655360 9
+AUDITED L01 30 10 2621440 17
+TRAIN shaped_recovery_std0.03_seed91 163840
+TRAIN hold_only_recovery_std0.03_seed91 163840
+TRAIN shaped_recovery_std0.7_seed91 163840
+TRAIN hold_only_recovery_std0.7_seed91 163840
+TRAIN shaped_residual_std0.03_seed91 163840
+TRAIN hold_only_residual_std0.03_seed91 163840
+TRAIN shaped_residual_std0.7_seed91 163840
+TRAIN hold_only_residual_std0.7_seed91 163840
+TRAIN shaped_bc_std0.03_seed91 163840
+TRAIN hold_only_bc_std0.03_seed91 163840
+TRAIN shaped_bc_std0.7_seed91 163840
+TRAIN hold_only_bc_std0.7_seed91 163840
+TRAIN shaped_pure_std0.03_seed91 163840
+TRAIN hold_only_pure_std0.03_seed91 163840
+TRAIN shaped_pure_std0.7_seed91 163840
+TRAIN hold_only_pure_std0.7_seed91 163840
+TRAIN shaped_recovery_std0.7_seed10 655360
+TRAIN hold_only_recovery_std0.7_seed10 655360
+TRAIN shaped_recovery_std0.7_seed11 655360
+TRAIN hold_only_recovery_std0.7_seed11 655360
+TRAIN shaped_recovery_std0.7_seed12 655360
+TRAIN hold_only_recovery_std0.7_seed12 655360
+TRAIN shaped_recovery_std0.7_seed13 655360
+TRAIN hold_only_recovery_std0.7_seed13 655360
+TRAIN shaped_recovery_std0.7_seed14 655360
+TRAIN hold_only_recovery_std0.7_seed14 655360
+TRAIN shaped_residual_std0.7_seed10 655360
+TRAIN hold_only_residual_std0.7_seed10 655360
+TRAIN shaped_residual_std0.7_seed11 655360
+TRAIN hold_only_residual_std0.7_seed11 655360
+TRAIN shaped_residual_std0.7_seed12 655360
+TRAIN hold_only_residual_std0.7_seed12 655360
+TRAIN shaped_residual_std0.7_seed13 655360
+TRAIN hold_only_residual_std0.7_seed13 655360
+TRAIN shaped_residual_std0.7_seed14 655360
+TRAIN hold_only_residual_std0.7_seed14 655360
+TRAIN shaped_bc_std0.03_seed10 655360
+TRAIN hold_only_bc_std0.03_seed10 655360
+TRAIN shaped_bc_std0.03_seed11 655360
+TRAIN hold_only_bc_std0.03_seed11 655360
+TRAIN shaped_bc_std0.03_seed12 655360
+TRAIN hold_only_bc_std0.03_seed12 655360
+TRAIN shaped_bc_std0.03_seed13 655360
+TRAIN hold_only_bc_std0.03_seed13 655360
+TRAIN shaped_bc_std0.03_seed14 655360
+TRAIN hold_only_bc_std0.03_seed14 655360
+TRAIN shaped_pure_std0.7_seed10 655360
+TRAIN hold_only_pure_std0.7_seed10 655360
+TRAIN shaped_pure_std0.7_seed11 655360
+TRAIN hold_only_pure_std0.7_seed11 655360
+TRAIN shaped_pure_std0.7_seed12 655360
+TRAIN hold_only_pure_std0.7_seed12 655360
+TRAIN shaped_pure_std0.7_seed13 655360
+TRAIN hold_only_pure_std0.7_seed13 655360
+TRAIN shaped_pure_std0.7_seed14 655360
+TRAIN hold_only_pure_std0.7_seed14 655360
+/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+E01_heldout shaped_recovery_std0.7_seed10 0 11 32
+E01_heldout shaped_recovery_std0.7_seed10 655360 9 32
+E01_heldout hold_only_recovery_std0.7_seed10 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed10 655360 8 32
+E01_heldout shaped_recovery_std0.7_seed11 0 12 32
+E01_heldout shaped_recovery_std0.7_seed11 655360 12 32
+E01_heldout hold_only_recovery_std0.7_seed11 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed11 655360 7 32
+E01_heldout shaped_recovery_std0.7_seed12 0 12 32
+E01_heldout shaped_recovery_std0.7_seed12 655360 4 32
+E01_heldout hold_only_recovery_std0.7_seed12 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed12 655360 10 32
+E01_heldout shaped_recovery_std0.7_seed13 0 12 32
+E01_heldout shaped_recovery_std0.7_seed13 655360 10 32
+E01_heldout hold_only_recovery_std0.7_seed13 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed13 655360 3 32
+E01_heldout shaped_recovery_std0.7_seed14 0 12 32
+E01_heldout shaped_recovery_std0.7_seed14 655360 12 32
+E01_heldout hold_only_recovery_std0.7_seed14 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed14 655360 8 32
+E01_heldout shaped_residual_std0.7_seed10 0 13 32
+E01_heldout shaped_residual_std0.7_seed10 655360 9 32
+E01_heldout hold_only_residual_std0.7_seed10 0 13 32
+E01_heldout hold_only_residual_std0.7_seed10 655360 15 32
+E01_heldout shaped_residual_std0.7_seed11 0 13 32
+E01_heldout shaped_residual_std0.7_seed11 655360 14 32
+E01_heldout hold_only_residual_std0.7_seed11 0 13 32
+E01_heldout hold_only_residual_std0.7_seed11 655360 1 32
+E01_heldout shaped_residual_std0.7_seed12 0 13 32
+E01_heldout shaped_residual_std0.7_seed12 655360 12 32
+E01_heldout hold_only_residual_std0.7_seed12 0 13 32
+E01_heldout hold_only_residual_std0.7_seed12 655360 4 32
+E01_heldout shaped_residual_std0.7_seed13 0 13 32
+E01_heldout shaped_residual_std0.7_seed13 655360 16 32
+E01_heldout hold_only_residual_std0.7_seed13 0 13 32
+E01_heldout hold_only_residual_std0.7_seed13 655360 17 32
+E01_heldout shaped_residual_std0.7_seed14 0 13 32
+E01_heldout shaped_residual_std0.7_seed14 655360 10 32
+E01_heldout hold_only_residual_std0.7_seed14 0 13 32
+E01_heldout hold_only_residual_std0.7_seed14 655360 19 32
+E01_heldout shaped_bc_std0.03_seed10 0 16 32
+E01_heldout shaped_bc_std0.03_seed10 655360 0 32
+E01_heldout hold_only_bc_std0.03_seed10 0 15 32
+E01_heldout hold_only_bc_std0.03_seed10 655360 15 32
+E01_heldout shaped_bc_std0.03_seed11 0 4 32
+E01_heldout shaped_bc_std0.03_seed11 655360 3 32
+E01_heldout hold_only_bc_std0.03_seed11 0 3 32
+E01_heldout hold_only_bc_std0.03_seed11 655360 17 32
+E01_heldout shaped_bc_std0.03_seed12 0 0 32
+E01_heldout shaped_bc_std0.03_seed12 655360 15 32
+E01_heldout hold_only_bc_std0.03_seed12 0 0 32
+E01_heldout hold_only_bc_std0.03_seed12 655360 12 32
+E01_heldout shaped_bc_std0.03_seed13 0 13 32
+E01_heldout shaped_bc_std0.03_seed13 655360 13 32
+E01_heldout hold_only_bc_std0.03_seed13 0 13 32
+E01_heldout hold_only_bc_std0.03_seed13 655360 12 32
+E01_heldout shaped_bc_std0.03_seed14 0 14 32
+E01_heldout shaped_bc_std0.03_seed14 655360 12 32
+E01_heldout hold_only_bc_std0.03_seed14 0 14 32
+E01_heldout hold_only_bc_std0.03_seed14 655360 8 32
+E01_heldout shaped_pure_std0.7_seed10 0 0 32
+E01_heldout shaped_pure_std0.7_seed10 655360 9 32
+E01_heldout hold_only_pure_std0.7_seed10 0 0 32
+E01_heldout hold_only_pure_std0.7_seed10 655360 20 32
+E01_heldout shaped_pure_std0.7_seed11 0 0 32
+E01_heldout shaped_pure_std0.7_seed11 655360 0 32
+E01_heldout hold_only_pure_std0.7_seed11 0 0 32
+E01_heldout hold_only_pure_std0.7_seed11 655360 26 32
+E01_heldout shaped_pure_std0.7_seed12 0 0 32
+E01_heldout shaped_pure_std0.7_seed12 655360 32 32
+E01_heldout hold_only_pure_std0.7_seed12 0 0 32
+E01_heldout hold_only_pure_std0.7_seed12 655360 27 32
+E01_heldout shaped_pure_std0.7_seed13 0 0 32
+E01_heldout shaped_pure_std0.7_seed13 655360 0 32
+E01_heldout hold_only_pure_std0.7_seed13 0 0 32
+E01_heldout hold_only_pure_std0.7_seed13 655360 30 32
+E01_heldout shaped_pure_std0.7_seed14 0 0 32
+E01_heldout shaped_pure_std0.7_seed14 655360 32 32
+E01_heldout hold_only_pure_std0.7_seed14 0 0 32
+E01_heldout hold_only_pure_std0.7_seed14 655360 27 32
+TRAIN shaped_recovery_std0.7_seed20 2621440
+TRAIN hold_only_recovery_std0.7_seed20 2621440
+TRAIN shaped_recovery_std0.7_seed21 2621440
+TRAIN hold_only_recovery_std0.7_seed21 2621440
+TRAIN shaped_recovery_std0.7_seed22 2621440
+TRAIN hold_only_recovery_std0.7_seed22 2621440
+TRAIN shaped_recovery_std0.7_seed23 2621440
+TRAIN hold_only_recovery_std0.7_seed23 2621440
+TRAIN shaped_recovery_std0.7_seed24 2621440
+TRAIN hold_only_recovery_std0.7_seed24 2621440
+TRAIN shaped_residual_std0.7_seed20 2621440
+TRAIN hold_only_residual_std0.7_seed20 2621440
+TRAIN shaped_residual_std0.7_seed21 2621440
+TRAIN hold_only_residual_std0.7_seed21 2621440
+TRAIN shaped_residual_std0.7_seed22 2621440
+TRAIN hold_only_residual_std0.7_seed22 2621440
+TRAIN shaped_residual_std0.7_seed23 2621440
+2026-11-27T01:09:44+08:00 Waiting for F01 and the completed retarget labels on the GPU queue
+2026-11-27T01:09:44+08:00 Start P01, C01, and L01 with matched GPU PPO controls
+AUDITED P01 12 4 163840 3
+AUDITED C01 30 10 655360 9
+AUDITED L01 30 10 2621440 17
+E01_heldout shaped_recovery_std0.7_seed10 0 11 32
+E01_heldout shaped_recovery_std0.7_seed10 655360 9 32
+E01_heldout hold_only_recovery_std0.7_seed10 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed10 655360 8 32
+E01_heldout shaped_recovery_std0.7_seed11 0 12 32
+E01_heldout shaped_recovery_std0.7_seed11 655360 12 32
+E01_heldout hold_only_recovery_std0.7_seed11 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed11 655360 7 32
+E01_heldout shaped_recovery_std0.7_seed12 0 12 32
+E01_heldout shaped_recovery_std0.7_seed12 655360 4 32
+E01_heldout hold_only_recovery_std0.7_seed12 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed12 655360 10 32
+E01_heldout shaped_recovery_std0.7_seed13 0 12 32
+E01_heldout shaped_recovery_std0.7_seed13 655360 10 32
+E01_heldout hold_only_recovery_std0.7_seed13 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed13 655360 3 32
+E01_heldout shaped_recovery_std0.7_seed14 0 12 32
+E01_heldout shaped_recovery_std0.7_seed14 655360 12 32
+E01_heldout hold_only_recovery_std0.7_seed14 0 12 32
+E01_heldout hold_only_recovery_std0.7_seed14 655360 8 32
+E01_heldout shaped_residual_std0.7_seed10 0 13 32
+E01_heldout shaped_residual_std0.7_seed10 655360 9 32
+E01_heldout hold_only_residual_std0.7_seed10 0 13 32
+E01_heldout hold_only_residual_std0.7_seed10 655360 15 32
+E01_heldout shaped_residual_std0.7_seed11 0 13 32
+E01_heldout shaped_residual_std0.7_seed11 655360 14 32
+E01_heldout hold_only_residual_std0.7_seed11 0 13 32
+E01_heldout hold_only_residual_std0.7_seed11 655360 1 32
+E01_heldout shaped_residual_std0.7_seed12 0 13 32
+E01_heldout shaped_residual_std0.7_seed12 655360 12 32
+E01_heldout hold_only_residual_std0.7_seed12 0 13 32
+E01_heldout hold_only_residual_std0.7_seed12 655360 4 32
+E01_heldout shaped_residual_std0.7_seed13 0 13 32
+E01_heldout shaped_residual_std0.7_seed13 655360 16 32
+E01_heldout hold_only_residual_std0.7_seed13 0 13 32
+E01_heldout hold_only_residual_std0.7_seed13 655360 17 32
+E01_heldout shaped_residual_std0.7_seed14 0 13 32
+E01_heldout shaped_residual_std0.7_seed14 655360 10 32
+E01_heldout hold_only_residual_std0.7_seed14 0 13 32
+E01_heldout hold_only_residual_std0.7_seed14 655360 19 32
+E01_heldout shaped_bc_std0.03_seed10 0 16 32
+E01_heldout shaped_bc_std0.03_seed10 655360 0 32
+E01_heldout hold_only_bc_std0.03_seed10 0 15 32
+E01_heldout hold_only_bc_std0.03_seed10 655360 15 32
+E01_heldout shaped_bc_std0.03_seed11 0 4 32
+E01_heldout shaped_bc_std0.03_seed11 655360 3 32
+E01_heldout hold_only_bc_std0.03_seed11 0 3 32
+E01_heldout hold_only_bc_std0.03_seed11 655360 17 32
+E01_heldout shaped_bc_std0.03_seed12 0 0 32
+E01_heldout shaped_bc_std0.03_seed12 655360 15 32
+E01_heldout hold_only_bc_std0.03_seed12 0 0 32
+E01_heldout hold_only_bc_std0.03_seed12 655360 12 32
+E01_heldout shaped_bc_std0.03_seed13 0 13 32
+E01_heldout shaped_bc_std0.03_seed13 655360 13 32
+E01_heldout hold_only_bc_std0.03_seed13 0 13 32
+E01_heldout hold_only_bc_std0.03_seed13 655360 12 32
+E01_heldout shaped_bc_std0.03_seed14 0 14 32
+E01_heldout shaped_bc_std0.03_seed14 655360 12 32
+E01_heldout hold_only_bc_std0.03_seed14 0 14 32
+E01_heldout hold_only_bc_std0.03_seed14 655360 8 32
+E01_heldout shaped_pure_std0.7_seed10 0 0 32
+E01_heldout shaped_pure_std0.7_seed10 655360 9 32
+E01_heldout hold_only_pure_std0.7_seed10 0 0 32
+E01_heldout hold_only_pure_std0.7_seed10 655360 20 32
+E01_heldout shaped_pure_std0.7_seed11 0 0 32
+E01_heldout shaped_pure_std0.7_seed11 655360 0 32
+E01_heldout hold_only_pure_std0.7_seed11 0 0 32
+E01_heldout hold_only_pure_std0.7_seed11 655360 26 32
+E01_heldout shaped_pure_std0.7_seed12 0 0 32
+E01_heldout shaped_pure_std0.7_seed12 655360 32 32
+E01_heldout hold_only_pure_std0.7_seed12 0 0 32
+E01_heldout hold_only_pure_std0.7_seed12 655360 27 32
+E01_heldout shaped_pure_std0.7_seed13 0 0 32
+E01_heldout shaped_pure_std0.7_seed13 655360 0 32
+E01_heldout hold_only_pure_std0.7_seed13 0 0 32
+E01_heldout hold_only_pure_std0.7_seed13 655360 30 32
+E01_heldout shaped_pure_std0.7_seed14 0 0 32
+E01_heldout shaped_pure_std0.7_seed14 655360 32 32
+E01_heldout hold_only_pure_std0.7_seed14 0 0 32
+E01_heldout hold_only_pure_std0.7_seed14 655360 27 32
+TRAIN shaped_residual_std0.7_seed23 2621440
+TRAIN hold_only_residual_std0.7_seed23 2621440
+TRAIN shaped_residual_std0.7_seed24 2621440
+TRAIN hold_only_residual_std0.7_seed24 2621440
+TRAIN shaped_bc_std0.03_seed20 2621440
+TRAIN hold_only_bc_std0.03_seed20 2621440
+TRAIN shaped_bc_std0.03_seed21 2621440
+TRAIN hold_only_bc_std0.03_seed21 2621440
+TRAIN shaped_bc_std0.03_seed22 2621440
+TRAIN hold_only_bc_std0.03_seed22 2621440
+TRAIN shaped_bc_std0.03_seed23 2621440
+TRAIN hold_only_bc_std0.03_seed23 2621440
+TRAIN shaped_bc_std0.03_seed24 2621440
+TRAIN hold_only_bc_std0.03_seed24 2621440
+TRAIN shaped_pure_std0.7_seed20 2621440
+TRAIN hold_only_pure_std0.7_seed20 2621440
+TRAIN shaped_pure_std0.7_seed21 2621440
+TRAIN hold_only_pure_std0.7_seed21 2621440
+TRAIN shaped_pure_std0.7_seed22 2621440
+TRAIN hold_only_pure_std0.7_seed22 2621440
+TRAIN shaped_pure_std0.7_seed23 2621440
+TRAIN hold_only_pure_std0.7_seed23 2621440
+TRAIN shaped_pure_std0.7_seed24 2621440
+TRAIN hold_only_pure_std0.7_seed24 2621440
+/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+T01_nominal shaped_recovery_std0.7_seed20 0 26 64
+T01_nominal shaped_recovery_std0.7_seed20 655360 27 64
+T01_nominal shaped_recovery_std0.7_seed20 2621440 28 64
+T01_nominal hold_only_recovery_std0.7_seed20 0 24 64
+T01_nominal hold_only_recovery_std0.7_seed20 655360 17 64
+T01_nominal hold_only_recovery_std0.7_seed20 2621440 4 64
+T01_nominal shaped_recovery_std0.7_seed21 0 24 64
+T01_nominal shaped_recovery_std0.7_seed21 655360 37 64
+T01_nominal shaped_recovery_std0.7_seed21 2621440 10 64
+T01_nominal hold_only_recovery_std0.7_seed21 0 25 64
+T01_nominal hold_only_recovery_std0.7_seed21 655360 4 64
+T01_nominal hold_only_recovery_std0.7_seed21 2621440 0 64
+T01_nominal shaped_recovery_std0.7_seed22 0 25 64
+T01_nominal shaped_recovery_std0.7_seed22 655360 14 64
+T01_nominal shaped_recovery_std0.7_seed22 2621440 0 64
+T01_nominal hold_only_recovery_std0.7_seed22 0 25 64
+T01_nominal hold_only_recovery_std0.7_seed22 655360 19 64
+T01_nominal hold_only_recovery_std0.7_seed22 2621440 37 64
+T01_nominal shaped_recovery_std0.7_seed23 0 25 64
+T01_nominal shaped_recovery_std0.7_seed23 655360 25 64
+T01_nominal shaped_recovery_std0.7_seed23 2621440 2 64
+T01_nominal hold_only_recovery_std0.7_seed23 0 25 64
+T01_nominal hold_only_recovery_std0.7_seed23 655360 16 64
+T01_nominal hold_only_recovery_std0.7_seed23 2621440 40 64
+T01_nominal shaped_recovery_std0.7_seed24 0 25 64
+T01_nominal shaped_recovery_std0.7_seed24 655360 3 64
+T01_nominal shaped_recovery_std0.7_seed24 2621440 0 64
+T01_nominal hold_only_recovery_std0.7_seed24 0 26 64
+T01_nominal hold_only_recovery_std0.7_seed24 655360 23 64
+T01_nominal hold_only_recovery_std0.7_seed24 2621440 6 64
+T01_nominal shaped_residual_std0.7_seed20 0 28 64
+T01_nominal shaped_residual_std0.7_seed20 655360 26 64
+T01_nominal shaped_residual_std0.7_seed20 2621440 0 64
+T01_nominal hold_only_residual_std0.7_seed20 0 27 64
+T01_nominal hold_only_residual_std0.7_seed20 655360 26 64
+T01_nominal hold_only_residual_std0.7_seed20 2621440 5 64
+T01_nominal shaped_residual_std0.7_seed21 0 27 64
+T01_nominal shaped_residual_std0.7_seed21 655360 56 64
+T01_nominal shaped_residual_std0.7_seed21 2621440 17 64
+T01_nominal hold_only_residual_std0.7_seed21 0 29 64
+T01_nominal hold_only_residual_std0.7_seed21 655360 11 64
+T01_nominal hold_only_residual_std0.7_seed21 2621440 0 64
+T01_nominal shaped_residual_std0.7_seed22 0 27 64
+T01_nominal shaped_residual_std0.7_seed22 655360 51 64
+T01_nominal shaped_residual_std0.7_seed22 2621440 15 64
+T01_nominal hold_only_residual_std0.7_seed22 0 28 64
+T01_nominal hold_only_residual_std0.7_seed22 655360 35 64
+T01_nominal hold_only_residual_std0.7_seed22 2621440 25 64
+T01_nominal shaped_residual_std0.7_seed23 0 26 64
+T01_nominal shaped_residual_std0.7_seed23 655360 47 64
+T01_nominal shaped_residual_std0.7_seed23 2621440 49 64
+T01_nominal hold_only_residual_std0.7_seed23 0 29 64
+T01_nominal hold_only_residual_std0.7_seed23 655360 28 64
+T01_nominal hold_only_residual_std0.7_seed23 2621440 30 64
+T01_nominal shaped_residual_std0.7_seed24 0 27 64
+T01_nominal shaped_residual_std0.7_seed24 655360 30 64
+T01_nominal shaped_residual_std0.7_seed24 2621440 25 64
+T01_nominal hold_only_residual_std0.7_seed24 0 26 64
+T01_nominal hold_only_residual_std0.7_seed24 655360 38 64
+T01_nominal hold_only_residual_std0.7_seed24 2621440 15 64
+T01_nominal shaped_bc_std0.03_seed20 0 0 64
+T01_nominal shaped_bc_std0.03_seed20 655360 37 64
+T01_nominal shaped_bc_std0.03_seed20 2621440 0 64
+T01_nominal hold_only_bc_std0.03_seed20 0 0 64
+T01_nominal hold_only_bc_std0.03_seed20 655360 33 64
+T01_nominal hold_only_bc_std0.03_seed20 2621440 26 64
+T01_nominal shaped_bc_std0.03_seed21 0 30 64
+T01_nominal shaped_bc_std0.03_seed21 655360 28 64
+T01_nominal shaped_bc_std0.03_seed21 2621440 0 64
+T01_nominal hold_only_bc_std0.03_seed21 0 30 64
+T01_nominal hold_only_bc_std0.03_seed21 655360 0 64
+T01_nominal hold_only_bc_std0.03_seed21 2621440 16 64
+T01_nominal shaped_bc_std0.03_seed22 0 0 64
+T01_nominal shaped_bc_std0.03_seed22 655360 32 64
+T01_nominal shaped_bc_std0.03_seed22 2621440 23 64
+T01_nominal hold_only_bc_std0.03_seed22 0 0 64
+T01_nominal hold_only_bc_std0.03_seed22 655360 36 64
+T01_nominal hold_only_bc_std0.03_seed22 2621440 30 64
+T01_nominal shaped_bc_std0.03_seed23 0 5 64
+T01_nominal shaped_bc_std0.03_seed23 655360 35 64
+T01_nominal shaped_bc_std0.03_seed23 2621440 13 64
+T01_nominal hold_only_bc_std0.03_seed23 0 5 64
+T01_nominal hold_only_bc_std0.03_seed23 655360 35 64
+T01_nominal hold_only_bc_std0.03_seed23 2621440 19 64
+T01_nominal shaped_bc_std0.03_seed24 0 35 64
+T01_nominal shaped_bc_std0.03_seed24 655360 37 64
+T01_nominal shaped_bc_std0.03_seed24 2621440 41 64
+T01_nominal hold_only_bc_std0.03_seed24 0 36 64
+T01_nominal hold_only_bc_std0.03_seed24 655360 27 64
+T01_nominal hold_only_bc_std0.03_seed24 2621440 31 64
+T01_nominal shaped_pure_std0.7_seed20 0 0 64
+T01_nominal shaped_pure_std0.7_seed20 655360 64 64
+T01_nominal shaped_pure_std0.7_seed20 2621440 19 64
+T01_nominal hold_only_pure_std0.7_seed20 0 0 64
+T01_nominal hold_only_pure_std0.7_seed20 655360 41 64
+T01_nominal hold_only_pure_std0.7_seed20 2621440 4 64
+T01_nominal shaped_pure_std0.7_seed21 0 0 64
+T01_nominal shaped_pure_std0.7_seed21 655360 1 64
+T01_nominal shaped_pure_std0.7_seed21 2621440 10 64
+T01_nominal hold_only_pure_std0.7_seed21 0 0 64
+T01_nominal hold_only_pure_std0.7_seed21 655360 55 64
+T01_nominal hold_only_pure_std0.7_seed21 2621440 0 64
+T01_nominal shaped_pure_std0.7_seed22 0 0 64
+T01_nominal shaped_pure_std0.7_seed22 655360 0 64
+T01_nominal shaped_pure_std0.7_seed22 2621440 0 64
+T01_nominal hold_only_pure_std0.7_seed22 0 0 64
+T01_nominal hold_only_pure_std0.7_seed22 655360 38 64
+T01_nominal hold_only_pure_std0.7_seed22 2621440 0 64
+T01_nominal shaped_pure_std0.7_seed23 0 0 64
+T01_nominal shaped_pure_std0.7_seed23 655360 3 64
+T01_nominal shaped_pure_std0.7_seed23 2621440 64 64
+T01_nominal hold_only_pure_std0.7_seed23 0 0 64
+T01_nominal hold_only_pure_std0.7_seed23 655360 34 64
+T01_nominal hold_only_pure_std0.7_seed23 2621440 8 64
+T01_nominal shaped_pure_std0.7_seed24 0 0 64
+T01_nominal shaped_pure_std0.7_seed24 655360 64 64
+T01_nominal shaped_pure_std0.7_seed24 2621440 0 64
+T01_nominal hold_only_pure_std0.7_seed24 0 0 64
+T01_nominal hold_only_pure_std0.7_seed24 655360 46 64
+T01_nominal hold_only_pure_std0.7_seed24 2621440 0 64
+T02_offset shaped_recovery_std0.7_seed20 0 19 64
+T02_offset shaped_recovery_std0.7_seed20 2621440 12 64
+T02_offset hold_only_recovery_std0.7_seed20 0 19 64
+T02_offset hold_only_recovery_std0.7_seed20 2621440 1 64
+T02_offset shaped_recovery_std0.7_seed21 0 19 64
+T02_offset shaped_recovery_std0.7_seed21 2621440 15 64
+T02_offset hold_only_recovery_std0.7_seed21 0 19 64
+T02_offset hold_only_recovery_std0.7_seed21 2621440 3 64
+T02_offset shaped_recovery_std0.7_seed22 0 19 64
+T02_offset shaped_recovery_std0.7_seed22 2621440 3 64
+T02_offset hold_only_recovery_std0.7_seed22 0 19 64
+T02_offset hold_only_recovery_std0.7_seed22 2621440 18 64
+T02_offset shaped_recovery_std0.7_seed23 0 19 64
+T02_offset shaped_recovery_std0.7_seed23 2621440 6 64
+T02_offset hold_only_recovery_std0.7_seed23 0 19 64
+T02_offset hold_only_recovery_std0.7_seed23 2621440 14 64
+T02_offset shaped_recovery_std0.7_seed24 0 19 64
+T02_offset shaped_recovery_std0.7_seed24 2621440 5 64
+T02_offset hold_only_recovery_std0.7_seed24 0 19 64
+T02_offset hold_only_recovery_std0.7_seed24 2621440 6 64
+T02_offset shaped_residual_std0.7_seed20 0 9 64
+T02_offset shaped_residual_std0.7_seed20 2621440 3 64
+T02_offset hold_only_residual_std0.7_seed20 0 9 64
+T02_offset hold_only_residual_std0.7_seed20 2621440 8 64
+T02_offset shaped_residual_std0.7_seed21 0 9 64
+T02_offset shaped_residual_std0.7_seed21 2621440 8 64
+T02_offset hold_only_residual_std0.7_seed21 0 9 64
+T02_offset hold_only_residual_std0.7_seed21 2621440 4 64
+T02_offset shaped_residual_std0.7_seed22 0 9 64
+T02_offset shaped_residual_std0.7_seed22 2621440 8 64
+T02_offset hold_only_residual_std0.7_seed22 0 9 64
+T02_offset hold_only_residual_std0.7_seed22 2621440 11 64
+T02_offset shaped_residual_std0.7_seed23 0 9 64
+T02_offset shaped_residual_std0.7_seed23 2621440 18 64
+T02_offset hold_only_residual_std0.7_seed23 0 9 64
+T02_offset hold_only_residual_std0.7_seed23 2621440 11 64
+T02_offset shaped_residual_std0.7_seed24 0 9 64
+T02_offset shaped_residual_std0.7_seed24 2621440 15 64
+T02_offset hold_only_residual_std0.7_seed24 0 9 64
+T02_offset hold_only_residual_std0.7_seed24 2621440 9 64
+T02_offset shaped_bc_std0.03_seed20 0 4 64
+T02_offset shaped_bc_std0.03_seed20 2621440 2 64
+T02_offset hold_only_bc_std0.03_seed20 0 4 64
+T02_offset hold_only_bc_std0.03_seed20 2621440 12 64
+T02_offset shaped_bc_std0.03_seed21 0 3 64
+T02_offset shaped_bc_std0.03_seed21 2621440 8 64
+T02_offset hold_only_bc_std0.03_seed21 0 3 64
+T02_offset hold_only_bc_std0.03_seed21 2621440 2 64
+T02_offset shaped_bc_std0.03_seed22 0 1 64
+T02_offset shaped_bc_std0.03_seed22 2621440 7 64
+T02_offset hold_only_bc_std0.03_seed22 0 1 64
+T02_offset hold_only_bc_std0.03_seed22 2621440 8 64
+T02_offset shaped_bc_std0.03_seed23 0 2 64
+T02_offset shaped_bc_std0.03_seed23 2621440 7 64
+T02_offset hold_only_bc_std0.03_seed23 0 2 64
+T02_offset hold_only_bc_std0.03_seed23 2621440 6 64
+T02_offset shaped_bc_std0.03_seed24 0 10 64
+T02_offset shaped_bc_std0.03_seed24 2621440 11 64
+T02_offset hold_only_bc_std0.03_seed24 0 10 64
+T02_offset hold_only_bc_std0.03_seed24 2621440 6 64
+T02_offset shaped_pure_std0.7_seed20 0 0 64
+T02_offset shaped_pure_std0.7_seed20 2621440 27 64
+T02_offset hold_only_pure_std0.7_seed20 0 0 64
+T02_offset hold_only_pure_std0.7_seed20 2621440 6 64
+T02_offset shaped_pure_std0.7_seed21 0 0 64
+T02_offset shaped_pure_std0.7_seed21 2621440 3 64
+T02_offset hold_only_pure_std0.7_seed21 0 0 64
+T02_offset hold_only_pure_std0.7_seed21 2621440 1 64
+T02_offset shaped_pure_std0.7_seed22 0 0 64
+T02_offset shaped_pure_std0.7_seed22 2621440 3 64
+T02_offset hold_only_pure_std0.7_seed22 0 0 64
+T02_offset hold_only_pure_std0.7_seed22 2621440 4 64
+T02_offset shaped_pure_std0.7_seed23 0 0 64
+T02_offset shaped_pure_std0.7_seed23 2621440 60 64
+T02_offset hold_only_pure_std0.7_seed23 0 0 64
+T02_offset hold_only_pure_std0.7_seed23 2621440 5 64
+T02_offset shaped_pure_std0.7_seed24 0 0 64
+T02_offset shaped_pure_std0.7_seed24 2621440 0 64
+T02_offset hold_only_pure_std0.7_seed24 0 0 64
+T02_offset hold_only_pure_std0.7_seed24 2621440 3 64

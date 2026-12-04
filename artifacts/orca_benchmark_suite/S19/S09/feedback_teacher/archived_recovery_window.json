@@ -1,0 +1,19 @@
+{
+  "recovery_samples_per_batch": 16,
+  "total_batch": 256,
+  "early_samples": 128,
+  "late_samples": 128,
+  "recovery_window_steps": [
+    40,
+    80
+  ],
+  "recovery_window_frames": 80,
+  "late_frames": 38440,
+  "old_expected_recovery_samples": 0.2663891779396462,
+  "new_expected_recovery_samples": 16.23309053069719,
+  "dataset_sha256": "e32f7f0ee5a0417810f20a11b57f8b905a9f77a4f9ab1a611adb1a4c05d73d9d",
+  "policy_updates": 4000,
+  "ppo_steps": 0,
+  "source_sha256": "f0546d3390517a028b834ed8ded65def93dd394acd871c1988481f7d88c87a1c",
+  "limitation": "Custom supervised sampling ablation; not full DAgger, DART or PPO"
+}

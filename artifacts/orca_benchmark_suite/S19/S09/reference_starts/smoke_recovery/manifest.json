@@ -1,0 +1,110 @@
+{
+  "status": "completed",
+  "source_dataset_sha256": "bb42f17fdec2efc466977b98b46422dd03a7059d1172f608cdf19e4a8f5d6249",
+  "source_manifest_sha256": "3ec2a40f4a69a7b53778f7875ab5096cffdd6d60c7ef12c1b88c12537916d32b",
+  "model_sha256": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+  "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+  "source_sha256": "93b3ad996bf50993a40968ee7393df1ee8e0109417719b00006b0ee9598ebf51",
+  "source_training_split": 42,
+  "seeds": [
+    90504,
+    90508
+  ],
+  "frames": [
+    40,
+    80
+  ],
+  "backend": "cpu",
+  "selection": "All first training-split episodes; fixed frames 2s and 4s; reject invalid starts",
+  "hold_credit_reset": true,
+  "validation_or_test_used": false,
+  "new_human_videos": 0,
+  "limitation": "Changes training initial-state distribution only; no benchmark success claim",
+  "s19_mapping": {
+    "mode": "recovery",
+    "fit_sha256": "a6a38a1a8ab2244ffe8acb394b2c9d74c9276a4869a99fd91c661565a8774eb8",
+    "wrapper_sha256": "69d62b4ed5f966b93c169812abdcfd4544c0574c2c986d8f4b095d3ac56aea98",
+    "bank_sha256": "b4bdb70cc40037b9e54fb3f2d08e955bd2b72acbd8578aff25b36533afc6ff87",
+    "original_bank_sha256": "64ae10e20c074a043e65d6af7cca23c28e6c85acd548cada2aaab5a8d9784497",
+    "control_change": "Mapped reference minus original reference, added to each original demonstration control",
+    "original_development_and_test_resets": false
+  },
+  "accepted": 4,
+  "attempted": 4,
+  "records": [
+    {
+      "seed": 90504,
+      "frame": 40,
+      "accepted": true,
+      "valid": false,
+      "alive": true,
+      "failed_earlier_in_prefix": false,
+      "released_rope_force_n": 0.2692202688034587,
+      "max_released_penetration_m": 0.0,
+      "qpos_error": 5.848259920782084e-08,
+      "qvel_error": 2.0528376776240975e-08
+    },
+    {
+      "seed": 90504,
+      "frame": 80,
+      "accepted": true,
+      "valid": true,
+      "alive": true,
+      "failed_earlier_in_prefix": false,
+      "released_rope_force_n": 0.0,
+      "max_released_penetration_m": 0.0010516964830458164,
+      "qpos_error": 5.43096687621869e-08,
+      "qvel_error": 1.569787647093257e-09
+    },
+    {
+      "seed": 90508,
+      "frame": 40,
+      "accepted": true,
+      "valid": false,
+      "alive": true,
+      "failed_earlier_in_prefix": false,
+      "released_rope_force_n": 0.4183803323022461,
+      "max_released_penetration_m": 0.0,
+      "qpos_error": 5.617420528736261e-08,
+      "qvel_error": 2.1005776007498866e-08
+    },
+    {
+      "seed": 90508,
+      "frame": 80,
+      "accepted": true,
+      "valid": true,
+      "alive": true,
+      "failed_earlier_in_prefix": false,
+      "released_rope_force_n": 0.0,
+      "max_released_penetration_m": 0.0009891220834106207,
+      "qpos_error": 5.047775353261841e-08,
+      "qvel_error": 1.189158591041739e-09
+    }
+  ],
+  "state_sha256": "a2bc58b533ac389bad5eacf013b1d5b6f795b998535ee1e93bb17424aea9e325",
+  "collection_interactions": 160,
+  "native_validation_interactions": 160,
+  "pose_counts": [
+    2,
+    2,
+    0,
+    0,
+    0,
+    0
+  ],
+  "max_qpos_error": 5.848259920782084e-08,
+  "max_qvel_error": 2.1005776007498866e-08,
+  "policy_updates": 0,
+  "control_changes": [
+    {
+      "seed": 90504,
+      "clipped_targets": 41,
+      "max_requested_delta_rad": 0.039999961853027344
+    },
+    {
+      "seed": 90508,
+      "clipped_targets": 4,
+      "max_requested_delta_rad": 0.47412997484207153
+    }
+  ]
+}

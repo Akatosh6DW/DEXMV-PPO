@@ -1,0 +1,27 @@
+{
+  "scope": "Isolated recipe per controller; no policy released",
+  "control_steps_per_arm": 160,
+  "updates_per_arm": 8,
+  "runs": {
+    "original": {
+      "backend": "cpu",
+      "devices": [
+        "TFRT_CPU_0"
+      ],
+      "checkpoint_sha256": "37d56c6d8f8f4561827f75d9a506d49f168833cb8de5426dd36e40e8733bbec6",
+      "collection_seconds": 1.295711044998825,
+      "update_median_seconds": 0.001540614999612444,
+      "throughput_sha256": "5feb9ec4cf4627e3a2ffeb9729b0571452f1969409bd2ed0d7fa87ecf19732ac"
+    },
+    "recovery_R1": {
+      "backend": "cpu",
+      "devices": [
+        "TFRT_CPU_0"
+      ],
+      "checkpoint_sha256": "122d55a2e001014d423f30152defb1a451239af568cb3a16ea8d65c88212be83",
+      "collection_seconds": 1.2977119700008188,
+      "update_median_seconds": 0.001421563999429054,
+      "throughput_sha256": "6835fac29a8ac9e9b6049b05c77d17fed1146c78ce00b78e078f61c39d2fe4b2"
+    }
+  }
+}

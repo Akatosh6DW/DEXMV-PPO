@@ -1,0 +1,175 @@
+{
+  "condition": "position5mm",
+  "seeds": [
+    261000,
+    261001,
+    261002,
+    261003,
+    261004,
+    261005,
+    261006,
+    261007,
+    261008,
+    261009,
+    261010,
+    261011,
+    261012,
+    261013,
+    261014,
+    261015
+  ],
+  "registered_total": 16,
+  "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+  "archived_config_sha256": "f6fa1ad3d749e53b9f5e152fa1de0f0029f978c20698d5c1f5888490d1f0056a",
+  "arms": {
+    "reference_original": {
+      "strict": {
+        "261000": 0,
+        "261001": 0,
+        "261002": 1,
+        "261003": 1,
+        "261004": 1,
+        "261005": 0,
+        "261006": 1,
+        "261007": 0,
+        "261008": 1,
+        "261009": 1,
+        "261010": 0,
+        "261011": 0,
+        "261012": 1,
+        "261013": 0,
+        "261014": 0,
+        "261015": 1
+      },
+      "physical": 15,
+      "mean_hold_sec": 13.603125125169754,
+      "peak_strain": 0.9995643496513367,
+      "failed_episode_quality": {
+        "failed": 8,
+        "physical_hold": 7,
+        "ended_before_support_retracted": [
+          261011
+        ],
+        "forbidden_limit_exceeded": [
+          261000,
+          261001,
+          261005,
+          261007,
+          261010,
+          261011,
+          261013,
+          261014
+        ],
+        "strain_limit_exceeded": [
+          261011
+        ],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/position5mm/reference_original/step_000000000/batches/seed_261000",
+          "episodes_sha256": "ba71af01496e4ca4fb49cf807758b1bc889105488e7529b981c668c7a6d89186"
+        },
+        {
+          "path": "heldout/position5mm/reference_original/step_000000000/batches/seed_261008",
+          "episodes_sha256": "c54472dec62e5a09608cccde73ba7f79d6a1637b13d38ad610bad20b97f9c22b"
+        }
+      ]
+    },
+    "reference_R1": {
+      "strict": {
+        "261000": 0,
+        "261001": 0,
+        "261002": 1,
+        "261003": 1,
+        "261004": 1,
+        "261005": 1,
+        "261006": 1,
+        "261007": 1,
+        "261008": 1,
+        "261009": 1,
+        "261010": 1,
+        "261011": 0,
+        "261012": 1,
+        "261013": 0,
+        "261014": 1,
+        "261015": 1
+      },
+      "physical": 15,
+      "mean_hold_sec": 13.815625458955765,
+      "peak_strain": 0.999751627445221,
+      "failed_episode_quality": {
+        "failed": 4,
+        "physical_hold": 3,
+        "ended_before_support_retracted": [
+          261011
+        ],
+        "forbidden_limit_exceeded": [
+          261000,
+          261001,
+          261011,
+          261013
+        ],
+        "strain_limit_exceeded": [
+          261011
+        ],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/position5mm/reference_R1/step_000000000/batches/seed_261000",
+          "episodes_sha256": "ee1f580de193023baba6f1afa6929d78d55a3d451ed8dd689118ae9ade94aaaf"
+        },
+        {
+          "path": "heldout/position5mm/reference_R1/step_000000000/batches/seed_261008",
+          "episodes_sha256": "cdd678a626ec3a89296a0fe3c8d76b365a176ebb3e57d9d215eba5e092a72ff2"
+        }
+      ]
+    }
+  },
+  "paired": {
+    "cases": 16,
+    "net_difference": 0.25,
+    "gained": 4,
+    "lost": 0,
+    "case_bootstrap_95": [
+      0.0625,
+      0.5
+    ]
+  },
+  "gained_case_contact": [
+    {
+      "seed": 261005,
+      "original_forbidden_peak_n": 0.1231267973780632,
+      "recovery_forbidden_peak_n": 0.051447827368974686
+    },
+    {
+      "seed": 261007,
+      "original_forbidden_peak_n": 0.09301146119832993,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 261010,
+      "original_forbidden_peak_n": 0.061412177979946136,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 261014,
+      "original_forbidden_peak_n": 0.08770373463630676,
+      "recovery_forbidden_peak_n": 0.0
+    }
+  ],
+  "lost_case_contact": [],
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  }
+}

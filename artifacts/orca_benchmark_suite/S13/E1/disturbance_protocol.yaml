@@ -1,0 +1,135 @@
+schema: 1
+status: frozen_for_E2
+created_at: '2026-11-17T17:13:13.749350+00:00'
+tasks:
+  S07:
+    probe_latent_norm: 0.12369316876852982
+    probe_reference_std: 0.03
+    measured_reference_target_rms_rad: 0.0098398561510672
+    probe_reason: Middle tested residual noise scale; a single unit-direction perturbation
+      has the Gaussian's expected latent L2 norm, not per-joint std.
+    anchor_conditions:
+      normal: {}
+      slip:
+        push: 9.6
+      post_push:
+        push: 9.6
+    push_evidence:
+      n: 4
+      maintained: 1
+      recovered: 1
+      post_event_success: 2
+      dropped: 2
+    candidate_training:
+      scalar_std: 0.01
+      friction_range:
+      - 0.9
+      - 1.1
+      push_force_range:
+      - 0.0
+      - 9.6
+      push_start_range:
+      - 10.0
+      - 10.0
+      duration: 0.2
+      horizontal_direction_range:
+      - 0.0
+      - 6.283185307179586
+      mass_scale: 1.0
+      mixture:
+        nominal: 0.25
+        friction_only: 0.25
+        push_only: 0.5
+      status: not yet trained; verify shared DR in ISO before any mechanism comparison
+    held_out:
+      friction: 0.85
+      push_force_range:
+      - 10.8
+      - 12.0
+      combinations: same unseen friction + unseen push; not executed or used in selection
+      mass_secondary: 1.5
+    limitations: Development pilot. Static-friction early failures and dynamic-push
+      recovery are separate mechanisms; high forces are simulator stress tests, not
+      hardware guarantees.
+  S08:
+    probe_latent_norm: 0.12369316876852982
+    probe_reference_std: 0.03
+    measured_reference_target_rms_rad: 0.0098403047328435
+    probe_reason: Middle tested residual noise scale; a single unit-direction perturbation
+      has the Gaussian's expected latent L2 norm, not per-joint std.
+    anchor_conditions:
+      normal: {}
+      slip:
+        push: 38.4
+      post_push:
+        push: 38.4
+    push_evidence:
+      n: 16
+      maintained: 6
+      recovered: 10
+      post_event_success: 16
+      dropped: 0
+    candidate_training:
+      scalar_std: 0.03
+      friction_range:
+      - 0.8
+      - 1.1
+      push_force_range:
+      - 0.0
+      - 38.4
+      push_start_range:
+      - 10.0
+      - 10.0
+      duration: 0.2
+      horizontal_direction_range:
+      - 0.0
+      - 6.283185307179586
+      mass_scale: 1.0
+      mixture:
+        nominal: 0.25
+        friction_only: 0.25
+        push_only: 0.5
+      status: not yet trained; verify shared DR in ISO before any mechanism comparison
+    held_out:
+      friction: 0.7
+      push_force_range:
+      - 40.8
+      - 43.2
+      combinations: same unseen friction + unseen push; not executed or used in selection
+      mass_secondary: 1.5
+    limitations: Development pilot. Static-friction early failures and dynamic-push
+      recovery are separate mechanisms; high forces are simulator stress tests, not
+      hardware guarantees.
+actor_inputs: unchanged frozen actor observations; no friction, mass, future push,
+  or branch labels
+observation:
+  actor_dim: 123
+  critic_dim: 140
+  history_len: 1
+  tactile_actor_enabled: true
+metadata_correction:
+  previous: disturbance_protocol_metadata_v1.yaml
+  reason: Actual OrcaAcquisitionGrasp passes tactile=True; E2 snapshots and repeat logs confirm it. The old false value was documentation only, never a simulator input.
+  physical_protocol_changed: false
+recovery:
+  deadline_sec: 3.0
+  consecutive_valid_sec: 2.0
+  event_output_steps:
+  - 201
+  - 202
+  - 203
+  - 204
+  original_success: original 30s continuous task and final contact, separately retained
+  genuine_recovery: common failed-but-alive snapshots only; maintain is not recover
+source_files:
+  E1/disturbance_calibration.csv: bb13b5eed865ca9059976576aeeef43eac4108245769fa54f6e4de9e0853a16b
+  E1/throughput.csv: 4076be1fe766edba25d48f2ae0fc008080505347b668ddce9f619859470149c2
+  E1_push_extension/disturbance_calibration.csv: e7af6c17d55c9afd03e723810d512b68a543327ddd71042512d919217d77f346
+  E1_push_extension/throughput.csv: 8ebe0760bf878b68fc7100bfcaf49828823836924cca8162825b57e229f96ae8
+  E1_push_extension2/disturbance_calibration.csv: 23d53cbc15bc6c78ada4ce383bcfbecd1612881ee569594d583ad765d464696b
+  E1_push_extension2/throughput.csv: 225b27b186cdae83449b189616a726428983149621fd392cd4ee9c98bc9b59f0
+  E1_push_extension3/disturbance_calibration.csv: 247f817ef87d920c7b0a9e5e6ad74b8d43f2730cd42d83fd83856d69899b09e4
+  E1_push_extension3/throughput.csv: 3cc3a3008e4c9604c4201aa725c3d23000ea57b9e7bc48e0cc292f982d94bbea
+  E1_push_extension4/disturbance_calibration.csv: 3e007b489b971f68a11e5ed4da5418b1c6e42f48fa530d583c624ae6e7e95b38
+  E1_push_extension4/throughput.csv: 0fca9b93e9b0239d52f163c0fd6b44f4852ef1bd5b91ce4a26e48ac4846e448f
+untouched_final_test: true

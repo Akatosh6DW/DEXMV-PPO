@@ -1,0 +1,125 @@
+{
+  "cases": 16,
+  "stage_file_hash": "8d72be9fb332b05b5f48e001b9740ae5d9c9865a003bbbde8c81ddb95ec53cdb",
+  "plan_sha256": "1f184f157e51218c205f1cdc703d62590174ed63be79c9715cdd0f5b0b446c25",
+  "scorer_sha256": "965e172c751172859222f5fd3aec08c6da5e05e2e5615b78348a7c1bfc87d1bb",
+  "equivalent": true,
+  "jobs": {
+    "bc_base_effective_friction": {
+      "parent_sha256": "28fd7334dbb29a4ea4298ce57d7ea7d0329e72ff00d31973ff66f6494ce992d1",
+      "modes": {
+        "compound_effective": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ]
+      }
+    },
+    "bc_base_heldout": {
+      "parent_sha256": "28fd7334dbb29a4ea4298ce57d7ea7d0329e72ff00d31973ff66f6494ce992d1",
+      "modes": {
+        "nominal": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ],
+        "single": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ],
+        "compound": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ]
+      }
+    },
+    "bc_push_effective_friction": {
+      "parent_sha256": "7b89338036b31e3fd4283216674057d5d0945433408b22665e74d04fec913b59",
+      "modes": {
+        "compound_effective": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ]
+      }
+    },
+    "bc_push_heldout": {
+      "parent_sha256": "7b89338036b31e3fd4283216674057d5d0945433408b22665e74d04fec913b59",
+      "modes": {
+        "nominal": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ],
+        "single": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ],
+        "compound": [
+          {
+            "seed": 176000,
+            "matches_scores": true,
+            "matches_full_row": true
+          },
+          {
+            "seed": 176017,
+            "matches_scores": true,
+            "matches_full_row": true
+          }
+        ]
+      }
+    }
+  }
+}

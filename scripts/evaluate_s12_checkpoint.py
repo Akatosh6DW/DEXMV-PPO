@@ -3,6 +3,7 @@
 import argparse
 from dataclasses import asdict, replace
 import json
+from os import getenv
 from pathlib import Path
 import pickle
 
@@ -56,20 +57,29 @@ def main():
     if (obs["state"].size, obs["privileged_state"].size)!=(prior["actor_dim"], prior["critic_dim"]):
         raise ValueError("Policy observation contract changed")
     np.testing.assert_array_equal(original.native.model.actuator_ctrlrange, env.native.model.actuator_ctrlrange)
-    a.output.mkdir(parents=True, exist_ok=False)
-    (a.output/"model.xml").write_text(env.native.sim.xml)
+    resumable = getenv('DEXMV_S19_S12_RESUMABLE_EVAL') == '1'
+    if resumable and a.physics_workers < 1:
+        p.error('Resumable S12 evaluation requires native physics workers')
+    model_xml = env.native.sim.xml
     meta = dict(source_run=str(a.run.resolve()), source_config_sha256=digest(a.run/"run_config.json"),
         checkpoint=None if a.reference else str(checkpoint.resolve()),
         checkpoint_sha256=None if a.reference else digest(checkpoint),
         method="reference" if a.reference else prior["method"], condition=a.condition,
-        soft_config=asdict(cfg), jitter=jitter, model_sha256=digest(a.output/"model.xml"),
+        soft_config=asdict(cfg), jitter=jitter, model_sha256=hashlib.sha256(model_xml.encode()).hexdigest(),
         reference_sha256=digest(REFERENCE), eval_start=a.eval_start, eval_count=a.eval_count,
         changes=dict(young=cfg.young, sectors=cfg.sectors, timestep=cfg.timestep, jitter=jitter),
         physics_workers=a.physics_workers)
-    (a.output/"evaluation_config.json").write_text(json.dumps(meta, indent=2)+"\n")
+    if not resumable:
+        a.output.mkdir(parents=True, exist_ok=False)
+        (a.output/"model.xml").write_text(model_xml)
+        (a.output/"evaluation_config.json").write_text(json.dumps(meta, indent=2)+"\n")
     if a.physics_workers:
         env.native.enable_workers(a.physics_workers)
     try:
+        if resumable:
+            from s19_s12_eval_resume import run_resumable
+            run_resumable(a.output, meta, model_xml, cfg, env, net, params, reference=a.reference)
+            return
         episodes, traces = evaluate(env, net, params,
             np.arange(a.eval_start, a.eval_start+a.eval_count), reference=a.reference)
         episodes = [enrich_episode(e,t,cfg) for e,t in zip(episodes,traces)]

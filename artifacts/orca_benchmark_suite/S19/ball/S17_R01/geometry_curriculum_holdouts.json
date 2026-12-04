@@ -1,0 +1,1167 @@
+{
+  "complete": true,
+  "case_ids": [
+    176000,
+    176001,
+    176002,
+    176003,
+    176004,
+    176005,
+    176006,
+    176007,
+    176008,
+    176009,
+    176010,
+    176011,
+    176012,
+    176013,
+    176014,
+    176015,
+    176016,
+    176017,
+    176018,
+    176019,
+    176020,
+    176021,
+    176022,
+    176023,
+    176024,
+    176025,
+    176026,
+    176027,
+    176028,
+    176029,
+    176030,
+    176031,
+    176032,
+    176033,
+    176034,
+    176035,
+    176036,
+    176037,
+    176038,
+    176039,
+    176040,
+    176041,
+    176042,
+    176043,
+    176044,
+    176045,
+    176046,
+    176047,
+    176048,
+    176049,
+    176050,
+    176051,
+    176052,
+    176053,
+    176054,
+    176055,
+    176056,
+    176057,
+    176058,
+    176059,
+    176060,
+    176061,
+    176062,
+    176063
+  ],
+  "stages": {
+    "base": {
+      "compared_modes": [
+        "original",
+        "recovery"
+      ],
+      "scores": {
+        "nominal_delivery": {
+          "original": {
+            "direct": 60,
+            "course": 60,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 2,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.0625
+            ]
+          },
+          "recovery": {
+            "direct": 59,
+            "course": 59,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 2,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 4,
+            "lost": 4,
+            "case_bootstrap_95": [
+              -0.078125,
+              0.09375
+            ]
+          }
+        },
+        "nominal_lifted": {
+          "original": {
+            "direct": 64,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery": {
+            "direct": 64,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "nominal_strict_hold": {
+          "original": {
+            "direct": 64,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery": {
+            "direct": 64,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "nominal_full_quality": {
+          "original": {
+            "direct": 60,
+            "course": 60,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 2,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.0625
+            ]
+          },
+          "recovery": {
+            "direct": 59,
+            "course": 59,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 2,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 4,
+            "lost": 4,
+            "case_bootstrap_95": [
+              -0.078125,
+              0.09375
+            ]
+          }
+        },
+        "nominal_sustained": {
+          "original": {
+            "direct": 0,
+            "course": 0,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery": {
+            "direct": 0,
+            "course": 0,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "single_delivery": {
+          "original": {
+            "direct": 35,
+            "course": 23,
+            "cases": 64,
+            "net_difference": -0.1875,
+            "gained": 3,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.3125,
+              -0.0625
+            ]
+          },
+          "recovery": {
+            "direct": 50,
+            "course": 46,
+            "cases": 64,
+            "net_difference": -0.0625,
+            "gained": 2,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.15625,
+              0.015625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.125,
+            "gained": 16,
+            "lost": 8,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.296875
+            ]
+          }
+        },
+        "single_lifted": {
+          "original": {
+            "direct": 64,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery": {
+            "direct": 64,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "single_strict_hold": {
+          "original": {
+            "direct": 39,
+            "course": 25,
+            "cases": 64,
+            "net_difference": -0.21875,
+            "gained": 1,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.328125,
+              -0.109375
+            ]
+          },
+          "recovery": {
+            "direct": 55,
+            "course": 51,
+            "cases": 64,
+            "net_difference": -0.0625,
+            "gained": 0,
+            "lost": 4,
+            "case_bootstrap_95": [
+              -0.125,
+              -0.015625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.15625,
+            "gained": 15,
+            "lost": 4,
+            "case_bootstrap_95": [
+              0.015625,
+              0.296875
+            ]
+          }
+        },
+        "single_full_quality": {
+          "original": {
+            "direct": 53,
+            "course": 41,
+            "cases": 64,
+            "net_difference": -0.1875,
+            "gained": 2,
+            "lost": 14,
+            "case_bootstrap_95": [
+              -0.3125,
+              -0.078125
+            ]
+          },
+          "recovery": {
+            "direct": 59,
+            "course": 59,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 2,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.1875,
+            "gained": 14,
+            "lost": 4,
+            "case_bootstrap_95": [
+              0.046875,
+              0.328125
+            ]
+          }
+        },
+        "single_sustained": {
+          "original": {
+            "direct": 52,
+            "course": 40,
+            "cases": 64,
+            "net_difference": -0.1875,
+            "gained": 2,
+            "lost": 14,
+            "case_bootstrap_95": [
+              -0.296875,
+              -0.078125
+            ]
+          },
+          "recovery": {
+            "direct": 59,
+            "course": 59,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 2,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.1875,
+            "gained": 14,
+            "lost": 4,
+            "case_bootstrap_95": [
+              0.046875,
+              0.328125
+            ]
+          }
+        },
+        "compound_effective_delivery": {
+          "original": {
+            "direct": 45,
+            "course": 42,
+            "cases": 64,
+            "net_difference": -0.046875,
+            "gained": 12,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.203125,
+              0.109375
+            ]
+          },
+          "recovery": {
+            "direct": 43,
+            "course": 50,
+            "cases": 64,
+            "net_difference": 0.109375,
+            "gained": 12,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.015625,
+              0.234375
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.15625,
+            "gained": 18,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.359375
+            ]
+          }
+        },
+        "compound_effective_lifted": {
+          "original": {
+            "direct": 59,
+            "course": 56,
+            "cases": 64,
+            "net_difference": -0.046875,
+            "gained": 5,
+            "lost": 8,
+            "case_bootstrap_95": [
+              -0.15625,
+              0.0625
+            ]
+          },
+          "recovery": {
+            "direct": 61,
+            "course": 62,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 3,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.078125
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0625,
+            "gained": 11,
+            "lost": 7,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.1875
+            ]
+          }
+        },
+        "compound_effective_strict_hold": {
+          "original": {
+            "direct": 59,
+            "course": 56,
+            "cases": 64,
+            "net_difference": -0.046875,
+            "gained": 5,
+            "lost": 8,
+            "case_bootstrap_95": [
+              -0.15625,
+              0.0625
+            ]
+          },
+          "recovery": {
+            "direct": 61,
+            "course": 62,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 3,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.078125
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0625,
+            "gained": 11,
+            "lost": 7,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.1875
+            ]
+          }
+        },
+        "compound_effective_full_quality": {
+          "original": {
+            "direct": 45,
+            "course": 42,
+            "cases": 64,
+            "net_difference": -0.046875,
+            "gained": 12,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.203125,
+              0.109375
+            ]
+          },
+          "recovery": {
+            "direct": 43,
+            "course": 50,
+            "cases": 64,
+            "net_difference": 0.109375,
+            "gained": 12,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.015625,
+              0.234375
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.15625,
+            "gained": 18,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.359375
+            ]
+          }
+        },
+        "compound_effective_sustained": {
+          "original": {
+            "direct": 45,
+            "course": 42,
+            "cases": 64,
+            "net_difference": -0.046875,
+            "gained": 12,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.203125,
+              0.109375
+            ]
+          },
+          "recovery": {
+            "direct": 43,
+            "course": 50,
+            "cases": 64,
+            "net_difference": 0.109375,
+            "gained": 12,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.015625,
+              0.234375
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.15625,
+            "gained": 18,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.359375
+            ]
+          }
+        }
+      }
+    },
+    "after_disturbance_training": {
+      "compared_modes": [
+        "original",
+        "recovery"
+      ],
+      "scores": {
+        "nominal_delivery": {
+          "original": {
+            "direct": 56,
+            "course": 62,
+            "cases": 64,
+            "net_difference": 0.09375,
+            "gained": 6,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.03125,
+              0.171875
+            ]
+          },
+          "recovery": {
+            "direct": 55,
+            "course": 53,
+            "cases": 64,
+            "net_difference": -0.03125,
+            "gained": 4,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.125,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": -0.125,
+            "gained": 4,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.265625,
+              0.0
+            ]
+          }
+        },
+        "nominal_lifted": {
+          "original": {
+            "direct": 63,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 63,
+            "course": 63,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 1,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.046875
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": -0.015625,
+            "gained": 1,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.078125,
+              0.03125
+            ]
+          }
+        },
+        "nominal_strict_hold": {
+          "original": {
+            "direct": 63,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 63,
+            "course": 63,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 1,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.046875
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": -0.015625,
+            "gained": 1,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.078125,
+              0.03125
+            ]
+          }
+        },
+        "nominal_full_quality": {
+          "original": {
+            "direct": 56,
+            "course": 62,
+            "cases": 64,
+            "net_difference": 0.09375,
+            "gained": 6,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.03125,
+              0.171875
+            ]
+          },
+          "recovery": {
+            "direct": 55,
+            "course": 53,
+            "cases": 64,
+            "net_difference": -0.03125,
+            "gained": 4,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.125,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": -0.125,
+            "gained": 4,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.265625,
+              0.0
+            ]
+          }
+        },
+        "nominal_sustained": {
+          "original": {
+            "direct": 0,
+            "course": 0,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery": {
+            "direct": 0,
+            "course": 0,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "single_delivery": {
+          "original": {
+            "direct": 44,
+            "course": 26,
+            "cases": 64,
+            "net_difference": -0.28125,
+            "gained": 3,
+            "lost": 21,
+            "case_bootstrap_95": [
+              -0.421875,
+              -0.15625
+            ]
+          },
+          "recovery": {
+            "direct": 53,
+            "course": 52,
+            "cases": 64,
+            "net_difference": -0.015625,
+            "gained": 5,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.125,
+              0.078125
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.265625,
+            "gained": 20,
+            "lost": 6,
+            "case_bootstrap_95": [
+              0.09375,
+              0.4375
+            ]
+          }
+        },
+        "single_lifted": {
+          "original": {
+            "direct": 63,
+            "course": 64,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 63,
+            "course": 63,
+            "cases": 64,
+            "net_difference": 0.0,
+            "gained": 1,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.046875
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": -0.015625,
+            "gained": 1,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.078125,
+              0.03125
+            ]
+          }
+        },
+        "single_strict_hold": {
+          "original": {
+            "direct": 49,
+            "course": 28,
+            "cases": 64,
+            "net_difference": -0.328125,
+            "gained": 2,
+            "lost": 23,
+            "case_bootstrap_95": [
+              -0.453125,
+              -0.203125
+            ]
+          },
+          "recovery": {
+            "direct": 61,
+            "course": 62,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 2,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.03125,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.34375,
+            "gained": 25,
+            "lost": 3,
+            "case_bootstrap_95": [
+              0.203125,
+              0.484375
+            ]
+          }
+        },
+        "single_full_quality": {
+          "original": {
+            "direct": 54,
+            "course": 46,
+            "cases": 64,
+            "net_difference": -0.125,
+            "gained": 4,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.25,
+              -0.015625
+            ]
+          },
+          "recovery": {
+            "direct": 55,
+            "course": 53,
+            "cases": 64,
+            "net_difference": -0.03125,
+            "gained": 4,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.125,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.09375,
+            "gained": 13,
+            "lost": 7,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.25
+            ]
+          }
+        },
+        "single_sustained": {
+          "original": {
+            "direct": 54,
+            "course": 46,
+            "cases": 64,
+            "net_difference": -0.125,
+            "gained": 4,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.25,
+              -0.015625
+            ]
+          },
+          "recovery": {
+            "direct": 55,
+            "course": 53,
+            "cases": 64,
+            "net_difference": -0.03125,
+            "gained": 4,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.125,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.09375,
+            "gained": 13,
+            "lost": 7,
+            "case_bootstrap_95": [
+              -0.0625,
+              0.25
+            ]
+          }
+        },
+        "compound_effective_delivery": {
+          "original": {
+            "direct": 41,
+            "course": 34,
+            "cases": 64,
+            "net_difference": -0.109375,
+            "gained": 10,
+            "lost": 17,
+            "case_bootstrap_95": [
+              -0.265625,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 42,
+            "course": 38,
+            "cases": 64,
+            "net_difference": -0.0625,
+            "gained": 7,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.1875,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.046875,
+            "gained": 17,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.125,
+              0.234375
+            ]
+          }
+        },
+        "compound_effective_lifted": {
+          "original": {
+            "direct": 57,
+            "course": 52,
+            "cases": 64,
+            "net_difference": -0.078125,
+            "gained": 6,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.203125,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 59,
+            "course": 61,
+            "cases": 64,
+            "net_difference": 0.03125,
+            "gained": 5,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.046875,
+              0.125
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.109375,
+            "gained": 14,
+            "lost": 7,
+            "case_bootstrap_95": [
+              -0.03125,
+              0.25
+            ]
+          }
+        },
+        "compound_effective_strict_hold": {
+          "original": {
+            "direct": 57,
+            "course": 51,
+            "cases": 64,
+            "net_difference": -0.09375,
+            "gained": 6,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.21875,
+              0.03125
+            ]
+          },
+          "recovery": {
+            "direct": 59,
+            "course": 60,
+            "cases": 64,
+            "net_difference": 0.015625,
+            "gained": 5,
+            "lost": 4,
+            "case_bootstrap_95": [
+              -0.078125,
+              0.109375
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.109375,
+            "gained": 15,
+            "lost": 8,
+            "case_bootstrap_95": [
+              -0.03125,
+              0.25
+            ]
+          }
+        },
+        "compound_effective_full_quality": {
+          "original": {
+            "direct": 41,
+            "course": 34,
+            "cases": 64,
+            "net_difference": -0.109375,
+            "gained": 10,
+            "lost": 17,
+            "case_bootstrap_95": [
+              -0.265625,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 42,
+            "course": 38,
+            "cases": 64,
+            "net_difference": -0.0625,
+            "gained": 7,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.1875,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.046875,
+            "gained": 17,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.125,
+              0.234375
+            ]
+          }
+        },
+        "compound_effective_sustained": {
+          "original": {
+            "direct": 41,
+            "course": 34,
+            "cases": 64,
+            "net_difference": -0.109375,
+            "gained": 10,
+            "lost": 17,
+            "case_bootstrap_95": [
+              -0.265625,
+              0.046875
+            ]
+          },
+          "recovery": {
+            "direct": 42,
+            "course": 38,
+            "cases": 64,
+            "net_difference": -0.0625,
+            "gained": 7,
+            "lost": 11,
+            "case_bootstrap_95": [
+              -0.1875,
+              0.0625
+            ]
+          },
+          "recovery_minus_original_curriculum_effect": {
+            "cases": 64,
+            "net_difference": 0.046875,
+            "gained": 17,
+            "lost": 15,
+            "case_bootstrap_95": [
+              -0.125,
+              0.234375
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,566 @@
+ERROR:2026-11-23 08:28:24,106:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 41.286224365234375, "mean_final_degrees": 0.6750386357307434, "mean_best_hold_s": 0.0, "peak_force_n": 13.011409759521484, "max_penetration_mm": 0.9973823428153992, "forbidden_fraction": 0.0, "mean_return": 11.94812297821045, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2856156 KiB
+ERROR:2026-11-23 08:30:12,179:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 105.2216567993164, "mean_final_degrees": 95.00250244140625, "mean_best_hold_s": 0.0, "peak_force_n": 35.6154670715332, "max_penetration_mm": 1.2879891395568848, "forbidden_fraction": 0.0, "mean_return": 29.83999252319336, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2791764 KiB
+ERROR:2026-11-23 08:32:20,758:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction07", "baseline": "initial", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 1.9895673990249634, "mean_final_degrees": 1.9895673990249634, "mean_best_hold_s": 0.0, "peak_force_n": 0.0, "max_penetration_mm": 0.0, "forbidden_fraction": 0.0, "mean_return": 16.06252670288086, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2663088 KiB
+ERROR:2026-11-23 08:41:53,258:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction07", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 38.288917541503906, "mean_final_degrees": 1.057410717010498, "mean_best_hold_s": 0.0, "peak_force_n": 12.232217788696289, "max_penetration_mm": 0.8927067518234253, "forbidden_fraction": 0.0, "mean_return": 11.938758850097656, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:42:12,566:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction07", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 278.2444763183594, "mean_final_degrees": 270.342041015625, "mean_best_hold_s": 0.0, "peak_force_n": 23.68719482421875, "max_penetration_mm": 1.7070268392562866, "forbidden_fraction": 0.0, "mean_return": 61.132381439208984, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:42:31,282:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction07", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 21.536785125732422, "mean_final_degrees": -1.7711950540542603, "mean_best_hold_s": 0.0, "peak_force_n": 8.75324535369873, "max_penetration_mm": 0.7982149720191956, "forbidden_fraction": 0.0, "mean_return": 10.076409339904785, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:42:50,044:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction07", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 261.76971435546875, "mean_final_degrees": 250.3330841064453, "mean_best_hold_s": 0.0, "peak_force_n": 23.655006408691406, "max_penetration_mm": 1.5665032863616943, "forbidden_fraction": 0.0, "mean_return": 56.93381118774414, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:43:07,776:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction13", "baseline": "initial", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 1.9895673990249634, "mean_final_degrees": 1.9895673990249634, "mean_best_hold_s": 0.0, "peak_force_n": 0.0, "max_penetration_mm": 0.0, "forbidden_fraction": 0.0, "mean_return": 16.06252670288086, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:43:25,631:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction13", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 42.37748718261719, "mean_final_degrees": 0.19196608662605286, "mean_best_hold_s": 0.0, "peak_force_n": 22.516746520996094, "max_penetration_mm": 0.8886880278587341, "forbidden_fraction": 0.0, "mean_return": 11.75843620300293, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:43:43,565:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction13", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 89.56278991699219, "mean_final_degrees": 67.46380615234375, "mean_best_hold_s": 0.0, "peak_force_n": 55.914451599121094, "max_penetration_mm": 1.2610294818878174, "forbidden_fraction": 0.0, "mean_return": 24.53802490234375, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:44:02,664:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction13", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 22.062484741210938, "mean_final_degrees": -1.7742314338684082, "mean_best_hold_s": 0.0, "peak_force_n": 17.057918548583984, "max_penetration_mm": 0.9308582544326782, "forbidden_fraction": 0.0, "mean_return": 10.104331016540527, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2800468 KiB
+ERROR:2026-11-23 08:45:19,844:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "friction13", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 90.07039642333984, "mean_final_degrees": 64.0838394165039, "mean_best_hold_s": 0.0, "peak_force_n": 52.69859313964844, "max_penetration_mm": 1.170509696006775, "forbidden_fraction": 0.0, "mean_return": 23.953506469726562, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2373888 KiB
+ERROR:2026-11-23 08:46:39,750:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass05", "baseline": "initial", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 1.1403870582580566, "mean_final_degrees": 1.1403870582580566, "mean_best_hold_s": 0.0, "peak_force_n": 0.0, "max_penetration_mm": 0.0, "forbidden_fraction": 0.0, "mean_return": 15.914461135864258, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2844964 KiB
+ERROR:2026-11-23 08:51:13,678:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass05", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 43.965545654296875, "mean_final_degrees": -0.6046960949897766, "mean_best_hold_s": 0.0, "peak_force_n": 9.20315933227539, "max_penetration_mm": 1.079669713973999, "forbidden_fraction": 0.0, "mean_return": 11.794305801391602, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:51:32,996:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass05", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 111.19918823242188, "mean_final_degrees": 98.9554443359375, "mean_best_hold_s": 0.0, "peak_force_n": 47.96642303466797, "max_penetration_mm": 1.4434056282043457, "forbidden_fraction": 0.0, "mean_return": 30.371360778808594, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2948088 KiB
+ERROR:2026-11-23 08:52:07,545:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass05", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 22.26287269592285, "mean_final_degrees": -2.2411837577819824, "mean_best_hold_s": 0.0, "peak_force_n": 6.733558177947998, "max_penetration_mm": 0.9717961549758911, "forbidden_fraction": 0.0, "mean_return": 10.127506256103516, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:52:23,416:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass05", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 229.8104705810547, "mean_final_degrees": 218.93621826171875, "mean_best_hold_s": 0.0, "peak_force_n": 25.66634750366211, "max_penetration_mm": 1.4468493461608887, "forbidden_fraction": 0.0, "mean_return": 51.722007751464844, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:52:42,290:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass15", "baseline": "initial", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 2.646317481994629, "mean_final_degrees": 2.646317481994629, "mean_best_hold_s": 0.0, "peak_force_n": 0.0, "max_penetration_mm": 0.0, "forbidden_fraction": 0.0, "mean_return": 16.17703628540039, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:53:00,473:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass15", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 40.958396911621094, "mean_final_degrees": 1.5407075881958008, "mean_best_hold_s": 0.0, "peak_force_n": 14.950234413146973, "max_penetration_mm": 0.9291207194328308, "forbidden_fraction": 0.0, "mean_return": 12.135860443115234, "terminal_failure_rate": 0.0}}
+ERROR:2026-11-23 08:53:19,117:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass15", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 134.54605102539062, "mean_final_degrees": 123.11483764648438, "mean_best_hold_s": 0.0, "peak_force_n": 34.40810012817383, "max_penetration_mm": 1.245363473892212, "forbidden_fraction": 0.0, "mean_return": 35.12248611450195, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 2827056 KiB
+ERROR:2026-11-23 09:04:38,712:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass15", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 21.907217025756836, "mean_final_degrees": -1.4061452150344849, "mean_best_hold_s": 0.0, "peak_force_n": 12.484879493713379, "max_penetration_mm": 0.848483681678772, "forbidden_fraction": 0.0, "mean_return": 10.102324485778809, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 1744796 KiB
+ERROR:2026-11-23 09:31:14,628:jax._src.xla_bridge:491: Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+ERROR:jax._src.xla_bridge:Jax plugin configuration error: Exception when calling jax_plugins.xla_cuda12.initialize()
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/xla_bridge.py", line 489, in discover_pjrt_plugins
+    plugin_module.initialize()
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 328, in initialize
+    _check_cuda_versions(raise_on_first_error=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax_plugins/xla_cuda12/__init__.py", line 285, in _check_cuda_versions
+    local_device_count = cuda_versions.cuda_device_count()
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: jaxlib/cuda/versions_helpers.cc:113: operation cuInit(0) failed: CUDA_ERROR_NO_DEVICE
+{"run": "CAP31_auditable_residual_smoke", "scenario": "mass15", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 212.83287048339844, "mean_final_degrees": 195.0167694091797, "mean_best_hold_s": 0.0, "peak_force_n": 25.699134826660156, "max_penetration_mm": 1.1169793605804443, "forbidden_fraction": 0.0, "mean_return": 47.40525817871094, "terminal_failure_rate": 0.0}}
+S12 development waiting for memory 1264724 KiB
+S12 waiting for memory: 3722036 < 5200000 KiB
+{"run": "CAP31_auditable_residual_smoke", "scenario": "nominal", "baseline": "initial", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 1.9895673990249634, "mean_final_degrees": 1.9895673990249634, "mean_best_hold_s": 0.0, "peak_force_n": 0.0, "max_penetration_mm": 0.0, "forbidden_fraction": 0.0, "mean_return": 16.06252670288086, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 3773192 < 5200000 KiB
+S12 waiting for memory: 3604804 < 5200000 KiB
+S12 waiting for memory: 3267868 < 5200000 KiB
+S12 waiting for memory: 2171208 < 5200000 KiB
+S12 waiting for memory: 3657888 < 5200000 KiB
+S12 waiting for memory: 4021196 < 5200000 KiB
+S12 waiting for memory: 3817576 < 5200000 KiB
+S12 waiting for memory: 2268076 < 5200000 KiB
+S12 waiting for memory: 2873592 < 5200000 KiB
+S12 waiting for memory: 3211144 < 5200000 KiB
+S12 waiting for memory: 3099620 < 5200000 KiB
+S12 waiting for memory: 2129416 < 5200000 KiB
+S12 waiting for memory: 3319952 < 5200000 KiB
+S12 waiting for memory: 1539584 < 5200000 KiB
+S12 waiting for memory: 3555244 < 5200000 KiB
+S12 waiting for memory: 2353148 < 5200000 KiB
+S12 waiting for memory: 2935668 < 5200000 KiB
+S12 waiting for memory: 3232808 < 5200000 KiB
+S12 waiting for memory: 3378592 < 5200000 KiB
+S12 waiting for memory: 864668 < 5200000 KiB
+S12 waiting for memory: 3056736 < 5200000 KiB
+S12 waiting for memory: 3517616 < 5200000 KiB
+S12 waiting for memory: 4310500 < 5200000 KiB
+S12 waiting for memory: 2798408 < 5200000 KiB
+S12 waiting for memory: 1853668 < 5200000 KiB
+S12 waiting for memory: 3417960 < 5200000 KiB
+S12 waiting for memory: 2309840 < 5200000 KiB
+S12 waiting for memory: 3051944 < 5200000 KiB
+S12 waiting for memory: 2004992 < 5200000 KiB
+S12 waiting for memory: 2935308 < 5200000 KiB
+S12 waiting for memory: 489492 < 5200000 KiB
+S12 waiting for memory: 1290592 < 5200000 KiB
+S12 waiting for memory: 2473664 < 5200000 KiB
+S12 waiting for memory: 3816736 < 5200000 KiB
+S12 waiting for memory: 2668268 < 5200000 KiB
+S12 waiting for memory: 2331372 < 5200000 KiB
+S12 waiting for memory: 2275748 < 5200000 KiB
+S12 waiting for memory: 1116952 < 5200000 KiB
+S12 waiting for memory: 2691828 < 5200000 KiB
+S12 waiting for memory: 1794784 < 5200000 KiB
+{"run": "CAP31_auditable_residual_smoke", "scenario": "nominal", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 22.413393020629883, "mean_final_degrees": -1.7706525325775146, "mean_best_hold_s": 0.0, "peak_force_n": 10.480208396911621, "max_penetration_mm": 0.8821104764938354, "forbidden_fraction": 0.0, "mean_return": 10.102527618408203, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 3423412 < 5200000 KiB
+S12 waiting for memory: 2742624 < 5200000 KiB
+S12 waiting for memory: 3979000 < 5200000 KiB
+S12 waiting for memory: 3960620 < 5200000 KiB
+S12 waiting for memory: 1931768 < 5200000 KiB
+S12 waiting for memory: 4151408 < 5200000 KiB
+S12 waiting for memory: 3883012 < 5200000 KiB
+S12 waiting for memory: 4105404 < 5200000 KiB
+{"run": "CAP31_auditable_residual_smoke", "scenario": "nominal", "baseline": "video", "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 256.3423767089844, "mean_final_degrees": 245.44955444335938, "mean_best_hold_s": 0.0, "peak_force_n": 26.80819320678711, "max_penetration_mm": 1.1487735509872437, "forbidden_fraction": 0.0, "mean_return": 56.38934326171875, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 4126384 < 5200000 KiB
+S12 waiting for memory: 3658968 < 5200000 KiB
+S12 waiting for memory: 2588480 < 5200000 KiB
+S12 waiting for memory: 4607912 < 5200000 KiB
+S12 waiting for memory: 4031284 < 5200000 KiB
+S12 waiting for memory: 3463888 < 5200000 KiB
+S12 waiting for memory: 4744380 < 5200000 KiB
+S12 waiting for memory: 3085200 < 5200000 KiB
+S12 waiting for memory: 3135280 < 5200000 KiB
+S12 waiting for memory: 3858632 < 5200000 KiB
+S12 waiting for memory: 2837192 < 5200000 KiB
+S12 waiting for memory: 2715148 < 5200000 KiB
+S12 waiting for memory: 3550348 < 5200000 KiB
+S12 waiting for memory: 3486972 < 5200000 KiB
+S12 waiting for memory: 3825552 < 5200000 KiB
+S12 waiting for memory: 3953988 < 5200000 KiB
+S12 waiting for memory: 3783512 < 5200000 KiB
+S12 waiting for memory: 3841088 < 5200000 KiB
+S12 waiting for memory: 4138128 < 5200000 KiB
+S12 waiting for memory: 4776680 < 5200000 KiB
+S12 waiting for memory: 3248484 < 5200000 KiB
+{"run": "CAP35_auditable_bc_smoke", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 0.6111238598823547, "mean_final_degrees": 0.3728870451450348, "mean_best_hold_s": 0.0, "peak_force_n": 69.30474853515625, "max_penetration_mm": 0.8700263500213623, "forbidden_fraction": 0.0, "mean_return": 12.760587692260742, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 4320512 < 5200000 KiB
+S12 waiting for memory: 2961000 < 5200000 KiB
+S12 waiting for memory: 3281272 < 5200000 KiB
+S12 waiting for memory: 4379896 < 5200000 KiB
+S12 waiting for memory: 4126496 < 5200000 KiB
+{"run": "CAP35_auditable_bc_smoke", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 59.640037536621094, "mean_final_degrees": 27.23678207397461, "mean_best_hold_s": 0.0, "peak_force_n": 55.06498336791992, "max_penetration_mm": 1.696868896484375, "forbidden_fraction": 0.0, "mean_return": 29.8935546875, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 4516372 < 5200000 KiB
+{"run": "CAP36_auditable_guided_initialization", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 0.6111238598823547, "mean_final_degrees": 0.3728870451450348, "mean_best_hold_s": 0.0, "peak_force_n": 69.30474853515625, "max_penetration_mm": 0.8700263500213623, "forbidden_fraction": 0.0, "mean_return": 12.760587692260742, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 4155004 < 5200000 KiB
+S12 waiting for memory: 4114964 < 5200000 KiB
+{"run": "CAP36_auditable_guided_initialization", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 59.640037536621094, "mean_final_degrees": 27.23678207397461, "mean_best_hold_s": 0.0, "peak_force_n": 55.06498336791992, "max_penetration_mm": 1.696868896484375, "forbidden_fraction": 0.0, "mean_return": 29.8935546875, "terminal_failure_rate": 0.0}}
+S12 waiting for memory: 4611692 < 5200000 KiB
+S12 waiting for memory: 4085872 < 5200000 KiB
+S12 waiting for memory: 5061008 < 5200000 KiB
+{"step": 0, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 22.413393020629883, "mean_final_degrees": -1.7706525325775146, "mean_best_hold_s": 0.0, "peak_force_n": 10.480208396911621, "max_penetration_mm": 0.8821104764938354, "forbidden_fraction": 0.0, "mean_return": 10.102532386779785, "terminal_failure_rate": 0.0, "elapsed_sec": 3.10734711799887}
+{"step": 8192, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 47.665496826171875, "mean_final_degrees": -1.8499131202697754, "mean_best_hold_s": 0.0, "peak_force_n": 12.422961235046387, "max_penetration_mm": 0.9985010623931885, "forbidden_fraction": 0.0, "mean_return": 12.406149864196777, "terminal_failure_rate": 0.0, "elapsed_sec": 27.019453216998954}
+CAP39_batch128_runtime original verified steps [0, 8192]
+{"step": 0, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 256.3423767089844, "mean_final_degrees": 245.44955444335938, "mean_best_hold_s": 0.0, "peak_force_n": 26.80819320678711, "max_penetration_mm": 1.1487735509872437, "forbidden_fraction": 0.0, "mean_return": 56.38935089111328, "terminal_failure_rate": 0.0, "elapsed_sec": 3.2869674020003004}
+{"step": 8192, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 113.44438171386719, "mean_final_degrees": 103.11865234375, "mean_best_hold_s": 0.0, "peak_force_n": 47.88489532470703, "max_penetration_mm": 1.3374933004379272, "forbidden_fraction": 0.0, "mean_return": 31.509366989135742, "terminal_failure_rate": 0.0, "elapsed_sec": 27.205106058001547}
+CAP39_batch128_runtime recovery verified steps [0, 8192]

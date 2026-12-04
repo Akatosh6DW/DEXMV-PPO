@@ -1,0 +1,101 @@
+{
+  "scope": "observed same-checkpoint batch wall times on different registered reset seeds",
+  "condition": "nominal",
+  "arm": "guided_s25211",
+  "step": 40960,
+  "checkpoint_sha256": "94fe431e3af7e610d8a346837ef61a701b3a17d05bb2cf6b06445462a7c764bf",
+  "physics_workers": 2,
+  "wall_clock_bounds": "from configuration on disk to committed summary, excluding failed attempts",
+  "screened_source_sha256": "da0ab06d676f74a33814285e537489783dba1ab5a89b376d6fd2505fc543562d",
+  "source_update_ns": 1795862297346670010,
+  "same_input_proof_sha256": "5ae46954841cbcdac91f5d863d11f422cbe4802dcd9098c22c89613a479ec187",
+  "before": [
+    {
+      "first_seed": 260000,
+      "last_seed": 260007,
+      "simulated_seconds_per_case": 24,
+      "config_sha256": "a3ecc2ae081ede5f6557c22c9c779592a555dfdb8daa238bd0034eda059d3a8d",
+      "start_ns": 1795861694682224639,
+      "end_ns": 1795861854895486549,
+      "wall_seconds": 160.21326191,
+      "after_source_update": false,
+      "strict": 8,
+      "physical": 8
+    },
+    {
+      "first_seed": 260008,
+      "last_seed": 260015,
+      "simulated_seconds_per_case": 24,
+      "config_sha256": "59d01248a5abb62efeff681c1d06f2552d7d57679c430aefbfd8460a781adfdf",
+      "start_ns": 1795861944638876624,
+      "end_ns": 1795862109907651740,
+      "wall_seconds": 165.268775116,
+      "after_source_update": false,
+      "strict": 8,
+      "physical": 8
+    },
+    {
+      "first_seed": 260016,
+      "last_seed": 260023,
+      "simulated_seconds_per_case": 24,
+      "config_sha256": "0c93b94e498211a73ef61b7666babb63509d59c059bbcc7d6f0e59ec676ba98c",
+      "start_ns": 1795862115676230241,
+      "end_ns": 1795862282591528986,
+      "wall_seconds": 166.915298745,
+      "after_source_update": false,
+      "strict": 8,
+      "physical": 8
+    },
+    {
+      "first_seed": 260024,
+      "last_seed": 260031,
+      "simulated_seconds_per_case": 24,
+      "config_sha256": "d815a5b85fb826bef5959c6a01096be6baacaee2fd41972e53d02392ca627de8",
+      "start_ns": 1795862288550618728,
+      "end_ns": 1795862454174717622,
+      "wall_seconds": 165.624098894,
+      "after_source_update": false,
+      "strict": 8,
+      "physical": 8
+    }
+  ],
+  "after": {
+    "first_seed": 260032,
+    "last_seed": 260039,
+    "simulated_seconds_per_case": 24,
+    "config_sha256": "e7320ce15df15ed37890952a3889c0c8d4ccac5897b42a34581b73be1e6e8739",
+    "start_ns": 1795862571156775662,
+    "end_ns": 1795862711869813930,
+    "wall_seconds": 140.713038268,
+    "after_source_update": true,
+    "strict": 8,
+    "physical": 8
+  },
+  "baseline_median_seconds": 165.446437005,
+  "observed_time_reduction_fraction": 0.14949490109752284,
+  "resource_observations": {
+    "start_ns": 1795862571156775662,
+    "completion_ns": 1795862711869813930,
+    "summary": {
+      "status": "completed",
+      "count": 8,
+      "success15": 1.0,
+      "physical_success15": 1.0,
+      "hold_sec": 16.612500190734863,
+      "strain_max": 0.10052037239074707,
+      "depth_max": 0.0007183220004662871
+    },
+    "observations": 71,
+    "peak_cgroup_bytes": 1206759424,
+    "maximum_swap_bytes": 0,
+    "oom_kill_counts": [
+      "0"
+    ],
+    "lowest_available_host_kib": 3220224,
+    "max_full_memory_pressure_avg10": 0.36
+  },
+  "repeated_episodes_exact": [
+    260032,
+    260033
+  ]
+}

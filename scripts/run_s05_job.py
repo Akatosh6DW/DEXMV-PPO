@@ -120,7 +120,8 @@ def main():
     net, params = initialize_matched(env, args.seed, args.std)
     meta = {k: str(v.resolve()) if isinstance(v, Path) else v for k, v in vars(args).items()}
     meta.update(model=str(model.resolve()), reference=str(reference.resolve()),
-                model_sha256=digest(model), reference_sha256=digest(reference), actor_dim=123, critic_dim=140,
+                model_sha256=digest(model), reference_sha256=digest(reference), actor_dim=123,
+                critic_dim=getattr(env, "critic_observation_dim", 140),
                 initial_gate=gate, physics_backend=env.physics_backend, backend=jax.default_backend())
     sources = args.output / "sources"
     sources.mkdir()

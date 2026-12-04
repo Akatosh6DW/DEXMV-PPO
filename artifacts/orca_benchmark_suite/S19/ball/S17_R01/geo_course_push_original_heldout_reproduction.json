@@ -1,0 +1,112 @@
+{
+  "conditions": {
+    "nominal": {
+      "cases": 64,
+      "archive_delivery": 62,
+      "current_delivery": 62,
+      "differences": [],
+      "archive_sha256": "1fdbfb32623975dd49bd88cfe07b58e15efc6764c39ab518aaacd2c1092507c5",
+      "current_sha256": "3983b4eec3e557563d251d47ff2d8c5672a0cdf1490c36ac7aaf4a26c5a2133e"
+    },
+    "single": {
+      "cases": 64,
+      "archive_delivery": 26,
+      "current_delivery": 26,
+      "differences": [],
+      "archive_sha256": "e0489f55eb747453dee2e28a585680aedf1a55c7e4b5fa935d2657ce775f5835",
+      "current_sha256": "fbdd5e6d2b96d84509b316f1d53e47a6ebe11696c1c92fd5fd0c8090caa55a13"
+    },
+    "compound_effective": {
+      "cases": 64,
+      "archive_delivery": 35,
+      "current_delivery": 34,
+      "differences": [
+        {
+          "seed": 176002,
+          "scores_historical_to_current": {
+            "delivery": [
+              false,
+              true
+            ],
+            "full_quality": [
+              false,
+              true
+            ],
+            "sustained": [
+              false,
+              true
+            ]
+          }
+        },
+        {
+          "seed": 176003,
+          "scores_historical_to_current": {
+            "delivery": [
+              true,
+              false
+            ],
+            "lifted": [
+              true,
+              false
+            ],
+            "strict_hold": [
+              true,
+              false
+            ],
+            "full_quality": [
+              true,
+              false
+            ],
+            "sustained": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "seed": 176004,
+          "scores_historical_to_current": {
+            "strict_hold": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "seed": 176029,
+          "scores_historical_to_current": {
+            "delivery": [
+              true,
+              false
+            ],
+            "full_quality": [
+              true,
+              false
+            ],
+            "sustained": [
+              true,
+              false
+            ]
+          }
+        },
+        {
+          "seed": 176039,
+          "scores_historical_to_current": {
+            "lifted": [
+              false,
+              true
+            ],
+            "strict_hold": [
+              false,
+              true
+            ]
+          }
+        }
+      ],
+      "archive_sha256": "eb1c964d7cb900bdd6489222ed730f53f64c08b863832965a1e810ed96fec104",
+      "current_sha256": "3ce1bb6ffd04a35e1ae3e7def4f86c23e5e4851a39b3de2c38041b7392a0f104"
+    }
+  },
+  "archive_weights": "87853641286178f9977e9422cd2b0514a674159a0a0a3fbc26a18d3b05fa8ffa",
+  "current_weights": "c40ad773cb907475f42232f2d209f772ce5dda0525db043ac6a6f996f2a0cf06"
+}

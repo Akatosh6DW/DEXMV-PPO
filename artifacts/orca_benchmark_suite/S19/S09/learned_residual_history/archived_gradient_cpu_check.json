@@ -1,0 +1,26 @@
+{
+  "D40_critic_gradient_conflict": {
+    "distances": {
+      "gradients": 4.57763671875e-05,
+      "cosine": 1.0674169770297226e-08
+    },
+    "diagnostic_cases": 32,
+    "groups": 21,
+    "historical_gradients_sha256": "7df4673c4ea81ba649974fdb859fb80e7d552f871592e0f5b320c6f204adb71f",
+    "cpu_gradients_sha256": "5f530907f1c2540afbdfc7f76c127abcf8b0ba1b93a9b92491079f8aabd70fc5"
+  },
+  "D41_gae_gradient_conflict": {
+    "distances": {
+      "mc_gradients": 2.288818359375e-05,
+      "mc_cosine": 1.117341685841211e-08,
+      "gae20_gradients": 1.9073486328125e-06,
+      "gae20_cosine": 9.586259896998683e-09,
+      "gae_targets": 0.0,
+      "mc_vs_gae_cosine": 4.139628972943399e-09
+    },
+    "diagnostic_cases": 32,
+    "groups": 42,
+    "historical_gradients_sha256": "8ddf7cfdd6cbb444ecf895100334b844074ac8b3d84bf2153467512421f92b00",
+    "cpu_gradients_sha256": "4389a3ba8c18f086550890307d3e0460d3efe29cf4813213802a26c758fc5902"
+  }
+}

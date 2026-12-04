@@ -1,0 +1,99 @@
+{
+  "protocol": {
+    "probe": "P05_contact_preload",
+    "grip_time": 2.0,
+    "report_sha256": "7cea742a0719741f22b18d2cc0449c6bd814981951efbd9425abeefe54e6e23e",
+    "model_sha256": "028a998366fc3e2b653db2741270e3f1e477a07fb697701ce134d7aba1c9b408",
+    "source_sha256": "96085c363ea08af8d707455702bf337e73495e2f0a21ef443a9e2020f84b0599",
+    "fit_sha256": "4b5492f7b6436ba15d2664571b5b665e99103952332d18343cad469667b7b313",
+    "script_sha256": "6e6ffb253f75147d118d7dc218573a6e058392fdd6afec0e4703523281e01574",
+    "calibration_sha256": "6c38682dd954f5b87721d33613698cf1cb3051b3d1e5ff45a60e5159713f1630",
+    "physics_sha256": "7d6ea5c18b65af2b20509224a6e31ac9edc2d79e331634f72afff0aae839c09d",
+    "original_seeds": [
+      240000,
+      240001
+    ],
+    "train": [
+      240010,
+      240011,
+      240012,
+      240013
+    ],
+    "validation": [
+      240020,
+      240021
+    ],
+    "scales": [
+      0.0,
+      -0.5,
+      0.5,
+      1.0
+    ],
+    "pulses": [
+      0,
+      2,
+      5
+    ],
+    "pulse_start": 45
+  },
+  "pairs": [
+    {
+      "original": {
+        "seed": 240001,
+        "moving": true,
+        "success": false,
+        "released": true,
+        "max_degrees": 491.7435245356205,
+        "final_degrees": 491.7435245356205,
+        "max_lift_m": 0.008736705490420233,
+        "final_lift_m": 0.00870801409190897,
+        "final_hold_sec": 0.0,
+        "best_hold_sec": 0.0,
+        "max_depth_m": 0.0011146848418661266,
+        "peak_force_n": 5.07506578923186,
+        "duration_sec": 23.999999999997577,
+        "controls": 480,
+        "turned_phase": true
+      },
+      "recovery": {
+        "seed": 240001,
+        "moving": true,
+        "success": false,
+        "released": true,
+        "max_degrees": 491.7226430910812,
+        "final_degrees": 491.7226430910812,
+        "max_lift_m": 0.00875420663941733,
+        "final_lift_m": 0.008722470492598835,
+        "final_hold_sec": 0.0,
+        "best_hold_sec": 0.0,
+        "max_depth_m": 0.0012084747512196405,
+        "peak_force_n": 6.222560434119327,
+        "duration_sec": 23.999999999997577,
+        "controls": 480,
+        "turned_phase": true
+      },
+      "selected_scale": 0.5,
+      "initial_target": [
+        -0.23597418569042838,
+        -0.32831047136089614,
+        0.8551093691276409,
+        1.8551094908741497,
+        -0.16845182546459117,
+        0.5897316194269399,
+        1.6430598409430655,
+        -0.47123899,
+        0.5845402707947391,
+        1.4777815283826732,
+        -0.33136957754271584,
+        0.4561861955573973,
+        1.435602298222954,
+        -0.2594126386885062,
+        0.4041006595336478,
+        0.07078684884930285,
+        0.4756158926576983
+      ],
+      "original_trace_sha256": "54d8b6d9bb5da316e87d99744118368a4c9ee2c412b1cb6d5c879b164e7e66d7",
+      "recovery_trace_sha256": "91040acaa187f2500463546d672a7ff6eda7f64cb37033a2433ff07106edec53"
+    }
+  ]
+}

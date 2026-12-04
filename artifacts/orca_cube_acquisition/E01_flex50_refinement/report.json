@@ -1,0 +1,144 @@
+{
+  "stage": "development_video_refinement_not_PPO",
+  "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+  "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/reference.npz",
+  "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+  "original_reference_sha256": "5fe5de336abb2bc5af9b6ec2526f009bb373bdd9364a6f67da734d0b0141543f",
+  "source_video_count": 1,
+  "source_sequence": 20,
+  "source_frames": [
+    30,
+    95
+  ],
+  "opening": 0.5,
+  "opening_mode": "flex",
+  "bound": 0.12,
+  "initial_ctrl": [
+    -0.25,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    -0.12764205214925126,
+    0.6905678633176846,
+    0.8937499999999998,
+    -0.705398,
+    0.2288665343113603,
+    -0.3563319999999999,
+    0.17617812704828684
+  ],
+  "best": {
+    "generation": 1,
+    "candidate": 0,
+    "delta": [
+      -0.040793693302178774,
+      0.0037237464986393746,
+      -0.01562445314206978,
+      0.08102978518902237,
+      0.042557525048821855,
+      0.0362043506986964,
+      0.025241175644212934
+    ],
+    "value": 47.04661679434338,
+    "geometry_quality": true,
+    "elapsed_sec": 1.9961070079999672,
+    "seed": 701,
+    "reset_penetration_m": 0.0,
+    "max_penetration_m": 0.0014374339769506186,
+    "max_abs_qvel": 3.7987286967317,
+    "best_hold_sec": 37.050000000000004,
+    "duration_sec": 40.0,
+    "success30": true,
+    "max_force_n": 11.698863194625066
+  },
+  "validation": [
+    {
+      "seed": 710,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0011918162012857295,
+      "max_abs_qvel": 3.45589350986794,
+      "best_hold_sec": 28.1,
+      "duration_sec": 40.0,
+      "success30": false,
+      "max_force_n": 10.070540366573503
+    },
+    {
+      "seed": 711,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0011906865731740593,
+      "max_abs_qvel": 2.97479794112322,
+      "best_hold_sec": 37.050000000000004,
+      "duration_sec": 40.0,
+      "success30": true,
+      "max_force_n": 9.895963425058607
+    },
+    {
+      "seed": 712,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0011983459806069385,
+      "max_abs_qvel": 3.2644519931433043,
+      "best_hold_sec": 17.150000000000002,
+      "duration_sec": 40.0,
+      "success30": false,
+      "max_force_n": 10.471232121947992
+    },
+    {
+      "seed": 713,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.00119061275929037,
+      "max_abs_qvel": 1.552217731610113,
+      "best_hold_sec": 37.050000000000004,
+      "duration_sec": 40.0,
+      "success30": true,
+      "max_force_n": 9.424065035417954
+    },
+    {
+      "seed": 714,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0012069174144129328,
+      "max_abs_qvel": 4.857940186301047,
+      "best_hold_sec": 33.800000000000004,
+      "duration_sec": 40.0,
+      "success30": false,
+      "max_force_n": 11.426643855200977
+    },
+    {
+      "seed": 715,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0011943415330475816,
+      "max_abs_qvel": 3.2931605437944502,
+      "best_hold_sec": 37.050000000000004,
+      "duration_sec": 40.0,
+      "success30": true,
+      "max_force_n": 10.128442753400863
+    },
+    {
+      "seed": 716,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0011907368749404625,
+      "max_abs_qvel": 4.6180136939241585,
+      "best_hold_sec": 37.050000000000004,
+      "duration_sec": 40.0,
+      "success30": true,
+      "max_force_n": 11.484103840306144
+    },
+    {
+      "seed": 717,
+      "reset_penetration_m": 0.0,
+      "max_penetration_m": 0.0011920060049318048,
+      "max_abs_qvel": 5.264352756799084,
+      "best_hold_sec": 37.050000000000004,
+      "duration_sec": 40.0,
+      "success30": true,
+      "max_force_n": 10.824556334269552
+    }
+  ],
+  "validation_success": 0.625,
+  "correction": "simulator-selected bounded joint bias, not a newly observed video movement",
+  "source_sha256": "17269f82e885aa1c8293d0878f56962c4425e4d18bb184e656690f946149f058"
+}

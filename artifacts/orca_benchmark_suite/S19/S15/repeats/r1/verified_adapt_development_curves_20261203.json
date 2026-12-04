@@ -1,0 +1,542 @@
+{
+  "scope": "Repeat one, development replays in original S15 adaptation conditions",
+  "methods": [
+    "recovery",
+    "residual",
+    "guided"
+  ],
+  "steps": [
+    0,
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440
+  ],
+  "exact_common_saved_nominal_initial_qpos": true,
+  "marker": "push960: sustained recovery and strict uninterrupted 30-second hold tracked separately",
+  "source_sha256": {
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/summary.json": "daf26289dfe1e6a4829e2bf438bc314bbaadfea7e6e81ecd4449c36c9e74323c",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/run_config.json": "a10fddc084f84f852c5078c42b9b446d57a2fd5c8fdc8bd2a8605015158631d5",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base/step_000163840/params.pkl": "b39fd698dd83c2813f6d079830ca97e7df634ea4bd0bee24d346bebe04431818",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000000000/push960_episodes.json": "11c2dfe7242729ef0b38b6771ba8645d8bdb0205eef770ed33271d648874a129",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000000000/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000010240/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000010240/push960_episodes.json": "71b515a114df454bf7ef6356b4e2241a22802ee525e7ec1ebe592a78c50b62c1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000010240/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000020480/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000020480/push960_episodes.json": "8fc2bbaef1d29a7da199f4a038d7ded9b21db4015cfc6b49cfc896fb0f9451dc",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000020480/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000030720/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000030720/push960_episodes.json": "8c90970b9ded478330e4dce9baf48b8eca1e78f2941574d411c5046301aa02bb",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000030720/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000040960/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000040960/push960_episodes.json": "e8f7113d40ce2c69b446d0bd8f2de614b98bd45caced2f5d0e98edb738e7c076",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000040960/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000051200/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000051200/push960_episodes.json": "e75c425fab6618460099e91c0f6a3e7ac09f964c4903cdbd1240fb9640c273ab",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000051200/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000061440/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000061440/push960_episodes.json": "78bc2e2e5c9f2228f1f6173e9ee86e8b276bf32b481d3482b155c67cd5617b70",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000061440/episodes.json": "21e478d37ea18ba5396fc13b4d259c0cc765ab678b1d7669c6a05c10f6489f3f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/summary.json": "ab01d00da40df84eacfecf416ad9f68f29e339b55509fdbef1570b1ed2847376",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/run_config.json": "6a369e612e33e8d06d4b35647c0bcbcc1904ac16825a1d523e94cea4c1c43aa8",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base/step_000163840/params.pkl": "1da86db8a09e948ed96d85208195017d485bb877cddaf742f1a5609b804b1150",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000000000/push960_episodes.json": "2d630b2b14b3babae66f7a03728772d79351fcc2af5f07ba38fedb63ea4699e9",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000000000/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000010240/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000010240/push960_episodes.json": "eb214f4ae4b0e344c628463cee8c017143bc40d25ecf32dbe39c45638f7631e6",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000010240/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000020480/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000020480/push960_episodes.json": "65181a6d88473031e244d90f3dcf13a78e3885f507920897d8e0c471bff218c5",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000020480/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000030720/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000030720/push960_episodes.json": "c8e02f796a74750ef749eec6f9c4317c2ce1475a1110547470a0ce6274b99412",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000030720/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000040960/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000040960/push960_episodes.json": "ac67695bca7b1fc7eda0b92e6c108527528b12283340a85cf8c6df7121aaefeb",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000040960/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000051200/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000051200/push960_episodes.json": "bf6855bf1bffee9a459f69e42eeaca23c6ce1b200aee644f916a38248ea542de",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000051200/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000061440/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000061440/push960_episodes.json": "bf8f4cd21a499db26b007f5e036e777d6c43de647fa1dfd8f5a0363af872ee1d",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt/step_000061440/episodes.json": "ff2e8ec72beffc0485959b20d94d9e6df41a2f7570d0d01f16feaebf82680036",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/summary.json": "9686e8b94d05a356b3b8fc5213c64f6d3113d371678a2c4f70df30b2bcc6482d",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/run_config.json": "c23f295c69688890e07cfccf03ddeb9ac4d90f6a0e9da507f29d3bf87238e0ed",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base/step_000163840/params.pkl": "02c19a120e00ee158748f621a86fa88893ca72e8f3f8a5c243979aafb5bb238b",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000000000/push960_episodes.json": "4e1851deb23be9619fdf99573f7006d25f8718cb191e4b039c4b60528ab75a30",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000000000/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000010240/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000010240/push960_episodes.json": "38e692604e514684ace7931ee7870848e7a8e1ca4d814a109dfe4206552f7f55",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000010240/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000020480/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000020480/push960_episodes.json": "7981bb88daba3c96e9d683c8b07c150d36f87c988b31ff728c79c0d48992f476",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000020480/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000030720/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000030720/push960_episodes.json": "1476d4b386150d74d799d24ca3d8ffcbfd02baf76eaa6df93d7069783381a103",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000030720/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000040960/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000040960/push960_episodes.json": "ef8720b8f9043394fbc87e837a1b1304c6dcec1ffc743c172dc44d852d797f86",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000040960/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000051200/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000051200/push960_episodes.json": "aa749fb7265489f3f0e63b377fdcc6d6a645d1eb1ef5142898a871355cd279fc",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000051200/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000061440/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000061440/push960_episodes.json": "20bfb5a0d73236a808d10f991a5559afcb9437a45dbeb2fa7ecc9d64cb266376",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt/step_000061440/episodes.json": "d0e2d11fe8c57b2220bd350dedeeb3cea01b501284b967c765c2469bd183d46f"
+  },
+  "curves": {
+    "recovery": {
+      "seeds": [
+        161000,
+        161001,
+        161002,
+        161003,
+        161004,
+        161005,
+        161006,
+        161007
+      ],
+      "outcomes": [
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 8,
+          "post_event_success": 8,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 8,
+          "success30": 8,
+          "forbidden": 0,
+          "nominal_success30": 8
+        }
+      ],
+      "successful_seeds": {
+        "0": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "10240": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "20480": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "30720": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "40960": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "51200": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "61440": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ]
+      },
+      "push_convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 10240,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 10240,
+        "n_checkpoints": 7,
+        "auc": 1.0
+      },
+      "gain_from_zero": 0.0
+    },
+    "residual": {
+      "seeds": [
+        161000,
+        161001,
+        161002,
+        161003,
+        161004,
+        161005,
+        161006,
+        161007
+      ],
+      "outcomes": [
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 7,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 7,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 7,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 7,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 7,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 7,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 8,
+          "recovered": 1,
+          "clean_sustained_post_event_success": 8,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 8,
+          "recovered": 1,
+          "clean_sustained_post_event_success": 8,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 8,
+          "recovered": 1,
+          "clean_sustained_post_event_success": 8,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        },
+        {
+          "pre_event_valid": 8,
+          "maintained": 7,
+          "post_event_success": 8,
+          "recovered": 1,
+          "clean_sustained_post_event_success": 8,
+          "success30": 7,
+          "forbidden": 0,
+          "nominal_success30": 8
+        }
+      ],
+      "successful_seeds": {
+        "0": [
+          161000,
+          161001,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "10240": [
+          161000,
+          161001,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "20480": [
+          161000,
+          161001,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "30720": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "40960": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "51200": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ],
+        "61440": [
+          161000,
+          161001,
+          161002,
+          161003,
+          161004,
+          161005,
+          161006,
+          161007
+        ]
+      },
+      "push_convergence": {
+        "first": 0.875,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 30720,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 10240,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 10240,
+        "n_checkpoints": 7,
+        "auc": 0.9479166666666666
+      },
+      "gain_from_zero": 0.125
+    },
+    "guided": {
+      "seeds": [
+        161000,
+        161001,
+        161002,
+        161003,
+        161004,
+        161005,
+        161006,
+        161007
+      ],
+      "outcomes": [
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 0,
+          "forbidden": 0,
+          "nominal_success30": 1
+        },
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 0,
+          "forbidden": 0,
+          "nominal_success30": 1
+        },
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 0,
+          "forbidden": 0,
+          "nominal_success30": 1
+        },
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 0,
+          "forbidden": 0,
+          "nominal_success30": 1
+        },
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 0,
+          "forbidden": 0,
+          "nominal_success30": 1
+        },
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 1,
+          "forbidden": 0,
+          "nominal_success30": 1
+        },
+        {
+          "pre_event_valid": 0,
+          "maintained": 0,
+          "post_event_success": 0,
+          "recovered": 0,
+          "clean_sustained_post_event_success": 0,
+          "success30": 1,
+          "forbidden": 0,
+          "nominal_success30": 1
+        }
+      ],
+      "successful_seeds": {
+        "0": [],
+        "10240": [],
+        "20480": [],
+        "30720": [],
+        "40960": [],
+        "51200": [],
+        "61440": []
+      },
+      "push_convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": null,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 7,
+        "auc": 0.0
+      },
+      "gain_from_zero": 0.0
+    }
+  }
+}

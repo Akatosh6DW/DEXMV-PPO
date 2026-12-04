@@ -1,0 +1,51 @@
+{
+  "train": {
+    "expected": 72,
+    "committed": 16,
+    "complete": false,
+    "reset_seeds": [
+      64540,
+      64541,
+      64542,
+      64543
+    ],
+    "label_sha256": "2bb6d6278057fa6155f7bd46d0cb7691eb341a91a0b4fec9d0004367fdb0a62e",
+    "by_candidate_and_force": {
+      "0/1.2": {
+        "cases": 4,
+        "nominal": 0,
+        "ready": 4,
+        "recovered": 4
+      },
+      "0/3.0": {
+        "cases": 4,
+        "nominal": 0,
+        "ready": 4,
+        "recovered": 4
+      },
+      "1/1.2": {
+        "cases": 4,
+        "nominal": 0,
+        "ready": 1,
+        "recovered": 1
+      },
+      "1/3.0": {
+        "cases": 4,
+        "nominal": 0,
+        "ready": 1,
+        "recovered": 1
+      }
+    }
+  },
+  "valid": {
+    "expected": 72,
+    "committed": 0,
+    "complete": false,
+    "reset_seeds": [
+      64560,
+      64561,
+      64562,
+      64563
+    ]
+  }
+}

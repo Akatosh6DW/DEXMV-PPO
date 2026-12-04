@@ -14,6 +14,20 @@
 
 先读[S10通俗讲解](docs/experiments/S10/从头理解整手对准实验.md)、[S10结论](docs/experiments/S10/结论与分析.md)和[S11论文调研及可行性记录](docs/experiments/S11/README.md)。
 
+### 当前主线：S19 全实验复验（2026-12-04 快照）
+
+用新方法 R1 按原协议复验全部历史实验，比较收敛速度。接手请先读[交接：当前状态、剩余工作与下一步](docs/experiments/S19/交接_当前状态与下一步.md)，agent 入口见 [AGENTS.md](AGENTS.md)。完整产物在 GitHub Release `s19-snapshot-2026-12-04`，用 `scripts/restore_s19_snapshot.py` 恢复。
+
+### 近期本地研究（2026-11-19，未作为发布成果）
+
+[S15总入口](docs/experiments/S15/README.md)研究纯PPO、BC后PPO、视频参考加残差PPO的样本效率，
+以及在各自基础策略上新增抗扰修正的效果。开发诊断已形成数据，但[F01三种子固定方案](docs/experiments/S15/registered_protocol.md)
+仍在训练，正式保留评估尚未完成；不能把开发小测或中途最好检查点当作最终结论。
+
+可先看[当前问题解释](docs/experiments/S15/diagnosis.md)、[训练日志正确读法](docs/experiments/S15/training_log_semantics.md)、
+[文献与创新性边界](docs/experiments/S15/literature.md)和[实际外力矢量视频索引](artifacts/orca_benchmark_suite/S15/videos/README.md)。
+这些新实验尚未加入已有release包；视频链接需要本机artifacts数据，不能仅凭源码克隆就假定视频已下载。
+
 ## 方法原理
 
 ```text
@@ -56,6 +70,7 @@
 | S10 | 整手先对准，能否共享同一相对抓法？ | [完整协议和结果](docs/experiments/S10/README.md) |
 | S11 | 固定瓶身，Orca单手能否旋拧并取下瓶盖？ | [小规模可行性](docs/experiments/S11/README.md) |
 | S12 | 视频几何先验换成可变形材料后，能否稳定抓持并减少挤压？ | [完整结果、原理与审计](docs/experiments/S12/README.md) |
+| S15（进行中） | 三条路线如何建立抓持并继续适应外力？先验优势与新增抗扰收益能否区分？ | [研究入口](docs/experiments/S15/README.md)、[固定对比方案](docs/experiments/S15/registered_protocol.md) |
 
 S10的1,792条策略测试记录使用128个共同初态，另有512条几何对照记录。主要策略各训练3次，每次163,840次在线交互；BC的20,000次监督更新单独计算。参考回放本身已经较强，本轮没有观察到残差相对参考的稳定净收益。完整成功要求撤去支撑后连续合格抓持30秒、结束时仍合格，并通过接触质量检查。
 

@@ -1,0 +1,3471 @@
+{
+  "archive": "S09/bc_repair/ppo_improvement_20261018",
+  "by_category": {
+    "B": 16,
+    "D": 59,
+    "E": 105,
+    "confirmation": 6
+  },
+  "scope": "Historical artifacts. Completion is determined separately from R1 outputs.",
+  "records": [
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B01_bc_mode_balanced_s13102",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B01_bc_mode_balanced_s13102/run_config.json",
+      "method": "guided",
+      "seed": 13102,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B02_feedback_original_data",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B02_feedback_original_data/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B03_feedback_recovery_data",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B03_feedback_recovery_data/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B04_phase_recovery_data",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B04_phase_recovery_data/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B05_feedback_recovery_suffix",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B05_feedback_recovery_suffix/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B06_feedback_without_history",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B06_feedback_without_history/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B07_feedback_early_recovery",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B07_feedback_early_recovery/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B08_phase_early_recovery",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B08_phase_early_recovery/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B09_phase_handoff",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B09_phase_handoff/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 0,
+      "architecture": "frozen acquisition BC before 2s, feedback full-target actor thereafter",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/handoff_inputs/I27_B07/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B10_feedback_student_corrections",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B10_feedback_student_corrections/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B11_feedback_continue_control",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B11_feedback_continue_control/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B12_feedback_ranked_recovery",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B12_feedback_ranked_recovery/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B13_feedback_ranked_control",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B13_feedback_ranked_control/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B14_feedback_recovery_window",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B14_feedback_recovery_window/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B15_feedback_recovery_experts",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B15_feedback_recovery_experts/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/B16_feedback_connections_only",
+      "category": "B",
+      "config": "S09/bc_repair/ppo_improvement_20261018/B16_feedback_connections_only/run_config.json",
+      "method": "guided",
+      "seed": 13112,
+      "steps": 0,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D01_reference_roundtrip",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D01_reference_roundtrip/run_config.json",
+      "method": "reference",
+      "seed": 14101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D04_bc_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D04_bc_all_failure_quality/run_config.json",
+      "method": "guided",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D05_E46_mid_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D05_E46_mid_all_failure_quality/run_config.json",
+      "method": "guided",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E46_bc_budget_continue_s14122/step_000327680/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D06_retry_zero_residual_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D06_retry_zero_residual_all_failure_quality/run_config.json",
+      "method": "residual",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E11_residual_scaled_noise_lr/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D06_zero_residual_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D06_zero_residual_all_failure_quality/run_config.json",
+      "method": "residual",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E11_residual_scaled_noise_lr/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D07_E43_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D07_E43_all_failure_quality/run_config.json",
+      "method": "residual",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80/step_000040960/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D08_E52_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D08_E52_all_failure_quality/run_config.json",
+      "method": "residual",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E52_residual_temporal_s14102/step_000040960/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D09_E54_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D09_E54_all_failure_quality/run_config.json",
+      "method": "residual",
+      "seed": 9101,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E54_residual_temporal_s14103/step_000040960/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D10_E46_terminal_all_failure_quality",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D10_E46_terminal_all_failure_quality/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E46_bc_budget_continue_s14122/step_000655360/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D11_effective_residual_smoke",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D11_effective_residual_smoke/run_config.json",
+      "method": "residual",
+      "seed": 14102,
+      "steps": 0,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E52_residual_temporal_s14102/step_000040960/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D12_feedback_ablation",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D13_mode_gradients",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D14_thumb_restore",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D14_thumb_restore/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 0,
+      "architecture": "diagnostic_two_actor_joint_splice_not_trained_policy",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E46_bc_budget_continue_s14122/step_000655360/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D15_non_thumb_restore",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D15_non_thumb_restore/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 0,
+      "architecture": "diagnostic_two_actor_joint_splice_not_trained_policy",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E46_bc_budget_continue_s14122/step_000655360/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D16_recovery_teacher_preflight",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D17_bc_recovery_teacher_preflight",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D18_bc_failed_state_teacher",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D19_recovery_teacher_longcheck",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D19_retry_recovery_teacher_longcheck",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D20_recovery_teacher_horizon8",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D21_recovery_dataset",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D22_student_fixed_recovery_state",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D23_student_teacher_forcing",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D24_recovery_suffix_dataset",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D25_suffix_student_recovery",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D26_no_history_student_recovery",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D27_teacher_forcing_matched_inference",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D28_learned_base_zero",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D29_learned_base_barrier",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D30_learned_base_head_barrier",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D31_learned_base_same_state",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": []
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D32_residual_before_release",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D32_residual_before_release/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 0,
+      "architecture": "frozen learned base plus phase-gated residual diagnostic",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E85_learned_base_residual/step_000040960/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D33_residual_after_release",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D33_residual_after_release/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 0,
+      "architecture": "frozen learned base plus phase-gated residual diagnostic",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E85_learned_base_residual/step_000040960/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D34_learned_base_critic_calibration",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D35_recovery_timing",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D36_early_recovery_dataset",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D37_early_recovery_students",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D38_student_correction_round",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D39_feedback_perturbation",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D40_critic_gradient_conflict",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D41_gae_gradient_conflict",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D42_temporal_noise",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D43_teacher_ranking",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D44_teacher_full_pool",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D45_ranked_recovery_dataset",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D46_ranked_student_closed",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D46_ranked_student_forced",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D47_window_student_closed",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D47_window_student_forced",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D48_expert_student_closed",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D48_expert_student_forced",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D49_portfolio_recovery_teacher",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D50_feedback_zero",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D50_feedback_zero/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 0,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/feedback_gain_inputs/B15_zero/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D51_feedback_quarter",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D51_feedback_quarter/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 0,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/feedback_gain_inputs/B15_quarter/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D52_adapter_student_closed",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D52_adapter_student_forced",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D53_teacher_neighborhood",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D54_teacher_released_neighborhood",
+      "category": "D",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "summary.json",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/D55_E105_failure_replay",
+      "category": "D",
+      "config": "S09/bc_repair/ppo_improvement_20261018/D55_E105_failure_replay/run_config.json",
+      "method": "guided",
+      "seed": 14123,
+      "steps": 0,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E105_experts_long_s14123/step_000655360/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv",
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E01_bc_g099",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E01_bc_g099/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E02_bc_g0999",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E02_bc_g0999/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E03_residual_g099",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E03_residual_g099/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E04_residual_g0999",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E04_residual_g0999/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E05_bc_persistence",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E05_bc_persistence/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E06_residual_persistence",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E06_residual_persistence/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E07_bc_low_noise",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E07_bc_low_noise/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E08_bc_scaled_noise_lr",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E08_bc_scaled_noise_lr/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E09_bc_low_lr_only",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E09_bc_low_lr_only/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E100_bc_correlated_exploration",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E100_bc_correlated_exploration/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E101_bc_independent_covariance_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E101_bc_independent_covariance_control/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E102_feedback_expert_ppo",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E102_feedback_expert_ppo/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/B15_feedback_recovery_experts/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E103_feedback_bc_residual",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E103_feedback_bc_residual/run_config.json",
+      "method": "residual",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus bounded residual PPO",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E104_experts_long_s14121",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E104_experts_long_s14121/run_config.json",
+      "method": "guided",
+      "seed": 14121,
+      "steps": 655360,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/E24_late_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E105_experts_long_s14123",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E105_experts_long_s14123/run_config.json",
+      "method": "guided",
+      "seed": 14123,
+      "steps": 655360,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/E32_late_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E10_residual_low_noise",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E10_residual_low_noise/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E11_residual_scaled_noise_lr",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E11_residual_scaled_noise_lr/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E12_residual_low_lr_only",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E12_residual_low_lr_only/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E13_bc_fast_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E13_bc_fast_critic/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E14_bc_teacher_01",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E14_bc_teacher_01/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E15_bc_teacher_1",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E15_bc_teacher_1/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E16_bc_transition",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E16_bc_transition/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E17_residual_transition",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E17_residual_transition/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E18_bc_teacher_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E18_bc_teacher_long/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E19_bc_fast_critic_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E19_bc_fast_critic_long/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E20_residual_fast_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E20_residual_fast_critic/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E21_residual_teacher",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E21_residual_teacher/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E22_bc_critic_warmup",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E22_bc_critic_warmup/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 81920,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E23_residual_contact_margin",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E23_residual_contact_margin/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json",
+      "method": "guided",
+      "seed": 14111,
+      "steps": 491520,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E19_bc_fast_critic_long/step_000163840/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E25_bc_contact_margin",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E25_bc_contact_margin/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E26_residual_best_continue",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E26_residual_best_continue/run_config.json",
+      "method": "residual",
+      "seed": 14111,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E12_residual_low_lr_only/step_000020480/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E27_bc_fast_critic_s14102",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E27_bc_fast_critic_s14102/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E28_residual_annealed_continue",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E28_residual_annealed_continue/run_config.json",
+      "method": "residual",
+      "seed": 14111,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E12_residual_low_lr_only/step_000020480/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E29_bc_fast_critic_s14103",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E29_bc_fast_critic_s14103/run_config.json",
+      "method": "guided",
+      "seed": 14103,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I28_phase_s13103/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E30_bc_fast_critic_continue_s14112",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E30_bc_fast_critic_continue_s14112/run_config.json",
+      "method": "guided",
+      "seed": 14112,
+      "steps": 491520,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E27_bc_fast_critic_s14102/step_000163840/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E31_bc_contact_break",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E31_bc_contact_break/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E32_bc_fast_critic_continue_s14113",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E32_bc_fast_critic_continue_s14113/run_config.json",
+      "method": "guided",
+      "seed": 14113,
+      "steps": 491520,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E29_bc_fast_critic_s14103/step_000163840/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E33_bc_slow_feedback",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E33_bc_slow_feedback/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E34_bc_low_noise_fast_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E34_bc_low_noise_fast_critic/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E35_residual_low_noise_fast_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E35_residual_low_noise_fast_critic/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E36_bc_mc_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E36_bc_mc_critic/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/critic_pretraining_20261018/C01_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E37_residual_contact_break",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E37_residual_contact_break/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E38_bc_mc_critic_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E38_bc_mc_critic_long/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/critic_pretraining_20261018/C01_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E39_bc_low_noise_fast_critic_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E39_bc_low_noise_fast_critic_long/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E40_residual_contact_break_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E40_residual_contact_break_long/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960",
+        "step_000061440",
+        "step_000081920",
+        "step_000102400",
+        "step_000122880",
+        "step_000143360",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E41_bc_demo_rehearsal",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E41_bc_demo_rehearsal/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E42_bc_temporal80",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E42_bc_temporal80/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E44_bc_valid_motion",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E44_bc_valid_motion/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E45_residual_temporal_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E45_residual_temporal_long/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960",
+        "step_000061440",
+        "step_000081920",
+        "step_000102400",
+        "step_000122880",
+        "step_000143360",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E46_bc_budget_continue_s14122",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E46_bc_budget_continue_s14122/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 655360,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E30_bc_fast_critic_continue_s14112/step_000491520/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E47_residual_valid_motion",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E47_residual_valid_motion/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E48_bc_feedback_adapter",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E48_bc_feedback_adapter/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E49_residual_valid_motion_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E49_residual_valid_motion_long/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960",
+        "step_000061440",
+        "step_000081920",
+        "step_000102400",
+        "step_000122880",
+        "step_000143360",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E50_bc_phase_noise",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E50_bc_phase_noise/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E51_bc_budget_continue_s14121",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E51_bc_budget_continue_s14121/run_config.json",
+      "method": "guided",
+      "seed": 14121,
+      "steps": 655360,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/step_000491520/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600"
+      ],
+      "reports": [
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E52_residual_temporal_s14102",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E52_residual_temporal_s14102/run_config.json",
+      "method": "residual",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E53_bc_budget_continue_s14123",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E53_bc_budget_continue_s14123/run_config.json",
+      "method": "guided",
+      "seed": 14123,
+      "steps": 655360,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E32_bc_fast_critic_continue_s14113/step_000491520/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840"
+      ],
+      "reports": [
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E54_residual_temporal_s14103",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E54_residual_temporal_s14103/run_config.json",
+      "method": "residual",
+      "seed": 14103,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E55_bc_budget_restart_s14121",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E55_bc_budget_restart_s14121/run_config.json",
+      "method": "guided",
+      "seed": 14121,
+      "steps": 655360,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/step_000491520/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E56_bc_budget_restart_s14123",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E56_bc_budget_restart_s14123/run_config.json",
+      "method": "guided",
+      "seed": 14123,
+      "steps": 655360,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E32_bc_fast_critic_continue_s14113/step_000491520/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E57_residual_acquisition_exploration",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E57_residual_acquisition_exploration/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E58_bc_persistence_fast_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E58_bc_persistence_fast_critic/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E59_bc_reliable_mode_anchor",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E59_bc_reliable_mode_anchor/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E60_bc_global_anchor_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E60_bc_global_anchor_control/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E61_residual_long_credit",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E61_residual_long_credit/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E62_bc_long_credit",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E62_bc_long_credit/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E63_bc_training_jitter5",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E63_bc_training_jitter5/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E64_residual_training_jitter5",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E64_residual_training_jitter5/run_config.json",
+      "method": "residual",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E65_bc_training_jitter5_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E65_bc_training_jitter5_long/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E66_bc_training_jitter5_s14102",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E66_bc_training_jitter5_s14102/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 163840,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E67_bc_pose_experts",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E67_bc_pose_experts/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/I27_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E68_bc_pose_expert_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E68_bc_pose_expert_control/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E69_bc_update_reuse1",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E69_bc_update_reuse1/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E70_bc_critic_history",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E70_bc_critic_history/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E71_bc_demo_weight1000",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E71_bc_demo_weight1000/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E72_bc_stage_retention",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E72_bc_stage_retention/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 655360,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E30_bc_fast_critic_continue_s14112/step_000491520/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E73_bc_discount999_split",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E73_bc_discount999_split/run_config.json",
+      "method": "guided",
+      "seed": 14101,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I26_phase_s13101/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000020480",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E74_bc_record_hold",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E74_bc_record_hold/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E75_bc_head_only",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E75_bc_head_only/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E76_bc_balanced_origin",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E76_bc_balanced_origin/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/B01_bc_mode_balanced_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E77_bc_late_experts",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E77_bc_late_experts/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 163840,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/E30_late_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E78_bc_late_experts_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E78_bc_late_experts_long/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 655360,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/E30_late_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840",
+        "step_000245760",
+        "step_000327680",
+        "step_000409600",
+        "step_000491520",
+        "step_000573440",
+        "step_000655360"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E79_bc_late_experts_s14121",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E79_bc_late_experts_s14121/run_config.json",
+      "method": "guided",
+      "seed": 14121,
+      "steps": 163840,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/E24_late_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E80_bc_late_experts_s14123",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E80_bc_late_experts_s14123/run_config.json",
+      "method": "guided",
+      "seed": 14123,
+      "steps": 163840,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/expert_inputs/E32_late_copies/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E81_bc_angular_velocity",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E81_bc_angular_velocity/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/angular_inputs/I27_zero_unused/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E82_bc_wide_actor",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E82_bc_wide_actor/run_config.json",
+      "method": "guided",
+      "seed": 14122,
+      "steps": 163840,
+      "architecture": "single dense full-target actor 397x397 zero-output expansion",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/wide_inputs/E30_zero_output/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000081920",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E83_portfolio_protected",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E83_portfolio_protected/run_config.json",
+      "method": "guided",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/confirmation_portfolio_20261019/candidate/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E84_portfolio_unprotected",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E84_portfolio_unprotected/run_config.json",
+      "method": "guided",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "six initial-pose-routed full-target actors",
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/confirmation_portfolio_20261019/candidate/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E85_learned_base_residual",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E85_learned_base_residual/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus bounded residual PPO",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E86_learned_residual_experts",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E86_learned_residual_experts/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E87_learned_residual_experts_long",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E87_learned_residual_experts_long/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 163840,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920",
+        "step_000122880",
+        "step_000163840"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E88_learned_residual_experts_s14125",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E88_learned_residual_experts_s14125/run_config.json",
+      "method": "residual",
+      "seed": 14125,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E89_learned_residual_experts_slow_actor",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E89_learned_residual_experts_slow_actor/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E90_learned_residual_critic_warmup",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E90_learned_residual_critic_warmup/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 81920,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960",
+        "step_000081920"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E91_bc_reference_starts_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E91_bc_reference_starts_control/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E92_bc_reference_starts_mix",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E92_bc_reference_starts_mix/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E93_bc_balanced_reference_starts",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E93_bc_balanced_reference_starts/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E94_bc_disturbance_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E94_bc_disturbance_control/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E95_bc_disturbance_training",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E95_bc_disturbance_training/run_config.json",
+      "method": "guided",
+      "seed": 14102,
+      "steps": 40960,
+      "architecture": null,
+      "source_checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102/step_000000000/params.pkl",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E96_residual_critic_experts",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E96_residual_critic_experts/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors and six pose-routed value critics",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E97_residual_shared_critic_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E97_residual_shared_critic_control/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E98_residual_phase_critic",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E98_residual_phase_critic/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors and two release-phase value critics",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/E99_residual_phase_shared_control",
+      "category": "E",
+      "config": "S09/bc_repair/ppo_improvement_20261018/E99_residual_phase_shared_control/run_config.json",
+      "method": "residual",
+      "seed": 14124,
+      "steps": 40960,
+      "architecture": "frozen learned full-target experts plus six pose-routed residual PPO actors",
+      "source_checkpoint": null,
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "weight_checkpoints": [
+        "step_000000000",
+        "step_000040960"
+      ],
+      "reports": [
+        "summary.json",
+        "metrics.csv"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/confirmation_20261019",
+      "category": "confirmation",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/confirmation_experts_20261019",
+      "category": "confirmation",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/confirmation_experts_multisource_20261021",
+      "category": "confirmation",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/confirmation_portfolio_20261019",
+      "category": "confirmation",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/confirmation_portfolio_multisource_20261021",
+      "category": "confirmation",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "report/results.md"
+      ]
+    },
+    {
+      "run": "S09/bc_repair/ppo_improvement_20261018/confirmation_retention_20261019",
+      "category": "confirmation",
+      "config": null,
+      "method": null,
+      "seed": null,
+      "steps": null,
+      "architecture": null,
+      "source_checkpoint": null,
+      "reference_sha256": null,
+      "weight_checkpoints": [],
+      "reports": [
+        "report/results.md"
+      ]
+    }
+  ]
+}

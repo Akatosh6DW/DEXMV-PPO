@@ -1,0 +1,177 @@
+{
+  "environment": "AeroCubeGraspV2ForceCapsuleBottlePalmQbrResidualPrior",
+  "physics_steps_train": 26766,
+  "physics_steps_validation": 13200,
+  "modes": {
+    "original": {
+      "candidate": 0,
+      "fitted": false,
+      "ranking": [],
+      "loss": [],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 0.0,
+        "recovery_by_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "full_count": 0,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 0.0,
+        "recovery_by_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "full_count": 0,
+        "full_resets": 4
+      },
+      "reference_sha256": "10801a5b17e53046c6cd37d239a1b3daad984f207caba80a70dc8c431432415c"
+    },
+    "fixed": {
+      "candidate": 6,
+      "fitted": false,
+      "ranking": [],
+      "loss": [],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 5,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 0,
+        "full_resets": 4
+      },
+      "reference_sha256": "e3d0c9470d6b0555253590e30e8371c14ecb561760924ca5f83067696faba164"
+    },
+    "nominal": {
+      "candidate": 8,
+      "fitted": true,
+      "ranking": [
+        7.728348282398656e-05,
+        4.604775313055143e-05,
+        0.0002636125427670777,
+        0.0002726899110712111,
+        0.0016256433445960283,
+        0.0002659214660525322,
+        0.9980981945991516,
+        2.9572027415269986e-05,
+        0.9999555349349976
+      ],
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.5630531907081604
+        },
+        {
+          "epoch": 100,
+          "loss": 0.0005033906199969351
+        }
+      ],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 8,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 4,
+        "full_resets": 4
+      },
+      "reference_sha256": "5d0c81b42ba93c54b3fe0674f13e47963f5325be2c6236584051df1de3d71e33"
+    },
+    "recovery": {
+      "candidate": 8,
+      "fitted": true,
+      "ranking": [
+        7.396830915240571e-05,
+        5.366757613955997e-05,
+        0.00018909346545115113,
+        0.00019568928109947592,
+        0.000975664472207427,
+        0.0001895905297715217,
+        0.9977132678031921,
+        4.2544972529867664e-05,
+        0.9998748302459717
+      ],
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.621837854385376
+        },
+        {
+          "epoch": 100,
+          "loss": 0.0005628783255815506
+        }
+      ],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 8,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 4,
+        "full_resets": 4
+      },
+      "reference_sha256": "5d0c81b42ba93c54b3fe0674f13e47963f5325be2c6236584051df1de3d71e33"
+    }
+  },
+  "config_sha256": "4f6eda03f5009c047c7de385d38ca19f3bee605c8b1e7b5da45277e413fa9138",
+  "prior_sha256": "10801a5b17e53046c6cd37d239a1b3daad984f207caba80a70dc8c431432415c",
+  "seed": 731,
+  "epochs": 100,
+  "splits": {
+    "train": "2f6da168d56bf45fc7499a3e49ad535eec32ad0c51e113f2e3c200f9564d88a4",
+    "validation": "499718dea0332bb4a26b9a759076e73f1addd392fd5bb2af320c8b75f0eb5387"
+  }
+}

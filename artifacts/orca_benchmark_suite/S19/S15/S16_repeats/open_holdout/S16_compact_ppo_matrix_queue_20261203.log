@@ -1,0 +1,725 @@
+Waiting for the active S16 residual queue to release its replay slot
+Waiting for the active S16 residual queue to release its replay slot
+Waiting for the active S16 residual queue to release its replay slot
+('open', 1, 'nominal', 20480) giving the admitted S13 calibration the next replay slot
+('open', 1, 'nominal', 20480) available=4539624 required=4400664 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 1ef1587f151742ff9ca625060d3c3ba8
+('open', 1, 'nominal', 20480) waiting for the current S16 allocation
+('open', 1, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p1/nominal/step_000020480/episodes.json
+('open', 1, 'push960', 10240) keeping the next committed replay slot open for S13
+('open', 1, 'push960', 10240) Unbudgeted service dexmv-s19-s13-e1-bounded.service worker_limit=704 MiB
+('open', 1, 'push960', 10240) available=4828444 required=4414948 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 3a13dbc0435f45bc983c94cf64d999da
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 14min 51.744s
+CPU time consumed: 14min 49.820s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 1, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p1/push960/step_000010240/episodes.json
+('open', 1, 'push960', 20480) available=5947864 required=4174784 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 1048b0e56683414cb55b718d9e46dd52
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 17.116s
+CPU time consumed: 13min 15.093s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 1, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p1/push960/step_000020480/episodes.json
+('open', 2, 'nominal', 10240) available=5810512 required=4245840 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: e8f9fc5bc4784752b7ecd553341d84a3
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 45.671s
+CPU time consumed: 13min 43.701s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 2, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p2/nominal/step_000010240/episodes.json
+('open', 2, 'nominal', 20480) available=4306980 required=4262344 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 03f55474af804d95b5c629c5f5ced397
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 14min 42.967s
+CPU time consumed: 14min 23.184s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 2, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p2/nominal/step_000020480/episodes.json
+('open', 2, 'push960', 10240) Unbudgeted service dexmv-s19-s05-validation-bank.service worker_limit=704 MiB
+('open', 2, 'push960', 10240) available=5170440 required=4368620 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 31da708434514e8694519a7d7b5a9262
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 29.594s
+CPU time consumed: 13min 27.523s
+Memory peak: 564.4M
+Memory swap peak: 0B
+('open', 2, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p2/push960/step_000010240/episodes.json
+('open', 2, 'push960', 20480) available=5034376 required=4362300 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 5b70d508971b42ed8234595f5d93f3ca
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 14min 6.796s
+CPU time consumed: 14min 4.762s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 2, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p2/push960/step_000020480/episodes.json
+('curriculum', 2, 'nominal', 10240) available=4582924 required=4143184 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: ed60624f4ae840dea1df21d6c165fb8b
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 14min 44.378s
+CPU time consumed: 14min 42.427s
+Memory peak: 508.0K
+Memory swap peak: 0B
+('curriculum', 2, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p2/nominal/step_000010240/episodes.json
+('curriculum', 2, 'nominal', 20480) available=4606780 required=5093540 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3987136 required=4461164 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3965704 required=4453296 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4472992 required=4966352 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3860312 required=4354336 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3862624 required=4346248 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3786204 required=4338180 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3848500 required=4406644 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3710856 required=4286272 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3704268 required=4285760 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3692576 required=4284848 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3687764 required=4282784 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3716148 required=4282612 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3670040 required=4282032 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3737416 required=4281732 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3711360 required=4281572 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3715032 required=4281400 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3727356 required=4281208 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3725556 required=4280880 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3706024 required=4280880 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3723128 required=4280860 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4653160 required=5204596 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=3857020 required=4467228 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4657784 required=5234360 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4033144 required=4615372 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4055308 required=4607868 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4015896 required=4599560 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4040636 required=4593404 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=4039652 required=4586504 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'nominal', 20480) available=5356104 required=4356932 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: e2e7e4e6db614d659221c9dc601497a5
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 12min 5.699s
+CPU time consumed: 12min 3.354s
+Memory peak: 1.0M
+Memory swap peak: 0B
+('curriculum', 2, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p2/nominal/step_000020480/episodes.json
+('curriculum', 2, 'push960', 10240) Unbudgeted service dexmv-s19-s05-mount-training.service worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) Unbudgeted service dexmv-s19-s06-historical-mapping.service worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) giving the waiting S02 cube worker the next allocation
+('curriculum', 2, 'push960', 10240) available=5971820 required=6700144 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=5101096 required=5844404 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=5136004 required=5844304 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=5099260 required=5844192 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=5154084 required=5884256 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=5251736 required=5877748 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=4592020 required=5877364 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=5230920 required=5583284 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=4193152 required=4617660 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=4045972 required=4424108 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=4152188 required=4480968 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=4062332 required=4412036 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 10240) available=4462576 required=4410964 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 2e28a79c86f842e5b27b9af3dfb28c91
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 14min 16.391s
+CPU time consumed: 14min 14.221s
+Memory peak: 768.0K
+Memory swap peak: 0B
+('curriculum', 2, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p2/push960/step_000010240/episodes.json
+('curriculum', 2, 'push960', 20480) available=4186532 required=4261536 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4326020 required=4475980 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4370576 required=4465104 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4383088 required=4465040 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4370764 required=4464936 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4387588 required=4464896 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4376212 required=4464852 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4362208 required=4464824 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4323352 required=4449664 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4356252 required=4449368 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4368664 required=4449200 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4369432 required=4449196 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4353000 required=4448888 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4355336 required=4448824 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4313264 required=4442768 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4334892 required=4442108 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4333972 required=4442100 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) available=4338708 required=4441808 pressure=0.0 worker_limit=704 MiB
+('curriculum', 2, 'push960', 20480) waiting for the current S16 allocation
+('curriculum', 2, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p2/push960/step_000020480/episodes.json
+('open', 3, 'nominal', 10240) available=3945160 required=4255572 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4116708 required=4255572 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4127488 required=4255548 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4609668 required=4697768 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4286348 required=4440944 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4346536 required=4440932 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4333412 required=4440876 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4357648 required=4440644 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4339324 required=4440616 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4335688 required=4440448 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=5590740 required=5689692 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4627840 required=4748952 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4644352 required=4748068 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4623712 required=4748000 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4576964 required=4747680 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4602468 required=4747624 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4585408 required=4711484 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4576308 required=4710620 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4567356 required=4710464 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4541676 required=4710320 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4555904 required=4710292 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4391068 required=4557496 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) waiting for the current S16 allocation
+('open', 3, 'nominal', 10240) available=4315708 required=4572116 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4368976 required=4566584 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4369628 required=4566508 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4393824 required=4566272 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4358716 required=4566244 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4375352 required=4560632 pressure=0.0 worker_limit=704 MiB
+('open', 3, 'nominal', 10240) available=4315520 required=4560440 pressure=0.0 worker_limit=704 MiB
+
+Reloading the idle coordinator with the measured 672 MiB fallback.
+('open', 3, 'nominal', 10240) available=4203184 required=4385848 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4061424 required=4131368 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4141196 required=4182116 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4092300 required=4113564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4078320 required=4105868 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4084556 required=4105172 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4100696 required=4104032 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4129320 required=4146640 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4084648 required=4102076 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4145384 required=4169032 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4188620 required=4306720 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3980892 required=4058212 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3977476 required=4049184 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4022716 required=4089796 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4005472 required=4045624 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4052048 required=4088032 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4009536 required=4044840 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4051512 required=4111292 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3977696 required=4043704 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4057296 required=4110644 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4293204 required=4373944 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4028368 required=4110636 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4010956 required=4103700 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4050888 required=4143556 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3971356 required=4083220 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4027196 required=4124396 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4025520 required=4080244 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4091460 required=4147200 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4009468 required=4079480 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3998348 required=4079244 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4286556 required=4368796 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4050912 required=4180180 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4010424 required=4102196 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4070564 required=4140084 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4022328 required=4095220 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3994452 required=4094956 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3985796 required=4094500 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4005120 required=4093920 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4051964 required=4136496 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4006056 required=4093116 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4062524 required=4159592 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=5093192 required=5205992 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4210244 required=4383248 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4186620 required=4383032 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4277428 required=4383004 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4258272 required=4382936 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4243184 required=4382884 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4247732 required=4382680 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4138520 required=4310844 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4160232 required=4305196 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4187892 required=4304892 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4190680 required=4304640 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4163616 required=4304576 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4154056 required=4304552 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3814392 required=4459240 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3823300 required=4453160 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3834792 required=4452916 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3833852 required=4457092 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3828244 required=4456008 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3828236 required=4455288 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4041144 required=4240216 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4056584 required=4239856 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4091248 required=4239572 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4064920 required=4239348 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4097832 required=4239348 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4070176 required=4239268 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3995600 required=4198756 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4036292 required=4198620 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4020908 required=4198460 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4003956 required=4198452 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4049484 required=4198416 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4021568 required=4189188 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3972716 required=4186792 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3939780 required=4181460 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3960040 required=4181008 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3980748 required=4181044 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3988532 required=4181012 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4605588 required=4828516 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4130052 required=4380280 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4161968 required=4380080 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4173588 required=4379604 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4154184 required=4379560 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4152164 required=4379256 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4123736 required=4368732 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4127720 required=4365560 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4122248 required=4365404 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4124860 required=4365384 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4108844 required=4365352 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4106800 required=4365312 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4111612 required=4360132 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4118968 required=4359760 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4100824 required=4359612 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4079140 required=4359612 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4114968 required=4359636 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4097592 required=4359600 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4091792 required=4352904 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4095620 required=4352584 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4027652 required=4352512 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4094560 required=4352504 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4091620 required=4352360 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4890152 required=5202296 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4359584 required=4639512 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4068928 required=4384132 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4087996 required=4378564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4080856 required=4378412 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4095268 required=4378388 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4063944 required=4378344 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4103148 required=4378292 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4000044 required=4308856 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3986012 required=4308164 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4028488 required=4308028 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4030476 required=4308016 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4005076 required=4308036 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4017920 required=4307976 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4029796 required=4307672 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3934932 required=4242256 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3963512 required=4242140 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3937540 required=4241940 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3931836 required=4241920 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3951360 required=4241852 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3923924 required=4241756 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3877020 required=4238356 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3903856 required=4232792 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3927580 required=4232788 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3912180 required=4232772 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3928420 required=4232724 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3901668 required=4232564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3881656 required=4232492 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3837272 required=4197988 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3869516 required=4197916 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3863252 required=4197760 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3885272 required=4197672 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3860536 required=4197512 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3805428 required=4197508 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3874916 required=4197448 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3848676 required=4181388 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3856060 required=4181320 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3813932 required=4178352 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3796496 required=4178328 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3842176 required=4178176 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3834488 required=4178092 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4131960 required=4628192 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4062360 required=4376924 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4102088 required=4376780 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4118748 required=4376756 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4027024 required=4376492 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4080552 required=4376296 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4097716 required=4376176 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4020056 required=4370776 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4065100 required=4365308 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4054928 required=4365292 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4061132 required=4365268 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4067644 required=4365232 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4050796 required=4365168 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4039868 required=4358460 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4036808 required=4358400 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4028572 required=4358132 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4032132 required=4357720 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4006180 required=4357704 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4031700 required=4357696 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4020508 required=4357320 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3966184 required=4343744 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3952584 required=4343608 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3992104 required=4343588 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3967248 required=4343324 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3924312 required=4343312 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3945824 required=4343060 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4755068 required=5188564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4229624 required=4615372 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3873680 required=4356440 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3961868 required=4356328 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3983808 required=4356276 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3945988 required=4356252 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3884724 required=4356200 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3886540 required=4355756 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3828296 required=4289736 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3818872 required=4288944 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3804288 required=4288560 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3791648 required=4288456 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3774768 required=4288456 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3763736 required=4288428 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3803840 required=4184464 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3679956 required=4242256 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3708916 required=4242188 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3714260 required=4241996 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3710832 required=4241876 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3694880 required=4241732 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3691860 required=4241660 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3689256 required=4208604 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3690692 required=4208420 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3712796 required=4208016 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3724480 required=4207908 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3676848 required=4207876 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3670712 required=4207852 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3789280 required=4245112 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3589168 required=4154792 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3616872 required=4154776 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3644664 required=4154708 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3649940 required=4154568 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3605784 required=4154564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3606376 required=4154568 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3606252 required=4158144 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3648980 required=4157992 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3651976 required=4157988 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3644820 required=4157908 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3625524 required=4157912 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3585392 required=4157908 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3585288 required=4157908 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3777652 required=4353348 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3770508 required=4352896 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3811380 required=4352752 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3799152 required=4352692 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3805484 required=4352672 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3821288 required=4352608 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3822800 required=4344996 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3812508 required=4333812 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3770012 required=4333212 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3681008 required=4333128 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3648492 required=4332952 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3684216 required=4332508 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3705456 required=4332456 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3735236 required=4318828 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3710052 required=4318468 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3719132 required=4318388 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3743152 required=4318308 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3760576 required=4318304 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3726632 required=4318284 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3723852 required=4310460 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3698200 required=4307464 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3684872 required=4306940 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3647280 required=4306620 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3654648 required=4306612 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3672756 required=4306044 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3632780 required=4306040 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4661768 required=5198716 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3743916 required=4357800 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3753180 required=4355376 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3722316 required=4354860 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3712004 required=4354604 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3699032 required=4354580 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3651012 required=4354544 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3647228 required=4354512 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3589300 required=4285336 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3605244 required=4282408 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3614568 required=4282408 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3645536 required=4282400 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3636984 required=4282396 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3630676 required=4282336 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3657616 required=4238812 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3573752 required=4233896 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3567852 required=4233252 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3570476 required=4233080 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3577336 required=4232736 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3580156 required=4232724 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3509216 required=4232716 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3630996 required=4212824 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3569192 required=4210220 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3570428 required=4210004 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3584936 required=4209952 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3592616 required=4209944 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3587868 required=4209904 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3551776 required=4209752 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3509968 required=4170680 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3376056 required=4170520 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3309004 required=4170484 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3318276 required=4170248 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3318256 required=4170252 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3532684 required=4170228 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3531712 required=4163512 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3522264 required=4155480 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3525132 required=4155332 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3484300 required=4155276 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3413668 required=4155092 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3444004 required=4155044 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3466648 required=4155008 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3701612 required=4374848 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3685504 required=4361832 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3641564 required=4361144 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3684188 required=4361080 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3683116 required=4361004 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3684140 required=4360792 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3710448 required=4360620 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3697996 required=4347404 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3679900 required=4346988 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3662832 required=4346864 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3699280 required=4346848 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4872784 required=4998396 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4001076 required=4490540 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3831520 required=4373716 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3870372 required=4351648 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3826564 required=4345796 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3855208 required=4341728 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3843332 required=4341584 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3833084 required=4341168 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3977396 required=4340836 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3949992 required=4339032 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3925836 required=4338952 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3944056 required=4338564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3966908 required=4338564 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3941844 required=4338376 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3967500 required=4338348 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3896780 required=4338580 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4786056 required=5206660 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4812052 required=5266228 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3912328 required=4348468 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3692732 required=4150004 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3591896 required=4082424 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3573668 required=4121708 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3579704 required=4076180 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3596676 required=4142272 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3555016 required=4074256 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3524916 required=4073748 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3511576 required=4116156 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3528912 required=4072628 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3584056 required=4139636 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=3814536 required=4352736 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4293592 required=4786880 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'nominal', 10240) available=4272080 required=4034004 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: c0faac70c96f48738722f1c1a75de3b2
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 59.628s
+CPU time consumed: 13min 57.581s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('open', 3, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p3/nominal/step_000010240/episodes.json
+('open', 3, 'nominal', 20480) available=4657644 required=4126688 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 29a9e3baaa9e4cc2a9cd9245ebb7aa0b
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 11.007s
+CPU time consumed: 13min 8.769s
+Memory peak: 288.0K
+Memory swap peak: 0B
+('open', 3, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p3/nominal/step_000020480/episodes.json
+('open', 3, 'push960', 10240) available=4404424 required=3947940 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: d2023d988ea14c1abf9764f164b3ace9
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 46ms
+CPU time consumed: 46ms
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 3, 'push960', 10240) available=3727420 required=3913172 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 10240) available=3779932 required=3904804 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 10240) available=4398280 required=3942892 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: d3b4a800e0784fe8a842dc13715ca27d
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 55.340s
+CPU time consumed: 13min 52.999s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('open', 3, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p3/push960/step_000010240/episodes.json
+('open', 3, 'push960', 20480) available=3975232 required=3838880 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 9615c3aa17d04826946369fbedcae40f
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 45ms
+CPU time consumed: 45ms
+Memory peak: 256.0K
+Memory swap peak: 0B
+('open', 3, 'push960', 20480) available=3374336 required=3900500 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3628856 required=4227012 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3444780 required=4029252 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3415456 required=3948648 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3352432 required=3981736 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3329628 required=3934500 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3379072 required=4000364 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3333188 required=3931036 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3437848 required=3930704 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3426204 required=3972996 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3397712 required=3929464 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=4473900 required=4965276 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3576952 required=4025172 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3504316 required=3938824 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3483572 required=3999540 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3470352 required=3930060 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3554460 required=3929300 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=3567036 required=3971772 pressure=0.0 worker_limit=672 MiB
+('open', 3, 'push960', 20480) available=4234224 required=3860488 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 2fda91a6e81d4171a4d3d0660897c725
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 45ms
+CPU time consumed: 45ms
+Memory peak: 792.0K
+Memory swap peak: 0B
+('open', 3, 'push960', 20480) available=4010648 required=3948836 pressure=0.0 worker_limit=672 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 91fbff598707405ea3f963c8a5ad8efc
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 39.261s
+CPU time consumed: 13min 37.132s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('open', 3, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p3/push960/step_000020480/episodes.json
+('curriculum', 3, 'nominal', 10240) available=4538828 required=4133456 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: eff709d08556426987061e1cdf0c556e
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 48ms
+CPU time consumed: 48ms
+Memory peak: 768.0K
+Memory swap peak: 0B
+('curriculum', 3, 'nominal', 10240) available=3912988 required=4239404 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3906840 required=4231236 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3890304 required=4221252 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3893388 required=4212740 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3845188 required=4199220 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3887752 required=4197060 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3866924 required=4196728 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3850848 required=4194424 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3851516 required=4194212 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=4714272 required=5046540 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=4197756 required=4539560 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3820752 required=4226896 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3835640 required=4226468 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3861332 required=4226244 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3812484 required=4226160 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3844288 required=4226024 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3989888 required=4225712 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=4377356 required=4681132 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3862272 required=4162720 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3865440 required=4157348 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3888000 required=4156396 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3893784 required=4155832 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3875332 required=4155012 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3892748 required=4154612 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=4454444 required=4740724 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3785728 required=4117792 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3817260 required=4114520 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3796596 required=4111068 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3804212 required=4107968 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3767616 required=4105336 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3774284 required=4102636 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3727424 required=4067400 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3733324 required=4065864 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3722356 required=4063032 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3747204 required=4059988 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3691956 required=4056968 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3730344 required=4053768 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3696544 required=4040344 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3719216 required=4040084 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3721516 required=4039788 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3723116 required=4039668 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3719040 required=4039440 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3723900 required=4037392 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3684012 required=4037224 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3614328 required=4003988 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3639500 required=4003872 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3663964 required=4003708 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3594096 required=4003560 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3608836 required=4002820 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3629788 required=4002788 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3803528 required=4219252 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3746688 required=4205112 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3805908 required=4204100 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3828356 required=4204020 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3713456 required=4203860 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3706232 required=4203752 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3742516 required=4203656 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3745540 required=4195736 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3743648 required=4195584 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3657764 required=4195164 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3743608 required=4194912 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3738304 required=4194872 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3740524 required=4194632 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3688812 required=4192352 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3693912 required=4183504 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3690640 required=4183288 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3705072 required=4183272 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3678788 required=4183208 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3710316 required=4183068 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3704008 required=4182992 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=3684396 required=4179768 pressure=0.0 worker_limit=672 MiB
+('curriculum', 3, 'nominal', 10240) available=4389680 required=4128168 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 0a9da85f52c141fc98c8e8b7486370bc
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 43.389s
+CPU time consumed: 13min 41.260s
+Memory peak: 3.0M
+Memory swap peak: 0B
+('curriculum', 3, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p3/nominal/step_000010240/episodes.json
+('curriculum', 3, 'nominal', 20480) Unexpected memory limit for dexmv-s19-s06-historical-mapping.service worker_limit=672 MiB
+('curriculum', 3, 'nominal', 20480) giving the waiting S02 cube worker the next allocation
+('curriculum', 3, 'nominal', 20480) available=4980612 required=4956292 pressure=0.0 worker_limit=672 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 511ae3cf60f643418b955a142daea6de
+Warning! D-Bus connection terminated.
+Finished with result: success
+CPU time consumed: 870us
+Memory peak: 508.0K
+Memory swap peak: 0B
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/reproduction/s16_compact_phase_queue.py", line 157, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/reproduction/s16_compact_phase_queue.py", line 152, in main
+    raise RuntimeError(f'S16 panel {panel} exited with {code} before completion')
+RuntimeError: S16 panel ('curriculum', 3, 'nominal', 20480) exited with 0 before completion
+('curriculum', 3, 'nominal', 20480) available=6185888 required=4672412 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 247a1306b27246be9809c6d76224b4b6
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 15min 21.336s
+CPU time consumed: 15min 18.890s
+Memory peak: 508.0K
+Memory swap peak: 0B
+('curriculum', 3, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p3/nominal/step_000020480/episodes.json
+('curriculum', 3, 'push960', 10240) available=4657212 required=4332280 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: d8b6d4e76d5a4315828ad2157f9144b9
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 7min 43.842s
+CPU time consumed: 7min 41.424s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('curriculum', 3, 'push960', 10240) available=7706596 required=2916352 pressure=0.31 worker_limit=672 MiB
+('curriculum', 3, 'push960', 10240) giving the waiting S02 cube worker the next allocation
+('curriculum', 3, 'push960', 10240) available=7311272 required=6851196 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 3080f53abe904e4f9a08fee2070fe0df
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 6min 44.792s
+CPU time consumed: 6min 42.090s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('curriculum', 3, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p3/push960/step_000010240/episodes.json
+('curriculum', 3, 'push960', 20480) available=5683268 required=3499168 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 916f24ffd7d449f3a65d2b62a3cec3c1
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 14min 17.471s
+CPU time consumed: 14min 15.228s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('curriculum', 3, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p3/push960/step_000020480/episodes.json

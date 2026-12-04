@@ -1,0 +1,32 @@
+residual available=6109764 required=4802752 pressure=0.0
+residual available=6120540 required=4802740 pressure=0.0
+residual available=6131716 required=4802732 pressure=0.0
+Starting registered training ['scripts/run_s19_s16_curriculum.py', '--series', 'approach-wide', '--arm', 'residual']
+residual Wide approach S16_C02_near_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Wide approach S16_C03_approach_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+Peak charged bytes 1199349760
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 1207816192
+memory.swap.current 0
+residual completed residual/S16_C03_approach_s170101/summary.json
+ppo available=5805544 required=5487184 pressure=0.0
+ppo available=5792964 required=5487144 pressure=0.0
+ppo available=5789584 required=5487004 pressure=0.0
+Starting registered training ['scripts/run_s19_s16_curriculum.py', '--series', 'approach-wide', '--arm', 'ppo']
+ppo Wide approach S16_C02_near_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Wide approach S16_C03_approach_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+Peak charged bytes 1286180864
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 1302028288
+memory.swap.current 0
+ppo completed S16_C03_approach_s170101/summary.json

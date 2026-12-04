@@ -1,0 +1,443 @@
+{
+  "fit_sha256": "06f369fce821fb0fe41297841fbb5f1d6426739e84dd4f4f146b7378ef50f2de",
+  "phase_labels_sha256": "04146a1f61b0b0733ae44e62717afe5b022d1d896f2cddd3888e715075fadf2a",
+  "archived_interruption": {
+    "job": "soft/phase_bc",
+    "last_committed_step": 0,
+    "planned_steps": 10240,
+    "retry_steps": 2560
+  },
+  "groups": {
+    "training": {
+      "rigid/early_smoke": {
+        "source": "development/rigid_smoke",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "residual",
+          "seed": 0,
+          "start": 1000,
+          "count": 2,
+          "steps": 1280,
+          "evals": 2,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "young": null,
+          "friction": 1.35,
+          "timestep": 0.002,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "dataset": null
+        },
+        "parent": null,
+        "mode": "original",
+        "model_sha256": "62ac0e0c1014acf45f478dea2707a60e81c8915aa5fad2ab8289884d386d5443",
+        "archived": {
+          "steps": [
+            0,
+            1280
+          ],
+          "success": [
+            1.0,
+            1.0
+          ],
+          "curve": {
+            "first": 1.0,
+            "last": 1.0,
+            "max": 1.0,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 1280,
+            "n_checkpoints": 2,
+            "auc": 1.0
+          },
+          "cases": [
+            1000,
+            1001
+          ]
+        }
+      },
+      "soft/early_smoke": {
+        "source": "development/soft_smoke",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "residual",
+          "seed": 0,
+          "start": 1200,
+          "count": 2,
+          "steps": 1280,
+          "evals": 2,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "dataset": null
+        },
+        "parent": null,
+        "mode": "original",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": {
+          "steps": [
+            0,
+            1280
+          ],
+          "success": [
+            1.0,
+            1.0
+          ],
+          "curve": {
+            "first": 1.0,
+            "last": 1.0,
+            "max": 1.0,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 1280,
+            "n_checkpoints": 2,
+            "auc": 1.0
+          },
+          "cases": [
+            1200,
+            1201
+          ]
+        }
+      },
+      "soft/hold_only": {
+        "source": "development/soft_hold_only_s0",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "residual",
+          "seed": 0,
+          "start": 1300,
+          "count": 4,
+          "steps": 5120,
+          "evals": 3,
+          "issue_push": 0.8,
+          "train_push": 0.8,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "residual_after": 5.7,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "dataset": null
+        },
+        "parent": null,
+        "mode": "original",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": {
+          "steps": [
+            0,
+            2560,
+            5120
+          ],
+          "success": [
+            0.75,
+            0.75,
+            0.75
+          ],
+          "curve": {
+            "first": 0.75,
+            "last": 0.75,
+            "max": 0.75,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 2560,
+            "n_checkpoints": 3,
+            "auc": 0.75
+          },
+          "cases": [
+            1300,
+            1301,
+            1302,
+            1303
+          ]
+        }
+      },
+      "soft/phase_bc": {
+        "source": "development/soft_bc_phase_only_s0",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "bc",
+          "seed": 0,
+          "start": 1200,
+          "count": 4,
+          "steps": 10240,
+          "evals": 3,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "residual_after": 0.0,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "bc_phase_only": true,
+          "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/soft/demo_0.0/demonstrations.npz"
+        },
+        "parent": null,
+        "mode": "original",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": {
+          "steps": [
+            0
+          ],
+          "success": [
+            0.5
+          ],
+          "curve": null,
+          "cases": [
+            1200,
+            1201,
+            1202,
+            1203
+          ]
+        }
+      },
+      "soft/phase_bc_retry": {
+        "source": "development/soft_bc_phase_only_retry_s0",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "bc",
+          "seed": 0,
+          "start": 1200,
+          "count": 4,
+          "steps": 2560,
+          "evals": 2,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "residual_after": 0.0,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "bc_phase_only": false,
+          "dataset": null
+        },
+        "parent": "soft/phase_bc/step_000000000/params.pkl",
+        "mode": "original",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": {
+          "steps": [
+            0,
+            2560
+          ],
+          "success": [
+            0.5,
+            0.5
+          ],
+          "curve": {
+            "first": 0.5,
+            "last": 0.5,
+            "max": 0.5,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "first_threshold_step": null,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 2,
+            "auc": 0.5
+          },
+          "cases": [
+            1200,
+            1201,
+            1202,
+            1203
+          ]
+        }
+      },
+      "rigid/recovery_early_smoke": {
+        "source": "development/rigid_smoke",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "residual",
+          "seed": 0,
+          "start": 1000,
+          "count": 2,
+          "steps": 1280,
+          "evals": 2,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "young": null,
+          "friction": 1.35,
+          "timestep": 0.002,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "dataset": null
+        },
+        "parent": null,
+        "mode": "recovery",
+        "model_sha256": "62ac0e0c1014acf45f478dea2707a60e81c8915aa5fad2ab8289884d386d5443",
+        "archived": null
+      },
+      "soft/recovery_early_smoke": {
+        "source": "development/soft_smoke",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "residual",
+          "seed": 0,
+          "start": 1200,
+          "count": 2,
+          "steps": 1280,
+          "evals": 2,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "dataset": null
+        },
+        "parent": null,
+        "mode": "recovery",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": null
+      },
+      "soft/recovery_hold_only": {
+        "source": "development/soft_hold_only_s0",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "residual",
+          "seed": 0,
+          "start": 1300,
+          "count": 4,
+          "steps": 5120,
+          "evals": 3,
+          "issue_push": 0.8,
+          "train_push": 0.8,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "residual_after": 5.7,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "dataset": null
+        },
+        "parent": null,
+        "mode": "recovery",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": null
+      },
+      "soft/recovery_phase_bc": {
+        "source": "development/soft_bc_phase_only_s0",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "bc",
+          "seed": 0,
+          "start": 1200,
+          "count": 4,
+          "steps": 10240,
+          "evals": 3,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "residual_after": 0.0,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "bc_phase_only": true,
+          "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_development/phase_bc_labels/demonstrations.npz"
+        },
+        "parent": null,
+        "mode": "recovery",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": null
+      },
+      "soft/recovery_phase_bc_retry": {
+        "source": "development/soft_bc_phase_only_retry_s0",
+        "settings": {
+          "plan": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/inputs/grasp_plan.json",
+          "method": "bc",
+          "seed": 0,
+          "start": 1200,
+          "count": 4,
+          "steps": 2560,
+          "evals": 2,
+          "issue_push": 0.0,
+          "train_push": 0.0,
+          "jitter": 0.002,
+          "preload": 0.5,
+          "residual_after": 0.0,
+          "young": 10000.0,
+          "damping": 0.00025,
+          "friction": 1.35,
+          "timestep": 0.001,
+          "course": 1.0,
+          "workers": 1,
+          "std": null,
+          "learning_rate": 3e-05,
+          "bc_updates": 3000,
+          "bc_phase_only": false,
+          "dataset": null
+        },
+        "parent": "soft/recovery_phase_bc/step_000000000/params.pkl",
+        "mode": "recovery",
+        "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+        "archived": null
+      }
+    },
+    "heldout": {}
+  }
+}

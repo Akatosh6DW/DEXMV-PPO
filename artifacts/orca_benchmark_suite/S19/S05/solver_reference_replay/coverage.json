@@ -1,0 +1,131 @@
+{
+  "complete": true,
+  "verified_cases": 11,
+  "expected_cases": 11,
+  "case_summaries": {
+    "P18_solver_ablation/noslip_0": {
+      "paired_seeds": 4,
+      "paired_controls": 1,
+      "comparison_sha256": "87786a5f10c2ac3ce2b9d0923fb41c0ff1338acb5099da0b13578e69053da354",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        18.8,
+        18.8
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P18_solver_ablation/noslip_1": {
+      "paired_seeds": 4,
+      "paired_controls": 1,
+      "comparison_sha256": "10ad7c94bd3e527835415cec7332818131e31c840fabd3972548a039f5f2497c",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        2.0,
+        2.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P18_solver_ablation/noslip_5": {
+      "paired_seeds": 4,
+      "paired_controls": 1,
+      "comparison_sha256": "55f43972a4b7e055a095608ce26bced9c0e6e13adf6b6f2c4e6e27ca3c8f773b",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        37.1,
+        37.1
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P18_solver_ablation/noslip_10": {
+      "paired_seeds": 4,
+      "paired_controls": 1,
+      "comparison_sha256": "ae85591f713d2fba4138a4fc1236af411d51ffbe9b04985aaad8b78121229c2f",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        37.1,
+        37.1
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P19_impratio_ablation/impratio_1": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "3b958b613b2469d8a67120c43d45b15ab281bd53d8c19c7fb1b33dc7e32de4be",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        18.8,
+        18.8
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P19_impratio_ablation/impratio_2": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "c5e50c20e4dec31612fe6b2424099af9359bbe6eac318ab46d41bc0d5ec19e2f",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        36.35,
+        36.35
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P19_impratio_ablation/impratio_5": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "5a187ca200422d12ea2ec1afacb13d3cea1f35d9bcc0da05cb62d7d785499126",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        9.275,
+        9.275
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P19_impratio_ablation/impratio_10": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "c18e7e7667ffe32d2c93f5300188e11ed79da10a342582400fdec2edc7f75de2",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P20_impratio_narrow/impratio_2.2": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "5bd05a0742a493cc0696795265f0612988179875e941c0abb407fef453152861",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        37.1,
+        37.1
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P20_impratio_narrow/impratio_2.5": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "634a4f24a1cdc28dddc16af50de96abb50410fc1fd556bebd4b38df997d44933",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        37.1,
+        37.1
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P20_impratio_narrow/impratio_3": {
+      "paired_seeds": 4,
+      "paired_controls": 2,
+      "comparison_sha256": "5b315cff716fa39b910f6ffeee02265b51389cf219b90b816e49ef9ffa1972fb",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        37.1,
+        37.1
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    }
+  },
+  "physical_rollouts": 124,
+  "original_calibrations": {},
+  "calibration_rollouts": 0
+}

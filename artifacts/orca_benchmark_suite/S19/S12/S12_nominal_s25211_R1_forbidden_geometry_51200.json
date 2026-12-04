@@ -1,0 +1,150 @@
+{
+  "protocol_sha256": "773b9467ba70e51d89621f23dfa97c9d62a411f903d527b3d6349a4f2dbe6c0d",
+  "checkpoint_sha256": "c41781a629b556f41ebccb8c5ff47258398e790d29b90abfb2e83d907a05607c",
+  "arm": "recovery_R1_s25211",
+  "online_steps": 51200,
+  "scope": "Nominal batch previews with post-release violations",
+  "verified_state_fields": [
+    "qpos",
+    "qvel",
+    "ctrl",
+    "mocap",
+    "mocap_quat",
+    "vertices",
+    "forbidden_force_n"
+  ],
+  "cases": {
+    "260008": {
+      "trace_sha256": "3e75add4933f937f30566f4dda540a5322e25b7a20389e483a4e1fc6ac97f400",
+      "first_affected_frame_sec": 12.700000000000001,
+      "replayed_control_intervals": 254,
+      "archived_force_n": 0.06013577803969383,
+      "peak_substep": {
+        "time_sec": 12.699999999997079,
+        "forbidden_force_n": 0.0601357777890618,
+        "contacts": [
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.054665211328170676,
+              0.020849167925379122,
+              0.5409809992865463
+            ],
+            "inward_normal_component": 0.18402892154137623,
+            "force_n": 0.02005861040523563,
+            "reason": "nonpad_finger_surface"
+          },
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.05466522528008763,
+              0.020849170269982457,
+              0.5409809377539108
+            ],
+            "inward_normal_component": 0.1840209221666575,
+            "force_n": 0.020035801130278082,
+            "reason": "nonpad_finger_surface"
+          },
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.05466522468752093,
+              0.020849169913296828,
+              0.540980944625524
+            ],
+            "inward_normal_component": 0.1840218346386601,
+            "force_n": 0.020041366253548094,
+            "reason": "nonpad_finger_surface"
+          }
+        ]
+      }
+    },
+    "260016": {
+      "trace_sha256": "a44b9d0a5e6f8d8165f72434354b023e83f272ee7fd86cc0107891455d05e63d",
+      "first_affected_frame_sec": 12.100000000000001,
+      "replayed_control_intervals": 242,
+      "archived_force_n": 0.06030493229627609,
+      "peak_substep": {
+        "time_sec": 12.099999999998477,
+        "forbidden_force_n": 0.06030493281130861,
+        "contacts": [
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.054865419988224855,
+              0.020261739567168598,
+              0.5420348783989092
+            ],
+            "inward_normal_component": 0.17674903677102705,
+            "force_n": 0.020114638305727746,
+            "reason": "nonpad_finger_surface"
+          },
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.054865434310373815,
+              0.020261741912053814,
+              0.5420348167344107
+            ],
+            "inward_normal_component": 0.17674102735045769,
+            "force_n": 0.020092508478086683,
+            "reason": "nonpad_finger_surface"
+          },
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.05486543370059869,
+              0.0202617415667796,
+              0.5420348237511803
+            ],
+            "inward_normal_component": 0.17674195929560543,
+            "force_n": 0.020097786027494183,
+            "reason": "nonpad_finger_surface"
+          }
+        ]
+      }
+    },
+    "260040": {
+      "trace_sha256": "9c53737a7a2a09e82e8286603c1fca4c04a4e1ef2200f9188a8edca484efe736",
+      "first_affected_frame_sec": 7.6000000000000005,
+      "replayed_control_intervals": 152,
+      "archived_force_n": 0.04039180651307106,
+      "peak_substep": {
+        "time_sec": 7.6000000000071894,
+        "forbidden_force_n": 0.04039180754319502,
+        "contacts": [
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.05649142160988889,
+              0.020355199324433394,
+              0.5366773799698353
+            ],
+            "inward_normal_component": 0.20533839803231352,
+            "force_n": 0.020265565486750417,
+            "reason": "nonpad_finger_surface"
+          },
+          {
+            "geom": "orca_index_base_proxy_fit_01",
+            "body": "right_I-AP-R_d95d02d1",
+            "point_world_m": [
+              0.056491469005352145,
+              0.020355226983895372,
+              0.5366771452752988
+            ],
+            "inward_normal_component": 0.20530804765026256,
+            "force_n": 0.020126242056444605,
+            "reason": "nonpad_finger_surface"
+          }
+        ]
+      }
+    }
+  }
+}

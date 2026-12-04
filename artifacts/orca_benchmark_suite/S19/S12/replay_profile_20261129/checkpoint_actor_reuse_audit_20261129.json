@@ -1,0 +1,1879 @@
+{
+  "training_seed": 25211,
+  "compared": "Original S12 archive vs S19 CPU replay checkpoints, deterministic action mean only",
+  "registered_evaluation_plan_sha256": "7e1d54355aec95043058978621d7dd6261a00c84e382d042a790d1b32c56d746",
+  "records": [
+    {
+      "method": "guided",
+      "step": 0,
+      "checkpoint_sha256": [
+        "8ff4ded30256b74a64ef0ba0f47857d19f37c2f14cb6829df1b1b412a31d6f5a",
+        "8a19192aa6db069a4df535a048fe02447352c603d3f2028485f85bd8892ad40e"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 384,
+          "max_abs_difference": 0.00017693638801574707,
+          "exact_bytes": false,
+          "sha256": [
+            "3c2081656567973e4bf9b6185fd107c5a49dcb16220f3bf7187e8e6d3c685dc6",
+            "7d68dacd72a858c7bbab111936354be675e94ed39efe6c778a35e8599acb2b08"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 9.047985076904297e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "0ecd607166a39d58c9a58585725448e3a177b151a2615d4d413aa1f6da349c42",
+            "0834faa5d53321fd8e6617f60ad17307e1b445cbfd028056309d81aa93462175"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16381,
+          "max_abs_difference": 0.0016156435012817383,
+          "exact_bytes": false,
+          "sha256": [
+            "64a2244c7f2525f578a9c21a46f2c2dad1c5c1c80c83a5c24754b4625d8770f3",
+            "c25fd74ee381272f190a3e158ec85cd4f276f80dc2be64d470063b9a48ad2e20"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.00019569694995880127,
+          "exact_bytes": false,
+          "sha256": [
+            "0bc4e96baae4ce76a7a1235624ab29598c20ab3cc19598bd5c8d40124ba7b6f7",
+            "8b4162fb6aa0c9d908d66cd32563075a2d9cd23f4aadf6a894b9cd70b8f795c4"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 1408,
+          "max_abs_difference": 0.0006020106375217438,
+          "exact_bytes": false,
+          "sha256": [
+            "2888dc7c6505c5b2c36d9e8f20b09e8e4f824268355816bf5fedf20d0d3949b5",
+            "ccc4c93825d1852b5f0f3e4601f619e97e1068ca10aabae2e981e6bf91e42cae"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 11,
+          "max_abs_difference": 2.562999725341797e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "89dd234368dbe4c7cfce535cb3932b2b742f38a113e9e9785279b6a0eeb3fd4c",
+            "ca15928ffff0db00426f7302c5b88a2e63e37d77e7a6e6254f3ec6f496c1f5fd"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "guided",
+      "step": 10240,
+      "checkpoint_sha256": [
+        "1701870598acd96e9f69962d500c8d49870ef0f9f9055288ddef32c3a547b7df",
+        "57325db81c6ac4e91844ecd983b426550aab867f77001e5bd3c7b7ac2259296f"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11904,
+          "max_abs_difference": 0.0029882907401770353,
+          "exact_bytes": false,
+          "sha256": [
+            "bd8056bca2efacf0ae8ab8a9f6f596034515180ee708e0200b46e74edbe9338f",
+            "0af2aea74d87d69d5d4f859e377f8e8a6b50f79fb830fce9524063971aa0466d"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.000257859006524086,
+          "exact_bytes": false,
+          "sha256": [
+            "2cdd57859a38c72f5d30308af361864b3d677a380258b633614af7ef01f1972f",
+            "bace47b6dc885f9208eb19e33cf4f7aca55cd8643e7bc79e1bee13e0d3ef7045"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.001444101333618164,
+          "exact_bytes": false,
+          "sha256": [
+            "2d738d91fd63403bf8fbe5b187bda2af62045be50ee1c54fca9e4faf41c397b0",
+            "f0bb2732607ead52cee0cbb02a0ea872f562411158faab51a36a4513aec11aa1"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0003172457218170166,
+          "exact_bytes": false,
+          "sha256": [
+            "7588e0f13adc7730da207bd594faf7f4a5248daa4d990c53a94500a5d2d973e6",
+            "9746e8d118cfd791b2003e7429101d960431a99a07f091c8b6833d8b9e4c685d"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0011700321920216084,
+          "exact_bytes": false,
+          "sha256": [
+            "f8b9f0170448f816d3ce71c636602cf4aa7a046318072bfbf01da9d3f0f4ec77",
+            "91b10c2d3dd56480d6c9d2085b19ac7a404c247f807c2ba5feb6eaa8b96ffd46"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0003210410359315574,
+          "exact_bytes": false,
+          "sha256": [
+            "45441674930a7963cf6173d996b363e0c55fd16b4bb03e645f5a93fc3625fd7f",
+            "6eaeb4fd2182730a61c60e67c03dcc5b659bca05909180faf986102e09944a0a"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "guided",
+      "step": 20480,
+      "checkpoint_sha256": [
+        "c38abc04c5298ae2b7bb20c5a8c07203340802b651d5ed0bc803a7eae20d24af",
+        "7971fedc4d83bab50080ae592c2d28422bf88a6171fb77a9dcc5f1b8f5b09f46"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11904,
+          "max_abs_difference": 0.0048395018093287945,
+          "exact_bytes": false,
+          "sha256": [
+            "57da66eded015ca168dbe92a076270e425d869e1dca89b797d3f6db504319894",
+            "16e2269c27d21fa9ab9a832c905f068457b2c406b9709fc9906d8218f5775a88"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.000609617680311203,
+          "exact_bytes": false,
+          "sha256": [
+            "a2eeeef330f2b31700a1d6219f2b0b93b8f129bd9a53ed4cbf927c8ffbd67b8c",
+            "d1240fc6514434c2daa562573ff9cd984700a24ba5c5bf243d0e62136e4d6700"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0021914243698120117,
+          "exact_bytes": false,
+          "sha256": [
+            "ada7666dc413850bc4894ef7f8531c960e8ec4764d84b92e6aa5b8897563d789",
+            "75273ff5c620ed69bdfac7ecd4bd7258d252a082d085dbafb5b3d5737d2d3907"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0005702078342437744,
+          "exact_bytes": false,
+          "sha256": [
+            "fadeaf5b5fa2aa4860fecc4a6476a4fc936d008abe44fc45c0ccdf222058a48f",
+            "11aff4b646bb2ad27e975fd1e4d290e6380cdf80fb4b014a804b6cd2979d972b"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0017647668719291687,
+          "exact_bytes": false,
+          "sha256": [
+            "ad1a74657e65ca87f413b213f76df7d14fab986604c2bb0c71775a9a53ca2222",
+            "d6d206fcf9db5bef17d18a3e985ec962032362c9778585eab4b5b2a06ab52fac"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0008251302060671151,
+          "exact_bytes": false,
+          "sha256": [
+            "b2811d3be8a0d88e0ce5f3a41a3c4673befc63f2cc86582787874a3142e45f23",
+            "13e25db3e27dc5aaec6e174fbc2de623255c66b6698120bba179376e32c34e29"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "guided",
+      "step": 30720,
+      "checkpoint_sha256": [
+        "b016744033e4f9954275022322b71716ffbf2bc3ecb24e51e52bddaa424dce13",
+        "49034c9cf55a0145b61634a7dc8b9d3c774dd3b7c001ac3a5f451a6110cb08eb"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11904,
+          "max_abs_difference": 0.0059061357751488686,
+          "exact_bytes": false,
+          "sha256": [
+            "cea86894b576e36a9a391c6ae3cd3c477ef0153b4893b7ec9f30119be80fdbc1",
+            "ac02bc1b926ddc8f6ca69cfb30e63ee19d044aca74fded4dce59a7a4a4770f0b"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0008725598454475403,
+          "exact_bytes": false,
+          "sha256": [
+            "c97d4a6a48a0d19406dedb234410398d8735a4ab8ef1d484ac30f7adae45a781",
+            "baeb1fc925bb57096e0a4fbc09ccda81b2ed680cb91972a924dcddfdf0bf4519"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.002921164035797119,
+          "exact_bytes": false,
+          "sha256": [
+            "b2421fcaf23283be1c11a1f2263926824538cc11f59b10cd5976a9bbf9cf05b8",
+            "e737a6f9fc58f3c00658a5fd6f788fa2b9dbaf501525c433f4f93d1cb2014547"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0009307861328125,
+          "exact_bytes": false,
+          "sha256": [
+            "ef4c1499a3732d2b5b774cd7e0322cb2bbb02b3a2dc4e4d88d823e4283d314e9",
+            "ca27a4b7f4fb67987f826dfd7bda9c90cfde152b4a03163768395ffc32fd996f"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.002590990625321865,
+          "exact_bytes": false,
+          "sha256": [
+            "d2425425b6689eb2010fb96b09e1cace27669e3809d3e059aad41a934b804b4a",
+            "cc8f6c4ee339f4367532af2766cb4d72401602b783106132ff251ab3269a6ef6"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0012612364953383803,
+          "exact_bytes": false,
+          "sha256": [
+            "4c049897bb1b7f7aa6a0ed3f6afda10769373c37334498da60e67f80d4a3a458",
+            "e92adac0e86ef0ee7124c20544a7412a5dbe1fe5f57606465683af7a1200d3af"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "guided",
+      "step": 40960,
+      "checkpoint_sha256": [
+        "eb9de8ae2b774b345123224cf64d211163879b681354c06c3d12a2fedbda179a",
+        "94fe431e3af7e610d8a346837ef61a701b3a17d05bb2cf6b06445462a7c764bf"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11904,
+          "max_abs_difference": 0.005760383792221546,
+          "exact_bytes": false,
+          "sha256": [
+            "ace7d15653e0162e2444272a86743e56d0c16dc5b8ea17bf973657c7116e1941",
+            "248b8e3e82407499783e290e01d8e54092bf0abb5d6b40334ef1202bcb06bae3"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0006108544766902924,
+          "exact_bytes": false,
+          "sha256": [
+            "79c0c3ebc38b181fb56a9a96b9f74c38ff6e888e8330cc189b2f106e79504984",
+            "794b2896286542a99c258c299a12a0e1d9ac149dc46bdb0fb4d27091f216d05f"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0036390945315361023,
+          "exact_bytes": false,
+          "sha256": [
+            "8de3d6f168ea37307a4f5f2194ceec72437e96e23806439f0030600be57d218c",
+            "f9bf0a8098c45b50027858410997ae7d39fe631e0e167e4b962846067d56cd35"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0006991848349571228,
+          "exact_bytes": false,
+          "sha256": [
+            "c253760d46ae77935db5873053105b66c861b677539769fe5721734d02d51d6d",
+            "be95861a0746ead8e1b2b86a867c2499da14a274b3df6445a35e994a78703158"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0031804279424250126,
+          "exact_bytes": false,
+          "sha256": [
+            "ab3e5640da45ed6714526f888a5b585455931e4f1a5fdb3b9cb310023b26fd3a",
+            "23cf61931a4ffed89e9d133f16e9372107caa50566e5131bb9b4f68807d7bc20"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0015747698489576578,
+          "exact_bytes": false,
+          "sha256": [
+            "7e2941aa0180969c79e05c3c3fa1895f284ea2556de3aafce12c64f09fabbf70",
+            "bba57dd8fb9edd0b04b1aa858b1ad0f430a61659d50d8e20f6b21af1481ae6e9"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "guided",
+      "step": 51200,
+      "checkpoint_sha256": [
+        "e72efc06af4d2e989f69e5e85e86b8376a573f953b6d53cb8b01273c7dc00779",
+        "1366dbdb8a186094635476495ea28d274fee9ab3716c4fb3b1d2c7d6a0a97e84"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11904,
+          "max_abs_difference": 0.006271076388657093,
+          "exact_bytes": false,
+          "sha256": [
+            "f7566be6aa038d7e548d07b3975ba792b8bcefb643db863bc5288cfd18e12bc6",
+            "87372de39d0dc8577495a0b39ecd751e24cee75bd9807a68ff03a543cebbd159"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0006078556180000305,
+          "exact_bytes": false,
+          "sha256": [
+            "7e807e4f2d21bc503f57b78a4ec44b08727a893dbbffad1d218edbb163dc794e",
+            "32285d9c3b74dec1df0cbcc3a24930354e301e44b27926632db10887ce3d45b0"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.003986045718193054,
+          "exact_bytes": false,
+          "sha256": [
+            "b0c6d38c3cea5c1c0bfa72196c950bd0d5379fea2545e18c230f86a4503d50b3",
+            "fc0f67f49056f67c52cec108cb05e6e29cc094391e6ff049f030c339a9fa5a6a"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0007427986711263657,
+          "exact_bytes": false,
+          "sha256": [
+            "f669c33311fba916c6f67f31e734f4b3985468b3ad5f48cb61e9c60c022b37c6",
+            "060c45e67b10bcf5540402368a2ab67707830bd13e8c2514cf1430debbd31cfe"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.003386835101991892,
+          "exact_bytes": false,
+          "sha256": [
+            "c322d50f791adaa35717f3d4ba5f7ac47e00057e49e004a5e195de6921094a9d",
+            "768fcf3727c798ee1423dbcf781ad4cc0a88594ed57494a955ee7a9bf7174cb7"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0018999278545379639,
+          "exact_bytes": false,
+          "sha256": [
+            "900c980862b0657c63f50704812cb6415d1ae7bb780c4528a174ad75bee57daf",
+            "24857c88abe9497a6667abd9785bdbbfebb517d5ceeda5c4bb367f34c6420f36"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "ppo",
+      "step": 0,
+      "checkpoint_sha256": [
+        "6d5091eee7c9a9b9adde29d087212f71e491650b5b510e5a6cb8c39ba53675ad",
+        "ce4c5937b430cdf136e76f9744dd8adae27a1c5519a4fcb9c9e2cb5e87dd364e"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 10783,
+          "max_abs_difference": 1.4901161193847656e-08,
+          "exact_bytes": false,
+          "sha256": [
+            "68d7b33a4f8ac049ddd740a0d1228b2af53b56db691f9b7a459b4cf7865de6b6",
+            "e746cc83e01aa977c29897a60ac60b8f9fe5f98c2dbd832c32562299491ff908"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 15827,
+          "max_abs_difference": 1.4901161193847656e-08,
+          "exact_bytes": false,
+          "sha256": [
+            "b9dc2702f5067cea2260f6d2b109ea0da41dafbc6823dd5f92b82804788bca61",
+            "e0ab06f725823f6028c289b9bcd15f30f1cd47f981c983a3acc656ddf9de509b"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "e8b31e302d11fbf7da124b537ba2d44f88e165da03c6557e2b0f6dc486e025bb",
+            "e8b31e302d11fbf7da124b537ba2d44f88e165da03c6557e2b0f6dc486e025bb"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 2,
+          "max_abs_difference": 5.960464477539063e-08,
+          "exact_bytes": false,
+          "sha256": [
+            "7618beff6357a7fc971797c691113aa607fdb8fba4482063f729be6657fed0b5",
+            "2be86ade0aa6b53d4c86ddca0468780de65dbddc23883aa56eca407cf0bc41d6"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "ppo",
+      "step": 10240,
+      "checkpoint_sha256": [
+        "d98f15e2cbb58259f8187dd0c2147ccc51b63740619cb62657e69c319df4e7a2",
+        "38456997b7dc69e743e770dfdc380fdea01f7eecd076bd50e7b37e6c199cb542"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11783,
+          "max_abs_difference": 0.0009793564677238464,
+          "exact_bytes": false,
+          "sha256": [
+            "38e95a494738e31656d685a8b0e4d6ed723905f0a9251cbeb8083c1c7259bbce",
+            "230d9785819b05078d1c484b074e4f310f977e8954879603100f3a30b1e2e655"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0004125089035369456,
+          "exact_bytes": false,
+          "sha256": [
+            "e2fd0e015c978e229755575ff6b0d9a80a643a970b0eacfb85695e148d69c7b1",
+            "72f9d5e3a96a599d96b10baabb7bca65db7e408201967edb65550645423dbd44"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0007857233285903931,
+          "exact_bytes": false,
+          "sha256": [
+            "365bed624738fd50271a6f69a77e29a22c763aabd2589457752d335763882d1d",
+            "ac38dd44bd304457ff4d9e5b2d760f7f6beebd0e23e7a5cebee5123361c21b09"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0003321200201753527,
+          "exact_bytes": false,
+          "sha256": [
+            "2832aaf4e41d607bdd9339e4395ccbb8ea5768aa9d68049c517e7b29ad3dda2d",
+            "195c8488c4b78dca3e4d56e470fd837875d2252841dfecb9cd5806ea454fc8d3"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0003629109705798328,
+          "exact_bytes": false,
+          "sha256": [
+            "f63033785d31a1a15ecfa6cd1f7a30a07f1dfbd9688a9eb5fc1d411353341135",
+            "6252f5e34e3ddf16e27dcdab4e1a27a5c8546ce4a2db40bc9ff8b883d47ffe01"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.00020843744277954102,
+          "exact_bytes": false,
+          "sha256": [
+            "94df7912433938c29781392aed1869ec7e00d2291311800d33f2c216052d2259",
+            "5e38da83967d91aedb5addc112cfe825d97887d77c95e37e7394ac51bf7d271c"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "ppo",
+      "step": 20480,
+      "checkpoint_sha256": [
+        "c5a488959daae59c629f7bc5c26466f66d5703e459adbbd64d2d2ff6fae1daaf",
+        "9a6bdbe5539ad884d0fd2190302e0ae960f1077d615a9cb3ca43a8cd564ce130"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11807,
+          "max_abs_difference": 0.002411291003227234,
+          "exact_bytes": false,
+          "sha256": [
+            "9813a80a64baf166b11b33c8f085df61f464326f1dcf545b83dd2d873c661565",
+            "f5c8b4699c9c8faad243cf900b7bc3229564e42d1cf66b2d84b9e282d1edccc4"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0012125937500968575,
+          "exact_bytes": false,
+          "sha256": [
+            "fd439b3d7b313086027cf818d3fe89b6f0ded5474f64201cca2ca93dd88237a6",
+            "4c4f9abafc3fe0b640c34125166da399bf9d2a9d07fb90ac1589a7947e899541"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16383,
+          "max_abs_difference": 0.003114655613899231,
+          "exact_bytes": false,
+          "sha256": [
+            "cdc3b404e91f2df2dc3c98853e337d7f483c5bfe83f918d13070f25c21a4ea56",
+            "310996760dff47cc858d872a8dfe0874ddf7e4e11bccc4a3bc2d260300f1ef92"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0010550057049840689,
+          "exact_bytes": false,
+          "sha256": [
+            "0873ecbd7e2a2a09c7dc9ecb6efac83406e9bfc2ef6c9ef46fad999124bfb751",
+            "6ee6c59b5f363afc7a8e20be7670cdd7fa5a7edf404c789f15cb8dc542448670"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0015801799017935991,
+          "exact_bytes": false,
+          "sha256": [
+            "afc196918914125f929ecf621e8884dadac5db2de8cba5ed8ebb63669255ad8a",
+            "b5741c120d18434fb6be911e2339eefba118604aa16b39a5d0b3cc00736a8de6"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.00048339366912841797,
+          "exact_bytes": false,
+          "sha256": [
+            "4ba1d7e8c16fe235664688f89268db56dc70797519f4fa957fc913952403a3ba",
+            "9d7e12617208524c00bd21bcbbd39d0ecc00a04ce6b56f27aa8221a32ed65b36"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "ppo",
+      "step": 30720,
+      "checkpoint_sha256": [
+        "1b39b0936e7985d844ab35abee838076cea7732b5668b6559ee64fdbe8247b75",
+        "eed6503d50c647b0206e0e4a61b3177eafa7fb079ad5f4c2eec4920c2408cb02"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11807,
+          "max_abs_difference": 0.004068337380886078,
+          "exact_bytes": false,
+          "sha256": [
+            "f76635c7da8c155ff5adf5b8bc6e4dd8b43fe117d4c67bd44ca33278351f9b9c",
+            "0e64d0afc1e81dd22fd5a01f04cbd0ab88d234fe1775d3cae208e3387bc230a9"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0012008666526526213,
+          "exact_bytes": false,
+          "sha256": [
+            "35455872179d91677d77df702c76503f15c22d575bc1a7632983e16d55b1af76",
+            "b6a05b92091ee7bf4aeb9182cc91e2c1e050abac457fcda115dd232d00c5ec3b"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.002843158319592476,
+          "exact_bytes": false,
+          "sha256": [
+            "b81a8e4e1e1b1d56c07091d6b5223d310361b9f11b480f614a6a1cb6ad2e1e18",
+            "574f4fce4b8933ea37ba296b6f4553e480119094b75a52763d74cc0f2c57ff8c"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0011807916453108191,
+          "exact_bytes": false,
+          "sha256": [
+            "90fc0eb9d8232c492e8a4eec6b2a836333f5124a05a6ffbfb3d263aeee5c91da",
+            "309fef9e1effe7a9142c3dd9b15420318b55623a772bdd7405c642d787d2fbd8"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.002012894954532385,
+          "exact_bytes": false,
+          "sha256": [
+            "2107f204fd4e51ae7d387eb06772410a3f93fd3b5772bc7560baefda2ef7fd38",
+            "c66d754258c2c6815ed1258b02efdbcfc416552258adb7899be34c5982b62d17"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0007300972938537598,
+          "exact_bytes": false,
+          "sha256": [
+            "8a0fc10fb40969f0aeb359afff962b103932317d11d3418ca10d615b9a782d60",
+            "c86a47c92c0402e359305c1efa97616fb502e273952724e25d7afc1992a94407"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "ppo",
+      "step": 40960,
+      "checkpoint_sha256": [
+        "dd44de6ad0cdc40a6dfe56e6728e67f3365ebba123007f79b0805fef7f77dfdd",
+        "5020bf9b16ca096203936a8d297d8b5cd957f9218f050b624ebfe45485b7685b"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11807,
+          "max_abs_difference": 0.005331344902515411,
+          "exact_bytes": false,
+          "sha256": [
+            "9bf1051f55df68571041d34d7aeb15e7a2cad744be0b55d63111269b13f222de",
+            "43eb888fadcb8da9c0088a6d34d96532dfd79db1430c792522340ddfe5c4e69e"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0022002137266099453,
+          "exact_bytes": false,
+          "sha256": [
+            "fec5569e12d9276f2b0ace25a1735940a4ab8336db6954d0ffb9dfe0594f6c41",
+            "660f57d9285d52febf4e61b3e4ffddd42200eb0e45ccf704cca9a0bcdaf9f2b2"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16383,
+          "max_abs_difference": 0.003395289182662964,
+          "exact_bytes": false,
+          "sha256": [
+            "ea558069a3ffe964db8d87627e8a4c0de97f32c0333c955709cae735a538bb8f",
+            "541ebe5400f48a49b2a053d449173171e42ccbf02c2ab427805951926478cd41"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.002347246976569295,
+          "exact_bytes": false,
+          "sha256": [
+            "69bc36a3fc36839ea79ceb13ad5841da1dbb1a5546d2a5301d01a63c081b4b2a",
+            "558b79672b6cc7733d440b162eef8f6ed0badd2401a63bc21650f168719eb5bf"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0030280370265245438,
+          "exact_bytes": false,
+          "sha256": [
+            "401c701551426ae907590144d1a9e3b63f4303b503ec5b734630a47b72e695f8",
+            "0c085e9a3765a56ba88e8a298b328522521860601506dc2fbf1f447e6b1b361e"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0014066696166992188,
+          "exact_bytes": false,
+          "sha256": [
+            "640f1d074f88ae3557a629796b83179fe3e67e040d4471542c1ea4a6d5fc7791",
+            "6305e47e7bc1dd10db1e71512b16e653b111c6352fe4a36fdc9f913795164740"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "ppo",
+      "step": 51200,
+      "checkpoint_sha256": [
+        "166b9ac902a47692bdd2592fc4702a11ad128574ee2be761f7d2185b320dd64d",
+        "e884ba3aa2f4549786c8d2498de724eeb9ee3a7a99d3159009cf5b8c01008bd5"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11807,
+          "max_abs_difference": 0.0062590837478637695,
+          "exact_bytes": false,
+          "sha256": [
+            "4c0614314f9c55e8882573859494395ff629e8a92041204fef41506d1151287e",
+            "565685c6783af59967b0a08dd27164dbff05e71cabfc53181219268abbce9f48"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.00295325368642807,
+          "exact_bytes": false,
+          "sha256": [
+            "9a94ebeb74075936596ecf09ece4e8ce67e259b24217d77704c903ceb92e883d",
+            "b8e00d4e824aab2deb22e54a63d435193df7dbcacc8ce4a5dd1a98bb540998ec"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0052321553230285645,
+          "exact_bytes": false,
+          "sha256": [
+            "4a7890ee14a810fc158d17b89c763108b59618787c56ebeb5f6d6fc3aa57677d",
+            "896169f7120a8ca2719aeccaf13eb4c5c443f25cfd46e9ecec391059f4aa23b1"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.002437830436974764,
+          "exact_bytes": false,
+          "sha256": [
+            "5eda2a0d6281251522985be3d9a38aa431184ee8e1616fafce060e3b655bda24",
+            "da6653827eeecc064128738f5d2770a0a89eaee5cd1745e0f03f2a58d9e8b7a2"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.00411514937877655,
+          "exact_bytes": false,
+          "sha256": [
+            "be8b2a242cc6e45914bb8e404f9975c6573c83b220c98a0400cef50d03a07b90",
+            "d370baab3ad44c31b986e2c5892b2abec387e2db6e2e6d85c9b8a00499d4dab5"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0020946860313415527,
+          "exact_bytes": false,
+          "sha256": [
+            "5755ccda5b54e09961a668cb2d67840c02983c741c995b557eb88289f6908003",
+            "d4157d38210585c55cee41209a4dd341a2bd6f5eda04df533d9aa16dd7399dc6"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "residual",
+      "step": 0,
+      "checkpoint_sha256": [
+        "38144943f2eaca871a581002fb90e1d0c3b1d4068161da9c3087d83e16566949",
+        "26351d22df370f7f73ff2216eca1ca0cf1dc04e32ccbc8e8d38ae024ce8225b2"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 10783,
+          "max_abs_difference": 1.4901161193847656e-08,
+          "exact_bytes": false,
+          "sha256": [
+            "68d7b33a4f8ac049ddd740a0d1228b2af53b56db691f9b7a459b4cf7865de6b6",
+            "e746cc83e01aa977c29897a60ac60b8f9fe5f98c2dbd832c32562299491ff908"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 15827,
+          "max_abs_difference": 1.4901161193847656e-08,
+          "exact_bytes": false,
+          "sha256": [
+            "b9dc2702f5067cea2260f6d2b109ea0da41dafbc6823dd5f92b82804788bca61",
+            "e0ab06f725823f6028c289b9bcd15f30f1cd47f981c983a3acc656ddf9de509b"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560",
+            "076a27c79e5ace2a3d47f9dd2e83e4ff6ea8872b3c2218f66c92b89b55f36560"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "e8b31e302d11fbf7da124b537ba2d44f88e165da03c6557e2b0f6dc486e025bb",
+            "e8b31e302d11fbf7da124b537ba2d44f88e165da03c6557e2b0f6dc486e025bb"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 0,
+          "max_abs_difference": 0.0,
+          "exact_bytes": true,
+          "sha256": [
+            "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3",
+            "1751ac12e70e15b4f76c16775cd329ae55973b612521dab2de828a5cdb6c8ab3"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "residual",
+      "step": 10240,
+      "checkpoint_sha256": [
+        "afeeefe020fdc75d563a1c2c6f4d453364a0ba7893a58490871baea2cc294cfe",
+        "5e1d8a9e43397e1c3c3bbe7a73bb261967ab0e2026a726561ed021b6eebb2397"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11877,
+          "max_abs_difference": 0.00017084181308746338,
+          "exact_bytes": false,
+          "sha256": [
+            "9b852d8010174580b1224249e9d031cb6181d81a51472895a5c3f69704d054bc",
+            "8346ecddea137b0a3515133f06d87fbd469274e84d60d24b945deae04316f8e2"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 7.77889508754015e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "91a6a38103a1543b8351d07589f441d91a0e0c13d7ce881a7e036007b3b696de",
+            "b69b4be5775cb5d157f1cb5d5740dff218a79fda22a1fd02b65a650c2bab7582"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16383,
+          "max_abs_difference": 8.612871170043945e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "32a708dd862fdd0441dfde4f4b706f2a0a980827d24a36fd847455c6ef74a143",
+            "d8dbf335e0bfe3644b4d94f5700934ddcfad8ca0ec77fa324bcd1d8fd5f031a1"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 6.783829303458333e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "68404abbb3d771297e3f729792273a6eb81c6bc16cc78830b4da63f8398e8a62",
+            "3995b575347d951f12b0c966117b6bc4427381cdd3b160aa0b32813ccf3a61b1"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 8.435163181275129e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "658e4eb8dd1f3d780b8f4ed018d8f79d34f26454b7621028686a41007c1b5c36",
+            "0a063fd834ce181645595f99f5768aff821dce7f0caeb569aa4a80eb1858af47"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 7.72530329413712e-05,
+          "exact_bytes": false,
+          "sha256": [
+            "c79e4b2f1f0ab3f28d79188ad10b576e973c57d03c1ebab4c5b21975745cefd6",
+            "ee0309bde577fb5a575a078288d1c561dc1254c418598222c666ff1da19d9914"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "residual",
+      "step": 20480,
+      "checkpoint_sha256": [
+        "6cd118570b2a50b067957bf485d302985bfa10100d9ef8ed777be8fa5d11d539",
+        "e4a6254da7a42b57779fd716e79e517769e661fe991500dc4dc1a35658715122"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11878,
+          "max_abs_difference": 0.0006711184978485107,
+          "exact_bytes": false,
+          "sha256": [
+            "28eca02aa2076102507e542dee9fe903e5e84cf8f7a860b516bf6baeb49488cc",
+            "b32dcbdf20aa5259968ac3ffa7eb70a9dc17e5ae043e893a8a72a6bccccc8edf"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0003374103980604559,
+          "exact_bytes": false,
+          "sha256": [
+            "97ba527675e64b8c288b6967fed4b679853eef71be2ecc11a64937c245a8d4a0",
+            "f3b34474dba8f03023497f1f88d948a7c8067bfc6d7bb2772d99f8e37a31a006"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0005376413464546204,
+          "exact_bytes": false,
+          "sha256": [
+            "710ed8fd0336082c13d1bd0299e0c3a81b384798fbfa488d2b93edba43008e64",
+            "7067d0b9b2da1cc59383a26d2b0e1d88ba2c088dbdff9ced35b6a897d903b409"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.00043379218550398946,
+          "exact_bytes": false,
+          "sha256": [
+            "d88115151eb3043e9872c28c8d20536fc53c698ec671ea5e80a628022874205a",
+            "84d6b4808b2d19cedc0c3f4f15155af0d3fbb88b96cce8545ed7f9623e0735bb"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0005135503597557545,
+          "exact_bytes": false,
+          "sha256": [
+            "5089a74bc58bdd4c091cf9b81a3f3c12d5c5da05f32b65bd128d35294f83fc2a",
+            "0fb2195b8884d8108fd1d95eea25d195349945df5889cda152214fc1351a1455"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.00014540186384692788,
+          "exact_bytes": false,
+          "sha256": [
+            "71b7828529a562c4bc96e78ca928ace974feabe906437a5ae258c7b2c74be4cb",
+            "ca5549e50e1e86e0554682dfe183335144ddf33117d2c2aadcea045050f4c4e9"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "residual",
+      "step": 30720,
+      "checkpoint_sha256": [
+        "49ee52e03290b6e98b06e2538010b5a97e4a8ef8dcb5c13f4df06d068a177f4f",
+        "2d4d2c042e2d2c351ed520af65988770bace1cb2f5ce6bdfa8cea71e29b4e7af"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11878,
+          "max_abs_difference": 0.0011362284421920776,
+          "exact_bytes": false,
+          "sha256": [
+            "fd7f143614054cd39d213fe7ceb1dafe5b324f36358a76438a0240487545cf7e",
+            "1a7a8f4ed8e45fe46a9821e4658df7489f457d14124c74ac8de8a9c35c97bb8e"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0005880189128220081,
+          "exact_bytes": false,
+          "sha256": [
+            "500d79d07fc081272d64e2413ae4dfa20511d6def9518ded93b2acbd93d58a0d",
+            "7d2b167c6bab3564541893121659cd20fdb65480edb271ef2cd5ec9a803b426f"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0011309757828712463,
+          "exact_bytes": false,
+          "sha256": [
+            "b6fd5bba75822e9bf600e4e40dbfd0fd4fdfb2d4c7d72158e513f8949f5a4df5",
+            "e1715a3931106f4194fabfdb390a825f5ad9e22b6cd388018103eb182885bac3"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.001041653100401163,
+          "exact_bytes": false,
+          "sha256": [
+            "1de43a251a228b454b9217a2ca8d9c4cd056f90ddab9bb8a6a6f7ab1945edb55",
+            "27ff1c00f7e15977b98838db2ee1f1eeec33efde06075539378f64bf10c7b8cf"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.0011990776984021068,
+          "exact_bytes": false,
+          "sha256": [
+            "4a10d4f1981f0d892dbe5d2435ffeb14402066d3bfbaef1b39cd8c6bdf74083c",
+            "1c8fb49ae82d8be36a6dc016f001d005b3e50c0eb7d00e0ddb06f9587ebcc57e"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.00016971454897429794,
+          "exact_bytes": false,
+          "sha256": [
+            "1fc3549e2359eee9f2543bb62ea0a142b36ed095e85cb2d972e694094246b997",
+            "baffcf0117b71069c534968e12e106cb2e051bfa8979f5dbd71bfa626cd2ff80"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "residual",
+      "step": 40960,
+      "checkpoint_sha256": [
+        "4ab9c0c93724828a22e1751465c57b26a3ce792d5145aa34a1237910c65cbc78",
+        "de6e2ebf30c1bf985ccc480e0dfd179a011d71526a90d543db820a2d09a25390"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11878,
+          "max_abs_difference": 0.0012287497520446777,
+          "exact_bytes": false,
+          "sha256": [
+            "e57d9a8adc3219d7e8a71a5ba3091513ba5321919e64b0464cfbe65d29f75474",
+            "b21de7e03f5520f248674be9df062ebd6206fda377c2ef54f9695fd7022dba3c"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0006992903654463589,
+          "exact_bytes": false,
+          "sha256": [
+            "556fd88070ab31c93b4de6235cb44866cc62c9d1f38f8e34b9bf364db7ea3e41",
+            "dc34f2cb3e1baed481e2adede257e56e4defbcb5f2e0714f52c0bfca4434bf79"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.0017512105405330658,
+          "exact_bytes": false,
+          "sha256": [
+            "123944aeffc132aa99c20a6a7081f5ce11ce7d0dd4e6992bdc126c570159add8",
+            "07086fbd1b742e9aef592f759ccda4cd1a2674b49ffdb2444837db9d83606c8e"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0015300814993679523,
+          "exact_bytes": false,
+          "sha256": [
+            "a140f4d546985299491caaccdc7e94cae6a08f15933eeac888188343d25f44b7",
+            "32d41fac4c27787629b3a2bb6d369ecfbbb7fccff63096f5d3ce642bd8128af3"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.002808007411658764,
+          "exact_bytes": false,
+          "sha256": [
+            "7fa71fb4c01d50a155cac64d8c772f313d1467db3bf207c4d2a2ec9beafa9edc",
+            "ac4cde9f9bd8f74a9a62e20319823587a80860b2e06fb1e8fe0ac53c393f7a1c"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.00020054925698786974,
+          "exact_bytes": false,
+          "sha256": [
+            "877b5c3823eb2c22976f0598680148c367201fff502fa80443589dc03163c434",
+            "914a60391c80eae69ab5c0d698d9850662e89376a138969ba6951a8d1f4383ef"
+          ]
+        }
+      ]
+    },
+    {
+      "method": "residual",
+      "step": 51200,
+      "checkpoint_sha256": [
+        "cf99c28d936c7d047472dec8a38c69870953e4c6177eb264485b8d2ec01a912b",
+        "6fd84b57aaae57fb44995bb7cff325be41a8d72c8645bc2d4478d69682ae8819"
+      ],
+      "exact_deterministic_actor": false,
+      "tensors": [
+        {
+          "layer": 0,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            93,
+            128
+          ],
+          "changed_components": 11878,
+          "max_abs_difference": 0.0015887618064880371,
+          "exact_bytes": false,
+          "sha256": [
+            "8aa25d01d251ca96bbd233627998d95aeb2c15362d2d1a97d163abbbe7a94c12",
+            "0a142af9e627ec8b8db0f906520a1ce3b647d0fa508012f9e7b6e5b2f9878877"
+          ]
+        },
+        {
+          "layer": 0,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0013914997689425945,
+          "exact_bytes": false,
+          "sha256": [
+            "d10eb9bfc1dfa47ec0d83c6638099ea64cb0a72ad04cde0f8447dcad7f076794",
+            "91f84443fc3a3ea8cfe223ddf3b19accebc69571115a6cfdb2511ea7f58d3c3c"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            128
+          ],
+          "changed_components": 16384,
+          "max_abs_difference": 0.004166622646152973,
+          "exact_bytes": false,
+          "sha256": [
+            "7999f4c0754901db2ee1cb32b5e2acc08457d16e4570bdf8075d05848530e62a",
+            "184ef92a0389fe2936c5bb294aa97b41d2f3cd47fb8347c9f59411fb2426c2e5"
+          ]
+        },
+        {
+          "layer": 1,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            128
+          ],
+          "changed_components": 128,
+          "max_abs_difference": 0.0033024917356669903,
+          "exact_bytes": false,
+          "sha256": [
+            "dac4ccb96e2e148c238736bf88cf46a1fb08bd0b677759ff7afb5ccd1eed873c",
+            "88ffc9c9022f50f09b59fa22063b9c0a934a341df5f22344eb8acf1b9d5778a7"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "kernel",
+          "dtype": "float32",
+          "shape": [
+            128,
+            17
+          ],
+          "changed_components": 2176,
+          "max_abs_difference": 0.005260029342025518,
+          "exact_bytes": false,
+          "sha256": [
+            "0ff4294362122c5fbd7be8345da19a937df57072180c7bbaf5ca498c7d7c0961",
+            "a40b92fb5bb2010b038e3b07201036d1a34d19bb885a3810ddc0be687d37b7df"
+          ]
+        },
+        {
+          "layer": 2,
+          "part": "bias",
+          "dtype": "float32",
+          "shape": [
+            17
+          ],
+          "changed_components": 17,
+          "max_abs_difference": 0.0002612765529192984,
+          "exact_bytes": false,
+          "sha256": [
+            "0193f63d59b16bc2c799bd7082146d966710a7f8d88a492a898beab657169775",
+            "d872a0f68aa630350a27e1bda918d7e3cbecf62e4eb612e6e70e33765f2c47d0"
+          ]
+        }
+      ]
+    }
+  ]
+}

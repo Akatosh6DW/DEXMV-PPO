@@ -1,0 +1,44 @@
+{
+  "D43_teacher_ranking": {
+    "candidate_count_requested": 8,
+    "selections": [
+      90514,
+      90523,
+      90531,
+      90540,
+      90554,
+      90561
+    ],
+    "cases": 6,
+    "candidate_count": 54,
+    "short_successes": 4,
+    "long_successes": 4,
+    "canonical_successes": 4,
+    "costs": {
+      "full_horizon_selection": 33610,
+      "selected_replay_validation": 5573,
+      "canonical_collection": 3200,
+      "canonical_validation": 3200
+    },
+    "historical_protocol_sha256": "55e16b5cdb9c9f127fe1b7eec5a2e1124dcf844d535f848e69276bfbe193955d"
+  },
+  "D44_teacher_full_pool": {
+    "candidate_count_requested": 161,
+    "selections": [
+      90531,
+      90540
+    ],
+    "cases": 2,
+    "candidate_count": 320,
+    "short_successes": 0,
+    "long_successes": 2,
+    "canonical_successes": 2,
+    "costs": {
+      "full_horizon_selection": 160210,
+      "selected_replay_validation": 2533,
+      "canonical_collection": 1600,
+      "canonical_validation": 1600
+    },
+    "historical_protocol_sha256": "c6ba25e0d275bb43fde7b99d1d40a8b46b92f0623a4697ad2eee7b4b5fac5abe"
+  }
+}

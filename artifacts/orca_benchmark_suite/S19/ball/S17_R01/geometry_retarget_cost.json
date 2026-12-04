@@ -1,0 +1,51 @@
+{
+  "fit_sha256": "06f369fce821fb0fe41297841fbb5f1d6426739e84dd4f4f146b7378ef50f2de",
+  "direct_independent_curve_sha256": "9935c0c64540af8e2fdcf4591ff7e12b1e0ccab2a6a39cfdd91db9b3410bac2a",
+  "clock_seconds_per_control": 0.05,
+  "label_collection": {
+    "train": {
+      "rows": 84,
+      "steps": {
+        "rigid_s17": 25479,
+        "soft_s17": 26594,
+        "soft_slick": 23720
+      },
+      "total_steps": 75793,
+      "elapsed_collection_sec": 415.1570313820048,
+      "labels_sha256": "b13b2050bcd5cfeb7f03ca05bc368d24660cb77c6cbc62d27f84ddfa22c394fb"
+    },
+    "valid": {
+      "rows": 42,
+      "steps": {
+        "rigid_s17": 12090,
+        "soft_s17": 11080,
+        "soft_slick": 9789
+      },
+      "total_steps": 32959,
+      "elapsed_collection_sec": 220.729194724001,
+      "labels_sha256": "983ba9ed5ebe443a38b7cf7f051573cb75396d92c09f30878603324a287c6e7d"
+    }
+  },
+  "confirmed_rollouts": {
+    "recovery": 72,
+    "original": 216
+  },
+  "max_controls_per_training_rollout": 181,
+  "original_max_online_controls_through_confirmation": 39096,
+  "total_train_plus_valid_label_controls": 108752,
+  "shared_fit_training_controls_exceed_one_original_online_run": true,
+  "soft_s17_exported_mappings": {
+    "nominal": [
+      0.0,
+      0.0,
+      0.3,
+      0.0
+    ],
+    "recovery": [
+      0.0,
+      0.0,
+      0.3,
+      0.0
+    ]
+  }
+}

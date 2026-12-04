@@ -1,0 +1,571 @@
+{
+  "complete": true,
+  "training_seed": 21001,
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "panels": {
+    "B0_nominal/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 196,
+          "original": 173,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.115,
+            "gained": 24,
+            "lost": 1,
+            "case_bootstrap_95": [
+              0.07,
+              0.165
+            ]
+          }
+        }
+      }
+    },
+    "B0_nominal/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "B1_position/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 110,
+          "original": 109,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.005,
+            "gained": 19,
+            "lost": 18,
+            "case_bootstrap_95": [
+              -0.055,
+              0.065
+            ]
+          }
+        }
+      }
+    },
+    "B1_position/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 150,
+          "original": 142,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.04,
+            "gained": 20,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.015,
+              0.095
+            ]
+          }
+        }
+      }
+    },
+    "B2_yaw/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 182,
+          "original": 146,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.18,
+            "gained": 38,
+            "lost": 2,
+            "case_bootstrap_95": [
+              0.125,
+              0.235
+            ]
+          }
+        }
+      }
+    },
+    "B2_yaw/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 200,
+          "original": 195,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.025,
+            "gained": 5,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.005,
+              0.05
+            ]
+          }
+        }
+      }
+    },
+    "B3_friction/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "B3_friction/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 200,
+          "original": 192,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.04,
+            "gained": 8,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.015,
+              0.07
+            ]
+          }
+        }
+      }
+    },
+    "B4_mass/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 76,
+          "original": 37,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.195,
+            "gained": 43,
+            "lost": 4,
+            "case_bootstrap_95": [
+              0.135,
+              0.26
+            ]
+          }
+        }
+      }
+    },
+    "B4_mass/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 140,
+          "original": 110,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.15,
+            "gained": 33,
+            "lost": 3,
+            "case_bootstrap_95": [
+              0.095,
+              0.205
+            ]
+          }
+        }
+      }
+    },
+    "B5_push/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 196,
+          "original": 174,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.11,
+            "gained": 23,
+            "lost": 1,
+            "case_bootstrap_95": [
+              0.065,
+              0.155
+            ]
+          }
+        }
+      }
+    },
+    "B5_push/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "X_cuboid/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 33,
+          "original": 31,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.01,
+            "gained": 21,
+            "lost": 19,
+            "case_bootstrap_95": [
+              -0.05,
+              0.07
+            ]
+          }
+        }
+      }
+    },
+    "X_cuboid/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 28,
+          "original": 38,
+          "paired": {
+            "cases": 200,
+            "net_difference": -0.05,
+            "gained": 22,
+            "lost": 32,
+            "case_bootstrap_95": [
+              -0.125,
+              0.02
+            ]
+          }
+        }
+      }
+    },
+    "X_sphere/163840": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 1,
+          "original": 0,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.005,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.015
+            ]
+          }
+        }
+      }
+    },
+    "X_sphere/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 0,
+          "original": 1,
+          "paired": {
+            "cases": 200,
+            "net_difference": -0.005,
+            "gained": 0,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.015,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "mechanism/655360": {
+      "complete": true,
+      "case_coverage": {
+        "mapped": 200,
+        "original": 200,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "336d0343697fc0dbb4e03f1e49fbfe50f61a6f6fb7f13fa13b0b5b60afbbf92a",
+        "original": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756"
+      },
+      "modes": {
+        "nominal_closed": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "nominal_replay": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "pushed_closed": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "pushed_replay": {
+          "mapped": 200,
+          "original": 200,
+          "paired": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      },
+      "feedback_gain": {
+        "mapped": {
+          "nominal": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "pushed": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "original": {
+          "nominal": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "pushed": {
+            "cases": 200,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

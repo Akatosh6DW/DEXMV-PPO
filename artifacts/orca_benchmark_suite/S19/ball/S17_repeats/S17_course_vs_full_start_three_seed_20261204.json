@@ -1,0 +1,842 @@
+{
+  "metric": "registered nominal full delivery",
+  "steps": [
+    0,
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440
+  ],
+  "cases_per_training_seed": 64,
+  "training_seeds_per_arm": 3,
+  "verified_stage_panels": 72,
+  "verified_checkpoint_panels": 216,
+  "verified_episodes": 13824,
+  "reset_fields": [
+    "seed",
+    "jitter_m",
+    "push_n",
+    "preload"
+  ],
+  "bootstrap": "cross training seeds with common held-out reset seeds; descriptive for 3 training seeds",
+  "results": {
+    "rigid": {
+      "delivery_counts": {
+        "original/course": [
+          192,
+          192,
+          192,
+          192,
+          192,
+          192,
+          192
+        ],
+        "original/matched": [
+          192,
+          192,
+          192,
+          192,
+          192,
+          192,
+          192
+        ],
+        "recovery/course": [
+          192,
+          192,
+          192,
+          192,
+          192,
+          192,
+          192
+        ],
+        "recovery/matched": [
+          192,
+          192,
+          192,
+          192,
+          192,
+          192,
+          192
+        ]
+      },
+      "per_arm_confirmed_at_step_10240": {
+        "original/course": 3,
+        "original/matched": 3,
+        "recovery/course": 3,
+        "recovery/matched": 3
+      },
+      "contrasts": {
+        "R1_minus_original_course": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "R1_minus_original_full_start": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "course_minus_full_start_R1": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "course_minus_full_start_original": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "course_effect_R1_minus_original": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        }
+      }
+    },
+    "soft": {
+      "delivery_counts": {
+        "original/course": [
+          183,
+          181,
+          177,
+          182,
+          178,
+          182,
+          181
+        ],
+        "original/matched": [
+          183,
+          184,
+          179,
+          173,
+          180,
+          176,
+          179
+        ],
+        "recovery/course": [
+          171,
+          167,
+          164,
+          160,
+          161,
+          160,
+          162
+        ],
+        "recovery/matched": [
+          171,
+          161,
+          158,
+          164,
+          163,
+          162,
+          167
+        ]
+      },
+      "per_arm_confirmed_at_step_10240": {
+        "original/course": 3,
+        "original/matched": 3,
+        "recovery/course": 3,
+        "recovery/matched": 3
+      },
+      "contrasts": {
+        "R1_minus_original_course": {
+          "zero": {
+            "pp": -6.25,
+            "crossed_bootstrap_95_pp": [
+              -15.625,
+              1.5625
+            ],
+            "per_training_seed_pp": [
+              -6.25,
+              -6.25,
+              -6.25
+            ]
+          },
+          "final": {
+            "pp": -9.895833333333332,
+            "crossed_bootstrap_95_pp": [
+              -19.270833333333332,
+              -1.5624999999999996
+            ],
+            "per_training_seed_pp": [
+              -10.9375,
+              -7.8125,
+              -10.9375
+            ]
+          },
+          "auc": {
+            "pp": -8.984375000000002,
+            "crossed_bootstrap_95_pp": [
+              -17.317708333333336,
+              -1.4312065972222374
+            ],
+            "per_training_seed_pp": [
+              -11.848958333333332,
+              -8.203125,
+              -6.901041666666666
+            ]
+          },
+          "auc_above_zero": {
+            "pp": -2.734375,
+            "crossed_bootstrap_95_pp": [
+              -8.723958333333334,
+              3.7760416666666665
+            ],
+            "per_training_seed_pp": [
+              -5.598958333333334,
+              -1.9531250000000007,
+              -0.6510416666666664
+            ]
+          }
+        },
+        "R1_minus_original_full_start": {
+          "zero": {
+            "pp": -6.25,
+            "crossed_bootstrap_95_pp": [
+              -15.625,
+              1.5625
+            ],
+            "per_training_seed_pp": [
+              -6.25,
+              -6.25,
+              -6.25
+            ]
+          },
+          "final": {
+            "pp": -6.25,
+            "crossed_bootstrap_95_pp": [
+              -16.145833333333332,
+              3.1249999999999996
+            ],
+            "per_training_seed_pp": [
+              -10.9375,
+              -1.5625,
+              -6.25
+            ]
+          },
+          "auc": {
+            "pp": -8.333333333333332,
+            "crossed_bootstrap_95_pp": [
+              -16.840277777777775,
+              -0.5208333333333328
+            ],
+            "per_training_seed_pp": [
+              -12.630208333333332,
+              -5.859375,
+              -6.510416666666667
+            ]
+          },
+          "auc_above_zero": {
+            "pp": -2.083333333333333,
+            "crossed_bootstrap_95_pp": [
+              -8.854166666666668,
+              4.167751736111096
+            ],
+            "per_training_seed_pp": [
+              -6.380208333333333,
+              0.390625,
+              -0.2604166666666668
+            ]
+          }
+        },
+        "course_minus_full_start_R1": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": -2.604166666666667,
+            "crossed_bootstrap_95_pp": [
+              -7.8125,
+              3.125
+            ],
+            "per_training_seed_pp": [
+              -3.125,
+              -3.125,
+              -1.5625
+            ]
+          },
+          "auc": {
+            "pp": 0.13020833333333331,
+            "crossed_bootstrap_95_pp": [
+              -2.560763888888889,
+              2.734375
+            ],
+            "per_training_seed_pp": [
+              0.2604166666666668,
+              -8.673617379884035e-17,
+              0.13020833333333356
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.13020833333333331,
+            "crossed_bootstrap_95_pp": [
+              -2.560763888888889,
+              2.734375
+            ],
+            "per_training_seed_pp": [
+              0.2604166666666668,
+              -8.673617379884035e-17,
+              0.13020833333333356
+            ]
+          }
+        },
+        "course_minus_full_start_original": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": 1.0416666666666665,
+            "crossed_bootstrap_95_pp": [
+              -5.729166666666666,
+              6.25
+            ],
+            "per_training_seed_pp": [
+              -3.125,
+              3.125,
+              3.125
+            ]
+          },
+          "auc": {
+            "pp": 0.78125,
+            "crossed_bootstrap_95_pp": [
+              -2.387152777777778,
+              3.4722222222222223
+            ],
+            "per_training_seed_pp": [
+              -0.5208333333333333,
+              2.3437500000000004,
+              0.5208333333333333
+            ]
+          },
+          "auc_above_zero": {
+            "pp": 0.78125,
+            "crossed_bootstrap_95_pp": [
+              -2.387152777777778,
+              3.4722222222222223
+            ],
+            "per_training_seed_pp": [
+              -0.5208333333333333,
+              2.3437500000000004,
+              0.5208333333333333
+            ]
+          }
+        },
+        "course_effect_R1_minus_original": {
+          "zero": {
+            "pp": 0.0,
+            "crossed_bootstrap_95_pp": [
+              0.0,
+              0.0
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "final": {
+            "pp": -3.6458333333333335,
+            "crossed_bootstrap_95_pp": [
+              -11.979166666666666,
+              5.208333333333333
+            ],
+            "per_training_seed_pp": [
+              0.0,
+              -6.25,
+              -4.6875
+            ]
+          },
+          "auc": {
+            "pp": -0.6510416666666667,
+            "crossed_bootstrap_95_pp": [
+              -4.383680555555555,
+              3.2996961805555407
+            ],
+            "per_training_seed_pp": [
+              0.7812499999999997,
+              -2.34375,
+              -0.390625
+            ]
+          },
+          "auc_above_zero": {
+            "pp": -0.6510416666666667,
+            "crossed_bootstrap_95_pp": [
+              -4.383680555555555,
+              3.2996961805555407
+            ],
+            "per_training_seed_pp": [
+              0.7812499999999997,
+              -2.34375,
+              -0.390625
+            ]
+          }
+        }
+      }
+    }
+  },
+  "sources_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/F01_registered/protocol.json": "efc7a771b9d3b9d8e3567a949537db63d11723e4cadb8dda96edd4f70ad6700f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/curriculum.json": "8e6a320cf53cae67c174d929724c01d22ec4277ec1925610f0865d4bd5137793",
+    "rigid/heldout_original_course_s0_p0/step_000000000/nominal/episodes.json": "bf2a1213cbce3629968267849587938915730bd4cfba322ee13f20f1eac8efa7",
+    "rigid/heldout_original_course_s0_p0/step_000010240/nominal/episodes.json": "093b0ca499966507e89bc64317da0bbc9b37ad42447b1a630ed44b704f647696",
+    "rigid/heldout_original_course_s0_p0/step_000020480/nominal/episodes.json": "dacf49112f41b1619ce0deaabf7aa1d41f44fbd077ebed6f27552c328c8deb92",
+    "rigid/heldout_original_course_s0_p1/step_000000000/nominal/episodes.json": "dacf49112f41b1619ce0deaabf7aa1d41f44fbd077ebed6f27552c328c8deb92",
+    "rigid/heldout_original_course_s0_p1/step_000010240/nominal/episodes.json": "69c8347cba06b11e30dfde258ca9218556936496f3f555d5d9f0ceef3a774702",
+    "rigid/heldout_original_course_s0_p1/step_000020480/nominal/episodes.json": "469f57642e1f4e1894c50fad99c1b3601b976c8d9e33b61e50a4fe4a85634f49",
+    "rigid/heldout_original_course_s0_p2/step_000000000/nominal/episodes.json": "469f57642e1f4e1894c50fad99c1b3601b976c8d9e33b61e50a4fe4a85634f49",
+    "rigid/heldout_original_course_s0_p2/step_000010240/nominal/episodes.json": "72bbb959dbb5a366f9159f640e30411d1b63c0e9e76b1d6f6b7cdcb0c8876322",
+    "rigid/heldout_original_course_s0_p2/step_000020480/nominal/episodes.json": "ce226cd763f09358f8f930dc39461ca8f7ccd03e3c514cf96e1439c20843fd16",
+    "rigid/heldout_original_course_s1_p0/step_000000000/nominal/episodes.json": "bf2a1213cbce3629968267849587938915730bd4cfba322ee13f20f1eac8efa7",
+    "rigid/heldout_original_course_s1_p0/step_000010240/nominal/episodes.json": "cc985ffdee89ba870f6a84bec544358584d92e05fe180647d44f4e15ebb8a120",
+    "rigid/heldout_original_course_s1_p0/step_000020480/nominal/episodes.json": "f9658cd4f796279638395ec0659f340fae293e3c9c1e476c403455ec516cc503",
+    "rigid/heldout_original_course_s1_p1/step_000000000/nominal/episodes.json": "f9658cd4f796279638395ec0659f340fae293e3c9c1e476c403455ec516cc503",
+    "rigid/heldout_original_course_s1_p1/step_000010240/nominal/episodes.json": "ca4dfa323d52a386d7446c772edaa77d38c81f7d2e5cf07d7cf5fe1751705873",
+    "rigid/heldout_original_course_s1_p1/step_000020480/nominal/episodes.json": "480922784335416f3df3815f61f5565b22a1cae6d56f35f2608510dded4088f0",
+    "rigid/heldout_original_course_s1_p2/step_000000000/nominal/episodes.json": "480922784335416f3df3815f61f5565b22a1cae6d56f35f2608510dded4088f0",
+    "rigid/heldout_original_course_s1_p2/step_000010240/nominal/episodes.json": "a54fce2bf5d6fc15227f4990b208089dc15aedb9dba15ae4fc43bdbeee7bd11b",
+    "rigid/heldout_original_course_s1_p2/step_000020480/nominal/episodes.json": "912dac17471095dc87fd5b56f4e5ce01485a190fe5219688d612ebc6af560744",
+    "rigid/heldout_original_course_s2_p0/step_000000000/nominal/episodes.json": "bf2a1213cbce3629968267849587938915730bd4cfba322ee13f20f1eac8efa7",
+    "rigid/heldout_original_course_s2_p0/step_000010240/nominal/episodes.json": "61bf4c8f5c79325a93e54ceb9422b91c1d3d163d269303698c7cec35181933db",
+    "rigid/heldout_original_course_s2_p0/step_000020480/nominal/episodes.json": "bb17173c19fb23ecc30be66a49e0e51016fe5ed298d2ff9061f5b18bacc0d757",
+    "rigid/heldout_original_course_s2_p1/step_000000000/nominal/episodes.json": "bb17173c19fb23ecc30be66a49e0e51016fe5ed298d2ff9061f5b18bacc0d757",
+    "rigid/heldout_original_course_s2_p1/step_000010240/nominal/episodes.json": "6e48e7c8698ccee37ab034b6fa1ca40726dc69b139087fd94c5e2fcf9af941b8",
+    "rigid/heldout_original_course_s2_p1/step_000020480/nominal/episodes.json": "99a53d3775be0234f88b10e50734f87893ef9837427b6334dbf52c8e11449ee5",
+    "rigid/heldout_original_course_s2_p2/step_000000000/nominal/episodes.json": "99a53d3775be0234f88b10e50734f87893ef9837427b6334dbf52c8e11449ee5",
+    "rigid/heldout_original_course_s2_p2/step_000010240/nominal/episodes.json": "de656eed5b3e43b2be34d37c87373a476184f628a1ab8f2c9acb530960e3b3e7",
+    "rigid/heldout_original_course_s2_p2/step_000020480/nominal/episodes.json": "80eb5895acc991c2e71cf99331b171a113fc5fa8c5af25f8997ba2a03c217dda",
+    "rigid/heldout_original_matched_s0_p0/step_000000000/nominal/episodes.json": "bf2a1213cbce3629968267849587938915730bd4cfba322ee13f20f1eac8efa7",
+    "rigid/heldout_original_matched_s0_p0/step_000010240/nominal/episodes.json": "27777c81c5365de64210b384c594cf9c57f75f86e688ed5d4fa2c6d0bd021b2b",
+    "rigid/heldout_original_matched_s0_p0/step_000020480/nominal/episodes.json": "e78cc2a35c365ba30b9b7abb49965147822bba071e19606cda0bb370336709b1",
+    "rigid/heldout_original_matched_s0_p1/step_000000000/nominal/episodes.json": "e78cc2a35c365ba30b9b7abb49965147822bba071e19606cda0bb370336709b1",
+    "rigid/heldout_original_matched_s0_p1/step_000010240/nominal/episodes.json": "b985f146068c9c1067835c9b536b8856a3a8064e532e6e186b92b9a27fb8972f",
+    "rigid/heldout_original_matched_s0_p1/step_000020480/nominal/episodes.json": "bd5b02a077fc57d02aed3e534f5392efdd57eadb9098240a419708c6c92016ee",
+    "rigid/heldout_original_matched_s0_p2/step_000000000/nominal/episodes.json": "bd5b02a077fc57d02aed3e534f5392efdd57eadb9098240a419708c6c92016ee",
+    "rigid/heldout_original_matched_s0_p2/step_000010240/nominal/episodes.json": "88bc580d5bd17d07fea30082c0b9577bb4dd8a769a1e48b36342e4961e7a265e",
+    "rigid/heldout_original_matched_s0_p2/step_000020480/nominal/episodes.json": "a4aa9aea9acb29163ac0dc837ef3929073057d090360e71f7bf796fe200755d2",
+    "rigid/heldout_original_matched_s1_p0/step_000000000/nominal/episodes.json": "bf2a1213cbce3629968267849587938915730bd4cfba322ee13f20f1eac8efa7",
+    "rigid/heldout_original_matched_s1_p0/step_000010240/nominal/episodes.json": "4c20887d30189e5649f76de904f0beb095fdbd620741393131ca5817f5b6783e",
+    "rigid/heldout_original_matched_s1_p0/step_000020480/nominal/episodes.json": "3ee9f2f830ecc8b1d74a807ceabb51dabce592683ef672fb72795e32e0f68e5f",
+    "rigid/heldout_original_matched_s1_p1/step_000000000/nominal/episodes.json": "3ee9f2f830ecc8b1d74a807ceabb51dabce592683ef672fb72795e32e0f68e5f",
+    "rigid/heldout_original_matched_s1_p1/step_000010240/nominal/episodes.json": "705ccc8f1f9b4c124b025dc9d3cef6a6cbc48319cc8880462369755c48b31ff6",
+    "rigid/heldout_original_matched_s1_p1/step_000020480/nominal/episodes.json": "0207025b58d996664b3dd4c723193ed65bd696e4eba6df90cdb6d0bf3bf429ff",
+    "rigid/heldout_original_matched_s1_p2/step_000000000/nominal/episodes.json": "0207025b58d996664b3dd4c723193ed65bd696e4eba6df90cdb6d0bf3bf429ff",
+    "rigid/heldout_original_matched_s1_p2/step_000010240/nominal/episodes.json": "859e5fe57b31903376d2d73c1cb87ae93fc7c871b5719e2d9f3d36dd92c4c4a9",
+    "rigid/heldout_original_matched_s1_p2/step_000020480/nominal/episodes.json": "575cc5fe5195a8f242bce482afd9abd2e95dc22955f95d804c5225a358e3b2ac",
+    "rigid/heldout_original_matched_s2_p0/step_000000000/nominal/episodes.json": "bf2a1213cbce3629968267849587938915730bd4cfba322ee13f20f1eac8efa7",
+    "rigid/heldout_original_matched_s2_p0/step_000010240/nominal/episodes.json": "a973461f485fbc3d8dffb13680cecebf23919dbfd7b80cd491a41cd2d8ae1f0e",
+    "rigid/heldout_original_matched_s2_p0/step_000020480/nominal/episodes.json": "21a78e01b6ed6819ec17d3023fc01378c1a99e97394a2271229b2254575e68bd",
+    "rigid/heldout_original_matched_s2_p1/step_000000000/nominal/episodes.json": "21a78e01b6ed6819ec17d3023fc01378c1a99e97394a2271229b2254575e68bd",
+    "rigid/heldout_original_matched_s2_p1/step_000010240/nominal/episodes.json": "c4860a4e0427120396eeecdec8262c8df06130df4ac0dee830f983a051a6790b",
+    "rigid/heldout_original_matched_s2_p1/step_000020480/nominal/episodes.json": "e1f4ba961ce25e43ddf2cbeed72069b2165b2f462912ce64e8d325874ec13032",
+    "rigid/heldout_original_matched_s2_p2/step_000000000/nominal/episodes.json": "e1f4ba961ce25e43ddf2cbeed72069b2165b2f462912ce64e8d325874ec13032",
+    "rigid/heldout_original_matched_s2_p2/step_000010240/nominal/episodes.json": "5d8e07dea0d126d3a68e5b24761204ae9ebe3691cea6a4f177bc2caec1cb2c83",
+    "rigid/heldout_original_matched_s2_p2/step_000020480/nominal/episodes.json": "71ad4fdae477cc8e91347870400cfbeaeb00fcaf362b1bce657497bd9827166a",
+    "rigid/heldout_recovery_course_s0_p0/step_000000000/nominal/episodes.json": "37fce03f60d0dc4f6070be66f7ab0cba5c49a5b6d6a208a42295bc08e18ca330",
+    "rigid/heldout_recovery_course_s0_p0/step_000010240/nominal/episodes.json": "4c3da5434148768bb20fc7ad8f4ab2bc0c40961b47c966dd33d66dab1c54f440",
+    "rigid/heldout_recovery_course_s0_p0/step_000020480/nominal/episodes.json": "9a6616f1b76c020262db4d84f90779a800bc99c5c020396a0cab057bf7ccfa9b",
+    "rigid/heldout_recovery_course_s0_p1/step_000000000/nominal/episodes.json": "9a6616f1b76c020262db4d84f90779a800bc99c5c020396a0cab057bf7ccfa9b",
+    "rigid/heldout_recovery_course_s0_p1/step_000010240/nominal/episodes.json": "bbddcf4aedfe1f151d2b86ff87cd838f89af48fe9f7d6b5cac17af9d7011b376",
+    "rigid/heldout_recovery_course_s0_p1/step_000020480/nominal/episodes.json": "a8085fe0a10b9fa077f6cd07fb69c23217a3c7744f7696879e3dd66b8a37bb89",
+    "rigid/heldout_recovery_course_s0_p2/step_000000000/nominal/episodes.json": "a8085fe0a10b9fa077f6cd07fb69c23217a3c7744f7696879e3dd66b8a37bb89",
+    "rigid/heldout_recovery_course_s0_p2/step_000010240/nominal/episodes.json": "f021824f3c849a79e41b08abff7cedb9a592df5acd59204d4ecba416e4a4509b",
+    "rigid/heldout_recovery_course_s0_p2/step_000020480/nominal/episodes.json": "89868d8e747ac37bcf7616e3065df478ac479ca8046c94f9b5a07f865bc631e1",
+    "rigid/heldout_recovery_course_s1_p0/step_000000000/nominal/episodes.json": "37fce03f60d0dc4f6070be66f7ab0cba5c49a5b6d6a208a42295bc08e18ca330",
+    "rigid/heldout_recovery_course_s1_p0/step_000010240/nominal/episodes.json": "922afa8691a3cd31e1365d47893c6aa212869783892a93361dc1dee2bb77ad70",
+    "rigid/heldout_recovery_course_s1_p0/step_000020480/nominal/episodes.json": "57ff8e310f496b19b536fe2512daf44405ba1a06ffbbf8e212561befd9ad4dd4",
+    "rigid/heldout_recovery_course_s1_p1/step_000000000/nominal/episodes.json": "57ff8e310f496b19b536fe2512daf44405ba1a06ffbbf8e212561befd9ad4dd4",
+    "rigid/heldout_recovery_course_s1_p1/step_000010240/nominal/episodes.json": "adaa73b8088db0f22d713cac5f8048caea2f6d99576d3c3437efdea3c73b28ca",
+    "rigid/heldout_recovery_course_s1_p1/step_000020480/nominal/episodes.json": "40a6e69eafcf2f1647fb16d2206dc5f5a8ebb897064ce29e472f2a493f38270d",
+    "rigid/heldout_recovery_course_s1_p2/step_000000000/nominal/episodes.json": "40a6e69eafcf2f1647fb16d2206dc5f5a8ebb897064ce29e472f2a493f38270d",
+    "rigid/heldout_recovery_course_s1_p2/step_000010240/nominal/episodes.json": "f1c7fc434468a0d11e601161dcef46579f0a963cf5465d249eb45a89fa5c05dc",
+    "rigid/heldout_recovery_course_s1_p2/step_000020480/nominal/episodes.json": "5b67b1d9cf7173ff8b0c6a549d1b20b70019500b7fd3687024ea923319245df5",
+    "rigid/heldout_recovery_course_s2_p0/step_000000000/nominal/episodes.json": "37fce03f60d0dc4f6070be66f7ab0cba5c49a5b6d6a208a42295bc08e18ca330",
+    "rigid/heldout_recovery_course_s2_p0/step_000010240/nominal/episodes.json": "dfbfb2679e307276a2e55d6e7f990e2c4bbaae5d19181fc5086c28497678445e",
+    "rigid/heldout_recovery_course_s2_p0/step_000020480/nominal/episodes.json": "ee10b76412c81a51337f1abce3a748c11ffdd22ca1f58689ad4098bc5a040234",
+    "rigid/heldout_recovery_course_s2_p1/step_000000000/nominal/episodes.json": "ee10b76412c81a51337f1abce3a748c11ffdd22ca1f58689ad4098bc5a040234",
+    "rigid/heldout_recovery_course_s2_p1/step_000010240/nominal/episodes.json": "cef75335e2059cc9c305ff29cfff414ece977952d029b394531a315d39302daf",
+    "rigid/heldout_recovery_course_s2_p1/step_000020480/nominal/episodes.json": "156845d6336cdb29bdc2474fe61c52d1be5a6c1d6c6cd3979dee1324d23bbf0a",
+    "rigid/heldout_recovery_course_s2_p2/step_000000000/nominal/episodes.json": "156845d6336cdb29bdc2474fe61c52d1be5a6c1d6c6cd3979dee1324d23bbf0a",
+    "rigid/heldout_recovery_course_s2_p2/step_000010240/nominal/episodes.json": "8e70034e3c53a73688da46438c6f775465ef90f096118ff9d71130f1098e43b5",
+    "rigid/heldout_recovery_course_s2_p2/step_000020480/nominal/episodes.json": "6dff679482861a8160491be650ce70ba8acab5ccd2d8ed1aec32108158b8de3c",
+    "rigid/heldout_recovery_matched_s0_p0/step_000000000/nominal/episodes.json": "37fce03f60d0dc4f6070be66f7ab0cba5c49a5b6d6a208a42295bc08e18ca330",
+    "rigid/heldout_recovery_matched_s0_p0/step_000010240/nominal/episodes.json": "ac41a3090f7ca9d942d7652a6e59234e6718756d8d986a4855cb10ca85f764fd",
+    "rigid/heldout_recovery_matched_s0_p0/step_000020480/nominal/episodes.json": "aff45f20e9be81ac80dd722748e3cdeb9c9d9eb49567f9427a15519a831612b5",
+    "rigid/heldout_recovery_matched_s0_p1/step_000000000/nominal/episodes.json": "aff45f20e9be81ac80dd722748e3cdeb9c9d9eb49567f9427a15519a831612b5",
+    "rigid/heldout_recovery_matched_s0_p1/step_000010240/nominal/episodes.json": "03fd76dea4c402d242f8c131cdb289a9740134f37aa52917a1c8f95df131c53c",
+    "rigid/heldout_recovery_matched_s0_p1/step_000020480/nominal/episodes.json": "d36464a90534c5c23fba5f8181a01e501ca049fe96f77969e23a176dc51868ab",
+    "rigid/heldout_recovery_matched_s0_p2/step_000000000/nominal/episodes.json": "d36464a90534c5c23fba5f8181a01e501ca049fe96f77969e23a176dc51868ab",
+    "rigid/heldout_recovery_matched_s0_p2/step_000010240/nominal/episodes.json": "f7b17440a6318fdbb911563c37e59cd8663bb7cf82e8f730fec316b2d647da66",
+    "rigid/heldout_recovery_matched_s0_p2/step_000020480/nominal/episodes.json": "d8a1cd1ef02373ac791bcc0b3d4fab53aac4643acfa34ee0b3bba67eb5d27874",
+    "rigid/heldout_recovery_matched_s1_p0/step_000000000/nominal/episodes.json": "37fce03f60d0dc4f6070be66f7ab0cba5c49a5b6d6a208a42295bc08e18ca330",
+    "rigid/heldout_recovery_matched_s1_p0/step_000010240/nominal/episodes.json": "43ad3f92c3fd31202c864de778361b85446b2ada7b7d23e0ae7c58e0d89ed546",
+    "rigid/heldout_recovery_matched_s1_p0/step_000020480/nominal/episodes.json": "05412d2b75923de8cad5f2dedfca1bb5d848a2cb9e459bd3576a2ea4a02416dc",
+    "rigid/heldout_recovery_matched_s1_p1/step_000000000/nominal/episodes.json": "05412d2b75923de8cad5f2dedfca1bb5d848a2cb9e459bd3576a2ea4a02416dc",
+    "rigid/heldout_recovery_matched_s1_p1/step_000010240/nominal/episodes.json": "ae72aa5b896a9c92c7e991194ec9a01a0296a423c87c8c5b0384c795173f4e73",
+    "rigid/heldout_recovery_matched_s1_p1/step_000020480/nominal/episodes.json": "b7dc718cb6148bf684daaf6c8b55b8106ef5ca59f6b87b4082cfddf6324d9ea8",
+    "rigid/heldout_recovery_matched_s1_p2/step_000000000/nominal/episodes.json": "b7dc718cb6148bf684daaf6c8b55b8106ef5ca59f6b87b4082cfddf6324d9ea8",
+    "rigid/heldout_recovery_matched_s1_p2/step_000010240/nominal/episodes.json": "c0757e820dd4937fb409a3b5b91b23a9d62baf73a234405b5494c851145cb6ce",
+    "rigid/heldout_recovery_matched_s1_p2/step_000020480/nominal/episodes.json": "d981a5597d5f079628782e188fd1f91ec72e2003d7c31ac31544b1b02a99c5b5",
+    "rigid/heldout_recovery_matched_s2_p0/step_000000000/nominal/episodes.json": "37fce03f60d0dc4f6070be66f7ab0cba5c49a5b6d6a208a42295bc08e18ca330",
+    "rigid/heldout_recovery_matched_s2_p0/step_000010240/nominal/episodes.json": "38978af7bd4302413a420f0a810ca8a1dc09d2d3161a8e0cc5318230789b4c30",
+    "rigid/heldout_recovery_matched_s2_p0/step_000020480/nominal/episodes.json": "85ad834cdb3379532f85470c80e632fed6e5219484e63a62bdb9e463869857f2",
+    "rigid/heldout_recovery_matched_s2_p1/step_000000000/nominal/episodes.json": "85ad834cdb3379532f85470c80e632fed6e5219484e63a62bdb9e463869857f2",
+    "rigid/heldout_recovery_matched_s2_p1/step_000010240/nominal/episodes.json": "66bb6cbcfb2818bd1d585c47fb2aac51fb5580ec4fae8d53eef2e224e922dd12",
+    "rigid/heldout_recovery_matched_s2_p1/step_000020480/nominal/episodes.json": "0b8150ab6ec13dff47fdd574598d06e92d308aa726a16d01cb416580962d81eb",
+    "rigid/heldout_recovery_matched_s2_p2/step_000000000/nominal/episodes.json": "0b8150ab6ec13dff47fdd574598d06e92d308aa726a16d01cb416580962d81eb",
+    "rigid/heldout_recovery_matched_s2_p2/step_000010240/nominal/episodes.json": "fba315f30961432f3a893d263fff601a57589cb611c70a06d74860700f28cff5",
+    "rigid/heldout_recovery_matched_s2_p2/step_000020480/nominal/episodes.json": "4307f0ed7deb22e5b4bb10fdd9af788a9c330b15513ebdc638d1a610ab11278b",
+    "soft/heldout_original_course_s0_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_course_s0_p0/step_000010240/nominal/episodes.json": "1bed1cb894feaec752e03e1d608d10e1afedf29a55d1fb24682b8c7e41e18bde",
+    "soft/heldout_original_course_s0_p0/step_000020480/nominal/episodes.json": "7aa46a3ca6c0696b9805ad32e7186c962fb8851ce2da0666299091c42368b922",
+    "soft/heldout_original_course_s0_p1/step_000000000/nominal/episodes.json": "7aa46a3ca6c0696b9805ad32e7186c962fb8851ce2da0666299091c42368b922",
+    "soft/heldout_original_course_s0_p1/step_000010240/nominal/episodes.json": "93a9ca8ef66acbe593230611d3fc585170f54a7332fd235b6f7fcd090f05cd07",
+    "soft/heldout_original_course_s0_p1/step_000020480/nominal/episodes.json": "2117d176fed677f3f8253ee28991eaf2b6d1b17f2126a1884654276c980410c0",
+    "soft/heldout_original_course_s0_p2/step_000000000/nominal/episodes.json": "2117d176fed677f3f8253ee28991eaf2b6d1b17f2126a1884654276c980410c0",
+    "soft/heldout_original_course_s0_p2/step_000010240/nominal/episodes.json": "ac56f40d9269ee637fd2687007a814592b2e58c4cd7ec30d7cb942eb63577c6a",
+    "soft/heldout_original_course_s0_p2/step_000020480/nominal/episodes.json": "fc52dcbfd929459433393d271b4f8595f4386cb8a6e6904207cd268544927a71",
+    "soft/heldout_original_course_s1_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_course_s1_p0/step_000010240/nominal/episodes.json": "e6ba022d209cc7f9a5eba1d52fa9d185bb69822e22693c67c34333610ceb90b4",
+    "soft/heldout_original_course_s1_p0/step_000020480/nominal/episodes.json": "50a6a58407f6ec93af92fbda9556d5c0a61492d66b0a49e119f362427efadf16",
+    "soft/heldout_original_course_s1_p1/step_000000000/nominal/episodes.json": "50a6a58407f6ec93af92fbda9556d5c0a61492d66b0a49e119f362427efadf16",
+    "soft/heldout_original_course_s1_p1/step_000010240/nominal/episodes.json": "e4f9a32c244dbec2988af57a510418783b589cb26f0af0344606ccae5d4c5a24",
+    "soft/heldout_original_course_s1_p1/step_000020480/nominal/episodes.json": "e38927ea6faa82de1a4935ef49159af5a254bc024aac38251969276b9fc38437",
+    "soft/heldout_original_course_s1_p2/step_000000000/nominal/episodes.json": "e38927ea6faa82de1a4935ef49159af5a254bc024aac38251969276b9fc38437",
+    "soft/heldout_original_course_s1_p2/step_000010240/nominal/episodes.json": "6432e7080171751b3d1b0aa64d943ce2dfcda86386694d82cab632fe13362c7f",
+    "soft/heldout_original_course_s1_p2/step_000020480/nominal/episodes.json": "771af5c5910d7c149427b364a72121deef53f91dd52ae46e7799bca9389c2deb",
+    "soft/heldout_original_course_s2_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_course_s2_p0/step_000010240/nominal/episodes.json": "ae4843cc5a5248bb8727f0ead55ca444f494d9e36c81c53b5302f929b7f59ad8",
+    "soft/heldout_original_course_s2_p0/step_000020480/nominal/episodes.json": "e6a55c8d308687775e2b5f181455cbe6dd1ff07aecdbc5a1317bccf7f9b3597b",
+    "soft/heldout_original_course_s2_p1/step_000000000/nominal/episodes.json": "e6a55c8d308687775e2b5f181455cbe6dd1ff07aecdbc5a1317bccf7f9b3597b",
+    "soft/heldout_original_course_s2_p1/step_000010240/nominal/episodes.json": "a35b6ff715af205448a6a93a83815cb73c60feb7e5af4118ad03706444da25dd",
+    "soft/heldout_original_course_s2_p1/step_000020480/nominal/episodes.json": "7b2020a80d59910bfaa7f49a4faacdfa0cb5e333435373c5dd3720ae77231a9e",
+    "soft/heldout_original_course_s2_p2/step_000000000/nominal/episodes.json": "7b2020a80d59910bfaa7f49a4faacdfa0cb5e333435373c5dd3720ae77231a9e",
+    "soft/heldout_original_course_s2_p2/step_000010240/nominal/episodes.json": "a8fbbd1d30aada88c9af9c2ff8f906b0ace61217f36202a18fec3bc3321e06dc",
+    "soft/heldout_original_course_s2_p2/step_000020480/nominal/episodes.json": "6349d9c70bf559016ed23ea6bc46a38c9524baae286cc41eda0bf0f810a04b0a",
+    "soft/heldout_original_matched_s0_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_matched_s0_p0/step_000010240/nominal/episodes.json": "a3b08c51f8c352da171ffe56ed7b10047c1c7ca6206e4cd3e119cec9103bf8ba",
+    "soft/heldout_original_matched_s0_p0/step_000020480/nominal/episodes.json": "66a19b62fde9ab0ca4b0663ea5774edcf012e073e4b6de112644dd563a4dc665",
+    "soft/heldout_original_matched_s0_p1/step_000000000/nominal/episodes.json": "66a19b62fde9ab0ca4b0663ea5774edcf012e073e4b6de112644dd563a4dc665",
+    "soft/heldout_original_matched_s0_p1/step_000010240/nominal/episodes.json": "45b1eac84ac5f0cbdc3782cea95873bc5156210c673dc50c4e3083685e405b63",
+    "soft/heldout_original_matched_s0_p1/step_000020480/nominal/episodes.json": "5ab5285b6eb1278ad42394324fe0a6d51a66c80513f4cea9017fdee462d26eba",
+    "soft/heldout_original_matched_s0_p2/step_000000000/nominal/episodes.json": "5ab5285b6eb1278ad42394324fe0a6d51a66c80513f4cea9017fdee462d26eba",
+    "soft/heldout_original_matched_s0_p2/step_000010240/nominal/episodes.json": "b8dcc900c0976fca7b9e2311526370be6e353ec5864ed097304322c7e73941a9",
+    "soft/heldout_original_matched_s0_p2/step_000020480/nominal/episodes.json": "f9d8e7156d7f93a7f029c3e64e796793c82976dd60111081a8205f6ea89ba097",
+    "soft/heldout_original_matched_s1_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_matched_s1_p0/step_000010240/nominal/episodes.json": "920051cb7492625072c93f38beefa951e21b3af2ee49ae87a9969578fdaad9b3",
+    "soft/heldout_original_matched_s1_p0/step_000020480/nominal/episodes.json": "b9769d58151e55d8888625121771a745bec82437720d60a66729d235c299b14c",
+    "soft/heldout_original_matched_s1_p1/step_000000000/nominal/episodes.json": "b9769d58151e55d8888625121771a745bec82437720d60a66729d235c299b14c",
+    "soft/heldout_original_matched_s1_p1/step_000010240/nominal/episodes.json": "ee4ed05ce022d8a22343b15763bf365b9145453aecd87bb7d5d75dced2a96b4e",
+    "soft/heldout_original_matched_s1_p1/step_000020480/nominal/episodes.json": "468f4c833bbe0890f9807c76f7587aee9bdd6f93dde7f724d9a9c8361be5d63c",
+    "soft/heldout_original_matched_s1_p2/step_000000000/nominal/episodes.json": "468f4c833bbe0890f9807c76f7587aee9bdd6f93dde7f724d9a9c8361be5d63c",
+    "soft/heldout_original_matched_s1_p2/step_000010240/nominal/episodes.json": "e31423a237e566da9202c2345cd7b27312201bf4c259685140e7de02e87b3f2c",
+    "soft/heldout_original_matched_s1_p2/step_000020480/nominal/episodes.json": "8cd38f9ac425b74be8abbaca553967259308a0988bdbc71ab3022d9f25624018",
+    "soft/heldout_original_matched_s2_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_matched_s2_p0/step_000010240/nominal/episodes.json": "f88d3b5416c394c2071865b48b23a2d26185c291567174a6ed126941485744e6",
+    "soft/heldout_original_matched_s2_p0/step_000020480/nominal/episodes.json": "fe9105829766d667d336b6e6c9885149cfafa32eea5ce7173fa0a814e9bfaef4",
+    "soft/heldout_original_matched_s2_p1/step_000000000/nominal/episodes.json": "fe9105829766d667d336b6e6c9885149cfafa32eea5ce7173fa0a814e9bfaef4",
+    "soft/heldout_original_matched_s2_p1/step_000010240/nominal/episodes.json": "78608f3a48d681b8dd4d9913ad40639b3711b7c67bab586e08ceb1a5ca6fcf76",
+    "soft/heldout_original_matched_s2_p1/step_000020480/nominal/episodes.json": "3284ed900c1025dbf9ba14693cadec9c2bae454782e65e89b03e9c234a6004fd",
+    "soft/heldout_original_matched_s2_p2/step_000000000/nominal/episodes.json": "3284ed900c1025dbf9ba14693cadec9c2bae454782e65e89b03e9c234a6004fd",
+    "soft/heldout_original_matched_s2_p2/step_000010240/nominal/episodes.json": "ab953e20569eae8193f893176b6dc426f0fa815a57e7eb2449b0c940e6e65763",
+    "soft/heldout_original_matched_s2_p2/step_000020480/nominal/episodes.json": "349ff465c6298a63b8059b6abf67814bbdc5e2e188200a1cbf70ad23dd1efa2c",
+    "soft/heldout_recovery_course_s0_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_course_s0_p0/step_000010240/nominal/episodes.json": "90fae74667f229cf46ec269826ef670ccc8cc293f3502aff2d89a01ea691d2a5",
+    "soft/heldout_recovery_course_s0_p0/step_000020480/nominal/episodes.json": "6cad38d733018f872cfd6e85ab23774f6dec209fc0ab6f811bb15bb65f5d79d8",
+    "soft/heldout_recovery_course_s0_p1/step_000000000/nominal/episodes.json": "6cad38d733018f872cfd6e85ab23774f6dec209fc0ab6f811bb15bb65f5d79d8",
+    "soft/heldout_recovery_course_s0_p1/step_000010240/nominal/episodes.json": "88fe53c4bcd958c09be8a3c2926d92a9bf25325dcd75362faa05e5601f2bd6d5",
+    "soft/heldout_recovery_course_s0_p1/step_000020480/nominal/episodes.json": "097cae71d924ab5f27e37a39ad2e255b84c0a0e3ee15880ef8a291e23942b946",
+    "soft/heldout_recovery_course_s0_p2/step_000000000/nominal/episodes.json": "097cae71d924ab5f27e37a39ad2e255b84c0a0e3ee15880ef8a291e23942b946",
+    "soft/heldout_recovery_course_s0_p2/step_000010240/nominal/episodes.json": "c0b5cadf62e2dfedff8195658438dcb5686045789c192d52f969d90e372d3e01",
+    "soft/heldout_recovery_course_s0_p2/step_000020480/nominal/episodes.json": "b020e305a269c998d5a3a5633ef6b50b656b0181a78b26777caf2fe2f157a8c7",
+    "soft/heldout_recovery_course_s1_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_course_s1_p0/step_000010240/nominal/episodes.json": "975b9f0faa87c818ff85bb9958a5c570bc43193febce340ddff5c84b7beebe5a",
+    "soft/heldout_recovery_course_s1_p0/step_000020480/nominal/episodes.json": "e6ed0bf1f9eeb5fc9a595dce4b9163becc42a58d98922047b6f9b39902f8ab6b",
+    "soft/heldout_recovery_course_s1_p1/step_000000000/nominal/episodes.json": "e6ed0bf1f9eeb5fc9a595dce4b9163becc42a58d98922047b6f9b39902f8ab6b",
+    "soft/heldout_recovery_course_s1_p1/step_000010240/nominal/episodes.json": "a7d763f0d25070b41da2423f9dedfeb797a6e5fdf510cc4087fa1a8bbe6226a1",
+    "soft/heldout_recovery_course_s1_p1/step_000020480/nominal/episodes.json": "fe1ace7d8ad3517949a652a0954e4a457e0c85bb5323ff72958667e6012cba0d",
+    "soft/heldout_recovery_course_s1_p2/step_000000000/nominal/episodes.json": "fe1ace7d8ad3517949a652a0954e4a457e0c85bb5323ff72958667e6012cba0d",
+    "soft/heldout_recovery_course_s1_p2/step_000010240/nominal/episodes.json": "a6b387bf136f1ac7adc1f8dab94e77e8c9c77f1125fc45cd2a6014f9152b8d37",
+    "soft/heldout_recovery_course_s1_p2/step_000020480/nominal/episodes.json": "35513ed32b7d362f6e41ec637dbfe4b0f753d32a701b4192a75f6d5cffbb09df",
+    "soft/heldout_recovery_course_s2_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_course_s2_p0/step_000010240/nominal/episodes.json": "4a7e163a94e8ed62227e9959824fe32bb9256e68eeca1c3ff9a91a7cef1e637e",
+    "soft/heldout_recovery_course_s2_p0/step_000020480/nominal/episodes.json": "f55c62dffda6c5d3c4f3b3d026bcc7ca7ad234f18d1eeeb14d9846cd156cdced",
+    "soft/heldout_recovery_course_s2_p1/step_000000000/nominal/episodes.json": "f55c62dffda6c5d3c4f3b3d026bcc7ca7ad234f18d1eeeb14d9846cd156cdced",
+    "soft/heldout_recovery_course_s2_p1/step_000010240/nominal/episodes.json": "41b060ccd873501816ecaeb095be8ba5f00bd32741f86e4d442aee55cd731773",
+    "soft/heldout_recovery_course_s2_p1/step_000020480/nominal/episodes.json": "ce5b9ff5934e2ef5a39844bd93784178f9ee55904fff6bf81a2bda18efb60479",
+    "soft/heldout_recovery_course_s2_p2/step_000000000/nominal/episodes.json": "ce5b9ff5934e2ef5a39844bd93784178f9ee55904fff6bf81a2bda18efb60479",
+    "soft/heldout_recovery_course_s2_p2/step_000010240/nominal/episodes.json": "210fa646f74b1cf15df3ad839b179fe50c88cd8bba60c9ff6d054ad52a85a6e1",
+    "soft/heldout_recovery_course_s2_p2/step_000020480/nominal/episodes.json": "833207bf86078f4ca69b271b19b29a06d755fa54f3f8d6e3eb1bdf923f987fc3",
+    "soft/heldout_recovery_matched_s0_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_matched_s0_p0/step_000010240/nominal/episodes.json": "c925d880384c753bbc0ce815b0a77799379cf58d714d325a03aefa7c7948e803",
+    "soft/heldout_recovery_matched_s0_p0/step_000020480/nominal/episodes.json": "cd4c85778137ca9ebc6500085448b36b0b673982fba3efd680e7ce6845d31a20",
+    "soft/heldout_recovery_matched_s0_p1/step_000000000/nominal/episodes.json": "cd4c85778137ca9ebc6500085448b36b0b673982fba3efd680e7ce6845d31a20",
+    "soft/heldout_recovery_matched_s0_p1/step_000010240/nominal/episodes.json": "d4700db5c96b31714cca0d17ad957ae700d7d8958a4e7051fe87da17f70eab27",
+    "soft/heldout_recovery_matched_s0_p1/step_000020480/nominal/episodes.json": "ba7a9e69d63eeadb0fbe8fbf5503bc550c7b00c11ef4336b7f4427c1ae2ea850",
+    "soft/heldout_recovery_matched_s0_p2/step_000000000/nominal/episodes.json": "ba7a9e69d63eeadb0fbe8fbf5503bc550c7b00c11ef4336b7f4427c1ae2ea850",
+    "soft/heldout_recovery_matched_s0_p2/step_000010240/nominal/episodes.json": "26e6eb1ed9ed363b5e511321600dc1f135dec2257f441c834f87910f440b83f1",
+    "soft/heldout_recovery_matched_s0_p2/step_000020480/nominal/episodes.json": "5fd929d1a75dcfe52a2b4caa87f61e7de995fdd728d9ac1d89398082f61b1650",
+    "soft/heldout_recovery_matched_s1_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_matched_s1_p0/step_000010240/nominal/episodes.json": "98d4987d9f29d2f7856a16b6d7e07512db60e9f5fb7fff80b1c970fa4b6af513",
+    "soft/heldout_recovery_matched_s1_p0/step_000020480/nominal/episodes.json": "72eee72cc8ffe11425b97651e0178259571e85e7ae0d2b9adb6de9d335243653",
+    "soft/heldout_recovery_matched_s1_p1/step_000000000/nominal/episodes.json": "72eee72cc8ffe11425b97651e0178259571e85e7ae0d2b9adb6de9d335243653",
+    "soft/heldout_recovery_matched_s1_p1/step_000010240/nominal/episodes.json": "9670e70663bc5ed5218c8ac1975d7ed2a7bcca36a4cab1ac96d8b0602db0d16b",
+    "soft/heldout_recovery_matched_s1_p1/step_000020480/nominal/episodes.json": "db53b9150d0887071624548634c6b038032b1198cda129ccb912a1cc56370951",
+    "soft/heldout_recovery_matched_s1_p2/step_000000000/nominal/episodes.json": "db53b9150d0887071624548634c6b038032b1198cda129ccb912a1cc56370951",
+    "soft/heldout_recovery_matched_s1_p2/step_000010240/nominal/episodes.json": "b9176147e16105bcb17ece810b16abdf3a1b64a3a03736aa83dac3cad0ad7c79",
+    "soft/heldout_recovery_matched_s1_p2/step_000020480/nominal/episodes.json": "78844ab73f22e80d778d913a3510022894b79c1f41fe98b1383f7abf81ae0d9e",
+    "soft/heldout_recovery_matched_s2_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_matched_s2_p0/step_000010240/nominal/episodes.json": "9c3cb0eab7ff3589aaa7f58322f8939beeb080f252a41af7a1cfb53102aa05c2",
+    "soft/heldout_recovery_matched_s2_p0/step_000020480/nominal/episodes.json": "07a30222841076b9d6e6e66975918b9bdf8d89ab48a46bcd9b319c07b8c52400",
+    "soft/heldout_recovery_matched_s2_p1/step_000000000/nominal/episodes.json": "07a30222841076b9d6e6e66975918b9bdf8d89ab48a46bcd9b319c07b8c52400",
+    "soft/heldout_recovery_matched_s2_p1/step_000010240/nominal/episodes.json": "c4211d408014a8252e76d810cf2185d154b0f8451861204e7f74b859514afd09",
+    "soft/heldout_recovery_matched_s2_p1/step_000020480/nominal/episodes.json": "b4662a531bada089575035479cd7413a68236385a19a698dce77e02e42fc949a",
+    "soft/heldout_recovery_matched_s2_p2/step_000000000/nominal/episodes.json": "b4662a531bada089575035479cd7413a68236385a19a698dce77e02e42fc949a",
+    "soft/heldout_recovery_matched_s2_p2/step_000010240/nominal/episodes.json": "6659995ec144e1ad1af38a7f8a4806113028e7e627d12f5d8261e3f0473ebdf9",
+    "soft/heldout_recovery_matched_s2_p2/step_000020480/nominal/episodes.json": "c3180d841d5099cc529ae776c4f05922f304e92073e5f0643caa5940af608963"
+  }
+}

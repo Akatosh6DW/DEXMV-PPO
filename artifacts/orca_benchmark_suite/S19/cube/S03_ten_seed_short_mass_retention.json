@@ -1,0 +1,668 @@
+{
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "condition": "B4_mass",
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010
+  ],
+  "exact_common_initial_qpos": true,
+  "by_budget": {
+    "163840": {
+      "pure": [
+        {
+          "seed": 21001,
+          "cases": 200,
+          "weight_sha256": "516eff26126fc82a313d98cbddc793e4bd4a1922d501f620022013ad5180e3f0",
+          "acquired": 200,
+          "scores": {
+            "held_30": 112,
+            "strict": 109,
+            "scoring_failure_after_hold": 3
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 3
+          }
+        },
+        {
+          "seed": 21002,
+          "cases": 200,
+          "weight_sha256": "34cc5f2b8604e4130bafa1d8bdcaea586bb8ac6f1357d5b5db9cc7c9b41f2321",
+          "acquired": 200,
+          "scores": {
+            "held_30": 139,
+            "strict": 139,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21003,
+          "cases": 200,
+          "weight_sha256": "25601571f931a75c745ad589d130777501588257d45872a4e1b86eed0c251670",
+          "acquired": 200,
+          "scores": {
+            "held_30": 25,
+            "strict": 25,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21004,
+          "cases": 200,
+          "weight_sha256": "721a463f753b07233f96c0e8f693805ce35ac0d22dd8c692912b9644b818d28e",
+          "acquired": 200,
+          "scores": {
+            "held_30": 26,
+            "strict": 17,
+            "scoring_failure_after_hold": 9
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 9
+          }
+        },
+        {
+          "seed": 21005,
+          "cases": 200,
+          "weight_sha256": "05c949a1fcef149b8acbdbb56f35e4fba8d285907354436a033d469163fa25c7",
+          "acquired": 200,
+          "scores": {
+            "held_30": 0,
+            "strict": 0,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21006,
+          "cases": 200,
+          "weight_sha256": "acb574b8ba248d469f80d390a288cf9109e9e83fc2d37306f017a4c198024aad",
+          "acquired": 200,
+          "scores": {
+            "held_30": 0,
+            "strict": 0,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21007,
+          "cases": 200,
+          "weight_sha256": "d1b8e4ae1e4c4f78f3c0e4c49015275914ec662e6ebb653588f202fdf1dcc8ee",
+          "acquired": 200,
+          "scores": {
+            "held_30": 99,
+            "strict": 99,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21008,
+          "cases": 200,
+          "weight_sha256": "03a74a3d898309a4d1c60305a478b02949183a5ce6b88584502cb39e65e9c355",
+          "acquired": 200,
+          "scores": {
+            "held_30": 21,
+            "strict": 12,
+            "scoring_failure_after_hold": 9
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 9
+          }
+        },
+        {
+          "seed": 21009,
+          "cases": 200,
+          "weight_sha256": "df5235ade9d65d148c176ead5aafdc59eb2115fe8f376ad2e63d9a84d0ba05b4",
+          "acquired": 200,
+          "scores": {
+            "held_30": 14,
+            "strict": 14,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21010,
+          "cases": 200,
+          "weight_sha256": "d2678e0e1fee1805ecbee33a9d39e210ec82b992c58020fb93268fbe4b46ef40",
+          "acquired": 200,
+          "scores": {
+            "held_30": 50,
+            "strict": 49,
+            "scoring_failure_after_hold": 1
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 1
+          }
+        }
+      ],
+      "guided": [
+        {
+          "seed": 21001,
+          "cases": 200,
+          "weight_sha256": "15facf43216aad749fa8f2975c983a3da6d2483a2b911cfb3783d538c0f98fb5",
+          "acquired": 200,
+          "scores": {
+            "held_30": 83,
+            "strict": 11,
+            "scoring_failure_after_hold": 72
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 72
+          }
+        },
+        {
+          "seed": 21002,
+          "cases": 200,
+          "weight_sha256": "8dc164eefebdcb901d47230e9f797700d4c12dbebf26ed04d17a798aa1a3382d",
+          "acquired": 200,
+          "scores": {
+            "held_30": 85,
+            "strict": 17,
+            "scoring_failure_after_hold": 68
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 68
+          }
+        },
+        {
+          "seed": 21003,
+          "cases": 200,
+          "weight_sha256": "0c35291ff86408821c1d3c5e7004b349f867d6e8641247da55d808b8b8876b29",
+          "acquired": 200,
+          "scores": {
+            "held_30": 89,
+            "strict": 14,
+            "scoring_failure_after_hold": 75
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 75
+          }
+        },
+        {
+          "seed": 21004,
+          "cases": 200,
+          "weight_sha256": "758f48b4ada600bb7335760ad8aa09ee07341a8b95212561d89a7cc23603fd70",
+          "acquired": 200,
+          "scores": {
+            "held_30": 0,
+            "strict": 0,
+            "scoring_failure_after_hold": 0
+          },
+          "rejected_after_hold_by_reason": {}
+        },
+        {
+          "seed": 21005,
+          "cases": 200,
+          "weight_sha256": "c0a8d85e4c934d2373eb55ef3814533d275160dd12ef96e85785df255e7b536f",
+          "acquired": 200,
+          "scores": {
+            "held_30": 15,
+            "strict": 0,
+            "scoring_failure_after_hold": 15
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 15
+          }
+        },
+        {
+          "seed": 21006,
+          "cases": 200,
+          "weight_sha256": "8a119301ecc9f082759d4e2b5b1944173eb4bd0eea41bab5877712d1d17b69b7",
+          "acquired": 200,
+          "scores": {
+            "held_30": 112,
+            "strict": 27,
+            "scoring_failure_after_hold": 85
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 85
+          }
+        },
+        {
+          "seed": 21007,
+          "cases": 200,
+          "weight_sha256": "70db9a774560790d60d21145eaa833911c4dab83c0d7491d1e3fef321c85a363",
+          "acquired": 200,
+          "scores": {
+            "held_30": 8,
+            "strict": 0,
+            "scoring_failure_after_hold": 8
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 8
+          }
+        },
+        {
+          "seed": 21008,
+          "cases": 200,
+          "weight_sha256": "7e94ef5d2f627d00cb000c71810b7ed3ad5983771f94e51a61c2bee3aca5926c",
+          "acquired": 200,
+          "scores": {
+            "held_30": 4,
+            "strict": 2,
+            "scoring_failure_after_hold": 2
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 2
+          }
+        },
+        {
+          "seed": 21009,
+          "cases": 200,
+          "weight_sha256": "a8c4f4855396d7f17bc1ba94b93ab777a1ced940a32729e1b5de3e4a18d5f0a3",
+          "acquired": 200,
+          "scores": {
+            "held_30": 36,
+            "strict": 4,
+            "scoring_failure_after_hold": 32
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 32
+          }
+        },
+        {
+          "seed": 21010,
+          "cases": 200,
+          "weight_sha256": "25dab9983fe8695807ceb6f36737fccc24aac580d685e366fe03c2476a43b1fc",
+          "acquired": 200,
+          "scores": {
+            "held_30": 44,
+            "strict": 3,
+            "scoring_failure_after_hold": 41
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 41
+          }
+        }
+      ],
+      "original": [
+        {
+          "seed": 21001,
+          "cases": 200,
+          "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+          "acquired": 200,
+          "scores": {
+            "held_30": 94,
+            "strict": 37,
+            "scoring_failure_after_hold": 57
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 57
+          }
+        },
+        {
+          "seed": 21002,
+          "cases": 200,
+          "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+          "acquired": 200,
+          "scores": {
+            "held_30": 90,
+            "strict": 25,
+            "scoring_failure_after_hold": 65
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 65
+          }
+        },
+        {
+          "seed": 21003,
+          "cases": 200,
+          "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+          "acquired": 200,
+          "scores": {
+            "held_30": 98,
+            "strict": 40,
+            "scoring_failure_after_hold": 58
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 58
+          }
+        },
+        {
+          "seed": 21004,
+          "cases": 200,
+          "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+          "acquired": 200,
+          "scores": {
+            "held_30": 117,
+            "strict": 63,
+            "scoring_failure_after_hold": 54
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 54
+          }
+        },
+        {
+          "seed": 21005,
+          "cases": 200,
+          "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+          "acquired": 200,
+          "scores": {
+            "held_30": 68,
+            "strict": 23,
+            "scoring_failure_after_hold": 45
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 45
+          }
+        },
+        {
+          "seed": 21006,
+          "cases": 200,
+          "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+          "acquired": 200,
+          "scores": {
+            "held_30": 99,
+            "strict": 49,
+            "scoring_failure_after_hold": 50
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 50
+          }
+        },
+        {
+          "seed": 21007,
+          "cases": 200,
+          "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+          "acquired": 200,
+          "scores": {
+            "held_30": 92,
+            "strict": 44,
+            "scoring_failure_after_hold": 48
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 48
+          }
+        },
+        {
+          "seed": 21008,
+          "cases": 200,
+          "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+          "acquired": 200,
+          "scores": {
+            "held_30": 119,
+            "strict": 56,
+            "scoring_failure_after_hold": 63
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 63
+          }
+        },
+        {
+          "seed": 21009,
+          "cases": 200,
+          "weight_sha256": "505c6352d0f323ad1a3941fc96df932cf08afa560f9399bf20e6cccbf98f5945",
+          "acquired": 200,
+          "scores": {
+            "held_30": 81,
+            "strict": 28,
+            "scoring_failure_after_hold": 53
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 53
+          }
+        },
+        {
+          "seed": 21010,
+          "cases": 200,
+          "weight_sha256": "5399909a1d9dad6a7ec5fd4c6258b2ea0654531a30f14cb40be4826e376519ea",
+          "acquired": 200,
+          "scores": {
+            "held_30": 85,
+            "strict": 31,
+            "scoring_failure_after_hold": 54
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 54
+          }
+        }
+      ],
+      "recovery_R1": [
+        {
+          "seed": 21001,
+          "cases": 200,
+          "weight_sha256": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+          "acquired": 200,
+          "scores": {
+            "held_30": 139,
+            "strict": 76,
+            "scoring_failure_after_hold": 63
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 63
+          }
+        },
+        {
+          "seed": 21002,
+          "cases": 200,
+          "weight_sha256": "fb834ba1e3eac152edd59f8a7fd7ced01aa73b8d88e7d07e9d42e67bdfe68191",
+          "acquired": 200,
+          "scores": {
+            "held_30": 96,
+            "strict": 34,
+            "scoring_failure_after_hold": 62
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 62
+          }
+        },
+        {
+          "seed": 21003,
+          "cases": 200,
+          "weight_sha256": "4d051a437bfe878d4c96667b4724f965a75c8fb362e7b215202aef8be0d0eae7",
+          "acquired": 200,
+          "scores": {
+            "held_30": 107,
+            "strict": 49,
+            "scoring_failure_after_hold": 58
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 58
+          }
+        },
+        {
+          "seed": 21004,
+          "cases": 200,
+          "weight_sha256": "59f78ce2ac20777fd036a57382bfa85c5dd9c9640a2017f6dcd5d6d5a05facfe",
+          "acquired": 200,
+          "scores": {
+            "held_30": 119,
+            "strict": 62,
+            "scoring_failure_after_hold": 57
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 57
+          }
+        },
+        {
+          "seed": 21005,
+          "cases": 200,
+          "weight_sha256": "2d987a80ac6c113d51afde7c2f09a747f32032216940a8a0acee0ee59d520f91",
+          "acquired": 200,
+          "scores": {
+            "held_30": 128,
+            "strict": 63,
+            "scoring_failure_after_hold": 65
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 65
+          }
+        },
+        {
+          "seed": 21006,
+          "cases": 200,
+          "weight_sha256": "fdbfa48869aca30bf5ec975e51502b4b5086cd7b01391b0f7a357935342263b3",
+          "acquired": 200,
+          "scores": {
+            "held_30": 108,
+            "strict": 46,
+            "scoring_failure_after_hold": 62
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 62
+          }
+        },
+        {
+          "seed": 21007,
+          "cases": 200,
+          "weight_sha256": "227637f444eafb16aa84ed66f10fd101b2437cc7d81c034c25f81b5601b4fcc0",
+          "acquired": 200,
+          "scores": {
+            "held_30": 132,
+            "strict": 60,
+            "scoring_failure_after_hold": 72
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 72
+          }
+        },
+        {
+          "seed": 21008,
+          "cases": 200,
+          "weight_sha256": "38a4084e805dd13e5d2ce3f425e872f3629f2ad60aeb0a3b16d09a2787c7ce70",
+          "acquired": 200,
+          "scores": {
+            "held_30": 136,
+            "strict": 80,
+            "scoring_failure_after_hold": 56
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 56
+          }
+        },
+        {
+          "seed": 21009,
+          "cases": 200,
+          "weight_sha256": "d7d99f3f43285e67e395b4f3c83a81d77f17d9e8388e3cda8efb4806aefb3a47",
+          "acquired": 200,
+          "scores": {
+            "held_30": 113,
+            "strict": 53,
+            "scoring_failure_after_hold": 60
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 60
+          }
+        },
+        {
+          "seed": 21010,
+          "cases": 200,
+          "weight_sha256": "ab4b4927c29d6ad507029d490beeb34857bdf5628055961ef169706ed9479bc8",
+          "acquired": 200,
+          "scores": {
+            "held_30": 135,
+            "strict": 72,
+            "scoring_failure_after_hold": 63
+          },
+          "rejected_after_hold_by_reason": {
+            "invalid_final_frame": 63
+          }
+        }
+      ]
+    }
+  },
+  "within_method_budget_gain": {},
+  "r1_contrasts": {
+    "pure": {
+      "by_budget": {
+        "163840": {
+          "held_30": {
+            "difference": 0.3635,
+            "net_cases": 727,
+            "crossed_bootstrap_95": [
+              0.191475,
+              0.5175124999999999
+            ]
+          },
+          "strict": {
+            "difference": 0.0655,
+            "net_cases": 131,
+            "crossed_bootstrap_95": [
+              -0.11451250000000002,
+              0.224
+            ]
+          },
+          "scoring_failure_after_hold": {
+            "difference": 0.298,
+            "net_cases": 596,
+            "crossed_bootstrap_95": [
+              0.24200000000000002,
+              0.353
+            ]
+          }
+        }
+      }
+    },
+    "guided": {
+      "by_budget": {
+        "163840": {
+          "held_30": {
+            "difference": 0.3685,
+            "net_cases": 737,
+            "crossed_bootstrap_95": [
+              0.21100000000000002,
+              0.5230124999999999
+            ]
+          },
+          "strict": {
+            "difference": 0.2585,
+            "net_cases": 517,
+            "crossed_bootstrap_95": [
+              0.17950000000000002,
+              0.342
+            ]
+          },
+          "scoring_failure_after_hold": {
+            "difference": 0.11,
+            "net_cases": 220,
+            "crossed_bootstrap_95": [
+              -0.008512499999999992,
+              0.22149999999999997
+            ]
+          }
+        }
+      }
+    },
+    "original": {
+      "by_budget": {
+        "163840": {
+          "held_30": {
+            "difference": 0.135,
+            "net_cases": 270,
+            "crossed_bootstrap_95": [
+              0.07,
+              0.20801249999999982
+            ]
+          },
+          "strict": {
+            "difference": 0.0995,
+            "net_cases": 199,
+            "crossed_bootstrap_95": [
+              0.04150000000000001,
+              0.1625
+            ]
+          },
+          "scoring_failure_after_hold": {
+            "difference": 0.0355,
+            "net_cases": 71,
+            "crossed_bootstrap_95": [
+              -0.024,
+              0.09701249999999985
+            ]
+          }
+        }
+      }
+    }
+  }
+}

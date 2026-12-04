@@ -1,0 +1,2221 @@
+{
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009
+  ],
+  "online_budgets": [
+    163840,
+    655360
+  ],
+  "threshold": 0.75,
+  "conditions": {
+    "B0_nominal": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [
+            21002,
+            21003,
+            21006
+          ],
+          "long_only": [],
+          "neither": [
+            21001,
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21007
+          ],
+          "neither": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": [
+            21002
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "B1_position": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21009
+          ],
+          "neither": [
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21009
+          ],
+          "neither": [
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21009
+          ],
+          "neither": [
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21009
+          ],
+          "neither": [
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008
+          ]
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004,
+            21006,
+            21007
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004,
+            21006,
+            21007
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004,
+            21006,
+            21007
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004,
+            21006,
+            21007
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21008,
+            21009
+          ]
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [
+            21003
+          ],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21003
+          ],
+          "short_only": [],
+          "long_only": [
+            21006
+          ],
+          "neither": [
+            21001,
+            21002,
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21003
+          ],
+          "short_only": [],
+          "long_only": [
+            21006
+          ],
+          "neither": [
+            21001,
+            21002,
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21003
+          ],
+          "short_only": [],
+          "long_only": [
+            21006
+          ],
+          "neither": [
+            21001,
+            21002,
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21007
+          ],
+          "neither": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": [
+            21002
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "B2_yaw": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21002,
+            21008
+          ],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21009
+          ],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21002,
+            21008
+          ],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21009
+          ],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21002,
+            21008
+          ],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21009
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21002,
+            21008
+          ],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21009
+          ],
+          "neither": []
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [
+            21002,
+            21003,
+            21005,
+            21006,
+            21009
+          ],
+          "long_only": [],
+          "neither": [
+            21001,
+            21004,
+            21007,
+            21008
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001,
+            21005,
+            21009
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21007,
+            21008
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001,
+            21005,
+            21009
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21007,
+            21008
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001,
+            21005,
+            21009
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21007,
+            21008
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21007
+          ],
+          "neither": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "B3_friction": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21004
+          ],
+          "short_only": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "long_only": [],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21006,
+            21007
+          ],
+          "neither": [
+            21002,
+            21004,
+            21005,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "B4_mass": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21006,
+            21007
+          ],
+          "neither": [
+            21002,
+            21004,
+            21005,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "B5_push": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [],
+          "neither": []
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "short_only": [],
+          "long_only": [
+            21005
+          ],
+          "neither": []
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [
+            21002,
+            21003,
+            21006
+          ],
+          "long_only": [],
+          "neither": [
+            21001,
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21002,
+            21003,
+            21006
+          ],
+          "short_only": [
+            21001
+          ],
+          "long_only": [],
+          "neither": [
+            21004,
+            21005,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21007
+          ],
+          "neither": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": [
+            21002
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "X_cuboid": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [
+            21004
+          ],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [
+            21001,
+            21003,
+            21007
+          ],
+          "short_only": [],
+          "long_only": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "3": {
+          "confirmed_at_long_budget": [
+            21001,
+            21003,
+            21007
+          ],
+          "short_only": [],
+          "long_only": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "4": {
+          "confirmed_at_long_budget": [
+            21001,
+            21003,
+            21007
+          ],
+          "short_only": [],
+          "long_only": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ],
+          "neither": []
+        },
+        "5": {
+          "confirmed_at_long_budget": [
+            21001,
+            21003,
+            21007
+          ],
+          "short_only": [],
+          "long_only": [
+            21002,
+            21004,
+            21005,
+            21006,
+            21008,
+            21009
+          ],
+          "neither": []
+        }
+      }
+    },
+    "X_sphere": {
+      "recovery_R1": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "original": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "guided": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      },
+      "pure": {
+        "2": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "3": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "4": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        },
+        "5": {
+          "confirmed_at_long_budget": [],
+          "short_only": [],
+          "long_only": [],
+          "neither": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009
+          ]
+        }
+      }
+    }
+  },
+  "source_sha256": "686054530240d7b1c858a2b16965029aee3bfc431d5f9735292cd78e025266ec",
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "primary_tolerance_mm": 3
+}

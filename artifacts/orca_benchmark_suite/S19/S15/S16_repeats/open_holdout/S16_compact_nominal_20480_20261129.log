@@ -1,0 +1,41 @@
+available=4321948 required=4307036 pressure=0.0
+available=4314312 required=4307032 pressure=0.0
+available=4325120 required=4266088 pressure=0.18
+available=4316072 required=4264008 pressure=0.14
+available=4328196 required=4264012 pressure=0.09
+available=4306400 required=4263984 pressure=0.08
+available=4311892 required=4263828 pressure=0.05
+available=4322180 required=4263820 pressure=0.04
+available=4331876 required=4263816 pressure=0.02
+available=4325412 required=4263796 pressure=0.02
+S15 ended; resume S16 in the ordinary replay queue
+memory.peak 591196160
+memory.swap.current 0
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+usage: s16_overlap_probe.py [-h] [--projected-desktop-mib {1472,1600}]
+                            [--replay {compact,stream,followup,nominal}]
+                            [--memory-mib {704,832}] [--shared-admission]
+s16_overlap_probe.py: error: argument --projected-desktop-mib: invalid choice: 2048 (choose from 1472, 1600)
+available=6446456 required=6113548 pressure=0.0
+available=6151160 required=5812700 pressure=0.0
+available=5744804 required=5429660 pressure=0.0
+S16 admitted by the common gate available=5744804 required=5429660 pressure=0.0
+S16 nominal reproduced 16 archived episodes exactly
+S16 nominal 20480 committed 16/64
+S16 nominal 20480 committed 32/64
+S16 nominal 20480 committed 48/64
+S16 nominal 20480 committed 64/64
+S16 independent panels verified: 80/168 (28 shared boundaries)
+memory.peak 590422016
+memory.swap.current 0
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0

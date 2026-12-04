@@ -1,0 +1,123 @@
+{
+  "historical": [
+    {
+      "step": 0,
+      "trace_sha256": "b68ff9b8ab2d02d0219807995bc61456d94881c596f0bce0b7e1917caa5e0865",
+      "row": {
+        "step": 0,
+        "success": 0.0,
+        "release_rate": 0.0,
+        "mean_max_degrees": 22.413393020629883,
+        "mean_final_degrees": -1.7706525325775146,
+        "mean_best_hold_s": 0.0,
+        "peak_force_n": 10.480208396911621,
+        "max_penetration_mm": 0.8821104764938354,
+        "forbidden_fraction": 0.0,
+        "mean_return": 10.102532386779785,
+        "terminal_failure_rate": 0.0,
+        "elapsed_sec": 3.974794006000593
+      }
+    },
+    {
+      "step": 8192,
+      "trace_sha256": "0c8817dad4a94225f28a89bc5928df9806f402c1a3b047a81e418e273188f8d3",
+      "row": {
+        "step": 8192,
+        "success": 0.0,
+        "release_rate": 0.0,
+        "mean_max_degrees": 47.66553497314453,
+        "mean_final_degrees": -1.8494365215301514,
+        "mean_best_hold_s": 0.0,
+        "peak_force_n": 12.42236328125,
+        "max_penetration_mm": 0.9984821081161499,
+        "forbidden_fraction": 0.0,
+        "mean_return": 12.393657684326172,
+        "terminal_failure_rate": 0.0,
+        "elapsed_sec": 26.786707905001094
+      }
+    }
+  ],
+  "matched": {
+    "original": [
+      {
+        "step": 0,
+        "trace_sha256": "edc01c7548ab92d7cff73526180dfeb36e515039929b4e325a7458bffef9393c",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 22.413393020629883,
+          "mean_final_degrees": -1.7706525325775146,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 10.480208396911621,
+          "max_penetration_mm": 0.8821104764938354,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.102532386779785,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 3.10734711799887
+        }
+      },
+      {
+        "step": 8192,
+        "trace_sha256": "2fd5c6ae0e5ffd6b51ea1e497823d2ecda2ace5acf67d2755453724330e23cb1",
+        "row": {
+          "step": 8192,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 47.665496826171875,
+          "mean_final_degrees": -1.8499131202697754,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 12.422961235046387,
+          "max_penetration_mm": 0.9985010623931885,
+          "forbidden_fraction": 0.0,
+          "mean_return": 12.406149864196777,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 27.019453216998954
+        }
+      }
+    ],
+    "recovery": [
+      {
+        "step": 0,
+        "trace_sha256": "05768ca73aa382844b336535e87ffa43e0887fa2716810523cc3d1deaf9eaba3",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 256.3423767089844,
+          "mean_final_degrees": 245.44955444335938,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 26.80819320678711,
+          "max_penetration_mm": 1.1487735509872437,
+          "forbidden_fraction": 0.0,
+          "mean_return": 56.38935089111328,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 3.2869674020003004
+        }
+      },
+      {
+        "step": 8192,
+        "trace_sha256": "217ddebb002b6adaa1b8526ab1217000d130fbfae312312d87fe84c47d125f3f",
+        "row": {
+          "step": 8192,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 113.44438171386719,
+          "mean_final_degrees": 103.11865234375,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 47.88489532470703,
+          "max_penetration_mm": 1.3374933004379272,
+          "forbidden_fraction": 0.0,
+          "mean_return": 31.509366989135742,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 27.205106058001547
+        }
+      }
+    ]
+  },
+  "archived_config_sha256": "360201d201084c0790d35a8612c1ef9cd14ac0e56ca36a65583623bb109e2b49",
+  "shared_development_resets": [
+    18400,
+    18401
+  ]
+}

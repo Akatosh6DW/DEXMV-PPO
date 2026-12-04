@@ -1,0 +1,212 @@
+{
+  "provisional": true,
+  "independent_native_parity_due": true,
+  "condition": "stiff20kpa",
+  "training_seed": 25211,
+  "step": 51200,
+  "checked_prefix_length": 16,
+  "planned_cases": 16,
+  "seeds": [
+    263000,
+    263001,
+    263002,
+    263003,
+    263004,
+    263005,
+    263006,
+    263007,
+    263008,
+    263009,
+    263010,
+    263011,
+    263012,
+    263013,
+    263014,
+    263015
+  ],
+  "initial_offsets_exact": true,
+  "counts": {
+    "R1_end_preview": {
+      "strict": 10,
+      "physical": 16,
+      "failure": {
+        "failed": 6,
+        "physical_hold": 6,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263003,
+          263009,
+          263011,
+          263013,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      }
+    },
+    "reference_R1": {
+      "strict": 9,
+      "physical": 16,
+      "failure": {
+        "failed": 7,
+        "physical_hold": 7,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263003,
+          263007,
+          263009,
+          263011,
+          263013,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      }
+    },
+    "residual": {
+      "strict": 4,
+      "physical": 16,
+      "failure": {
+        "failed": 12,
+        "physical_hold": 12,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263001,
+          263003,
+          263006,
+          263007,
+          263008,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      }
+    },
+    "guided": {
+      "strict": 14,
+      "physical": 16,
+      "failure": {
+        "failed": 2,
+        "physical_hold": 2,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263006,
+          263012
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      }
+    },
+    "ppo": {
+      "strict": 0,
+      "physical": 0,
+      "failure": {
+        "failed": 16,
+        "physical_hold": 0,
+        "ended_before_support_retracted": [
+          263000,
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "forbidden_limit_exceeded": [
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "strain_limit_exceeded": [
+          263000,
+          263001,
+          263009,
+          263013
+        ],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      }
+    }
+  },
+  "R1_since_fixed_reference": {
+    "gained": [
+      263007
+    ],
+    "lost": []
+  },
+  "input_binding": {
+    "scene_qualification_sha256": "ba5dc0eb481eab60d31a258d4e25bdfd2c440f5c54d41a0576d23434d82996c3",
+    "policy_qualification_sha256": "3560f3de76ba861109c971f8659bf35c2e29a4ff8b95d605d820b71da7e38ff2",
+    "runtime_sources": {
+      "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/replay_profile_20261129/qualified_sources/s12_lean_closed_loop.py": "b000e7bfaef684e42c110dbeb72c07b7ce5952923b2a3e8649111e9ed7f37ce8",
+      "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/replay_profile_20261129/qualified_sources/s12_actor_parity.py": "c597ccaf3b77734f44ab2b5f92dbec4e934166c2c7cd10bed3a7e383790db6a0",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s12_env.py": "9da08d3064ff750bcfa0ddc200d8465c28dd440e55be4c33d75ed7d5dce44e81",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s10_env.py": "e7da3bd70c22ecef048c82365e370f3374e2535437df09ab87c5611b68386691",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py": "adc8f4d36c961c5225809c45eee9ac0f7032594ab9db6d28d0009c6512de0e36",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/run_s12_job.py": "fd55859ed4b191f0273da88320c44037f427d64fb9de30765d8d03eddcdd8b0e",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/s12_physics_worker.py": "21aea9bc26100528e10590c273530a316905354f663d01295b2abeeaafa43192",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/s12_soft.py": "da0ab06d676f74a33814285e537489783dba1ab5a89b376d6fd2505fc543562d",
+      "/home/ll/SRTP/DEXMV-PPO/scripts/s19_native_checkpoint.py": "67d698ad4871e73b8c283fa0778dd0273821808857b4dbf3385ff44fe1248cd4"
+    },
+    "native_combination_verified": false
+  },
+  "checkpoint_sha256": "c41781a629b556f41ebccb8c5ff47258398e790d29b90abfb2e83d907a05607c",
+  "source_bindings": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/replay_profile_20261203/stiff20kpa_recovery_R1_s25211_end_combination_preview/seed_263000": {
+      "canonical_cases_sha256": "d63863fdb828c2eeda4fa68498361be875e2377f42b5cb19f531b5319b375e6f",
+      "count": 8
+    },
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/replay_profile_20261203/stiff20kpa_recovery_R1_s25211_end_combination_preview/seed_263008": {
+      "canonical_cases_sha256": "2e9ae49c6ae49820e54ae23fb2414311a3a50f90de7d00a7eccc075e7adfd850",
+      "count": 8
+    },
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000": {
+      "episodes_sha256": "714576cea2cb1b24c07ccb0f7cddb2331426e4a878dd9865a9a80d4ffc67b836",
+      "prefix_sha256": "4ec793b34ff80db4c5aac741e13f0682f86cff1fed26eda7155f3c0b15ca78ac"
+    },
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/residual_s25211/step_000051200": {
+      "episodes_sha256": "37d36b1c7e4a313f38db338729ab4fccacc4150ab151c865b0e0274e605d586b",
+      "prefix_sha256": "ab2e7a4bfcefa77ae33d5096430cc5b5f9bd235bf20bddcf900dd2fb25769a80"
+    },
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000051200": {
+      "episodes_sha256": "70e320e716622462b146d337b80b1fde5b8186e72665c2f8810481ac428a134f",
+      "prefix_sha256": "5fef5fe8630a63e4efb0c8244b2e5a03b4c854a900f83dd0e5b769de19a97960"
+    },
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/ppo_s25211/step_000051200": {
+      "episodes_sha256": "20e20520b2b0c45720f798867ec8c4f34fa80392069b897f33566e2435b43c2a",
+      "prefix_sha256": "3ce8035015fc5fd5319e0c4d28dc3f787d85139071cce320ce91a70dfe5f6a28"
+    }
+  }
+}

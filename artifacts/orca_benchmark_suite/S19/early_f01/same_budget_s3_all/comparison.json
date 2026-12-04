@@ -1,0 +1,165 @@
+{
+  "cases": 32,
+  "points": {
+    "0": {
+      "original": 30,
+      "recovery": 30,
+      "paired": {
+        "cases": 32,
+        "net_difference": 0.0,
+        "gained": 1,
+        "lost": 1,
+        "case_bootstrap_95": [
+          -0.09375,
+          0.09375
+        ]
+      },
+      "scratch": 0,
+      "recovery_vs_scratch": {
+        "cases": 32,
+        "net_difference": 0.9375,
+        "gained": 30,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.84375,
+          1.0
+        ]
+      }
+    },
+    "81920": {
+      "original": 13,
+      "recovery": 9,
+      "paired": {
+        "cases": 32,
+        "net_difference": -0.125,
+        "gained": 0,
+        "lost": 4,
+        "case_bootstrap_95": [
+          -0.25,
+          -0.03125
+        ]
+      },
+      "scratch": 0,
+      "recovery_vs_scratch": {
+        "cases": 32,
+        "net_difference": 0.28125,
+        "gained": 9,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.125,
+          0.4375
+        ]
+      }
+    },
+    "163840": {
+      "original": 11,
+      "recovery": 24,
+      "paired": {
+        "cases": 32,
+        "net_difference": 0.40625,
+        "gained": 13,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.25,
+          0.59375
+        ]
+      },
+      "scratch": 0,
+      "recovery_vs_scratch": {
+        "cases": 32,
+        "net_difference": 0.75,
+        "gained": 24,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.59375,
+          0.90625
+        ]
+      }
+    },
+    "491520": {
+      "original": 31,
+      "recovery": 30,
+      "paired": {
+        "cases": 32,
+        "net_difference": -0.03125,
+        "gained": 0,
+        "lost": 1,
+        "case_bootstrap_95": [
+          -0.09375,
+          0.0
+        ]
+      },
+      "scratch": 0,
+      "recovery_vs_scratch": {
+        "cases": 32,
+        "net_difference": 0.9375,
+        "gained": 30,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.84375,
+          1.0
+        ]
+      }
+    },
+    "573440": {
+      "original": 0,
+      "recovery": 0,
+      "paired": {
+        "cases": 32,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "scratch": 0,
+      "recovery_vs_scratch": {
+        "cases": 32,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "1310720": {
+      "original": 31,
+      "recovery": 32,
+      "paired": {
+        "cases": 32,
+        "net_difference": 0.03125,
+        "gained": 1,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.09375
+        ]
+      },
+      "scratch": 28,
+      "recovery_vs_scratch": {
+        "cases": 32,
+        "net_difference": 0.125,
+        "gained": 4,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.03125,
+          0.25
+        ]
+      }
+    }
+  },
+  "paired_qpos": true,
+  "scheduled_steps": [
+    0,
+    81920,
+    163840,
+    491520,
+    573440,
+    1310720
+  ],
+  "complete": true
+}

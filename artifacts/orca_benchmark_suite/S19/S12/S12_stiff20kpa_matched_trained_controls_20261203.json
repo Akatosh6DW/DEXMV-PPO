@@ -1,0 +1,729 @@
+{
+  "condition": "stiff20kpa",
+  "training_seed": 25211,
+  "planned_cases": 16,
+  "complete": true,
+  "initial_offsets_exactly_match": true,
+  "arms": {
+    "reference_original/0": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 4,
+      "physical": 16,
+      "quality": {
+        "failed": 12,
+        "physical_hold": 12,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263001,
+          263003,
+          263006,
+          263007,
+          263008,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 6.875,
+      "physical_hold_median_sec": 16.7
+    },
+    "reference_R1/0": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 9,
+      "physical": 16,
+      "quality": {
+        "failed": 7,
+        "physical_hold": 7,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263003,
+          263007,
+          263009,
+          263011,
+          263013,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 16.625,
+      "physical_hold_median_sec": 16.7
+    },
+    "guided_s25211/0": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 13,
+      "physical": 16,
+      "quality": {
+        "failed": 3,
+        "physical_hold": 3,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263003,
+          263006,
+          263012
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 16.675000190734863,
+      "physical_hold_median_sec": 16.7
+    },
+    "recovery_R1_s25211/51200": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 10,
+      "physical": 16,
+      "quality": {
+        "failed": 6,
+        "physical_hold": 6,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263003,
+          263009,
+          263011,
+          263013,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 16.600000381469727,
+      "physical_hold_median_sec": 16.7
+    },
+    "residual_s25211/51200": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 4,
+      "physical": 16,
+      "quality": {
+        "failed": 12,
+        "physical_hold": 12,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263001,
+          263003,
+          263006,
+          263007,
+          263008,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 7.075000047683716,
+      "physical_hold_median_sec": 16.7
+    },
+    "guided_s25211/51200": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 14,
+      "physical": 16,
+      "quality": {
+        "failed": 2,
+        "physical_hold": 2,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263006,
+          263012
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 16.600000381469727,
+      "physical_hold_median_sec": 16.6
+    },
+    "ppo_s25211/51200": {
+      "status": "complete",
+      "cases": 16,
+      "strict": 0,
+      "physical": 0,
+      "quality": {
+        "failed": 16,
+        "physical_hold": 0,
+        "ended_before_support_retracted": [
+          263000,
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "forbidden_limit_exceeded": [
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "strain_limit_exceeded": [
+          263000,
+          263001,
+          263009,
+          263013
+        ],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "strict_hold_median_sec": 0.0,
+      "physical_hold_median_sec": 0.0
+    }
+  },
+  "trained_endpoint_comparisons": {
+    "recovery_R1_s25211/51200_minus_residual_s25211/51200": {
+      "success15": {
+        "cases": 16,
+        "relative_pp": 37.5,
+        "case_bootstrap_95_pp": [
+          6.25,
+          68.75
+        ],
+        "new_pass": [
+          263001,
+          263006,
+          263007,
+          263008,
+          263010,
+          263012,
+          263014
+        ],
+        "lost_pass": [
+          263009
+        ]
+      },
+      "physical_success15": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      }
+    },
+    "recovery_R1_s25211/51200_minus_guided_s25211/51200": {
+      "success15": {
+        "cases": 16,
+        "relative_pp": -25.0,
+        "case_bootstrap_95_pp": [
+          -56.25,
+          6.25
+        ],
+        "new_pass": [
+          263006,
+          263012
+        ],
+        "lost_pass": [
+          263000,
+          263003,
+          263009,
+          263011,
+          263013,
+          263015
+        ]
+      },
+      "physical_success15": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      }
+    },
+    "recovery_R1_s25211/51200_minus_ppo_s25211/51200": {
+      "success15": {
+        "cases": 16,
+        "relative_pp": 62.5,
+        "case_bootstrap_95_pp": [
+          37.5,
+          87.5
+        ],
+        "new_pass": [
+          263001,
+          263002,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263010,
+          263012,
+          263014
+        ],
+        "lost_pass": []
+      },
+      "physical_success15": {
+        "cases": 16,
+        "relative_pp": 100.0,
+        "case_bootstrap_95_pp": [
+          100.0,
+          100.0
+        ],
+        "new_pass": [
+          263000,
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "lost_pass": []
+      }
+    },
+    "residual_s25211/51200_minus_guided_s25211/51200": {
+      "success15": {
+        "cases": 16,
+        "relative_pp": -62.5,
+        "case_bootstrap_95_pp": [
+          -87.5,
+          -37.5
+        ],
+        "new_pass": [],
+        "lost_pass": [
+          263000,
+          263001,
+          263003,
+          263007,
+          263008,
+          263010,
+          263011,
+          263013,
+          263014,
+          263015
+        ]
+      },
+      "physical_success15": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      }
+    },
+    "residual_s25211/51200_minus_ppo_s25211/51200": {
+      "success15": {
+        "cases": 16,
+        "relative_pp": 25.0,
+        "case_bootstrap_95_pp": [
+          6.25,
+          43.75
+        ],
+        "new_pass": [
+          263002,
+          263004,
+          263005,
+          263009
+        ],
+        "lost_pass": []
+      },
+      "physical_success15": {
+        "cases": 16,
+        "relative_pp": 100.0,
+        "case_bootstrap_95_pp": [
+          100.0,
+          100.0
+        ],
+        "new_pass": [
+          263000,
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "lost_pass": []
+      }
+    },
+    "guided_s25211/51200_minus_ppo_s25211/51200": {
+      "success15": {
+        "cases": 16,
+        "relative_pp": 87.5,
+        "case_bootstrap_95_pp": [
+          68.75,
+          100.0
+        ],
+        "new_pass": [
+          263000,
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263007,
+          263008,
+          263009,
+          263010,
+          263011,
+          263013,
+          263014,
+          263015
+        ],
+        "lost_pass": []
+      },
+      "physical_success15": {
+        "cases": 16,
+        "relative_pp": 100.0,
+        "case_bootstrap_95_pp": [
+          100.0,
+          100.0
+        ],
+        "new_pass": [
+          263000,
+          263001,
+          263002,
+          263003,
+          263004,
+          263005,
+          263006,
+          263007,
+          263008,
+          263009,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "lost_pass": []
+      }
+    }
+  },
+  "relative_to_fixed_reference_or_bc": {
+    "residual_s25211/51200": {
+      "baseline": "reference_original/0",
+      "strict": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      },
+      "physical": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      },
+      "continuous_effect": {
+        "max_principal_strain": {
+          "lower": 15,
+          "equal": 0,
+          "higher": 1,
+          "median_delta": -0.0037968121469020844,
+          "endpoint_median": 0.1119014360010624,
+          "baseline_median": 0.11149556189775467
+        },
+        "max_penetration_m": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -1.4576187822967768e-05,
+          "endpoint_median": 0.0008910602482501417,
+          "baseline_median": 0.0009071748936548829
+        },
+        "peak_force_n": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -0.029932796955108643,
+          "endpoint_median": 0.6759129762649536,
+          "baseline_median": 0.7087526321411133
+        },
+        "forbidden_force_max_n": {
+          "lower": 10,
+          "equal": 3,
+          "higher": 3,
+          "median_delta": -0.0034209303557872772,
+          "endpoint_median": 0.1001729853451252,
+          "baseline_median": 0.1020648218691349
+        },
+        "physical_best_hold_sec": {
+          "lower": 0,
+          "equal": 15,
+          "higher": 1,
+          "median_delta": 0.0,
+          "endpoint_median": 16.7,
+          "baseline_median": 16.7
+        },
+        "best_hold_sec": {
+          "lower": 2,
+          "equal": 4,
+          "higher": 10,
+          "median_delta": 0.27500009536743164,
+          "endpoint_median": 7.075000047683716,
+          "baseline_median": 6.875
+        }
+      }
+    },
+    "recovery_R1_s25211/51200": {
+      "baseline": "reference_R1/0",
+      "strict": {
+        "cases": 16,
+        "relative_pp": 6.25,
+        "case_bootstrap_95_pp": [
+          0.0,
+          18.75
+        ],
+        "new_pass": [
+          263007
+        ],
+        "lost_pass": []
+      },
+      "physical": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      },
+      "continuous_effect": {
+        "max_principal_strain": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -0.002735704183578491,
+          "endpoint_median": 0.07392840459942818,
+          "baseline_median": 0.07562801986932755
+        },
+        "max_penetration_m": {
+          "lower": 15,
+          "equal": 0,
+          "higher": 1,
+          "median_delta": -2.7202506316825747e-05,
+          "endpoint_median": 0.0007184484275057912,
+          "baseline_median": 0.0007444124203175306
+        },
+        "peak_force_n": {
+          "lower": 15,
+          "equal": 0,
+          "higher": 1,
+          "median_delta": -0.03548893332481384,
+          "endpoint_median": 0.4008595645427704,
+          "baseline_median": 0.4322510361671448
+        },
+        "forbidden_force_max_n": {
+          "lower": 7,
+          "equal": 9,
+          "higher": 0,
+          "median_delta": 0.0,
+          "endpoint_median": 0.0,
+          "baseline_median": 0.0
+        },
+        "physical_best_hold_sec": {
+          "lower": 3,
+          "equal": 13,
+          "higher": 0,
+          "median_delta": 0.0,
+          "endpoint_median": 16.7,
+          "baseline_median": 16.7
+        },
+        "best_hold_sec": {
+          "lower": 2,
+          "equal": 7,
+          "higher": 7,
+          "median_delta": 0.0,
+          "endpoint_median": 16.600000381469727,
+          "baseline_median": 16.625
+        }
+      }
+    },
+    "guided_s25211/51200": {
+      "baseline": "guided_s25211/0",
+      "strict": {
+        "cases": 16,
+        "relative_pp": 6.25,
+        "case_bootstrap_95_pp": [
+          0.0,
+          18.75
+        ],
+        "new_pass": [
+          263003
+        ],
+        "lost_pass": []
+      },
+      "physical": {
+        "cases": 16,
+        "relative_pp": 0.0,
+        "case_bootstrap_95_pp": [
+          0.0,
+          0.0
+        ],
+        "new_pass": [],
+        "lost_pass": []
+      },
+      "continuous_effect": {
+        "max_principal_strain": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -0.03884732723236084,
+          "endpoint_median": 0.04465246759355068,
+          "baseline_median": 0.08004394918680191
+        },
+        "max_penetration_m": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -0.0002674483403097838,
+          "endpoint_median": 0.0006644430686719716,
+          "baseline_median": 0.0009323687991127372
+        },
+        "peak_force_n": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -0.424930140376091,
+          "endpoint_median": 0.3403795212507248,
+          "baseline_median": 0.7676329016685486
+        },
+        "forbidden_force_max_n": {
+          "lower": 2,
+          "equal": 11,
+          "higher": 3,
+          "median_delta": 0.0,
+          "endpoint_median": 0.0,
+          "baseline_median": 0.0
+        },
+        "physical_best_hold_sec": {
+          "lower": 16,
+          "equal": 0,
+          "higher": 0,
+          "median_delta": -0.09999999999999787,
+          "endpoint_median": 16.6,
+          "baseline_median": 16.7
+        },
+        "best_hold_sec": {
+          "lower": 15,
+          "equal": 0,
+          "higher": 1,
+          "median_delta": -0.09999847412109375,
+          "endpoint_median": 16.600000381469727,
+          "baseline_median": 16.675000190734863
+        }
+      }
+    }
+  },
+  "source_bindings": {
+    "reference_original/0": {
+      "run_config_sha256": "02b51467f54760fea7ba03350e55ccca1c73da2bea3ea3808a8c5f7630e6bcfe",
+      "checkpoint_sha256": null,
+      "canonical_scored_cases_sha256": "8677a19cf55f4a40db4f83d9d73e386fdd1639eae989ae063c95bc6c82749f09",
+      "episodes_sha256": "fac5953ea48d654676342d68ad37ad07d2d8c8225bffcedd09587c3e5d2db444"
+    },
+    "reference_R1/0": {
+      "run_config_sha256": "40b1e2924b690d0aa21d52f2967ac77a23b86c9eb713bdcecdb699aa27c693ce",
+      "checkpoint_sha256": null,
+      "canonical_scored_cases_sha256": "4ec793b34ff80db4c5aac741e13f0682f86cff1fed26eda7155f3c0b15ca78ac",
+      "episodes_sha256": "714576cea2cb1b24c07ccb0f7cddb2331426e4a878dd9865a9a80d4ffc67b836"
+    },
+    "guided_s25211/0": {
+      "run_config_sha256": "e1b195ccca16b55bdedde23c9e8c162ffeb9da97252048b68b3da681503af039",
+      "checkpoint_sha256": "8a19192aa6db069a4df535a048fe02447352c603d3f2028485f85bd8892ad40e",
+      "canonical_scored_cases_sha256": "4fd662a6574f076bc924dcbab018ab46d3eed3f658003e8d037227216cea50c9",
+      "episodes_sha256": "be0874be8ced43e07c095590e8dddaa9e2eb9e49ef361b6c20068b44782cc257"
+    },
+    "recovery_R1_s25211/51200": {
+      "run_config_sha256": "388a5024f0bc7da86aa30eeacf6d4d9647833435f7dc2059060b027423511b80",
+      "checkpoint_sha256": "c41781a629b556f41ebccb8c5ff47258398e790d29b90abfb2e83d907a05607c",
+      "canonical_scored_cases_sha256": "10d5fdc81ed9bdbe410ccd37ed8c3f174841d2f4b0a110d38a6cf1a7d15ee955",
+      "episodes_sha256": "f19417b129e8514ac021bacc2fef52240755580cdb24a8b52939d4f57c108d55"
+    },
+    "residual_s25211/51200": {
+      "run_config_sha256": "b4be35d3411e438e29c75cc06036ca70cde26a2a39ada08ed46753eaf1fed62d",
+      "checkpoint_sha256": "6fd84b57aaae57fb44995bb7cff325be41a8d72c8645bc2d4478d69682ae8819",
+      "canonical_scored_cases_sha256": "ab2e7a4bfcefa77ae33d5096430cc5b5f9bd235bf20bddcf900dd2fb25769a80",
+      "episodes_sha256": "37d36b1c7e4a313f38db338729ab4fccacc4150ab151c865b0e0274e605d586b"
+    },
+    "guided_s25211/51200": {
+      "run_config_sha256": "e1b195ccca16b55bdedde23c9e8c162ffeb9da97252048b68b3da681503af039",
+      "checkpoint_sha256": "1366dbdb8a186094635476495ea28d274fee9ab3716c4fb3b1d2c7d6a0a97e84",
+      "canonical_scored_cases_sha256": "5fef5fe8630a63e4efb0c8244b2e5a03b4c854a900f83dd0e5b769de19a97960",
+      "episodes_sha256": "70e320e716622462b146d337b80b1fde5b8186e72665c2f8810481ac428a134f"
+    },
+    "ppo_s25211/51200": {
+      "run_config_sha256": "98663e9579cff367fc7c7cc0ecd8c04a88b256cb6a2be8ae0ba26b1f0be5968a",
+      "checkpoint_sha256": "e884ba3aa2f4549786c8d2498de724eeb9ee3a7a99d3159009cf5b8c01008bd5",
+      "canonical_scored_cases_sha256": "3ce8035015fc5fd5319e0c4d28dc3f787d85139071cce320ce91a70dfe5f6a28",
+      "episodes_sha256": "20e20520b2b0c45720f798867ec8c4f34fa80392069b897f33566e2435b43c2a"
+    }
+  }
+}

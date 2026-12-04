@@ -1,0 +1,108 @@
+P01_root_motion_retry1_grip0 candidate 0 pulse 0 labels 6
+P01_root_motion_retry1_grip0 candidate 0 pulse 2 labels 12
+P01_root_motion_retry1_grip0 candidate 0 pulse 5 labels 18
+P01_root_motion_retry1_grip0 candidate 1 pulse 0 labels 24
+P01_root_motion_retry1_grip0 candidate 1 pulse 2 labels 30
+P01_root_motion_retry1_grip0 candidate 1 pulse 5 labels 36
+P01_root_motion_retry1_grip0 candidate 2 pulse 0 labels 42
+P01_root_motion_retry1_grip0 candidate 2 pulse 2 labels 48
+P01_root_motion_retry1_grip0 candidate 2 pulse 5 labels 54
+P01_root_motion_retry1_grip0 candidate 3 pulse 0 labels 60
+P01_root_motion_retry1_grip0 candidate 3 pulse 2 labels 66
+P01_root_motion_retry1_grip0 candidate 3 pulse 5 labels 72
+P01_root_motion_retry1 0.0 False 240000 2.3879218836448395 0.803125705241396
+P01_root_motion_retry1 0.0 True 240000 117.4599682469144 490.7618023048009
+P02_grip_phase_grip1 candidate 0 pulse 0 labels 6
+P02_grip_phase_grip1 candidate 0 pulse 2 labels 12
+P02_grip_phase_grip1 candidate 0 pulse 5 labels 18
+P02_grip_phase_grip1 candidate 1 pulse 0 labels 24
+P02_grip_phase_grip1 candidate 1 pulse 2 labels 30
+P02_grip_phase_grip1 candidate 1 pulse 5 labels 36
+P02_grip_phase_grip1 candidate 2 pulse 0 labels 42
+P02_grip_phase_grip1 candidate 2 pulse 2 labels 48
+P02_grip_phase_grip1 candidate 2 pulse 5 labels 54
+P02_grip_phase_grip1 candidate 3 pulse 0 labels 60
+P02_grip_phase_grip1 candidate 3 pulse 2 labels 66
+P02_grip_phase_grip1 candidate 3 pulse 5 labels 72
+P02_grip_phase 1.0 False 240000 2.3879218836448386 12.870860603809056
+P02_grip_phase 1.0 False 240001 2.3879218836448386 12.70382453021201
+P02_grip_phase 1.0 True 240000 78.13513444427167 473.8401287091062
+P02_grip_phase 1.0 True 240001 78.13513444427836 473.8353012967271
+P02_grip_phase_grip2 candidate 0 pulse 0 labels 6
+P02_grip_phase_grip2 candidate 0 pulse 2 labels 12
+P02_grip_phase_grip2 candidate 0 pulse 5 labels 18
+P02_grip_phase_grip2 candidate 1 pulse 0 labels 24
+P02_grip_phase_grip2 candidate 1 pulse 2 labels 30
+P02_grip_phase_grip2 candidate 1 pulse 5 labels 36
+P02_grip_phase_grip2 candidate 2 pulse 0 labels 42
+P02_grip_phase_grip2 candidate 2 pulse 2 labels 48
+P02_grip_phase_grip2 candidate 2 pulse 5 labels 54
+P02_grip_phase_grip2 candidate 3 pulse 0 labels 60
+P02_grip_phase_grip2 candidate 3 pulse 2 labels 66
+P02_grip_phase_grip2 candidate 3 pulse 5 labels 72
+P02_grip_phase 2.0 False 240000 2.387921883644838 32.983780954751595
+P02_grip_phase 2.0 False 240001 2.387921883644838 33.0719663822277
+P02_grip_phase 2.0 True 240000 2.387921883644839 490.80871558881137
+P02_grip_phase 2.0 True 240001 2.387921883644839 490.8138030398516
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_mobile_cap_history.py", line 225, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_mobile_cap_history.py", line 210, in main
+    pairs = run(args.output/group, name, grip, args.smoke)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_mobile_cap_history.py", line 168, in run
+    start = np.asarray(simulator(True, grip, config, fit).meta['initial_ctrl'])
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_mobile_cap_history.py", line 52, in simulator
+    root_offset=fit['root_offset_m'] if fit else None)
+                ~~~^^^^^^^^^^^^^^^^^
+KeyError: 'root_offset_m'
+P03_contact_fit_grip0 candidate 0 pulse 0 labels 6
+P03_contact_fit_grip0 candidate 0 pulse 2 labels 12
+P03_contact_fit_grip0 candidate 0 pulse 5 labels 18
+P03_contact_fit_grip0 candidate 1 pulse 0 labels 24
+P03_contact_fit_grip0 candidate 1 pulse 2 labels 30
+P03_contact_fit_grip0 candidate 1 pulse 5 labels 36
+P03_contact_fit_grip0 candidate 2 pulse 0 labels 42
+P03_contact_fit_grip0 candidate 2 pulse 2 labels 48
+P03_contact_fit_grip0 candidate 2 pulse 5 labels 54
+P03_contact_fit_grip0 candidate 3 pulse 0 labels 60
+P03_contact_fit_grip0 candidate 3 pulse 2 labels 66
+P03_contact_fit_grip0 candidate 3 pulse 5 labels 72
+P03_contact_fit 0.0 False 240000 0.7872287042311302 1.1859023330722873
+P03_contact_fit 0.0 False 240001 0.43240412911209924 0.9019358156159002
+P03_contact_fit 0.0 True 240000 490.7617202587811 491.42914863919543
+P03_contact_fit 0.0 True 240001 490.7650294511176 491.4288548070748
+P04_grip_root_translation_grip0 candidate 0 pulse 0 labels 6
+P04_grip_root_translation_grip0 candidate 0 pulse 2 labels 12
+P04_grip_root_translation_grip0 candidate 0 pulse 5 labels 18
+P04_grip_root_translation_grip0 candidate 1 pulse 0 labels 24
+P04_grip_root_translation_grip0 candidate 1 pulse 2 labels 30
+P04_grip_root_translation_grip0 candidate 1 pulse 5 labels 36
+P04_grip_root_translation_grip0 candidate 2 pulse 0 labels 42
+P04_grip_root_translation_grip0 candidate 2 pulse 2 labels 48
+P04_grip_root_translation_grip0 candidate 2 pulse 5 labels 54
+P04_grip_root_translation_grip0 candidate 3 pulse 0 labels 60
+P04_grip_root_translation_grip0 candidate 3 pulse 2 labels 66
+P04_grip_root_translation_grip0 candidate 3 pulse 5 labels 72
+P04_grip_root_translation 0.0 False 240000 0.8465057919008782 1.23645653986332
+P04_grip_root_translation 0.0 False 240001 0.5101445417682586 0.8946306558652052
+P04_grip_root_translation 0.0 True 240000 490.755268086895 491.42227483918435
+P04_grip_root_translation 0.0 True 240001 490.7554595223351 491.42246863129344
+P05_contact_preload_grip2 candidate 0 pulse 0 labels 6
+P05_contact_preload_grip2 candidate 0 pulse 2 labels 12
+P05_contact_preload_grip2 candidate 0 pulse 5 labels 18
+P05_contact_preload_grip2 candidate 1 pulse 0 labels 24
+P05_contact_preload_grip2 candidate 1 pulse 2 labels 30
+P05_contact_preload_grip2 candidate 1 pulse 5 labels 36
+P05_contact_preload_grip2 candidate 2 pulse 0 labels 42
+P05_contact_preload_grip2 candidate 2 pulse 2 labels 48
+P05_contact_preload_grip2 candidate 2 pulse 5 labels 54
+P05_contact_preload_grip2 candidate 3 pulse 0 labels 60
+P05_contact_preload_grip2 candidate 3 pulse 2 labels 66
+P05_contact_preload_grip2 candidate 3 pulse 5 labels 72
+P05_contact_preload 2.0 False 240000 0.7850117140348065 1.2279052734767177
+P05_contact_preload 2.0 False 240001 0.41262129082868737 0.9445923216875377
+P05_contact_preload 2.0 True 240000 491.7435245356136 491.7758483364807
+P05_contact_preload 2.0 True 240001 491.7435245356205 491.7758618752086
+S11 same-initial-state reference pairs 22

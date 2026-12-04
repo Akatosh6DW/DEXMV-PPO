@@ -1,0 +1,58 @@
+S05 validation bank waiting available=4340656 required=4548088 pressure=0.0
+S05 validation bank waiting available=4415480 required=4629412 pressure=0.0
+S05 validation bank waiting available=4383908 required=4615536 pressure=0.0
+S05 validation bank waiting available=4383236 required=4611712 pressure=0.0
+S05 validation bank waiting available=3735640 required=4756800 pressure=0.0
+S05 validation bank waiting available=3826396 required=4827468 pressure=0.0
+S05 validation bank waiting available=3777144 required=4779716 pressure=0.0
+S05 validation bank waiting available=4320048 required=5342152 pressure=0.0
+S05 validation bank waiting available=3742080 required=4767128 pressure=0.0
+S05 staged mapping admitted ('3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0', True) available=4661980 required=4607680 pressure=0.0 label_start_reserve=2176MiB
+S05 3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0 train 72
+B0_nominal 0 1.2 nominal 0 ready 4 recoverable 4
+B0_nominal 0 3.0 nominal 0 ready 4 recoverable 4
+B0_nominal 1 1.2 nominal 0 ready 4 recoverable 4
+B0_nominal 1 3.0 nominal 0 ready 4 recoverable 4
+B0_nominal 2 1.2 nominal 3 ready 4 recoverable 4
+B0_nominal 2 3.0 nominal 3 ready 4 recoverable 4
+B0_nominal 3 1.2 nominal 4 ready 4 recoverable 4
+B0_nominal 3 3.0 nominal 4 ready 4 recoverable 4
+B0_nominal 4 1.2 nominal 0 ready 0 recoverable 0
+B0_nominal 4 3.0 nominal 0 ready 0 recoverable 0
+B0_nominal 5 1.2 nominal 0 ready 0 recoverable 0
+B0_nominal 5 3.0 nominal 0 ready 0 recoverable 0
+B0_nominal 6 1.2 nominal 0 ready 0 recoverable 0
+B0_nominal 6 3.0 nominal 0 ready 0 recoverable 0
+B0_nominal 7 1.2 nominal 0 ready 0 recoverable 0
+B0_nominal 7 3.0 nominal 0 ready 0 recoverable 0
+B0_nominal 8 1.2 nominal 0 ready 0 recoverable 0
+B0_nominal 8 3.0 nominal 0 ready 0 recoverable 0
+S05 3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0 valid 72
+Probe peak non-file bytes: 733573120
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 739684352
+memory.swap.current 0
+S05 validation bank waiting available=4582204 required=4714300 pressure=0.0
+S05 validation bank waiting available=5396720 required=5569556 pressure=0.0
+S05 validation bank waiting available=4599912 required=4731092 pressure=0.0
+S05 staged mapping admitted ('3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0', False) available=4685580 required=4599944 pressure=0.0 label_start_reserve=2176MiB
+S05 3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0 train 72
+S05 3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0 valid 72
+original candidate 0 validation {'B0_nominal': {'n': 8, 'nominal': 0.0, 'recoverable_by_cap': [1.0, 1.0, 1.0, 1.0]}}
+fixed candidate 2 validation {'B0_nominal': {'n': 8, 'nominal': 0.75, 'recoverable_by_cap': [1.0, 1.0, 1.0, 1.0]}}
+nominal candidate 3 validation {'B0_nominal': {'n': 8, 'nominal': 1.0, 'recoverable_by_cap': [1.0, 1.0, 1.0, 1.0]}}
+recovery candidate 3 validation {'B0_nominal': {'n': 8, 'nominal': 1.0, 'recoverable_by_cap': [1.0, 1.0, 1.0, 1.0]}}
+Probe peak non-file bytes: 545374208
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 715624448
+memory.swap.current 0

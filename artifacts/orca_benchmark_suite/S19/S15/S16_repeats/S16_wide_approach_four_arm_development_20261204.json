@@ -1,0 +1,262 @@
+{
+  "scope": "One registered training seed, four development cases; archived arm uses its original backend",
+  "development_seeds": [
+    161024,
+    161025,
+    161026,
+    161027
+  ],
+  "training_seed": 170101,
+  "arms": {
+    "recovery": {
+      "backend": "cpu",
+      "panels": [
+        {
+          "step": 0,
+          "cumulative_steps": 20480,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 4,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 4,
+            "clean_sustained_post_event_success": 4,
+            "success30": 3,
+            "forbidden": 0,
+            "completed_push_window": 4
+          }
+        },
+        {
+          "step": 10240,
+          "cumulative_steps": 30720,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 4,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 4,
+            "clean_sustained_post_event_success": 4,
+            "success30": 3,
+            "forbidden": 0,
+            "completed_push_window": 4
+          }
+        },
+        {
+          "step": 20480,
+          "cumulative_steps": 40960,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 4,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 4,
+            "clean_sustained_post_event_success": 4,
+            "success30": 4,
+            "forbidden": 0,
+            "completed_push_window": 4
+          }
+        }
+      ]
+    },
+    "residual": {
+      "backend": "cpu",
+      "panels": [
+        {
+          "step": 0,
+          "cumulative_steps": 20480,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 4,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 4,
+            "clean_sustained_post_event_success": 2,
+            "success30": 2,
+            "forbidden": 0,
+            "completed_push_window": 4
+          }
+        },
+        {
+          "step": 10240,
+          "cumulative_steps": 30720,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 4,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 4,
+            "clean_sustained_post_event_success": 2,
+            "success30": 1,
+            "forbidden": 0,
+            "completed_push_window": 4
+          }
+        },
+        {
+          "step": 20480,
+          "cumulative_steps": 40960,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 4,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 4,
+            "clean_sustained_post_event_success": 2,
+            "success30": 1,
+            "forbidden": 0,
+            "completed_push_window": 4
+          }
+        }
+      ]
+    },
+    "ppo": {
+      "backend": "cpu",
+      "panels": [
+        {
+          "step": 0,
+          "cumulative_steps": 20480,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 0,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 0,
+            "clean_sustained_post_event_success": 0,
+            "success30": 0,
+            "forbidden": 4,
+            "completed_push_window": 4
+          }
+        },
+        {
+          "step": 10240,
+          "cumulative_steps": 30720,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 0,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 0,
+            "clean_sustained_post_event_success": 0,
+            "success30": 0,
+            "forbidden": 4,
+            "completed_push_window": 3
+          }
+        },
+        {
+          "step": 20480,
+          "cumulative_steps": 40960,
+          "max_qpos_absolute_delta_to_cpu_reference": 0.0,
+          "nominal_success30": 0,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 0,
+            "clean_sustained_post_event_success": 0,
+            "success30": 0,
+            "forbidden": 4,
+            "completed_push_window": 3
+          }
+        }
+      ]
+    },
+    "historical": {
+      "backend": "gpu",
+      "panels": [
+        {
+          "step": 0,
+          "cumulative_steps": 20480,
+          "max_qpos_absolute_delta_to_cpu_reference": 7.450580596923828e-09,
+          "nominal_success30": 0,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 0,
+            "clean_sustained_post_event_success": 0,
+            "success30": 0,
+            "forbidden": 4,
+            "completed_push_window": 3
+          }
+        },
+        {
+          "step": 10240,
+          "cumulative_steps": 30720,
+          "max_qpos_absolute_delta_to_cpu_reference": 7.450580596923828e-09,
+          "nominal_success30": 0,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 0,
+            "clean_sustained_post_event_success": 0,
+            "success30": 0,
+            "forbidden": 4,
+            "completed_push_window": 2
+          }
+        },
+        {
+          "step": 20480,
+          "cumulative_steps": 40960,
+          "max_qpos_absolute_delta_to_cpu_reference": 7.450580596923828e-09,
+          "nominal_success30": 0,
+          "push960": {
+            "event_applied": 4,
+            "pre_event_valid": 0,
+            "clean_sustained_post_event_success": 0,
+            "success30": 0,
+            "forbidden": 4,
+            "completed_push_window": 2
+          }
+        }
+      ]
+    }
+  },
+  "source_sha256_paths_relative_to_suite": {
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/run_config.json": "f4033e02f9e1458e1302aba1c26f3f7c5d4129da08647cc31495925a58f8df43",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/summary.json": "ab1dcadf5c42b3df7cf95c12da85a96dbd7ac7e3df98de6438a819a17df1c307",
+    "S19/S15/S16_repeats/recovery/S16_C02_near_s170101/step_000020480/params.pkl": "87ca452b99a458832176191a1f178bbe431333a6dbe2d9e35aed1d2bc67f88cd",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000000000/params.pkl": "87ca452b99a458832176191a1f178bbe431333a6dbe2d9e35aed1d2bc67f88cd",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000000000/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000000000/episodes.json": "7ef51f23b53bad29e3c89e7054d8755ad6ff53e684e7c63344e6939d8d9f892d",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000000000/push960_episodes.json": "daca7c83ef56a7fa9860121634d3082f09b04e834a050ca41fe95737dbe45820",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000010240/params.pkl": "23f03b328d5c9ee09006bf9c473ad5ebfc4c5988a9f5565e8a8fb732a14cd86a",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000010240/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000010240/episodes.json": "911b90ffeef6d978fd78c3f9a16a2fb4d27cae8ed2c00d3b8c4a5080faacb954",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000010240/push960_episodes.json": "0327fad5e6ed5c5eab2656b5ffe238f33faba5fc6f3733893fc9a62f254673bd",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000020480/params.pkl": "7e61d1c8d702bdf53da6a2680c28738575480e8d0d1d47e348e10d1df110d3cd",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000020480/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000020480/episodes.json": "d3d34933ab3a5ca21bfc5cd275430bd147971d9d1ee1a49811f612d7faad2e56",
+    "S19/S15/S16_repeats/recovery/S16_C03_approach_s170101/step_000020480/push960_episodes.json": "6569de1d4fbdeda955dd0e58338c81eb6e3a50775f0e5b2098fe32c889cb9c2c",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/run_config.json": "f7285bd4f8ffb605df051ded51118f407d82cc4a40aaea52f6affe2eb004a469",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/summary.json": "641817fb4204a0027f8023dc5af6cb7ff881b0dda56732b5a9cddd38657d976c",
+    "S19/S15/S16_repeats/residual/S16_C02_near_s170101/step_000020480/params.pkl": "34523bb3f5db73357a668f9431974a157eca6599931178574a8fa313fa5859de",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000000000/params.pkl": "34523bb3f5db73357a668f9431974a157eca6599931178574a8fa313fa5859de",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000000000/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000000000/episodes.json": "933eff8992f9ceb2aa61cc66db023f4b8bbf3b680d77a793ac1ef5f202e2368c",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000000000/push960_episodes.json": "c739a795b15d59a55a0352e4b761f8fb4eae1eeb3fbef6c23d2d30c5b21d3f83",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000010240/params.pkl": "54aefaeb50d00816d08517e59c86bbec3f17ac410b40bc51f3cd5feb34666c48",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000010240/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000010240/episodes.json": "61518dea2081c032789ba6c3c75d56d5a77bb3d8bca50b5c30febac057abc418",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000010240/push960_episodes.json": "f420913807f0ce559dc963265172fd0dc82c2657e919881e4f85f340e3c5ed4f",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000020480/params.pkl": "b96f42a04efd505475eb665af8270553e378ebfc009ffd21b5b601b7232cdc54",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000020480/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000020480/episodes.json": "77a5cccaab86f17d48af41175106acbfe575c5e2ab8c7b2808d70a55c6b71724",
+    "S19/S15/S16_repeats/residual/S16_C03_approach_s170101/step_000020480/push960_episodes.json": "b5c3f686c96f1c46020ab023386968f4c3932e79a13de73fde9e58b13c0eb139",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/run_config.json": "30bb43339b4018f67116fd4a88f9dc0435da675d9e3911a1d59d08d2dee2e2da",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/summary.json": "f7b86370f3b4796e72f7765b591d0fed3ca003931daba8131edb283cc031ca20",
+    "S19/S15/S16_repeats/S16_C02_near_s170101/step_000020480/params.pkl": "0c350c6daf30220f54b52630e39e8464c4fb1c022822e7b22193343e3213c9f1",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000000000/params.pkl": "0c350c6daf30220f54b52630e39e8464c4fb1c022822e7b22193343e3213c9f1",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000000000/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000000000/episodes.json": "7f4bb622c6addae67f82c403abec191f071d473447219d8bc7d756d0080c6cbf",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000000000/push960_episodes.json": "397ff952caa43ab0e1a2b1389f26f3747a17cb5d87e6384a9b9c629d1c81c4ec",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000010240/params.pkl": "1441eb0437896fc584645bdcf3aa629dd2c30112f45ea796bfd7bc8101fc0591",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000010240/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000010240/episodes.json": "bd5570570a8128972628d896f770305e93fbd75609affde67db9aa14e3dd53ef",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000010240/push960_episodes.json": "9ae4ecc22aba88e5238c023f17be4307cebda31f7efdc91caffa56547c24083e",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000020480/params.pkl": "b9386530fce65000f99b94bf5bc1c5257d834516161509dd2bdfb1fae519e70b",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000020480/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000020480/episodes.json": "046924121887da5f604b8b1280607d7a968502daa2f4522a0fdc95576cf430aa",
+    "S19/S15/S16_repeats/S16_C03_approach_s170101/step_000020480/push960_episodes.json": "4840bd0d64635fa03676f1e6ef9b936d66ab6fd97f68e724333eb8573e4fad9a",
+    "S15/S16_C03_approach_s170101/run_config.json": "0fa14830714e8f28e906b8de7542c551b4a15094327476f64c52bd996baa6bd2",
+    "S15/S16_C03_approach_s170101/summary.json": "8bf7ece2ee1dd33a9a4cea15ae9c5aca76f81da9e30fd2448030fa6e383f341a",
+    "S15/S16_C02_near_s170101/step_000020480/params.pkl": "c5e2be5f540b286af815b37a1b5ad74b5fd38eb8c8d76f550a4bfec46615b718",
+    "S15/S16_C03_approach_s170101/step_000000000/params.pkl": "c5e2be5f540b286af815b37a1b5ad74b5fd38eb8c8d76f550a4bfec46615b718",
+    "S15/S16_C03_approach_s170101/step_000000000/initial_states.npz": "4de18b851c535bada42183aaee5c1db35566c3aa3ccae6a152ac1b42014f61ae",
+    "S15/S16_C03_approach_s170101/step_000000000/episodes.json": "84ec916f90384529ad282f15423d05ec7a03d8703bd07693842fc74ffb61a4eb",
+    "S15/S16_C03_approach_s170101/step_000000000/push960_episodes.json": "a65e1745fa79b4b47712848d790a74c792d6ff2062f4e0fd8befccc9ff512f70",
+    "S15/S16_C03_approach_s170101/step_000010240/params.pkl": "aec6835d07dec173cc63d33b0470d866cbb629c8244fa7379cfe745f50721f3b",
+    "S15/S16_C03_approach_s170101/step_000010240/initial_states.npz": "4de18b851c535bada42183aaee5c1db35566c3aa3ccae6a152ac1b42014f61ae",
+    "S15/S16_C03_approach_s170101/step_000010240/episodes.json": "c5739b0ce1293d2da08a7860c09f12ee327475000f969400a1828957fba8c184",
+    "S15/S16_C03_approach_s170101/step_000010240/push960_episodes.json": "182c646b92492fd81f10e1f51ae9c4d547538149e0401162334edcd0c6d70308",
+    "S15/S16_C03_approach_s170101/step_000020480/params.pkl": "d89e819dd5d5747123de57a69cbf5336dd8fb0a6aa9ea237596dd33cfca2f564",
+    "S15/S16_C03_approach_s170101/step_000020480/initial_states.npz": "4de18b851c535bada42183aaee5c1db35566c3aa3ccae6a152ac1b42014f61ae",
+    "S15/S16_C03_approach_s170101/step_000020480/episodes.json": "c1078fbae5092a18f1b7cdad4e7472fc94bed70abfccef8a67efc53a97c288df",
+    "S15/S16_C03_approach_s170101/step_000020480/push960_episodes.json": "1b7445d6543611b8942a62ba08cb6d4c2b11e623c1493120a832556cda614e76"
+  }
+}

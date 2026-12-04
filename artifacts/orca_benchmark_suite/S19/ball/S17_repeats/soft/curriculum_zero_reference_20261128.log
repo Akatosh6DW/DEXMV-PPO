@@ -1,0 +1,40 @@
+Waiting for one idle verification window with 1921024 KiB available
+No idle verification window was available
+Waiting for one idle verification window with 1921024 KiB available
+Reserved the idle verification window
+Traceback (most recent call last):
+  File "/tmp/dexmv-s03-control-memory/s17_zero_reference.py", line 134, in <module>
+    main(args.base, args.archive_only)
+  File "/tmp/dexmv-s03-control-memory/s17_zero_reference.py", line 112, in main
+    if replay != rows[index]:
+       ^^^^^^^^^^^^^^^^^^^^^
+ValueError: The truth value of an array with more than one element is ambiguous. Use a.any() or a.all()
+Probe peak non-file bytes: 84656128
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 93954048
+memory.swap.current 0
+Waiting for one idle verification window with 1882112 KiB available
+Reserved the idle verification window
+Identical soft-ball zero-input episode original/172000
+Identical soft-ball zero-input episode original/172017
+Identical soft-ball zero-input episode original/172032
+Identical soft-ball zero-input episode original/172063
+Identical soft-ball zero-input episode recovery/172000
+Identical soft-ball zero-input episode recovery/172017
+Identical soft-ball zero-input episode recovery/172032
+Identical soft-ball zero-input episode recovery/172063
+Qualified soft-ball zero references original, recovery
+Probe peak non-file bytes: 86130688
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 96755712
+memory.swap.current 0

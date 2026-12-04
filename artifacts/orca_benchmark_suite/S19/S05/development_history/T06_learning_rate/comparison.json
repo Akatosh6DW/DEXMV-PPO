@@ -1,0 +1,97 @@
+{
+  "archive_config_sha256": "cdc11a6e465850414f7a126106d382e3bb6376b3b267c4a54fdd847c9261e4c9",
+  "recipe": {
+    "seed": 5101,
+    "steps": 40960,
+    "eval_count": 4,
+    "eval_start": 51000,
+    "std": 0.1,
+    "learning_rate": 0.0003,
+    "pad_shaping": 2.0,
+    "height_weight": 5.0,
+    "checkpoint_interval": 20480
+  },
+  "archival_curve": {
+    "steps": [
+      0,
+      20480,
+      40960
+    ],
+    "counts": [
+      1,
+      1,
+      0
+    ],
+    "episodes": 4,
+    "convergence": {
+      "first": 0.25,
+      "last": 0.0,
+      "max": 0.25,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.1875
+    }
+  },
+  "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P19_impratio_ablation/impratio_2/model.xml",
+  "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P19_impratio_ablation/impratio_2/reference.npz",
+  "fit_sha256": "726fd542d62c3cfb5d9de229768d8680cb2ec06dd9747c053c5cf37b352a6740",
+  "status": "completed",
+  "same_development_initial_states": true,
+  "curves": {
+    "original": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        1,
+        1,
+        1
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.25,
+        "last": 0.25,
+        "max": 0.25,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": null,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.25
+      }
+    },
+    "recovery": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        3,
+        3,
+        2
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.75,
+        "last": 0.5,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 20480,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.6875
+      }
+    }
+  }
+}

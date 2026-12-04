@@ -1,0 +1,162 @@
+{
+  "T09_guided_implicit": {
+    "archive_config_sha256": "ed2de5e28282daac3c887c0e839f63c1e3020bd215d34569aa07e7cfccda9e7f",
+    "recipe": {
+      "seed": 6101,
+      "steps": 20480,
+      "eval_count": 4,
+      "eval_start": 61000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 10240,
+      "bc_updates": 4000
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/reference.npz",
+    "source_dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/D03_implicit_demonstrations/trajectories.npz"
+  },
+  "T11_guided_bc20k": {
+    "archive_config_sha256": "6e17cab6ce31ba83640df6f7885100cbd14e78712190bfaa4a0eac979302063a",
+    "recipe": {
+      "seed": 6101,
+      "steps": 20480,
+      "eval_count": 4,
+      "eval_start": 61000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 10240,
+      "bc_updates": 20000
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        3,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.75,
+        "last": 0.0,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.1875
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/reference.npz",
+    "source_dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/D03_implicit_demonstrations/trajectories.npz"
+  },
+  "T12_guided_lr1e5": {
+    "archive_config_sha256": "3002a743b636a54920e63775839eab9cc6a2c9b1b608fc19be6b5261117d88ee",
+    "recipe": {
+      "seed": 6101,
+      "steps": 20480,
+      "eval_count": 4,
+      "eval_start": 61000,
+      "std": 0.1,
+      "learning_rate": 1e-05,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 10240,
+      "bc_updates": 20000
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        3,
+        4,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.75,
+        "last": 0.0,
+        "max": 1.0,
+        "best_step": 10240,
+        "first_confirmed_step": 0,
+        "n_checkpoints": 3,
+        "auc": 0.6875
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/reference.npz",
+    "source_dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/D03_implicit_demonstrations/trajectories.npz"
+  },
+  "T13_guided_std01": {
+    "archive_config_sha256": "acb97b185ce0b1c20cd88019dfdd7ce5b17bbc4cba5841064da549db7843a138",
+    "recipe": {
+      "seed": 6101,
+      "steps": 20480,
+      "eval_count": 4,
+      "eval_start": 61000,
+      "std": 0.01,
+      "learning_rate": 1e-05,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 10240,
+      "bc_updates": 20000
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        3,
+        2,
+        1
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.75,
+        "last": 0.25,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.5
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P09_implicit/reference.npz",
+    "source_dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/D03_implicit_demonstrations/trajectories.npz"
+  }
+}

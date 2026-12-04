@@ -1,0 +1,252 @@
+{
+  "scope": "development validation; same eight cases per PPO seed",
+  "max_correction_rad": 0.04,
+  "start_tick": 114,
+  "individual": {
+    "701": {
+      "0": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_701/validation_000000.json": "6831873f1e48374329624214ff4c7305eeafeff6070f1be830027e170279ca68",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_701/validation_000000.json": "0caa84c645c8618a8f4ffc8c49a6ee5569659fb291ac0046844caab89177e0e7"
+        },
+        "original": {
+          "sustained": 5,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 5,
+          "full_quality": 6,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 2,
+        "lost": 2
+      },
+      "4096": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_701/validation_004096.json": "079a5c02fb5eccb7061efd33c8eab25eede0361b692ef96da14b8463873efab3",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_701/validation_004096.json": "4bebad638bfa7233fa1fe06019f0f3f4291a441d88e6c04301573d07abed6846"
+        },
+        "original": {
+          "sustained": 7,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 6,
+          "full_quality": 6,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 0,
+        "lost": 1
+      },
+      "8192": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_701/validation_008192.json": "04a29add0a6aa3d181c49e8c9e87dff0f4fad4f64839284ab5a27e550b762c8e",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_701/validation_008192.json": "05265813bec319931449343b64bbe6439410164fe3c8bd91e0f9949083f6ed37"
+        },
+        "original": {
+          "sustained": 5,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 7,
+          "full_quality": 7,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 2,
+        "lost": 0
+      }
+    },
+    "702": {
+      "0": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_702/validation_000000.json": "6831873f1e48374329624214ff4c7305eeafeff6070f1be830027e170279ca68",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_702/validation_000000.json": "8a45826a7095b78022525846cab599e43438afb56f882d6cfb77c174586e501d"
+        },
+        "original": {
+          "sustained": 5,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 6,
+          "full_quality": 6,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 2,
+        "lost": 1
+      },
+      "4096": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_702/validation_004096.json": "313c06b62110b9ec53f9ec4fda07b07cbfd553bb90d74ca4947c955e487068ca",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_702/validation_004096.json": "f79028938f4ff755d6ffc6948d01456d9599c562c0532982ca1dd6344a69230a"
+        },
+        "original": {
+          "sustained": 5,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 7,
+          "full_quality": 7,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 2,
+        "lost": 0
+      },
+      "8192": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_702/validation_008192.json": "990c9c5db10cadf74eb49d0811bd8229a92434e4b0dc674148a1acdc4428d27e",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_702/validation_008192.json": "76f3a2f1ffec307d21754d2eef1db6970a9ef5319e636966f0308c52974fb9ab"
+        },
+        "original": {
+          "sustained": 5,
+          "full_quality": 6,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 7,
+          "full_quality": 7,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 2,
+        "lost": 0
+      }
+    },
+    "703": {
+      "0": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_703/validation_000000.json": "6831873f1e48374329624214ff4c7305eeafeff6070f1be830027e170279ca68",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_703/validation_000000.json": "8a45826a7095b78022525846cab599e43438afb56f882d6cfb77c174586e501d"
+        },
+        "original": {
+          "sustained": 5,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 6,
+          "full_quality": 6,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 2,
+        "lost": 1
+      },
+      "4096": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_703/validation_004096.json": "ad862aa156db078d40f5f878848686d4f7876a4586b9e7f9f0fbc17fa1a7101d",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_703/validation_004096.json": "da79b688bf32d01074eca870bf12e85f70c051b5473530af8a879d4d74bfea29"
+        },
+        "original": {
+          "sustained": 6,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 6,
+          "full_quality": 6,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 1,
+        "lost": 1
+      },
+      "8192": {
+        "source_hashes": {
+          "artifacts/orca_benchmark_suite/S18/F01_learned/ppo_703/validation_008192.json": "b6163e7d9334c9f4fc6200c90a366a41ff82d17c96600877071caa4b13808e2f",
+          "artifacts/orca_benchmark_suite/S19/S18/ppo_703/validation_008192.json": "3a906959e74685f3915ba5c53219aeb21f1bbe0daad744de2c4b8948dd61ae2f"
+        },
+        "original": {
+          "sustained": 6,
+          "full_quality": 7,
+          "phases_terminated_before_push": []
+        },
+        "recovery": {
+          "sustained": 6,
+          "full_quality": 6,
+          "phases_terminated_before_push": [
+            {
+              "context": "soft_validation",
+              "seed": 511002,
+              "tick": 84,
+              "strain": 0.9890411655451444
+            }
+          ]
+        },
+        "gained": 1,
+        "lost": 1
+      }
+    }
+  },
+  "aggregates": {
+    "0": {
+      "original": 15,
+      "recovery": 17
+    },
+    "4096": {
+      "original": 18,
+      "recovery": 19
+    },
+    "8192": {
+      "original": 16,
+      "recovery": 20
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "scope": "contact recomputation at saved control-rate poses",
+  "limit_mm": 3.0,
+  "budget": 655360,
+  "conditions": {
+    "B5_push": {
+      "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+      "checkpoint_sha256": "c171bb54322e8139a144e8eb7277d7af897416ba2ae23c2744ef266a7618c309",
+      "preview_sha256": "291f1f9d348ae67b728252ab0fac8808a83168eaf6cc6a38cca8aad643459e01",
+      "cases": [
+        {
+          "seed": 71000,
+          "strict_success": false,
+          "released_frames": 741,
+          "peak_by_geometry_mm": {
+            "orca_thumb_mid_proxy_fit_00": 1.7454368542362542,
+            "orca_thumb_prox_proxy_fit_00": 1.2851805087276884,
+            "orca_thumb_prox_proxy_fit_01": 1.6674758482818766,
+            "orca_thumb_tip_proxy_fit_01": 1.3876758767797093,
+            "orca_index_prox_proxy_fit_00": 1.4454509683526802,
+            "orca_index_prox_proxy_fit_01": 1.111618249263197,
+            "orca_index_tip_proxy_fit_03": 3.8854070555533116,
+            "orca_thumb_base_proxy_fit_04": 1.232921461416878,
+            "orca_thumb_base_proxy_fit_03": 0.073635779981643,
+            "orca_index_tip_proxy_fit_02": 0.39997515043807896
+          },
+          "over_limit_frames_by_geometry": {
+            "orca_index_tip_proxy_fit_03": 322
+          },
+          "first_applied_push_step": 200,
+          "first_released_over_limit_step": 330,
+          "archived_substep_peak_mm": 3.887165803462267
+        },
+        {
+          "seed": 71001,
+          "strict_success": false,
+          "released_frames": 741,
+          "peak_by_geometry_mm": {
+            "orca_thumb_mid_proxy_fit_00": 1.741739338426777,
+            "orca_thumb_prox_proxy_fit_00": 1.2892772785437927,
+            "orca_thumb_prox_proxy_fit_01": 1.6710362156313294,
+            "orca_thumb_tip_proxy_fit_01": 1.3708816437270308,
+            "orca_index_prox_proxy_fit_00": 1.4294650879611033,
+            "orca_index_prox_proxy_fit_01": 1.121108360844428,
+            "orca_index_tip_proxy_fit_03": 3.8649792696164207,
+            "orca_thumb_base_proxy_fit_04": 1.224760905718,
+            "orca_index_tip_proxy_fit_02": 0.4031629014838705
+          },
+          "over_limit_frames_by_geometry": {
+            "orca_index_tip_proxy_fit_03": 304
+          },
+          "first_applied_push_step": 200,
+          "first_released_over_limit_step": 243,
+          "archived_substep_peak_mm": 3.8668790366500616
+        },
+        {
+          "seed": 71002,
+          "strict_success": false,
+          "released_frames": 741,
+          "peak_by_geometry_mm": {
+            "orca_thumb_mid_proxy_fit_00": 1.7317177743256547,
+            "orca_thumb_prox_proxy_fit_00": 1.1989509073589548,
+            "orca_thumb_prox_proxy_fit_01": 1.65756899500382,
+            "orca_thumb_tip_proxy_fit_01": 1.3870832275421507,
+            "orca_index_prox_proxy_fit_00": 1.3838472104385577,
+            "orca_index_prox_proxy_fit_01": 1.071772436524598,
+            "orca_index_tip_proxy_fit_03": 3.959089543107572,
+            "orca_thumb_base_proxy_fit_04": 1.107494863812771,
+            "orca_thumb_base_proxy_fit_03": 0.6586824476153225,
+            "orca_index_tip_proxy_fit_02": 0.38945130958656893
+          },
+          "over_limit_frames_by_geometry": {
+            "orca_index_tip_proxy_fit_03": 373
+          },
+          "first_applied_push_step": 200,
+          "first_released_over_limit_step": 205,
+          "archived_substep_peak_mm": 3.960124682635069
+        },
+        {
+          "seed": 71003,
+          "strict_success": false,
+          "released_frames": 741,
+          "peak_by_geometry_mm": {
+            "orca_thumb_mid_proxy_fit_00": 1.7344059044590732,
+            "orca_thumb_prox_proxy_fit_00": 1.0075587803583557,
+            "orca_thumb_prox_proxy_fit_01": 1.6675876839193065,
+            "orca_thumb_tip_proxy_fit_01": 1.2557608100165085,
+            "orca_index_prox_proxy_fit_00": 1.3434010317117784,
+            "orca_index_prox_proxy_fit_01": 0.9583335183779348,
+            "orca_index_tip_proxy_fit_03": 4.035376449839556,
+            "orca_thumb_base_proxy_fit_04": 1.2163170281357842,
+            "orca_thumb_base_proxy_fit_03": 0.7692402990598177,
+            "orca_index_tip_proxy_fit_02": 0.43312986523164587
+          },
+          "over_limit_frames_by_geometry": {
+            "orca_index_tip_proxy_fit_03": 439
+          },
+          "first_applied_push_step": 200,
+          "first_released_over_limit_step": 151,
+          "archived_substep_peak_mm": 4.035379737615585
+        }
+      ]
+    }
+  }
+}

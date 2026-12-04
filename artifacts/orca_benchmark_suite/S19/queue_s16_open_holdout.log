@@ -1,0 +1,86 @@
+2026-11-23T02:18:14+08:00 waiting for S16 replay memory --arm historical --stage 3 --steps 20480
+2026-11-23T02:23:14+08:00 START --arm historical --stage 3 --steps 20480
+historical curriculum 3 nominal 20480 0 / 64
+historical curriculum 3 push960 20480 0 / 64
+historical open 3 nominal 20480 0 / 64
+historical open 3 push960 20480 0 / 64
+2026-11-23T04:28:04+08:00 waiting for S16 replay memory --arm recovery --series curriculum --stage 1
+2026-11-23T04:34:34+08:00 START --arm recovery --series curriculum --stage 1
+recovery curriculum 1 nominal 0 64 / 64
+recovery curriculum 1 nominal 10240 63 / 64
+recovery curriculum 1 nominal 20480 64 / 64
+recovery curriculum 1 push960 0 64 / 64
+recovery curriculum 1 push960 10240 63 / 64
+recovery curriculum 1 push960 20480 64 / 64
+S16 independent panels verified: 14/168 (4 shared boundaries)
+2026-11-23T05:54:42+08:00 waiting for S16 replay memory --arm historical --series curriculum --stage 1
+2026-11-23T06:04:17+08:00 waiting for S16 replay memory --arm recovery --series open --stage 1 --steps 10240 20480
+2026-11-23T06:19:44+08:00 waiting for S16 replay memory --arm recovery --series open --stage 1 --steps 10240 20480
+2026-11-23T06:21:29+08:00 START --arm recovery --series open --stage 1 --steps 10240 20480
+recovery open 1 nominal 10240 64 / 64
+recovery open 1 nominal 20480 64 / 64
+recovery open 1 push960 10240 64 / 64
+recovery open 1 push960 20480 64 / 64
+S16 independent panels verified: 20/168 (6 shared boundaries)
+2026-11-23T07:13:07+08:00 waiting for S16 replay memory --arm recovery --series curriculum --stage 2 --steps 10240 20480
+2026-11-23T07:18:52+08:00 START --arm recovery --series curriculum --stage 2 --steps 10240 20480
+recovery curriculum 2 nominal 10240 64 / 64
+recovery curriculum 2 nominal 20480 64 / 64
+recovery curriculum 2 push960 10240 64 / 64
+recovery curriculum 2 push960 20480 64 / 64
+S16 independent panels verified: 26/168 (8 shared boundaries)
+2026-11-23T08:14:22+08:00 waiting for S16 replay memory --arm recovery --series open --stage 2 --steps 10240 20480
+2026-11-23T09:16:17+08:00 waiting for dexmv-s19-s04-s21002-paired-early-holdouts.service before resuming S16 replay
+2026-11-23T09:25:11+08:00 waiting for S16 replay memory --arm recovery --series open --stage 2 --steps 10240 20480
+2026-11-23T09:25:26+08:00 START --arm recovery --series open --stage 2 --steps 10240 20480
+2026-11-27T01:12:10+08:00 waiting for S16 replay memory --arm recovery --series open --stage 2 --steps 10240 20480
+2026-11-27T01:12:10+08:00 START --arm recovery --series open --stage 2 --steps 10240 20480
+recovery open 2 nominal 10240 64 / 64
+recovery open 2 nominal 20480 64 / 64
+recovery open 2 push960 10240 64 / 64
+recovery open 2 push960 20480 64 / 64
+S16 independent panels verified: 32/168 (10 shared boundaries)
+2026-11-27T02:10:55+08:00 waiting for S16 replay memory --arm recovery --series curriculum --stage 3 --steps 10240 20480
+2026-11-27T02:14:55+08:00 START --arm recovery --series curriculum --stage 3 --steps 10240 20480
+recovery curriculum 3 nominal 10240 64 / 64
+recovery curriculum 3 nominal 20480 64 / 64
+recovery curriculum 3 push960 10240 64 / 64
+recovery curriculum 3 push960 20480 64 / 64
+S16 independent panels verified: 36/168 (10 shared boundaries)
+2026-11-27T03:24:42+08:00 waiting for S16 replay memory --arm recovery --series open --stage 3 --steps 10240 20480
+2026-11-27T03:34:42+08:00 START --arm recovery --series open --stage 3 --steps 10240 20480
+recovery open 3 nominal 10240 64 / 64
+recovery open 3 nominal 20480 64 / 64
+recovery open 3 push960 10240 64 / 64
+recovery open 3 push960 20480 64 / 64
+S16 independent panels verified: 40/168 (10 shared boundaries)
+2026-11-27T04:45:59+08:00 waiting for S16 replay memory --arm residual --series curriculum --stage 1 --steps 0 10240 20480
+2026-11-27T04:48:29+08:00 START --arm residual --series curriculum --stage 1 --steps 0 10240 20480
+residual curriculum 1 nominal 0 63 / 64
+residual curriculum 1 nominal 10240 62 / 64
+residual curriculum 1 nominal 20480 61 / 64
+residual curriculum 1 push960 0 45 / 64
+residual curriculum 1 push960 10240 45 / 64
+residual curriculum 1 push960 20480 43 / 64
+S16 independent panels verified: 52/168 (16 shared boundaries)
+2026-11-27T06:28:48+08:00 waiting for S16 replay memory --arm ppo --series curriculum --stage 1 --steps 0 10240 20480
+2026-11-27T06:28:48+08:00 START --arm ppo --series curriculum --stage 1 --steps 0 10240 20480
+ppo curriculum 1 nominal 0 0 / 64
+ppo curriculum 1 nominal 10240 0 / 64
+ppo curriculum 1 nominal 20480 0 / 64
+ppo curriculum 1 push960 0 0 / 64
+ppo curriculum 1 push960 10240 0 / 64
+ppo curriculum 1 push960 20480 0 / 64
+S16 independent panels verified: 62/168 (20 shared boundaries)
+2026-11-27T07:57:32+08:00 waiting for S16 replay memory --arm historical --series curriculum --stage 1 --steps 0 10240 20480
+2026-11-27T07:57:33+08:00 START --arm historical --series curriculum --stage 1 --steps 0 10240 20480
+historical curriculum 1 nominal 0 0 / 64
+historical curriculum 1 nominal 10240 0 / 64
+historical curriculum 1 nominal 20480 0 / 64
+historical curriculum 1 push960 0 0 / 64
+historical curriculum 1 push960 10240 0 / 64
+historical curriculum 1 push960 20480 0 / 64
+S16 independent panels verified: 74/168 (26 shared boundaries)
+2026-11-27T09:20:10+08:00 waiting for S16 replay memory --arm residual --series open --stage 1 --steps 10240 20480
+2026-11-27T09:20:10+08:00 START --arm residual --series open --stage 1 --steps 10240 20480
+residual open 1 nominal 10240 62 / 64

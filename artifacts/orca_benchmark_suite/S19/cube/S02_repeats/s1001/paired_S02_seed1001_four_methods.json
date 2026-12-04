@@ -1,0 +1,298 @@
+{
+  "training_seed": 1001,
+  "online_steps": 163840,
+  "independent_resets_per_condition": 200,
+  "archived_protocol_sha256": "e23fe90ff3e959860ed79d200abb280dceef488372baa15b589ac49ec9bf6044",
+  "inputs": {
+    "recovery_R1": {
+      "weight_sha256": "2751ca14616af350a8be3bba8f47478bfbf5bce968986615361114f5692849e2",
+      "protocol_sha256": "7b6aa2395a164a90443d32f75e85294456aeeff8bef71f440b1216d18d3e86f2",
+      "episodes_sha256": {
+        "B0_nominal": "f5cbc147b70fd9d56e5b5221d67b5cd68d0da3ab092e16cd2b9fc0232209fff4",
+        "B1_position": "410c6510a9e124f815aa5be8654a362f54549a84f9468fcc6db614c3b9a90610",
+        "B2_yaw": "19e2084a5ca2d8ce8d1d3821c33deef0dabd49cf32d43d5cff7d5c41af2c31aa",
+        "B3_friction": "3cb4e836d9580f7fdb18da8099c7e24c020878b475ff63459616adef72044889",
+        "B4_mass": "26d64307ee555a739062172521ead2ecfdbd8d04f109794a3022053429ef6379",
+        "B5_push": "252b044105f39a62638cb0bb699573e1ff3b34033529c73a229f87ae6d320c84"
+      }
+    },
+    "original": {
+      "weight_sha256": "3929ee377b68f02298ca75e50aba1d1068284decab096ecbd8c2648a401a2f50",
+      "protocol_sha256": "b365454bbe04d92662aa3bc7093d2a256a91f4ecdba8b8a4e568a740e13459fb",
+      "episodes_sha256": {
+        "B0_nominal": "f993b8e69d88e5aae7ed8925ad5702e00f0b5e77b8bb1bad7b5e369bb0b308a4",
+        "B1_position": "1b6b9955e48a0fa878180d66fa97c3174d26093ce9874ca2b4816ae62c775eb8",
+        "B2_yaw": "00d79933dcef8c8c8a4cf86abc2e01cf967af2e2c6f40cb6086cccf67d8fb9a6",
+        "B3_friction": "affc5048b29dfd6f272d24e23431567bf813f76ebbc46456d633c494c61c3f34",
+        "B4_mass": "a8d0c4b55e67ae81fb7303bbed6c4273f106a4b327ef1b7417653dd7373f3c81",
+        "B5_push": "3bebccf50b5fd47ead8b0af0db158acb898f480016ecf843cd5c1d6210dc38af"
+      }
+    },
+    "pure": {
+      "weight_sha256": "9f8200f8a5e9e22a34e8e5c890633190c7e047257435fb8568d03fa9f9e9fa7f",
+      "protocol_sha256": "5f73d8d7ec6089d437f91004d81af59b6b4bf2095ee6d92f4a116cfd6583fb72",
+      "episodes_sha256": {
+        "B0_nominal": "e638c3a805a8f26e461bd3d460e2678a254141b185f0bc7feb31ad28f689c3d7",
+        "B1_position": "6b2db87e25c521f58ecfff77d675c3fd87e56a74c7809e30a68bb69eb7d50b9c",
+        "B2_yaw": "56d0cc14820ca00525b0a7a30fa8aa01c699da4f87ef7f88ebade5f34b4e18ae",
+        "B3_friction": "29be97d5ba2fb972394fc12b484c249c1fb3658200a97c600a3be28b99a91f98",
+        "B4_mass": "c42acb0be48c2bf4afb352867b2bbd0f327bf57ae77509a7ba82f97d0f7a3f05",
+        "B5_push": "221fa0d7c5586ff6655e23e5547d7a6e61608921df6651ff2cdd579df28deb0e"
+      }
+    },
+    "guided": {
+      "weight_sha256": "5a314e5696752c04b1e2c53b3fcc2517759b187268685da6141db321b118d893",
+      "protocol_sha256": "96a555bb94c4c8277c9b93f8d9fae32d40324431011981bca78b322438315145",
+      "episodes_sha256": {
+        "B0_nominal": "885cd3092c00c9e7d2db91f5a8ae4feebc4cca2d74f8aa623f71f1b8d30d666d",
+        "B1_position": "6f10185182d632a2db09b0c9483d8466e9f4786eb25de6519087d0721fb90359",
+        "B2_yaw": "e239f9d6b6fdc106ca7dd6f738edcc3496d78b4a8aa97991e3669da05f600614",
+        "B3_friction": "3674cd3b763c355c0eb066992cc44a4860545509b0b8a649fb305bcb87d48ed5",
+        "B4_mass": "4357837252309db737b5f62c33d29f9457b12233357fd1f59d7c181f450aecdd",
+        "B5_push": "598566a63d57f0a844044af5f7f02223782599725dc155cc874c9b5e6ff75af4"
+      }
+    }
+  },
+  "conditions": {
+    "B0_nominal": {
+      "counts": {
+        "recovery_R1": 154,
+        "original": 138,
+        "pure": 0,
+        "guided": 30
+      },
+      "R1_vs_controls": {
+        "original": {
+          "cases": 200,
+          "net_difference": 0.08,
+          "gained": 45,
+          "lost": 29,
+          "case_bootstrap_95": [
+            -0.005,
+            0.165
+          ]
+        },
+        "pure": {
+          "cases": 200,
+          "net_difference": 0.77,
+          "gained": 154,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.71,
+            0.825
+          ]
+        },
+        "guided": {
+          "cases": 200,
+          "net_difference": 0.62,
+          "gained": 132,
+          "lost": 8,
+          "case_bootstrap_95": [
+            0.54,
+            0.695
+          ]
+        }
+      }
+    },
+    "B1_position": {
+      "counts": {
+        "recovery_R1": 83,
+        "original": 83,
+        "pure": 0,
+        "guided": 61
+      },
+      "R1_vs_controls": {
+        "original": {
+          "cases": 200,
+          "net_difference": 0.0,
+          "gained": 31,
+          "lost": 31,
+          "case_bootstrap_95": [
+            -0.075,
+            0.075
+          ]
+        },
+        "pure": {
+          "cases": 200,
+          "net_difference": 0.415,
+          "gained": 83,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.35,
+            0.485
+          ]
+        },
+        "guided": {
+          "cases": 200,
+          "net_difference": 0.11,
+          "gained": 58,
+          "lost": 36,
+          "case_bootstrap_95": [
+            0.015,
+            0.205
+          ]
+        }
+      }
+    },
+    "B2_yaw": {
+      "counts": {
+        "recovery_R1": 153,
+        "original": 121,
+        "pure": 0,
+        "guided": 23
+      },
+      "R1_vs_controls": {
+        "original": {
+          "cases": 200,
+          "net_difference": 0.16,
+          "gained": 42,
+          "lost": 10,
+          "case_bootstrap_95": [
+            0.095,
+            0.225
+          ]
+        },
+        "pure": {
+          "cases": 200,
+          "net_difference": 0.765,
+          "gained": 153,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.705,
+            0.825
+          ]
+        },
+        "guided": {
+          "cases": 200,
+          "net_difference": 0.65,
+          "gained": 131,
+          "lost": 1,
+          "case_bootstrap_95": [
+            0.585,
+            0.715
+          ]
+        }
+      }
+    },
+    "B3_friction": {
+      "counts": {
+        "recovery_R1": 198,
+        "original": 189,
+        "pure": 0,
+        "guided": 200
+      },
+      "R1_vs_controls": {
+        "original": {
+          "cases": 200,
+          "net_difference": 0.045,
+          "gained": 10,
+          "lost": 1,
+          "case_bootstrap_95": [
+            0.015,
+            0.08
+          ]
+        },
+        "pure": {
+          "cases": 200,
+          "net_difference": 0.99,
+          "gained": 198,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.975,
+            1.0
+          ]
+        },
+        "guided": {
+          "cases": 200,
+          "net_difference": -0.01,
+          "gained": 0,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.025,
+            0.0
+          ]
+        }
+      }
+    },
+    "B4_mass": {
+      "counts": {
+        "recovery_R1": 32,
+        "original": 40,
+        "pure": 0,
+        "guided": 0
+      },
+      "R1_vs_controls": {
+        "original": {
+          "cases": 200,
+          "net_difference": -0.04,
+          "gained": 22,
+          "lost": 30,
+          "case_bootstrap_95": [
+            -0.11,
+            0.03
+          ]
+        },
+        "pure": {
+          "cases": 200,
+          "net_difference": 0.16,
+          "gained": 32,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.11,
+            0.21
+          ]
+        },
+        "guided": {
+          "cases": 200,
+          "net_difference": 0.16,
+          "gained": 32,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.11,
+            0.21
+          ]
+        }
+      }
+    },
+    "B5_push": {
+      "counts": {
+        "recovery_R1": 154,
+        "original": 140,
+        "pure": 0,
+        "guided": 32
+      },
+      "R1_vs_controls": {
+        "original": {
+          "cases": 200,
+          "net_difference": 0.07,
+          "gained": 45,
+          "lost": 31,
+          "case_bootstrap_95": [
+            -0.015,
+            0.155
+          ]
+        },
+        "pure": {
+          "cases": 200,
+          "net_difference": 0.77,
+          "gained": 154,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.71,
+            0.825
+          ]
+        },
+        "guided": {
+          "cases": 200,
+          "net_difference": 0.61,
+          "gained": 129,
+          "lost": 7,
+          "case_bootstrap_95": [
+            0.535,
+            0.685
+          ]
+        }
+      }
+    }
+  }
+}

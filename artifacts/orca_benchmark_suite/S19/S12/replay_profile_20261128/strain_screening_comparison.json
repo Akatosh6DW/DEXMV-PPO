@@ -1,0 +1,171 @@
+{
+  "verified_production": {
+    "scope": "float64 exact-decomposition candidates selected by conservative Gram bounds",
+    "inputs": {
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/evaluation_config.json": "d7f3915821d1a1e12742f16601d8954a80d904cb23dc47359d2a44414822e9bf",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/trajectory_260000.npz": "5c73e60a012cc5b51a1e85383e2d33e31cc88aa4b7686f91c16ccefa0c2c8a90",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/evaluation_config.json": "aa75b882635b99e383ebe5348297e56851472a5200c2f518a5f6c595b5dbbd95",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/trajectory_260000.npz": "c5c3130afbaf8817642167b5a22e0c3d97f5bd38104d7534f5aa98077997d78e"
+    },
+    "nominal_integration_and_all_audit_fields_bitwise_equal": true,
+    "random_matrix_suites": 6,
+    "control_steps_per_trial": 96,
+    "workers": 1,
+    "elapsed_seconds": {
+      "original": [
+        7.408879629016155,
+        7.280079140997259
+      ],
+      "screened": [
+        6.039356036024401,
+        6.062152980011888
+      ]
+    },
+    "source_sha256": "da0ab06d676f74a33814285e537489783dba1ab5a89b376d6fd2505fc543562d",
+    "peak_rss_mib": 157.59375,
+    "mean_time_reduction_fraction": 0.1761492965219047
+  },
+  "extended_predeployment": {
+    "scope": "archived controls replayed on the same native simulation state",
+    "inputs": {
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/evaluation_config.json": "d7f3915821d1a1e12742f16601d8954a80d904cb23dc47359d2a44414822e9bf",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/trajectory_260000.npz": "5c73e60a012cc5b51a1e85383e2d33e31cc88aa4b7686f91c16ccefa0c2c8a90",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/evaluation_config.json": "aa75b882635b99e383ebe5348297e56851472a5200c2f518a5f6c595b5dbbd95",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/trajectory_260000.npz": "c5c3130afbaf8817642167b5a22e0c3d97f5bd38104d7534f5aa98077997d78e",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/evaluation_config.json": "7dd05496e47d5577aca16a9ee2f8fbf2c6e4d6dc38b8be0caa6c3dee0b939813",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/trajectory_261000.npz": "6a0861a7c2879d1e6ed139b017f4cc10b055f27b797d38e5ec05cfa2849b75ce",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/evaluation_config.json": "8080c5be92af00782a038cf2c8b8113e15e67c9c6bb7c19328ef95ae33b648d0",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/model.xml": "d7d612a141ed454314b44eb896ffdfa5fd0be14fdaf6398957e24bdd777013d9",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/trajectory_262000.npz": "f5a917e0323e0293ea24a85d7fa86a93f4e51e30a044b11660f977c3dbde2b47",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/evaluation_config.json": "1cbd505ffb97ee32241246cdce72be0c36a81591b33396cbbe53e2e6f46e75c4",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/model.xml": "701c34631a2b39639cbf05d35436dbfe463c2bbc8911278045bb318dc0f4c822",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/trajectory_263000.npz": "29e4772a63b117a81115fa65587af62c2bff8138d8338fef5ebd7005f27b8854",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/fine/reference_R1/step_000000000/evaluation_config.json": "fdde7690b32b62c10394ba4d302ce3af93c49e5fe5b7bc5043741d60599122c3",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/fine/reference_R1/step_000000000/model.xml": "1a0c894d9a52d09331bf60a5509653236ec2a884f8a1f7220063b48c2afd3a1e",
+      "artifacts/orca_benchmark_suite/S19/S12/heldout/fine/reference_R1/step_000000000/trajectory_264000.npz": "a0af19ce58c571367b4a9c829fbaf904de32e76af21fdfc0c293e22e43747690"
+    },
+    "variants": {
+      "nominal": {
+        "windows": [
+          [
+            0,
+            480
+          ]
+        ],
+        "compared_control_steps": 479,
+        "baseline_seconds": 37.42789894199814,
+        "bounded_seconds": 31.180485288001364,
+        "singular_decomposition_fraction": 0.0746094873579216,
+        "integration_and_all_audit_fields_bitwise_equal": true
+      },
+      "position5mm": {
+        "windows": [
+          [
+            20,
+            27
+          ],
+          [
+            107,
+            114
+          ],
+          [
+            160,
+            167
+          ],
+          [
+            400,
+            407
+          ]
+        ],
+        "compared_control_steps": 24,
+        "baseline_seconds": 2.111349694983801,
+        "bounded_seconds": 1.8267952189780772,
+        "singular_decomposition_fraction": 0.11079398148148148,
+        "integration_and_all_audit_fields_bitwise_equal": true
+      },
+      "soft5kpa": {
+        "windows": [
+          [
+            20,
+            27
+          ],
+          [
+            107,
+            114
+          ],
+          [
+            160,
+            167
+          ],
+          [
+            400,
+            407
+          ]
+        ],
+        "compared_control_steps": 24,
+        "baseline_seconds": 1.864667845016811,
+        "bounded_seconds": 1.5578712860005908,
+        "singular_decomposition_fraction": 0.08680555555555555,
+        "integration_and_all_audit_fields_bitwise_equal": true
+      },
+      "stiff20kpa": {
+        "windows": [
+          [
+            20,
+            27
+          ],
+          [
+            107,
+            114
+          ],
+          [
+            160,
+            167
+          ],
+          [
+            400,
+            407
+          ]
+        ],
+        "compared_control_steps": 24,
+        "baseline_seconds": 1.8531280460010748,
+        "bounded_seconds": 1.54156451500603,
+        "singular_decomposition_fraction": 0.11193518518518518,
+        "integration_and_all_audit_fields_bitwise_equal": true
+      },
+      "fine": {
+        "windows": [
+          [
+            20,
+            27
+          ],
+          [
+            107,
+            114
+          ],
+          [
+            160,
+            167
+          ],
+          [
+            400,
+            407
+          ]
+        ],
+        "compared_control_steps": 24,
+        "baseline_seconds": 5.6520437430008315,
+        "bounded_seconds": 4.4408888290054165,
+        "singular_decomposition_fraction": 0.05182175925925926,
+        "integration_and_all_audit_fields_bitwise_equal": true
+      }
+    },
+    "peak_rss_mib": 170.74609375,
+    "baseline_source_sha256": "3e58a48d55be83aec1cc3c99720f84bd7f5f0208f093d7e80962f688e95bbad8"
+  },
+  "physical_tests_passed": 8
+}

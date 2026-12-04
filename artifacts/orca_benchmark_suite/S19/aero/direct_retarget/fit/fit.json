@@ -1,0 +1,177 @@
+{
+  "environment": "AeroCubeGraspV2ForceCapsuleBottlePalmQbrResidualPriorAeroDirect",
+  "physics_steps_train": 27680,
+  "physics_steps_validation": 13840,
+  "modes": {
+    "original": {
+      "candidate": 0,
+      "fitted": false,
+      "ranking": [],
+      "loss": [],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 0.0,
+        "recovery_by_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "full_count": 0,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 0.0,
+        "recovery_by_cap": [
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "full_count": 0,
+        "full_resets": 4
+      },
+      "reference_sha256": "2d8cb827742201edd92b010888f4c8d841067c24fc1c35c53ccd0e6cd4e6ea87"
+    },
+    "fixed": {
+      "candidate": 6,
+      "fitted": false,
+      "ranking": [],
+      "loss": [],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 8,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 4,
+        "full_resets": 4
+      },
+      "reference_sha256": "c75b00e265bad33172cd1e85d9d876e9c13cd4795cc6986e682bb7ceb7e6850c"
+    },
+    "nominal": {
+      "candidate": 8,
+      "fitted": true,
+      "ranking": [
+        7.728348282398656e-05,
+        4.604775313055143e-05,
+        0.0002636125427670777,
+        0.0002726899110712111,
+        0.0016256433445960283,
+        0.0002659214660525322,
+        0.9980981945991516,
+        2.9572027415269986e-05,
+        0.9999555349349976
+      ],
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.5630531907081604
+        },
+        {
+          "epoch": 100,
+          "loss": 0.0005033906199969351
+        }
+      ],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 8,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 4,
+        "full_resets": 4
+      },
+      "reference_sha256": "91b015c3df8d9848105eb538da2b6df2010e3116c134f9810a511e1864e3a7a4"
+    },
+    "recovery": {
+      "candidate": 8,
+      "fitted": true,
+      "ranking": [
+        7.396830915240571e-05,
+        5.366757613955997e-05,
+        0.00018909346545115113,
+        0.00019568928109947592,
+        0.000975664472207427,
+        0.0001895905297715217,
+        0.9977132678031921,
+        4.2544972529867664e-05,
+        0.9998748302459717
+      ],
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.621837854385376
+        },
+        {
+          "epoch": 100,
+          "loss": 0.0005628783255815506
+        }
+      ],
+      "training": {
+        "label_count": 32,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 8,
+        "full_resets": 8
+      },
+      "validation": {
+        "label_count": 16,
+        "nominal_rate": 1.0,
+        "recovery_by_cap": [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "full_count": 4,
+        "full_resets": 4
+      },
+      "reference_sha256": "91b015c3df8d9848105eb538da2b6df2010e3116c134f9810a511e1864e3a7a4"
+    }
+  },
+  "config_sha256": "d94e8218b160f2d78c33d10f088c40dedd7c653896170c82dc2fc0a01647bfb0",
+  "prior_sha256": "2d8cb827742201edd92b010888f4c8d841067c24fc1c35c53ccd0e6cd4e6ea87",
+  "seed": 731,
+  "epochs": 100,
+  "splits": {
+    "train": "9a118f8ac9fbee12a90841376b0f9801edcd75761a2de4ba3c37c6b348667ee2",
+    "validation": "c881839973b10239e95466465e5b23cef32b03aa7ba17711b55e7679eedbd104"
+  }
+}

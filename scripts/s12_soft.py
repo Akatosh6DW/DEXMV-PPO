@@ -118,12 +118,45 @@ def scene_xml(cfg=SoftConfig()):
     return ET.tostring(root, encoding="unicode")
 
 
-def tetra_metrics(vertices, elements, rest_inverse):
+def tetra_gradients(vertices, elements, rest_inverse):
     edges = (vertices[elements[:, 1:]]-vertices[elements[:, :1]]).transpose(0, 2, 1)
-    gradient = edges @ rest_inverse
-    stretch = np.linalg.svd(gradient, compute_uv=False)
+    return edges @ rest_inverse
+
+
+def strain_candidates(gradient):
+    """Keep substep gradients that could contain the peak principal strain."""
+    matrices = gradient.reshape(-1, 3, 3)
+    with np.errstate(over="ignore", invalid="ignore"):
+        gram = matrices.swapaxes(1, 2) @ matrices
+        diagonal = gram.diagonal(axis1=1, axis2=2)
+        row_norm = np.abs(gram).sum(axis=-1)
+        radius = row_norm - np.abs(diagonal)
+        # Gershgorin bounds enclose the eigenvalues of F.T @ F. Widen both
+        # ends for roundoff in the products, sums, and square roots.
+        margin = 256*np.finfo(np.float64).eps*np.maximum(1., row_norm.max(axis=-1))
+        low = np.maximum(0., np.min(diagonal-radius, axis=-1)-margin)
+        high = np.sqrt(np.max(diagonal+radius, axis=-1)+margin)
+        bound = np.maximum(high-1., 1.-np.sqrt(low)) + 1e-8*np.maximum(1., high)
+    if not np.isfinite(bound).all():
+        return gradient
+    leader = int(bound.argmax())
+    stretch = np.linalg.svd(matrices[leader:leader+1], compute_uv=False)
+    cutoff = np.max(np.abs(stretch-1.))
+    eligible = bound >= cutoff
+    return matrices[eligible] if eligible[leader] else gradient
+
+
+def gradient_metrics(gradient):
+    substep_stack = gradient.ndim == 4 and gradient.shape[-2:] == (3, 3) and gradient.dtype == np.float64
+    candidates = strain_candidates(gradient) if substep_stack and gradient.size else gradient
+    stretch = np.linalg.svd(candidates, compute_uv=False)
     determinant = np.linalg.det(gradient)
-    return float(np.max(np.abs(stretch-1))), float(determinant.min()), float(determinant.mean())
+    final = determinant.reshape(-1, determinant.shape[-1])[-1]
+    return float(np.max(np.abs(stretch-1))), float(determinant.min()), float(final.mean())
+
+
+def tetra_metrics(vertices, elements, rest_inverse):
+    return gradient_metrics(tetra_gradients(vertices, elements, rest_inverse))
 
 
 class SoftGrasp:
@@ -164,6 +197,7 @@ class SoftGrasp:
         rest = self.vertices.copy()
         rest_edges = (rest[self.elements[:, 1:]]-rest[self.elements[:, :1]]).transpose(0, 2, 1)
         self.rest_inverse = np.linalg.inv(rest_edges)
+        self.substep_gradients = np.empty((self.nsub, *self.rest_inverse.shape))
         self.tray_home = m.body_pos[m.body("s12_tray").id].copy()
         self.reset()
 
@@ -197,15 +231,16 @@ class SoftGrasp:
 
     def targets(self, time):
         cfg = self.cfg
-        u = np.clip(time/cfg.approach_sec, 0., 1.)
+        u = min(max(time/cfg.approach_sec, 0.), 1.)
         p = self.home+(u*u*(3-2*u))*(self.goal-self.home)
-        v = np.clip((time-cfg.lift_start)/cfg.lift_sec, 0., 1.)
+        v = min(max((time-cfg.lift_start)/cfg.lift_sec, 0.), 1.)
         p = p + [0, 0, cfg.lift_m*v*v*(3-2*v)]
         self.data.mocap_pos[self.target_id] = p
         self.data.mocap_quat[self.target_id] = self.original_quat
-        self.data.mocap_pos[self.tray_id] = self.tray_home-[0, 0, .15*np.clip((time-cfg.release_sec)/.5, 0, 1)]
+        release = min(max((time-cfg.release_sec)/.5, 0.), 1.)
+        self.data.mocap_pos[self.tray_id] = self.tray_home-[0, 0, .15*release]
 
-    def audit(self, fast=True):
+    def audit(self, fast=True, *, gradient_out=None, include_pose=True):
         m, d = self.model, self.data
         loads = np.zeros(5)
         peak = depth = support = forbidden = 0.
@@ -259,33 +294,38 @@ class SoftGrasp:
                     forbidden += force[0]
             elif not name.startswith("orca_palm_"):
                 forbidden += force[0]
-        strain, min_j, mean_j = tetra_metrics(self.vertices, self.elements, self.rest_inverse)
-        return dict(time=float(d.time), loads=loads, peak_force_n=float(peak), penetration_m=depth,
-                    support_force_n=float(support), forbidden_force_n=float(forbidden),
-                    max_principal_strain=strain, min_volume_ratio=min_j, mean_volume_ratio=mean_j,
-                    center=self.vertices.mean(0).copy(), bottom_m=float(self.vertices[:, 2].min()))
+        vertices = self.vertices
+        row = dict(time=float(d.time), loads=loads, peak_force_n=float(peak), penetration_m=depth,
+                   support_force_n=float(support), forbidden_force_n=float(forbidden))
+        if include_pose:
+            row.update(center=vertices.mean(0).copy(), bottom_m=float(vertices[:, 2].min()))
+        gradient = tetra_gradients(vertices, self.elements, self.rest_inverse)
+        if gradient_out is None:
+            strain, min_j, mean_j = gradient_metrics(gradient)
+            row.update(max_principal_strain=strain, min_volume_ratio=min_j, mean_volume_ratio=mean_j)
+        else:
+            gradient_out[:] = gradient
+        return row
 
     def step(self, desired):
         d, cfg = self.data, self.cfg
         d.ctrl[:] = np.clip(np.clip(desired, self.low, self.high), d.ctrl-.1, d.ctrl+.1)
-        peak = depth = support = forbidden = strain = 0.
-        min_j = np.inf
+        peak = depth = support = forbidden = 0.
         loads = np.full(5, np.inf)
-        for _ in range(self.nsub):
+        for index, gradient in enumerate(self.substep_gradients):
             self.targets(d.time+cfg.timestep)
             mujoco.mj_step(self.model, d)
             # Audit the contact loads and deformation throughout each control step.
-            row = self.audit()
+            row = self.audit(gradient_out=gradient, include_pose=index == self.nsub-1)
             loads = np.minimum(loads, row["loads"])
             peak = max(peak, row["peak_force_n"])
             depth = max(depth, row["penetration_m"])
             support = max(support, row["support_force_n"])
             forbidden = max(forbidden, row["forbidden_force_n"])
-            strain = max(strain, row["max_principal_strain"])
-            min_j = min(min_j, row["min_volume_ratio"])
         if np.any(d.warning.number) or not np.isfinite(d.qpos).all() or not np.isfinite(d.qvel).all():
             raise FloatingPointError("S12 simulation warning or nonfinite state")
-        row.update(max_principal_strain=strain, min_volume_ratio=min_j)
+        strain, min_j, mean_j = gradient_metrics(self.substep_gradients)
+        row.update(max_principal_strain=strain, min_volume_ratio=min_j, mean_volume_ratio=mean_j)
         released = d.time >= cfg.release_sec+.5
         lifted = row["center"][2] >= CENTER[2]+.035
         alive = row["center"][2] > CENTER[2]-.10 and row["min_volume_ratio"]>.05

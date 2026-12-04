@@ -1,0 +1,74 @@
+{
+  "dataset": "KIT Kinematic Grasping Dataset",
+  "dataset_url": "https://motion-database.humanoids.kit.edu/details/datasets/3534/",
+  "trial": 3334,
+  "trial_url": "https://motion-database.humanoids.kit.edu/details/motions/3334/?listpage=24",
+  "preview_url": "https://motion-database.humanoids.kit.edu/file_preview/86064/",
+  "preview_sha256": "2152bec37added7644638deb7b70167ba77582870a6f857457ca2c316eec96f3",
+  "glove_url": "https://motion-database.humanoids.kit.edu/file_download/84964/",
+  "glove_status": "redirects to login; data not read",
+  "object_id": 1882,
+  "human_ball_diameter_m": 0.065,
+  "video_seconds": [
+    1.0,
+    1.6,
+    1.8,
+    2.16,
+    2.32,
+    2.88
+  ],
+  "simulation_seconds": [
+    0.0,
+    1.0,
+    2.0,
+    3.7,
+    4.6,
+    5.6
+  ],
+  "event_labels": [
+    "approach starts",
+    "hand over ball",
+    "hand covers ball",
+    "end of visible grasp window",
+    "initial lift",
+    "raised"
+  ],
+  "screen_index": 311,
+  "screen_spec": [
+    0.05,
+    [
+      -15,
+      -143,
+      174,
+      130
+    ],
+    [
+      5,
+      20,
+      20,
+      20
+    ],
+    2,
+    205.0
+  ],
+  "fit": {
+    "fit_norm_m": 0.01485674678519582,
+    "pad_error_m": [
+      0.005558179043121548,
+      0.004054293432320994,
+      0.008228298436371802,
+      0.004640460139686596
+    ],
+    "pad_surface_error_m": [
+      -0.0010799057457596285,
+      0.0038826799264937706,
+      0.0035198806588093295,
+      0.004254042461138058
+    ],
+    "open_thumb_index_span_m": 0.08210763641099661,
+    "nfev": 33
+  },
+  "replay_preload": 0.5,
+  "base_model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S10/inputs/model.xml",
+  "base_sha256": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128"
+}

@@ -1,0 +1,648 @@
+{
+  "training_seed": 25211,
+  "same_initial_states_within_condition": true,
+  "different_seeds_between_conditions": true,
+  "interval_scope": "paired cases of this single training seed",
+  "comparisons": {
+    "nominal": {
+      "cases": 64,
+      "counts": {
+        "bc": {
+          "strict": 61,
+          "physical": 64,
+          "failed": {
+            "failed": 3,
+            "physical_hold": 3,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              260020,
+              260035,
+              260040
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "recovery_reference": {
+          "strict": 51,
+          "physical": 64,
+          "failed": {
+            "failed": 13,
+            "physical_hold": 13,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              260008,
+              260014,
+              260016,
+              260017,
+              260020,
+              260026,
+              260027,
+              260033,
+              260034,
+              260035,
+              260040,
+              260042,
+              260048
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "original_reference": {
+          "strict": 32,
+          "physical": 64,
+          "failed": {
+            "failed": 32,
+            "physical_hold": 32,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              260000,
+              260002,
+              260005,
+              260007,
+              260008,
+              260010,
+              260012,
+              260014,
+              260016,
+              260017,
+              260020,
+              260023,
+              260026,
+              260027,
+              260028,
+              260031,
+              260032,
+              260033,
+              260034,
+              260035,
+              260039,
+              260040,
+              260041,
+              260042,
+              260045,
+              260046,
+              260048,
+              260050,
+              260051,
+              260052,
+              260053,
+              260055
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "bc_end": {
+          "strict": 61,
+          "physical": 64,
+          "failed": {
+            "failed": 3,
+            "physical_hold": 3,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              260010,
+              260031,
+              260055
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        }
+      },
+      "bc_vs_recovery_reference": {
+        "extra_strict": 10,
+        "gained": 10,
+        "lost": 0,
+        "pct": 15.625,
+        "case_bootstrap_95pct": [
+          7.8125,
+          25.0
+        ],
+        "only_a": [
+          260008,
+          260014,
+          260016,
+          260017,
+          260026,
+          260027,
+          260033,
+          260034,
+          260042,
+          260048
+        ],
+        "only_b": []
+      },
+      "bc_vs_original_reference": {
+        "extra_strict": 29,
+        "gained": 29,
+        "lost": 0,
+        "pct": 45.3125,
+        "case_bootstrap_95pct": [
+          32.8125,
+          57.8125
+        ],
+        "only_a": [
+          260000,
+          260002,
+          260005,
+          260007,
+          260008,
+          260010,
+          260012,
+          260014,
+          260016,
+          260017,
+          260023,
+          260026,
+          260027,
+          260028,
+          260031,
+          260032,
+          260033,
+          260034,
+          260039,
+          260041,
+          260042,
+          260045,
+          260046,
+          260048,
+          260050,
+          260051,
+          260052,
+          260053,
+          260055
+        ],
+        "only_b": []
+      },
+      "bc_end_vs_start": {
+        "extra_strict": 0,
+        "gained": 3,
+        "lost": 3,
+        "pct": 0.0,
+        "case_bootstrap_95pct": [
+          -7.8125,
+          7.8125
+        ],
+        "only_a": [
+          260020,
+          260035,
+          260040
+        ],
+        "only_b": [
+          260010,
+          260031,
+          260055
+        ]
+      }
+    },
+    "position5mm": {
+      "cases": 16,
+      "counts": {
+        "bc": {
+          "strict": 9,
+          "physical": 15,
+          "failed": {
+            "failed": 7,
+            "physical_hold": 6,
+            "ended_before_support_retracted": [
+              261011
+            ],
+            "forbidden_limit_exceeded": [
+              261000,
+              261001,
+              261006,
+              261007,
+              261011,
+              261013,
+              261014
+            ],
+            "strain_limit_exceeded": [
+              261011
+            ],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "recovery_reference": {
+          "strict": 12,
+          "physical": 15,
+          "failed": {
+            "failed": 4,
+            "physical_hold": 3,
+            "ended_before_support_retracted": [
+              261011
+            ],
+            "forbidden_limit_exceeded": [
+              261000,
+              261001,
+              261011,
+              261013
+            ],
+            "strain_limit_exceeded": [
+              261011
+            ],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "original_reference": {
+          "strict": 8,
+          "physical": 15,
+          "failed": {
+            "failed": 8,
+            "physical_hold": 7,
+            "ended_before_support_retracted": [
+              261011
+            ],
+            "forbidden_limit_exceeded": [
+              261000,
+              261001,
+              261005,
+              261007,
+              261010,
+              261011,
+              261013,
+              261014
+            ],
+            "strain_limit_exceeded": [
+              261011
+            ],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "bc_end": {
+          "strict": 10,
+          "physical": 15,
+          "failed": {
+            "failed": 6,
+            "physical_hold": 5,
+            "ended_before_support_retracted": [
+              261011
+            ],
+            "forbidden_limit_exceeded": [
+              261000,
+              261001,
+              261006,
+              261011,
+              261013,
+              261014
+            ],
+            "strain_limit_exceeded": [
+              261011
+            ],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        }
+      },
+      "bc_vs_recovery_reference": {
+        "extra_strict": -3,
+        "gained": 0,
+        "lost": 3,
+        "pct": -18.75,
+        "case_bootstrap_95pct": [
+          -37.5,
+          0.0
+        ],
+        "only_a": [],
+        "only_b": [
+          261006,
+          261007,
+          261014
+        ]
+      },
+      "bc_vs_original_reference": {
+        "extra_strict": 1,
+        "gained": 2,
+        "lost": 1,
+        "pct": 6.25,
+        "case_bootstrap_95pct": [
+          -12.5,
+          25.0
+        ],
+        "only_a": [
+          261005,
+          261010
+        ],
+        "only_b": [
+          261006
+        ]
+      },
+      "bc_end_vs_start": {
+        "extra_strict": 1,
+        "gained": 1,
+        "lost": 0,
+        "pct": 6.25,
+        "case_bootstrap_95pct": [
+          0.0,
+          18.75
+        ],
+        "only_a": [
+          261007
+        ],
+        "only_b": []
+      }
+    },
+    "soft5kpa": {
+      "cases": 16,
+      "counts": {
+        "bc": {
+          "strict": 14,
+          "physical": 16,
+          "failed": {
+            "failed": 2,
+            "physical_hold": 2,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              262006,
+              262007
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "recovery_reference": {
+          "strict": 13,
+          "physical": 16,
+          "failed": {
+            "failed": 3,
+            "physical_hold": 3,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              262005,
+              262006,
+              262010
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "original_reference": {
+          "strict": 11,
+          "physical": 16,
+          "failed": {
+            "failed": 5,
+            "physical_hold": 5,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              262005,
+              262006,
+              262007,
+              262013,
+              262015
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "bc_end": {
+          "strict": 15,
+          "physical": 16,
+          "failed": {
+            "failed": 1,
+            "physical_hold": 1,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              262006
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        }
+      },
+      "bc_vs_recovery_reference": {
+        "extra_strict": 1,
+        "gained": 2,
+        "lost": 1,
+        "pct": 6.25,
+        "case_bootstrap_95pct": [
+          -12.5,
+          25.0
+        ],
+        "only_a": [
+          262005,
+          262010
+        ],
+        "only_b": [
+          262007
+        ]
+      },
+      "bc_vs_original_reference": {
+        "extra_strict": 3,
+        "gained": 3,
+        "lost": 0,
+        "pct": 18.75,
+        "case_bootstrap_95pct": [
+          0.0,
+          37.5
+        ],
+        "only_a": [
+          262005,
+          262013,
+          262015
+        ],
+        "only_b": []
+      },
+      "bc_end_vs_start": {
+        "extra_strict": 1,
+        "gained": 1,
+        "lost": 0,
+        "pct": 6.25,
+        "case_bootstrap_95pct": [
+          0.0,
+          18.75
+        ],
+        "only_a": [
+          262007
+        ],
+        "only_b": []
+      }
+    },
+    "stiff20kpa": {
+      "cases": 16,
+      "counts": {
+        "bc": {
+          "strict": 13,
+          "physical": 16,
+          "failed": {
+            "failed": 3,
+            "physical_hold": 3,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              263003,
+              263006,
+              263012
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "recovery_reference": {
+          "strict": 9,
+          "physical": 16,
+          "failed": {
+            "failed": 7,
+            "physical_hold": 7,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              263000,
+              263003,
+              263007,
+              263009,
+              263011,
+              263013,
+              263015
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        },
+        "original_reference": {
+          "strict": 4,
+          "physical": 16,
+          "failed": {
+            "failed": 12,
+            "physical_hold": 12,
+            "ended_before_support_retracted": [],
+            "forbidden_limit_exceeded": [
+              263000,
+              263001,
+              263003,
+              263006,
+              263007,
+              263008,
+              263010,
+              263011,
+              263012,
+              263013,
+              263014,
+              263015
+            ],
+            "strain_limit_exceeded": [],
+            "depth_limit_exceeded": [],
+            "force_limit_exceeded": []
+          }
+        }
+      },
+      "bc_vs_recovery_reference": {
+        "extra_strict": 4,
+        "gained": 6,
+        "lost": 2,
+        "pct": 25.0,
+        "case_bootstrap_95pct": [
+          -6.25,
+          56.25
+        ],
+        "only_a": [
+          263000,
+          263007,
+          263009,
+          263011,
+          263013,
+          263015
+        ],
+        "only_b": [
+          263006,
+          263012
+        ]
+      },
+      "bc_vs_original_reference": {
+        "extra_strict": 9,
+        "gained": 9,
+        "lost": 0,
+        "pct": 56.25,
+        "case_bootstrap_95pct": [
+          31.25,
+          81.25
+        ],
+        "only_a": [
+          263000,
+          263001,
+          263007,
+          263008,
+          263010,
+          263011,
+          263013,
+          263014,
+          263015
+        ],
+        "only_b": []
+      }
+    }
+  },
+  "source_sha256": {
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000000000/episodes.json": "47d7cb5e77c4354b29a990b8c72d106f2f8fd622d2659f7c9ad24aeb48660b92",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000000000/evaluation_config.json": "8b312edab8a772a5c62f6db4574c750d0cbcf5bf34a38b406ff67128c62ea1c3",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000000000/summary.json": "5b651c1fcba599afdcc5f5937ec87bd0af203f5d3f21bc7bdfcbb7f2655417a6",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_R1/step_000000000/episodes.json": "d5f995e5eba362d3b1c354a5411511baaf839143a0f0c022ac629f508a6372b0",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_R1/step_000000000/evaluation_config.json": "e45500ce4e193d30de5592b6cafd8757f72d3f6cc85df0e38e2b5c17537a9899",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_R1/step_000000000/summary.json": "a6b37fe7f249b25dfe03910f6ecd879dc9badecda5c0ae7d63e0fc7427a5957a",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_R1/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_original/step_000000000/episodes.json": "564d278d61a6d6b90eb9da3890feb414df51bf4d5358f729b555cc0fb38c7d72",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_original/step_000000000/evaluation_config.json": "4702af5736b7afa9b3efd97eb8db9fab2cc4377b167b74e4c4861487b5e4223e",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_original/step_000000000/summary.json": "2ef0a35a8c588e9efb909b458e4b3abb98d64eaa716a7526df1ab5280acccd38",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/reference_original/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000051200/episodes.json": "a636376ec5d61d8172bae9a7cc5e57332deef84119a4105176c33a23cf4ec7e8",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000051200/evaluation_config.json": "6469d77c190724307c0da976226dc79b226c89186b722a2290f0afa5a40139a3",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000051200/summary.json": "2295f66b6231794fcb2b2e5126488a3d915b83b5e1f12992be06d10d7fcf84b6",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/guided_s25211/step_000051200/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000000000/episodes.json": "0caac3b1b2fc360437f150cbf9b0a2bab4b7ddde1969e9b281778156fb010baf",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000000000/evaluation_config.json": "2e308e22750fb341555fdcedd3e57169b39894e0c5f0f7ae5568a241289e9e11",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000000000/summary.json": "2285ad2eaebd908fee5d5aae97e7935256d6d914137e229d0ef6450aafbd741b",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/episodes.json": "c69e819a64b9cb2f24d93e4b17ebc9c78caf9ed97a36d203f7c544f873b494a7",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/evaluation_config.json": "7dd05496e47d5577aca16a9ee2f8fbf2c6e4d6dc38b8be0caa6c3dee0b939813",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/summary.json": "1e6358d53fe2e8853af8d8507947b85971973f98566b638e461a56d9453360a4",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_R1/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_original/step_000000000/episodes.json": "25bdc97d2a188a62d906ef1bea5e4e2570f74cbfb491ef15c61fe4a906851696",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_original/step_000000000/evaluation_config.json": "e471d22816b8753a09c9282b24cd6f79d22258e3ca86738162c15e3a72f401d2",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_original/step_000000000/summary.json": "052ecb9173973859b61b1addeff4463397d5e6fdf062e5fce788d581db320a0f",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/reference_original/step_000000000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000051200/episodes.json": "a658607f0fee9120898aaaa8628a1263c5bd76c1a187bfd88d0beabebd302d7e",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000051200/evaluation_config.json": "798e210b869a984454d54e4d3f837be5e86070cfa752019953642b986b26f006",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000051200/summary.json": "da267f42f90b9d5cad51192a45872c3f4b05cbb8c54371e754bbc71a99df473d",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/position5mm/guided_s25211/step_000051200/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000000000/episodes.json": "8a86be5f2ffcc51047fa0c48f589dcafdb61cc353d65e6279fb05065cb298c0d",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000000000/evaluation_config.json": "d2c60ffc8644c8e9e0629b3563743bb6da0163c96fb0805b9e172de090f36678",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000000000/summary.json": "e5c9b14eced0519f7092f4ec1e058df8f04c19747e7f22d41cbd2f1e8eec0f8f",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000000000/model.xml": "d7d612a141ed454314b44eb896ffdfa5fd0be14fdaf6398957e24bdd777013d9",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/episodes.json": "49eb50f631efe94be36a376d5522b8013d4ac423bfb8de471cfecaaf8b4b9fee",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/evaluation_config.json": "8080c5be92af00782a038cf2c8b8113e15e67c9c6bb7c19328ef95ae33b648d0",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/summary.json": "f2e962938df4a4bf468f3067f16463f566705576014b12613ccb2b0554f3c636",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_R1/step_000000000/model.xml": "d7d612a141ed454314b44eb896ffdfa5fd0be14fdaf6398957e24bdd777013d9",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_original/step_000000000/episodes.json": "7f07a43286bf37e6caa2ea7072eccc045d023ccd6aae7050b9edb3480809f245",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_original/step_000000000/evaluation_config.json": "41ce108b1517964fc601a6376e1807fee4e088559caf5750ad3b865284ec9e39",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_original/step_000000000/summary.json": "6b60eb8b6eb956b6b347798706475e25fd3894bc6e6c212aa06b256daf3a5e13",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/reference_original/step_000000000/model.xml": "d7d612a141ed454314b44eb896ffdfa5fd0be14fdaf6398957e24bdd777013d9",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000051200/episodes.json": "3eeb1c587179aa849aba2d4495096336b241e94ad497b28627d759815dcde683",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000051200/evaluation_config.json": "3e72c6e081333120363747798418264ab3cd202de32dd857d0c6de0a6db9fffa",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000051200/summary.json": "aaac1dcf78c52d4ff89a7ff7df759c44189cdbd41a705963785452520f3eaac1",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/soft5kpa/guided_s25211/step_000051200/model.xml": "d7d612a141ed454314b44eb896ffdfa5fd0be14fdaf6398957e24bdd777013d9",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000000000/episodes.json": "be0874be8ced43e07c095590e8dddaa9e2eb9e49ef361b6c20068b44782cc257",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000000000/evaluation_config.json": "c097d0a78cc7f1470b801f5ebc7bd0f51b5db807b5e91e7363de1245b68e4a9b",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000000000/summary.json": "8161f84e51432068d856511bd0e549172afb2f44c5806334af7c4683326872a1",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000000000/model.xml": "701c34631a2b39639cbf05d35436dbfe463c2bbc8911278045bb318dc0f4c822",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/episodes.json": "714576cea2cb1b24c07ccb0f7cddb2331426e4a878dd9865a9a80d4ffc67b836",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/evaluation_config.json": "1cbd505ffb97ee32241246cdce72be0c36a81591b33396cbbe53e2e6f46e75c4",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/summary.json": "9e5151ce5936869478dcaa9f25229a0682bc79fcddd894ad22d38f4407200dfd",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/model.xml": "701c34631a2b39639cbf05d35436dbfe463c2bbc8911278045bb318dc0f4c822",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_original/step_000000000/episodes.json": "fac5953ea48d654676342d68ad37ad07d2d8c8225bffcedd09587c3e5d2db444",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_original/step_000000000/evaluation_config.json": "548aacbf7b56e844d8596493ac78b4ce8efde9f4103fd51f0abbcd4299e62cb2",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_original/step_000000000/summary.json": "0c44f3f035470e01f6fe541983793099b952a16bfef495a445fe16a8dfa999e3",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_original/step_000000000/model.xml": "701c34631a2b39639cbf05d35436dbfe463c2bbc8911278045bb318dc0f4c822"
+  }
+}

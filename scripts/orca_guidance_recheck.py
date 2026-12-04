@@ -20,6 +20,7 @@ from train_orca_residual import initialize_zero_mean
 ROOT = Path(__file__).resolve().parents[1]
 REFERENCE = ROOT / "artifacts/orca30/dexmv_slow_acquisition_o21/reference.npz"
 DATASET = ROOT / "artifacts/orca_residual/shared_cube_demos/trajectories.npz"
+MODEL = ROOT / "artifacts/orca_residual/models/cube.xml"
 
 
 def task_reward(stable, done, dt):
@@ -28,12 +29,11 @@ def task_reward(stable, done, dt):
 
 
 class RewardAblationGrasp(OrcaResidualGrasp):
-    def __init__(self, arm, reward_mode="shaped"):
+    def __init__(self, arm, reward_mode="shaped", reference=REFERENCE):
         if reward_mode not in ("shaped", "hold_only"):
             raise ValueError("Unknown reward mode")
         self.reward_mode = reward_mode
-        super().__init__(ROOT / "artifacts/orca_residual/models/cube.xml",
-                         "pure" if arm == "bc" else arm, REFERENCE, .08)
+        super().__init__(MODEL, "pure" if arm == "bc" else arm, reference, .08)
 
     def step(self, state, action):
         nxt = super().step(state, action)
@@ -42,11 +42,11 @@ class RewardAblationGrasp(OrcaResidualGrasp):
         return nxt
 
 
-def make_evaluator(env, net, seeds, stochastic=False):
-    keys = jax.vmap(jax.random.PRNGKey)(jp.asarray(seeds, jp.int32))
+def make_evaluator(env, net, seeds, stochastic=False, *, include_initial=False):
+    keys = None if seeds is None else jax.vmap(jax.random.PRNGKey)(jp.asarray(seeds, jp.int32))
     inference = networks.make_inference_fn(net)
 
-    def evaluate(params):
+    def evaluate(params, reset_keys=keys):
         policy = inference(params, deterministic=not stochastic)
 
         def episode(key):
@@ -71,8 +71,11 @@ def make_evaluator(env, net, seeds, stochastic=False):
                     trace[name] = nxt.info[name]
                 return (nxt, next_alive, key), trace
 
-            return jax.lax.scan(step, (state, jp.bool_(True), action_key), None, length=800)[1]
-        return jax.vmap(episode)(keys)
+            trace = jax.lax.scan(step, (state, jp.bool_(True), action_key), None, length=800)[1]
+            if include_initial:
+                trace["initial_qpos"] = state.data.qpos
+            return trace
+        return jax.vmap(episode)(reset_keys)
     return jax.jit(evaluate)
 
 
@@ -87,7 +90,7 @@ def score(trace, env):
     return row, holds, success
 
 
-def snapshot(output, config, env):
+def snapshot(output, config, env, reference=REFERENCE):
     sources = output / "sources"
     sources.mkdir()
     names = ["orca_guidance_recheck.py", "train_orca_guidance_recheck.py",
@@ -100,8 +103,7 @@ def snapshot(output, config, env):
             data = source.read_bytes()
             (sources / name).write_bytes(data)
             config["source_sha256"][name] = hashlib.sha256(data).hexdigest()
-    for name, source in (("reference", REFERENCE), ("dataset", DATASET),
-                         ("model", ROOT / "artifacts/orca_residual/models/cube.xml")):
+    for name, source in (("reference", reference), ("dataset", DATASET), ("model", MODEL)):
         config[name + "_sha256"] = hashlib.sha256(source.read_bytes()).hexdigest()
     config.update(jax_version=jax.__version__, backend=jax.default_backend(),
                   precision=jax.config.jax_default_matmul_precision)

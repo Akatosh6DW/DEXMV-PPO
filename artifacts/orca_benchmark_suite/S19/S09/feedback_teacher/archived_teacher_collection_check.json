@@ -1,0 +1,77 @@
+{
+  "arm": "original",
+  "added_seeds": [
+    90523,
+    90539
+  ],
+  "original_training": 35,
+  "source_sha256": "70a19b5070b532cc0c384e47c1b1eab8c5c976f457938895b1a744f0416cb39e",
+  "dataset_sha256": "8a5434e04852053e77e6b6178c5ae70065d3c4b727f4a6a427fa089aa567c388",
+  "train": 37,
+  "validation": 11,
+  "archive_teacher": true,
+  "collection": [
+    {
+      "seed": 90523,
+      "success30": true,
+      "success15": true,
+      "hold_sec": 34.10000228881836,
+      "final_valid": true,
+      "duration_sec": 40.0,
+      "initial_penetration_m": 0.0,
+      "max_released_penetration_m": 0.001650326419621706,
+      "forbidden": false,
+      "released_rope_force_n": 0.0,
+      "peak_force_n": 22.697792053222656,
+      "residual_rms_rad": 0.0,
+      "selected_reference": 2,
+      "native_replay_max_qpos_error": 5.959796078869317e-08,
+      "native_replay_max_qvel_error": 2.8117848605013762e-08,
+      "trace_sha256": "d88cd17444fb0e7e439412af4f235e2a28f469fb08172ff833d3cff48bb446be",
+      "teacher_selected_delta": [
+        0.014725868525374625,
+        0.06364556106975192,
+        -0.03243839325477966,
+        0.07107479064187278,
+        -0.062375858333958936,
+        0.039340439431009885,
+        0.07729155665987543,
+        -0.056903444198457186,
+        0.055929897184842405,
+        -0.030362880990010777
+      ],
+      "qualified": true
+    },
+    {
+      "seed": 90539,
+      "success30": true,
+      "success15": true,
+      "hold_sec": 37.0,
+      "final_valid": true,
+      "duration_sec": 40.0,
+      "initial_penetration_m": 0.0,
+      "max_released_penetration_m": 0.001127149211242795,
+      "forbidden": false,
+      "released_rope_force_n": 0.0,
+      "peak_force_n": 9.16761302947998,
+      "residual_rms_rad": 0.0,
+      "selected_reference": 1,
+      "native_replay_max_qpos_error": 5.955215165442951e-08,
+      "native_replay_max_qvel_error": 2.8496458415183668e-08,
+      "trace_sha256": "71d297c8e639078dbaed1e1892313bcbb3df96f058e614eebad3883fb9620056",
+      "teacher_selected_delta": [
+        -0.06707847745389293,
+        0.026752549827054963,
+        0.0567358080107171,
+        0.04997402693419097,
+        -0.06660373979367931,
+        -0.04344766760429335,
+        0.016947502542122628,
+        0.03841859359024694,
+        -0.056139650088271265,
+        -0.04902371025289354
+      ],
+      "qualified": true
+    }
+  ]
+}

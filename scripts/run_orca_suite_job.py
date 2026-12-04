@@ -33,8 +33,10 @@ DATASET = ROOT / "artifacts/orca_cube_acquisition/D01_quality_demos/trajectories
 
 def evaluator(env, net, seeds):
     inference = networks.make_inference_fn(net)
-    def evaluate(params):
+
+    def evaluate(params, reset_seeds=None):
         policy = inference(params, deterministic=True)
+        selected = seeds if reset_seeds is None else reset_seeds
         def episode(key):
             state = env.reset(key)
             start_qpos = state.data.qpos
@@ -66,7 +68,7 @@ def evaluator(env, net, seeds):
             trace = jax.lax.scan(step, (state, jp.bool_(True), jax.random.fold_in(key, 987654)),
                                  None, length=800)[1]
             return start_qpos, trace
-        return jax.vmap(episode)(jax.vmap(jax.random.PRNGKey)(jp.asarray(seeds, jp.int32)))
+        return jax.vmap(episode)(jax.vmap(jax.random.PRNGKey)(jp.asarray(selected, jp.int32)))
     return jax.jit(evaluate)
 
 

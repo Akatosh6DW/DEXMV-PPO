@@ -1,0 +1,720 @@
+{
+  "points": {
+    "983040": {
+      "cases": 16,
+      "reached_hold": 16,
+      "final_success": 14,
+      "lost_at_final": 2,
+      "loss_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 2,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 0,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 2,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 0,
+        "episode_terminated": 0
+      },
+      "cases_lost": [
+        {
+          "seed": 5105,
+          "longest_clean_hold_s": 32.6,
+          "last_clean_contact_loss_s": 35.6,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact"
+          ]
+        },
+        {
+          "seed": 5115,
+          "longest_clean_hold_s": 35.65,
+          "last_clean_contact_loss_s": 38.650000000000006,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact"
+          ]
+        }
+      ],
+      "checkpoint_sha256": "26b87faef25b3a65647643c60ba5354faa9e842232505533a0b1cad65ab75151",
+      "trajectories_sha256": "ef93331e105378fdc9cb2d37593a93cc3123af9fb34d122b78b1134ab468480a",
+      "episodes_sha256": "2cd7dc5fd3e21ab32921846ae62f6901efd29996d0c7f1ec8a26630f0f6e98aa"
+    },
+    "1146880": {
+      "cases": 16,
+      "reached_hold": 15,
+      "final_success": 12,
+      "lost_at_final": 3,
+      "loss_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 3,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 0,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 3,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 1,
+        "episode_terminated": 0
+      },
+      "cases_lost": [
+        {
+          "seed": 5101,
+          "longest_clean_hold_s": 36.6,
+          "last_clean_contact_loss_s": 39.6,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact"
+          ]
+        },
+        {
+          "seed": 5106,
+          "longest_clean_hold_s": 36.75,
+          "last_clean_contact_loss_s": 39.75,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact"
+          ]
+        },
+        {
+          "seed": 5115,
+          "longest_clean_hold_s": 32.050000000000004,
+          "last_clean_contact_loss_s": 35.050000000000004,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ]
+        }
+      ],
+      "checkpoint_sha256": "f75b0379a07b89a0ceae707d3fa5cf6ca4b297bd4ae3b37f10d621cde5664b8f",
+      "trajectories_sha256": "fce933c2113a68da50ac5f772a5ae2eb10dfd5e217d942fc75db2894d948e442",
+      "episodes_sha256": "3be50d4e78750730300a0b28f67279f8a76f7143803bcb0d61720fe14069f864"
+    },
+    "1310720": {
+      "cases": 16,
+      "reached_hold": 14,
+      "final_success": 14,
+      "lost_at_final": 0,
+      "loss_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 0,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 0,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 0,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 0,
+        "episode_terminated": 0
+      },
+      "cases_lost": [],
+      "checkpoint_sha256": "0aff78c89c4d60f7cc2d82e34731facc77119d02ae5a7fa55f99b00f79e4c374",
+      "trajectories_sha256": "337bf821b9ed1361fea41a74af6ac3158c4cc4f24ec75d49106f8fb314885f86",
+      "episodes_sha256": "41c060a6701a1219ff70f26ab99b26ab6325c0caba88b6641ca1609046243b97"
+    },
+    "1802240": {
+      "cases": 16,
+      "reached_hold": 10,
+      "final_success": 5,
+      "lost_at_final": 5,
+      "loss_flag_counts": {
+        "thumb_missing": 3,
+        "fewer_than_two_contacts": 3,
+        "forbidden_contact": 0,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 3,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 5,
+        "fewer_than_two_contacts": 5,
+        "forbidden_contact": 5,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 5,
+        "episode_terminated": 5
+      },
+      "cases_lost": [
+        {
+          "seed": 5104,
+          "longest_clean_hold_s": 32.7,
+          "last_clean_contact_loss_s": 39.800000000000004,
+          "first_loss_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5109,
+          "longest_clean_hold_s": 31.450000000000003,
+          "last_clean_contact_loss_s": 37.85,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5111,
+          "longest_clean_hold_s": 30.200000000000003,
+          "last_clean_contact_loss_s": 36.85,
+          "first_loss_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5112,
+          "longest_clean_hold_s": 31.650000000000002,
+          "last_clean_contact_loss_s": 39.0,
+          "first_loss_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5114,
+          "longest_clean_hold_s": 31.35,
+          "last_clean_contact_loss_s": 37.85,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        }
+      ],
+      "checkpoint_sha256": "b264c2928b7271b174fcc0e7e912aa3efea50574ceaca7d1e72ad18cb5c305ee",
+      "trajectories_sha256": "3003bf1c14d34e5aaee1258d8596d5623893195dd8b8aac69e89b8c77debdbda",
+      "episodes_sha256": "a25885b49d6ab09e33df5fe4279509c0bec86a1e59d8ec6909e836fda063eadf"
+    },
+    "1966080": {
+      "cases": 16,
+      "reached_hold": 16,
+      "final_success": 2,
+      "lost_at_final": 14,
+      "loss_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 6,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 8,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 10,
+        "fewer_than_two_contacts": 10,
+        "forbidden_contact": 11,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 14,
+        "episode_terminated": 9
+      },
+      "cases_lost": [
+        {
+          "seed": 5100,
+          "longest_clean_hold_s": 33.95,
+          "last_clean_contact_loss_s": 39.400000000000006,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5101,
+          "longest_clean_hold_s": 33.550000000000004,
+          "last_clean_contact_loss_s": 36.550000000000004,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5102,
+          "longest_clean_hold_s": 32.95,
+          "last_clean_contact_loss_s": 35.95,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5103,
+          "longest_clean_hold_s": 35.300000000000004,
+          "last_clean_contact_loss_s": 38.300000000000004,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ]
+        },
+        {
+          "seed": 5104,
+          "longest_clean_hold_s": 34.0,
+          "last_clean_contact_loss_s": 39.6,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5105,
+          "longest_clean_hold_s": 33.050000000000004,
+          "last_clean_contact_loss_s": 38.6,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5106,
+          "longest_clean_hold_s": 33.45,
+          "last_clean_contact_loss_s": 39.0,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5109,
+          "longest_clean_hold_s": 34.35,
+          "last_clean_contact_loss_s": 39.900000000000006,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "height_decrease_at_least_10mm"
+          ]
+        },
+        {
+          "seed": 5110,
+          "longest_clean_hold_s": 34.85,
+          "last_clean_contact_loss_s": 37.85,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ]
+        },
+        {
+          "seed": 5111,
+          "longest_clean_hold_s": 32.95,
+          "last_clean_contact_loss_s": 38.400000000000006,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5112,
+          "longest_clean_hold_s": 34.0,
+          "last_clean_contact_loss_s": 37.0,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5113,
+          "longest_clean_hold_s": 34.5,
+          "last_clean_contact_loss_s": 40.0,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "height_decrease_at_least_10mm"
+          ]
+        },
+        {
+          "seed": 5114,
+          "longest_clean_hold_s": 34.7,
+          "last_clean_contact_loss_s": 37.7,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ]
+        },
+        {
+          "seed": 5115,
+          "longest_clean_hold_s": 32.95,
+          "last_clean_contact_loss_s": 38.45,
+          "first_loss_flags": [
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        }
+      ],
+      "checkpoint_sha256": "3d10628119ad59d75a33a75d8afd836d9dbedb18ab7e2cf491928d2df6abdf2f",
+      "trajectories_sha256": "671ee7811a128fb4919b658bc21cf1dcb33d73316df6ed66b62c1a6773d3f8f2",
+      "episodes_sha256": "f1bb377d1dd9b7f657e28550a5f9c81f2d24e781937ddc95db6388a147daa80e"
+    },
+    "2457600": {
+      "cases": 16,
+      "reached_hold": 11,
+      "final_success": 5,
+      "lost_at_final": 6,
+      "loss_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 6,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 4,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 6,
+        "fewer_than_two_contacts": 6,
+        "forbidden_contact": 6,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 6,
+        "episode_terminated": 6
+      },
+      "cases_lost": [
+        {
+          "seed": 5100,
+          "longest_clean_hold_s": 30.6,
+          "last_clean_contact_loss_s": 33.6,
+          "first_loss_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5101,
+          "longest_clean_hold_s": 31.6,
+          "last_clean_contact_loss_s": 34.6,
+          "first_loss_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5104,
+          "longest_clean_hold_s": 31.450000000000003,
+          "last_clean_contact_loss_s": 34.45,
+          "first_loss_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5109,
+          "longest_clean_hold_s": 32.300000000000004,
+          "last_clean_contact_loss_s": 35.300000000000004,
+          "first_loss_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5112,
+          "longest_clean_hold_s": 32.25,
+          "last_clean_contact_loss_s": 35.25,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5113,
+          "longest_clean_hold_s": 32.800000000000004,
+          "last_clean_contact_loss_s": 35.800000000000004,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        }
+      ],
+      "checkpoint_sha256": "087d248a49a57ac5b8cf7a9d6805d9b4dda3fb98022b6a41ecd497112ddae1e9",
+      "trajectories_sha256": "766537492b3cd063154b1881e93617bd4e0b8a289b8a2761ee5382576a5f1ddc",
+      "episodes_sha256": "1c50376d627c69c2c161cfe035af47c98a6fca7b56ea9edf81bfa324198cee9e"
+    },
+    "2621440": {
+      "cases": 16,
+      "reached_hold": 15,
+      "final_success": 8,
+      "lost_at_final": 7,
+      "loss_flag_counts": {
+        "thumb_missing": 0,
+        "fewer_than_two_contacts": 0,
+        "forbidden_contact": 7,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 0,
+        "episode_terminated": 0
+      },
+      "terminal_flag_counts": {
+        "thumb_missing": 6,
+        "fewer_than_two_contacts": 6,
+        "forbidden_contact": 7,
+        "unreleased": 0,
+        "height_decrease_at_least_10mm": 7,
+        "episode_terminated": 6
+      },
+      "cases_lost": [
+        {
+          "seed": 5101,
+          "longest_clean_hold_s": 36.7,
+          "last_clean_contact_loss_s": 39.7,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "forbidden_contact",
+            "height_decrease_at_least_10mm"
+          ]
+        },
+        {
+          "seed": 5102,
+          "longest_clean_hold_s": 32.2,
+          "last_clean_contact_loss_s": 35.2,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5104,
+          "longest_clean_hold_s": 33.5,
+          "last_clean_contact_loss_s": 36.5,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5106,
+          "longest_clean_hold_s": 31.8,
+          "last_clean_contact_loss_s": 34.800000000000004,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5111,
+          "longest_clean_hold_s": 30.85,
+          "last_clean_contact_loss_s": 33.85,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5112,
+          "longest_clean_hold_s": 32.35,
+          "last_clean_contact_loss_s": 35.35,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        },
+        {
+          "seed": 5115,
+          "longest_clean_hold_s": 30.55,
+          "last_clean_contact_loss_s": 33.550000000000004,
+          "first_loss_flags": [
+            "forbidden_contact"
+          ],
+          "terminal_flags": [
+            "thumb_missing",
+            "fewer_than_two_contacts",
+            "forbidden_contact",
+            "height_decrease_at_least_10mm",
+            "episode_terminated"
+          ]
+        }
+      ],
+      "checkpoint_sha256": "afcfbc7f428a2760a6885cb73c122d878497bfa45d497a37954daab66e20a703",
+      "trajectories_sha256": "fc9d0264756b70f1cbd798880a520477fb63d809bd2fb3dea159bbdbe4db9fe7",
+      "episodes_sha256": "86bf2c8693e2bc6b0d66d523db0cc611571847a0ca106757dd2f13bcb35efb9d"
+    }
+  },
+  "dt_s": 0.05,
+  "case_scope": "L01 same 16 development initial states",
+  "note": "Flags can overlap, and identify observed loss of the final clean grasp rather than a causal training mechanism."
+}

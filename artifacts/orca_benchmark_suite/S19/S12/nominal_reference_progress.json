@@ -1,0 +1,467 @@
+{
+  "condition": "nominal",
+  "seeds": [
+    260000,
+    260001,
+    260002,
+    260003,
+    260004,
+    260005,
+    260006,
+    260007,
+    260008,
+    260009,
+    260010,
+    260011,
+    260012,
+    260013,
+    260014,
+    260015,
+    260016,
+    260017,
+    260018,
+    260019,
+    260020,
+    260021,
+    260022,
+    260023,
+    260024,
+    260025,
+    260026,
+    260027,
+    260028,
+    260029,
+    260030,
+    260031,
+    260032,
+    260033,
+    260034,
+    260035,
+    260036,
+    260037,
+    260038,
+    260039,
+    260040,
+    260041,
+    260042,
+    260043,
+    260044,
+    260045,
+    260046,
+    260047,
+    260048,
+    260049,
+    260050,
+    260051,
+    260052,
+    260053,
+    260054,
+    260055,
+    260056,
+    260057,
+    260058,
+    260059,
+    260060,
+    260061,
+    260062,
+    260063
+  ],
+  "registered_total": 64,
+  "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+  "archived_config_sha256": "ac41109caeb9be1dc983cfcd906146b70dbb2f7a355ccb73acad7668e4e2da76",
+  "arms": {
+    "reference_original": {
+      "strict": {
+        "260000": 0,
+        "260001": 1,
+        "260002": 0,
+        "260003": 1,
+        "260004": 1,
+        "260005": 0,
+        "260006": 1,
+        "260007": 0,
+        "260008": 0,
+        "260009": 1,
+        "260010": 0,
+        "260011": 1,
+        "260012": 0,
+        "260013": 1,
+        "260014": 0,
+        "260015": 1,
+        "260016": 0,
+        "260017": 0,
+        "260018": 1,
+        "260019": 1,
+        "260020": 0,
+        "260021": 1,
+        "260022": 1,
+        "260023": 0,
+        "260024": 1,
+        "260025": 1,
+        "260026": 0,
+        "260027": 0,
+        "260028": 0,
+        "260029": 1,
+        "260030": 1,
+        "260031": 0,
+        "260032": 0,
+        "260033": 0,
+        "260034": 0,
+        "260035": 0,
+        "260036": 1,
+        "260037": 1,
+        "260038": 1,
+        "260039": 0,
+        "260040": 0,
+        "260041": 0,
+        "260042": 0,
+        "260043": 1,
+        "260044": 1,
+        "260045": 0,
+        "260046": 0,
+        "260047": 1,
+        "260048": 0,
+        "260049": 1,
+        "260050": 0,
+        "260051": 0,
+        "260052": 0,
+        "260053": 0,
+        "260054": 1,
+        "260055": 0,
+        "260056": 1,
+        "260057": 1,
+        "260058": 1,
+        "260059": 1,
+        "260060": 1,
+        "260061": 1,
+        "260062": 1,
+        "260063": 1
+      },
+      "physical": 64,
+      "mean_hold_sec": 12.17734408378601,
+      "peak_strain": 0.23677244782447815,
+      "failed_episode_quality": {
+        "failed": 32,
+        "physical_hold": 32,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          260000,
+          260002,
+          260005,
+          260007,
+          260008,
+          260010,
+          260012,
+          260014,
+          260016,
+          260017,
+          260020,
+          260023,
+          260026,
+          260027,
+          260028,
+          260031,
+          260032,
+          260033,
+          260034,
+          260035,
+          260039,
+          260040,
+          260041,
+          260042,
+          260045,
+          260046,
+          260048,
+          260050,
+          260051,
+          260052,
+          260053,
+          260055
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260000",
+          "episodes_sha256": "45dfab2834e5e76ec62df36eaa2df628832e7992b68da9a8075446e3246743b8"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260008",
+          "episodes_sha256": "ff3242814c82b0bd233db01bbeb8bd70e716787e9fa69ef8a620451f8b966f92"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260016",
+          "episodes_sha256": "19b270be03fc70a9df16482817af32ccb17f71288d7c9c74e392382b1ef7363b"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260024",
+          "episodes_sha256": "1524091ad78ae9568509461131e947936b640ed2617e4563a8b0c417ac97f233"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260032",
+          "episodes_sha256": "ad9cccf8c27c128863ad595d1e0b1dd7123e69763d15c59e5c2a4437014c950a"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260040",
+          "episodes_sha256": "091abc25653876b83c4d402620fa85cbe2db2a8321ccacd83972f6dd85da6d4b"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260048",
+          "episodes_sha256": "342773285266a839831b9844511647c48f3753fd91074ec570a986d52f40b69d"
+        },
+        {
+          "path": "heldout/nominal/reference_original/step_000000000/batches/seed_260056",
+          "episodes_sha256": "2a3b289b45a87cc1e946437435f7c69ab72a582e10618667d668eedc75fb3e61"
+        }
+      ]
+    },
+    "reference_R1": {
+      "strict": {
+        "260000": 1,
+        "260001": 1,
+        "260002": 1,
+        "260003": 1,
+        "260004": 1,
+        "260005": 1,
+        "260006": 1,
+        "260007": 1,
+        "260008": 0,
+        "260009": 1,
+        "260010": 1,
+        "260011": 1,
+        "260012": 1,
+        "260013": 1,
+        "260014": 0,
+        "260015": 1,
+        "260016": 0,
+        "260017": 0,
+        "260018": 1,
+        "260019": 1,
+        "260020": 0,
+        "260021": 1,
+        "260022": 1,
+        "260023": 1,
+        "260024": 1,
+        "260025": 1,
+        "260026": 0,
+        "260027": 0,
+        "260028": 1,
+        "260029": 1,
+        "260030": 1,
+        "260031": 1,
+        "260032": 1,
+        "260033": 0,
+        "260034": 0,
+        "260035": 0,
+        "260036": 1,
+        "260037": 1,
+        "260038": 1,
+        "260039": 1,
+        "260040": 0,
+        "260041": 1,
+        "260042": 0,
+        "260043": 1,
+        "260044": 1,
+        "260045": 1,
+        "260046": 1,
+        "260047": 1,
+        "260048": 0,
+        "260049": 1,
+        "260050": 1,
+        "260051": 1,
+        "260052": 1,
+        "260053": 1,
+        "260054": 1,
+        "260055": 1,
+        "260056": 1,
+        "260057": 1,
+        "260058": 1,
+        "260059": 1,
+        "260060": 1,
+        "260061": 1,
+        "260062": 1,
+        "260063": 1
+      },
+      "physical": 64,
+      "mean_hold_sec": 14.96250008046627,
+      "peak_strain": 0.14527806639671326,
+      "failed_episode_quality": {
+        "failed": 13,
+        "physical_hold": 13,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          260008,
+          260014,
+          260016,
+          260017,
+          260020,
+          260026,
+          260027,
+          260033,
+          260034,
+          260035,
+          260040,
+          260042,
+          260048
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260000",
+          "episodes_sha256": "ebc81d44d2ef5dc3e956e6aad4376012f88aa7da41ff97410a5a4c28f2715947"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260008",
+          "episodes_sha256": "4553025ae6c3a07d104c0dd5afab92090eb34e7b51e3b2ef2f8fdcdf4a3eeb10"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260016",
+          "episodes_sha256": "8ddd6736b0a54b861d16f1951605e553ec8bb02b58767dadc0d2b47e1ac708b5"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260024",
+          "episodes_sha256": "114372420e093b497c3d6ae58df4c3fb75485318785c53ac6fe49167566e1e60"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260032",
+          "episodes_sha256": "0c123b1f135d3b389fafec15a56db718afedb12388b2aed58099bf667fc25ec7"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260040",
+          "episodes_sha256": "ab36d5be5831887abf084ecc1d5ff15951e8300eed97b69fa109283bc08f4db4"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260048",
+          "episodes_sha256": "6ce7bd5b876828a408f3f1798811d018f492427902aff8cf00240cba1914b61a"
+        },
+        {
+          "path": "heldout/nominal/reference_R1/step_000000000/batches/seed_260056",
+          "episodes_sha256": "62d5fcd5349d85205d79255d0ac7c3da1cce18eb20a527ee2fc3edf149953ae0"
+        }
+      ]
+    }
+  },
+  "paired": {
+    "cases": 64,
+    "net_difference": 0.296875,
+    "gained": 19,
+    "lost": 0,
+    "case_bootstrap_95": [
+      0.1875,
+      0.40625
+    ]
+  },
+  "gained_case_contact": [
+    {
+      "seed": 260000,
+      "original_forbidden_peak_n": 0.06915711611509323,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260002,
+      "original_forbidden_peak_n": 0.09420426934957504,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260005,
+      "original_forbidden_peak_n": 0.08157357573509216,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260007,
+      "original_forbidden_peak_n": 0.07126130163669586,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260010,
+      "original_forbidden_peak_n": 0.08546179533004761,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260012,
+      "original_forbidden_peak_n": 0.06682194024324417,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260023,
+      "original_forbidden_peak_n": 0.08629665523767471,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260028,
+      "original_forbidden_peak_n": 0.08073395490646362,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260031,
+      "original_forbidden_peak_n": 0.08802497386932373,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260032,
+      "original_forbidden_peak_n": 0.09196414053440094,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260039,
+      "original_forbidden_peak_n": 0.07120377570390701,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260041,
+      "original_forbidden_peak_n": 0.08688316494226456,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260045,
+      "original_forbidden_peak_n": 0.06454940140247345,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260046,
+      "original_forbidden_peak_n": 0.08201132714748383,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260050,
+      "original_forbidden_peak_n": 0.08065009862184525,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260051,
+      "original_forbidden_peak_n": 0.07118511199951172,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260052,
+      "original_forbidden_peak_n": 0.07372231036424637,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260053,
+      "original_forbidden_peak_n": 0.06046486273407936,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 260055,
+      "original_forbidden_peak_n": 0.08657047897577286,
+      "recovery_forbidden_peak_n": 0.0
+    }
+  ],
+  "lost_case_contact": [],
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  }
+}

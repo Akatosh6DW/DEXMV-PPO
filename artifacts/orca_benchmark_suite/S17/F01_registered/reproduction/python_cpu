@@ -1,0 +1,4 @@
+#!/bin/bash
+export JAX_PLATFORMS=cpu JAX_DEFAULT_MATMUL_PRECISION=highest JAX_PMAP_SHMAP_MERGE=false
+export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 XLA_FLAGS=--xla_cpu_multi_thread_eigen=false
+exec /home/ll/miniconda3/envs/aero_rl/bin/python -u "$@"

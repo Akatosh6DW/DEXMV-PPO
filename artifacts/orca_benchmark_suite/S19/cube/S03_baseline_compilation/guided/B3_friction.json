@@ -1,0 +1,44 @@
+{
+  "binding": {
+    "arm": "guided",
+    "condition": "B3_friction",
+    "seed": 21001,
+    "budget": 163840,
+    "batch_size": 20,
+    "protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+    "source_sha256": {
+      "replay_s19_s03_tests.py": "112dd3898a68358eb86b7631840445b2a8887f397853d31b397eeb806152e1a3",
+      "run_orca_s03_eval.py": "6671dc22437a5b233d69adcb9ef2efb272a238016c7d14efa3c1da1a8b838390",
+      "orca_s03_evaluation.py": "604b2a729b4c43ea17eefd39e95a287c88deb84f0120a870ae00320e34cc1b5c",
+      "orca_s03_env.py": "22528e940462647a505870b69e23d9260444e96ec50faca196ed981739a8c4bc",
+      "orca_s03_objects.py": "f6d955321d872a1f29f4b1c9bc4367eff512710a2c797ecbbdf9815007927955",
+      "orca_s03_contact_audit.py": "85bbedff7e307462753a271ca4bd20caf835a58e06e4eb5473a994ef4fcba1c5",
+      "orca_suite_env.py": "0b6c799ae0009dfd5e2f804cc5a68e0a645b1257b5d16097356cdd25f04f5aab",
+      "orca_matched_env.py": "9401b0f50e4c2a89e45ba88b2b2104fa0cb6541ea2d9aef8a82a870434a86999",
+      "orca_native_physics.py": "adc8f4d36c961c5225809c45eee9ac0f7032594ab9db6d28d0009c6512de0e36",
+      "orca_contact_forces.py": "5ec909faa395c37f819856f84d7a3318a7e6f60f70755245ce31667e464a9a97",
+      "verify_s19_s03_reused_compilation.py": "3f2aa0b261e436a6d57ef5659b0a714495bf411e06871fe69653efca80390322"
+    }
+  },
+  "comparisons": [
+    {
+      "first_seed": 71000,
+      "source_job_sha256": "69ae71cee41d75ecd59af3433f6cf936630832366cd97f28f7cf31ca638bcb35",
+      "evidence": [
+        "initial_states.npz",
+        "preview_trajectories.npz"
+      ],
+      "archived_sec": 22.98406958600026,
+      "reused_sec": 12.22736996599997
+    },
+    {
+      "first_seed": 71020,
+      "source_job_sha256": "6cdf69e2f23dd77a97248386ef42e820aa12eadb63843b686c8c41790d04b58e",
+      "evidence": [
+        "initial_states.npz"
+      ],
+      "archived_sec": 21.59384632000001,
+      "reused_sec": 9.463748697002302
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "archive_config_sha256": "362d24679dc418dda8326c785b37337e9db71aeeffb712cb639fd7665f083774",
+  "recipe": {
+    "seed": 6101,
+    "steps": 20480,
+    "eval_count": 4,
+    "eval_start": 61000,
+    "std": 0.1,
+    "learning_rate": 0.0001,
+    "pad_shaping": 2.0,
+    "height_weight": 5.0,
+    "checkpoint_interval": 10240
+  },
+  "archival_curve": {
+    "steps": [
+      0,
+      10240,
+      20480
+    ],
+    "counts": [
+      0,
+      0,
+      0
+    ],
+    "episodes": 4,
+    "convergence": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.0
+    }
+  },
+  "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P03_refine/model.xml",
+  "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P03_refine/reference.npz",
+  "fit_sha256": "f5fd64991b74f1c74de507aff6c3eb39c5ae297afe20cfc2f0e8d53d382ef780",
+  "status": "completed",
+  "same_development_initial_states": true,
+  "curves": {
+    "original": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": null,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    },
+    "recovery": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": null,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    }
+  }
+}

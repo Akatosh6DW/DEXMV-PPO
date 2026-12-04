@@ -1,0 +1,71 @@
+{
+  "development_seeds": [
+    171000,
+    171001,
+    171002,
+    171003,
+    171004,
+    171005,
+    171006,
+    171007
+  ],
+  "current_metrics_sha256": "851e47aeb5d7c1a74d35f8f3f319096445b68391bb00dba244d6a94923c8520e",
+  "historical_metrics_sha256": "e7a341cbc4d466f3cd946caa7cf8a92db832391e4d6bbfc1b3578a57a0206070",
+  "checkpoints": {
+    "0": {
+      "weight_bytes_match": true,
+      "action_mean_match": true,
+      "training_mean_return_delta": null,
+      "development_cases_match": true,
+      "max_abs_actor_parameter_delta": {
+        "phase": 0.0,
+        "feedback": 0.0,
+        "action_mean": 0.0
+      }
+    },
+    "3": {
+      "weight_bytes_match": false,
+      "action_mean_match": false,
+      "training_mean_return_delta": -1.800846582966642e-09,
+      "development_cases_match": true,
+      "max_abs_actor_parameter_delta": {
+        "phase": 5.557061477645675e-10,
+        "feedback": 0.0,
+        "action_mean": 6.332993507385254e-08
+      }
+    },
+    "6": {
+      "weight_bytes_match": false,
+      "action_mean_match": false,
+      "training_mean_return_delta": 1.45686573915782e-10,
+      "development_cases_match": true,
+      "max_abs_actor_parameter_delta": {
+        "phase": 1.1767895546910268e-09,
+        "feedback": 0.0,
+        "action_mean": 1.341104507446289e-07
+      }
+    },
+    "9": {
+      "weight_bytes_match": false,
+      "action_mean_match": false,
+      "training_mean_return_delta": -4.097461925312018e-09,
+      "development_cases_match": true,
+      "max_abs_actor_parameter_delta": {
+        "phase": 3.03578850946451e-09,
+        "feedback": 0.0,
+        "action_mean": 1.4901161193847656e-07
+      }
+    },
+    "12": {
+      "weight_bytes_match": false,
+      "action_mean_match": false,
+      "training_mean_return_delta": 2.209062106572901e-07,
+      "development_cases_match": true,
+      "max_abs_actor_parameter_delta": {
+        "phase": 1.520817427547172e-08,
+        "feedback": 0.0,
+        "action_mean": 1.6316771507263184e-06
+      }
+    }
+  }
+}

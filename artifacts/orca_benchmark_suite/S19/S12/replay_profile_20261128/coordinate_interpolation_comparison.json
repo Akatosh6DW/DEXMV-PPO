@@ -1,0 +1,27 @@
+{
+  "scope": "scalar substep target interpolation with the same physical simulation",
+  "inputs": {
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/evaluation_config.json": "d7f3915821d1a1e12742f16601d8954a80d904cb23dc47359d2a44414822e9bf",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000040960/batches/seed_260000/trajectory_260000.npz": "5c73e60a012cc5b51a1e85383e2d33e31cc88aa4b7686f91c16ccefa0c2c8a90",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/evaluation_config.json": "aa75b882635b99e383ebe5348297e56851472a5200c2f518a5f6c595b5dbbd95",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/model.xml": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+    "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260000/trajectory_260000.npz": "c5c3130afbaf8817642167b5a22e0c3d97f5bd38104d7534f5aa98077997d78e"
+  },
+  "nominal_integration_and_all_audit_fields_bitwise_equal": true,
+  "interpolated_pose_sequences": 6,
+  "control_steps_per_trial": 96,
+  "workers": 1,
+  "elapsed_seconds": {
+    "original": [
+      5.958141856011935,
+      5.9540622220083605
+    ],
+    "scalar": [
+      5.990429062017938,
+      5.982229563000146
+    ]
+  },
+  "source_sha256": "da0ab06d676f74a33814285e537489783dba1ab5a89b376d6fd2505fc543562d",
+  "peak_rss_mib": 165.09765625
+}

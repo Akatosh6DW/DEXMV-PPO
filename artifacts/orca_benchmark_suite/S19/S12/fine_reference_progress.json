@@ -1,0 +1,115 @@
+{
+  "condition": "fine",
+  "seeds": [
+    264000,
+    264001,
+    264002,
+    264003,
+    264004,
+    264005,
+    264006,
+    264007
+  ],
+  "registered_total": 8,
+  "model_sha256": "1a0c894d9a52d09331bf60a5509653236ec2a884f8a1f7220063b48c2afd3a1e",
+  "archived_config_sha256": "cce4a6d1640ccd41679d488d6723adb6f7146ebc4a34c0ece9749d1c04b40970",
+  "arms": {
+    "reference_original": {
+      "strict": {
+        "264000": 0,
+        "264001": 0,
+        "264002": 1,
+        "264003": 0,
+        "264004": 1,
+        "264005": 1,
+        "264006": 0,
+        "264007": 1
+      },
+      "physical": 8,
+      "mean_hold_sec": 11.906249940395355,
+      "peak_strain": 0.1987617313861847,
+      "failed_episode_quality": {
+        "failed": 4,
+        "physical_hold": 4,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          264000,
+          264001,
+          264003,
+          264006
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/fine/reference_original/step_000000000/batches/seed_264000",
+          "episodes_sha256": "98bb79e4b731d780ba9d86b4acdf49d8d91ba967517ab6add2dfc74432143924"
+        }
+      ]
+    },
+    "reference_R1": {
+      "strict": {
+        "264000": 0,
+        "264001": 0,
+        "264002": 1,
+        "264003": 1,
+        "264004": 1,
+        "264005": 1,
+        "264006": 0,
+        "264007": 1
+      },
+      "physical": 8,
+      "mean_hold_sec": 15.975000143051147,
+      "peak_strain": 0.13336166739463806,
+      "failed_episode_quality": {
+        "failed": 3,
+        "physical_hold": 3,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          264000,
+          264001,
+          264006
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/fine/reference_R1/step_000000000/batches/seed_264000",
+          "episodes_sha256": "6991b3507913c3297dbd32f6a4e813c503a98c43d3e011dd2c071da4ecfc2852"
+        }
+      ]
+    }
+  },
+  "paired": {
+    "cases": 8,
+    "net_difference": 0.125,
+    "gained": 1,
+    "lost": 0,
+    "case_bootstrap_95": [
+      0.0,
+      0.375
+    ]
+  },
+  "gained_case_contact": [
+    {
+      "seed": 264003,
+      "original_forbidden_peak_n": 0.06376972794532776,
+      "recovery_forbidden_peak_n": 0.044864438474178314
+    }
+  ],
+  "lost_case_contact": [],
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  }
+}

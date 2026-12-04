@@ -1,0 +1,100 @@
+{
+  "complete": true,
+  "verified_cases": 6,
+  "expected_cases": 6,
+  "case_summaries": {
+    "P03_refine": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "15247e1185e4dbf86785ec3f1f4d228fb685cd5c1a1050a3709b3dc45a5e57a1",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        8.9125,
+        4.7
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    },
+    "P05_probe": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "bc4b3d2cd30218308a0834401f806bc841972970a484b8c379f722c6bab01258",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        20.237500000000004,
+        15.250000000000002
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    },
+    "P06_probe_retry": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "4227de625ac4df5b881569c7a66165b1a330d840b54c4bdf279ffaf0ab8eb286",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        36.81250000000001,
+        18.525000000000002
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        3,
+        2
+      ]
+    },
+    "P08_probe": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "9691a88a5df5609b8c6fe73853a7296938a576f97b86aefd31a9046ab58050ed",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    },
+    "P09_probe": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "e3f69e7f65c864f57f8c2cd21b9b3a3b055c8d652f0eb9e0e2c8a70190908e06",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        36.85000000000001,
+        8.8125
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        3,
+        0
+      ]
+    },
+    "V01_no_hand_contact": {
+      "paired_seeds": 2,
+      "paired_controls": 0,
+      "comparison_sha256": "2690a4ccb93508d18d479d37355eebfc39419d8a634cae7051ea906622cd4f4b",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    }
+  },
+  "physical_rollouts": 44,
+  "original_calibrations": {},
+  "calibration_rollouts": 0
+}

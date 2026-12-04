@@ -1,0 +1,71 @@
+{
+  "training_seed": 401,
+  "config_sha256": "1cbbd95e5c2326f98d3b8332f9f535a72c3b169704ebc54451df11bc1d38d1d2",
+  "matched_preview_reference_and_reset": true,
+  "points": {
+    "0": {
+      "development_cases": 16,
+      "success": 0,
+      "released": 0,
+      "mean_max_degrees": 256.3423767089844,
+      "peak_force_n": 26.80819320678711,
+      "episode_sha256": "7852161ee7df06192d9313a038b0633e7f716d5aa38c1fe83cda14a574a39861",
+      "trajectory_sha256": "53a51e867d0f2d2e96adb5abf6b13cce805a45bacac94dec37e393af1fea37b2",
+      "checkpoint_sha256": "d6dee1f8180809e1e56edf47b844e2f6a0412ec8617a0110eeddc2b462a43809",
+      "trace_previews": [
+        {
+          "seed": 18400,
+          "peak_angle_deg": 256.3423767089844,
+          "peak_angle_control_step": 189,
+          "peak_force_n": 26.80819320678711,
+          "peak_penetration_mm": 1.1487735509872437,
+          "paired_contact_frames": 35,
+          "max_requested_residual_rad": 0.0,
+          "last_angle_deg": 245.44955444335938
+        },
+        {
+          "seed": 18401,
+          "peak_angle_deg": 256.3423767089844,
+          "peak_angle_control_step": 189,
+          "peak_force_n": 26.80819320678711,
+          "peak_penetration_mm": 1.1487735509872437,
+          "paired_contact_frames": 35,
+          "max_requested_residual_rad": 0.0,
+          "last_angle_deg": 245.44955444335938
+        }
+      ]
+    },
+    "81920": {
+      "development_cases": 16,
+      "success": 0,
+      "released": 0,
+      "mean_max_degrees": 117.3414535522461,
+      "peak_force_n": 54.940330505371094,
+      "episode_sha256": "7852161ee7df06192d9313a038b0633e7f716d5aa38c1fe83cda14a574a39861",
+      "trajectory_sha256": "669e6d5cd6cb79090d459eddc38b79b5e6fb62ac619ad7624bea1bf939cc2232",
+      "checkpoint_sha256": "d8fe09b0682d14f26abb7e80f09cc93a381bee0f28fb53eec5f8ea6b6830c198",
+      "trace_previews": [
+        {
+          "seed": 18400,
+          "peak_angle_deg": 117.28888702392578,
+          "peak_angle_control_step": 161,
+          "peak_force_n": 54.180057525634766,
+          "peak_penetration_mm": 1.4934723377227783,
+          "paired_contact_frames": 30,
+          "max_requested_residual_rad": 0.04918390139937401,
+          "last_angle_deg": 97.67281341552734
+        },
+        {
+          "seed": 18401,
+          "peak_angle_deg": 116.9736328125,
+          "peak_angle_control_step": 161,
+          "peak_force_n": 54.67403030395508,
+          "peak_penetration_mm": 1.4955599308013916,
+          "paired_contact_frames": 29,
+          "max_requested_residual_rad": 0.04948420077562332,
+          "last_angle_deg": 97.52719116210938
+        }
+      ]
+    }
+  }
+}

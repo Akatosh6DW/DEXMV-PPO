@@ -1,0 +1,41 @@
+{
+  "training_seed": 1009,
+  "condition": "B0_nominal",
+  "steps": 163840,
+  "cases": 200,
+  "exact_initial_states": true,
+  "arms": {
+    "original": {
+      "count": 147,
+      "stages": {
+        "forbidden_contact": 1,
+        "hold_under_30s": 6,
+        "invalid_final_frame": 46,
+        "success": 147
+      }
+    },
+    "recovery_R1": {
+      "count": 149,
+      "stages": {
+        "forbidden_contact": 1,
+        "hold_under_30s": 6,
+        "invalid_final_frame": 44,
+        "success": 149
+      }
+    }
+  },
+  "improvements": 35,
+  "regressions": 33,
+  "delta_pct": 1.0,
+  "paired_within_seed_bootstrap_ci_pct": [
+    -7.000000000000001,
+    9.0
+  ],
+  "case_bootstrap_replicates": 10000,
+  "source_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B0_nominal_step_000163840.json": "6dff21ce1e6b701a7d0c7016644bbacedf1fb523953db0045ff03049995a368d",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B0_nominal_step_000163840.json": "aa3f75a5aa57c19602f95537189baa1f31bb7b71b142366a6ec566becf79185c",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f"
+  }
+}

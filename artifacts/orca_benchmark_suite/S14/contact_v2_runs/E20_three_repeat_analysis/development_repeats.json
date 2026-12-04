@@ -1,0 +1,1043 @@
+{
+  "scope": "Exploratory reused development cases; intervals are not confirmatory test evidence",
+  "training_seeds": [
+    14001,
+    14002,
+    14003
+  ],
+  "runs": [
+    "E20_latched_motion_s14001_retry",
+    "E20_latched_motion_s14002_retry",
+    "E20_latched_motion_s14003_retry"
+  ],
+  "input_sha256": {
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/summary.json": "30ffe1c1c6f87d9da961f23f9fbe31cc4faf7f4b3ccf014b7c895ed525f19982",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/run_config.json": "2895eb3fc12dfa0fce7758100342ffa86980f07f247688ae88b5bf08e9544254",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/workspace_config.json": "da2f8541d14ab2f0cdf6c4100d44847e485eb310c8a0cf3cd73504c75b67f408",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/condition_mixture_config.json": "a4036155eff56ef34164baf1fdb0b54aa8040ec18d6f7fbdced80154c5162a88",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/transition_config.json": "fd761f809461c46def3e1d794c655fc4faf6c5ccea3d495275e1c96aaa520320",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/critic_config.json": "ae3afc598a2b7294d0f5be5f25baecd97f19d4637c3d521892708baeeba963f5",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/s14_config.json": "f2f7a348c03722e64d8b2b1301e078ad07573a344ace027b15b93885a556fd24",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/env_config.json": "4343a91e13207ca7ef911237670d63ef45d306fb21abe4d02b36641f2d227934",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/motion_residual_config.json": "4218b6f9ab2c5434b170f3108c5cdf8012bdd8a14dd8c4692ce62b9c889d8aa9",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S14/contact_v2_inputs/initialization/params.pkl": "49abe253add684a867e63ae7572e481abf2704b9062e4fa87d6080bb7cc9e169",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S14/contact_v2_inputs/initialization/run_config.json": "42abd0fecb0bafa01c4bb8417d5dd4ea0b81e5d965851e193788ae700f37b9e8",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry_initialization/params.pkl": "c9bf4e1dd6fae982a017cb8b1156fe05e0a0c71065b1c46af2b4e66a8d6fe016",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000000000/params.pkl": "f78caf7d1dfd8a614141e073734dada8590cbaa70a0f9f34d4309db4141a5b50",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000000000/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000000000/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000000000/push960_episodes.json": "83d45eb28dfe3c42ec36a83a541ac0e1bb6e1d1827f618479f96e25f5fbbcdff",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000000000/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000020480/params.pkl": "14bf2986dfe2bf2674061cec989375b26339ad1b1fde097ec7ddfbaaae63edf0",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000020480/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000020480/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000020480/push960_episodes.json": "7bc2df42566ba056bb392a3913d00578fa73460f5a8018ae887f97ed010d71d3",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000020480/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000040960/params.pkl": "1bcabeb141f2f4586967146e0032211ca4522ab6b1d8ace287e3fea8890a46d9",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000040960/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000040960/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000040960/push960_episodes.json": "64925f7112439bb7f838c5df9e49a1f3dccadcf464917518ae8c29efb5dc7674",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14001_retry/step_000040960/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/summary.json": "8fc99425af92dfb63b112b07e53f2e9a0a0b2300487049d4de993fdbf19ed57a",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/run_config.json": "d58960ccd21110b976a3a2cf45b635aa9eab3407cc8ba8b999d2725cc5966933",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/workspace_config.json": "da2f8541d14ab2f0cdf6c4100d44847e485eb310c8a0cf3cd73504c75b67f408",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/condition_mixture_config.json": "a4036155eff56ef34164baf1fdb0b54aa8040ec18d6f7fbdced80154c5162a88",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/transition_config.json": "fd761f809461c46def3e1d794c655fc4faf6c5ccea3d495275e1c96aaa520320",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/critic_config.json": "ae3afc598a2b7294d0f5be5f25baecd97f19d4637c3d521892708baeeba963f5",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/s14_config.json": "c2f29cd71664b605ef595ff3ea967bf5224de09a562802a3a4ab2c5b25b77ac9",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/env_config.json": "4343a91e13207ca7ef911237670d63ef45d306fb21abe4d02b36641f2d227934",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/motion_residual_config.json": "4218b6f9ab2c5434b170f3108c5cdf8012bdd8a14dd8c4692ce62b9c889d8aa9",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry_initialization/params.pkl": "c9bf4e1dd6fae982a017cb8b1156fe05e0a0c71065b1c46af2b4e66a8d6fe016",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000000000/params.pkl": "f78caf7d1dfd8a614141e073734dada8590cbaa70a0f9f34d4309db4141a5b50",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000000000/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000000000/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000000000/push960_episodes.json": "83d45eb28dfe3c42ec36a83a541ac0e1bb6e1d1827f618479f96e25f5fbbcdff",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000000000/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000020480/params.pkl": "8f5ccc636346b68d0cfec54b162bbbf66818367a2fb07bb92cad1b0a6377c6fc",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000020480/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000020480/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000020480/push960_episodes.json": "e3c1c2570d5a40c4f3727ee52b674c44779fe1f3773a88aa585f08890ccd4d6b",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000020480/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000040960/params.pkl": "5862bb223eed3c95df5740efcbcda4352c2566193543e35d2f831ed65dc2428e",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000040960/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000040960/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000040960/push960_episodes.json": "f379a72c0852e7603df4c6f5342b12b3cc628caa7c46451db20bdfe11d4185c2",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14002_retry/step_000040960/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/summary.json": "b3cf01b4ca5c3d568ef98eb73b4a09f8e1d36e7a288746b08c749ee45e36fa66",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/run_config.json": "b2017dba2bc95d8208c02d241ccbbdaae856b952c8971ba1a9a26327a97f2275",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/workspace_config.json": "da2f8541d14ab2f0cdf6c4100d44847e485eb310c8a0cf3cd73504c75b67f408",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/condition_mixture_config.json": "a4036155eff56ef34164baf1fdb0b54aa8040ec18d6f7fbdced80154c5162a88",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/transition_config.json": "fd761f809461c46def3e1d794c655fc4faf6c5ccea3d495275e1c96aaa520320",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/critic_config.json": "ae3afc598a2b7294d0f5be5f25baecd97f19d4637c3d521892708baeeba963f5",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/s14_config.json": "6c8c70341a5c00f1ae81371367ecc6368f5deabb685933786c931c17d2977091",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/env_config.json": "4343a91e13207ca7ef911237670d63ef45d306fb21abe4d02b36641f2d227934",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/motion_residual_config.json": "4218b6f9ab2c5434b170f3108c5cdf8012bdd8a14dd8c4692ce62b9c889d8aa9",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry_initialization/params.pkl": "c9bf4e1dd6fae982a017cb8b1156fe05e0a0c71065b1c46af2b4e66a8d6fe016",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000000000/params.pkl": "f78caf7d1dfd8a614141e073734dada8590cbaa70a0f9f34d4309db4141a5b50",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000000000/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000000000/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000000000/push960_episodes.json": "83d45eb28dfe3c42ec36a83a541ac0e1bb6e1d1827f618479f96e25f5fbbcdff",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000000000/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000020480/params.pkl": "3d267794f5b1de5a14d0a359008dee3ef0160051b947fa05dcab03608d2af4b9",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000020480/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000020480/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000020480/push960_episodes.json": "704ac90aa76f6dcc5025d48aa3219b30dc247a844890879dfdf40cb4efd57dc9",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000020480/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000040960/params.pkl": "a84183a11b85fa77b4b358b2ab21c7625b07a03415c04368484bd8ada992b60c",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000040960/nominal_episodes.json": "6ff1d83107923be034e57a75502dd9340f7d90336210e348d8f595e726990718",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000040960/friction60_episodes.json": "1a66c48268a9a351ea56f51738983f3f71bd2ef6806e9557944bb6c84a13376d",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000040960/push960_episodes.json": "2eb822a122edb9a33defb4009f5d20f076def147fd494131a2584546e60e03ed",
+    "artifacts/orca_benchmark_suite/S14/contact_v2_runs/E20_latched_motion_s14003_retry/step_000040960/mass200_episodes.json": "c5a2782cc6eafe5018e7864f37f7d82f2d0cc522cdc5d55d7bbcdf4f16d8d7c1"
+  },
+  "source_sha256": "8cee2730e25c5f4cf218d83b78cc47932b56efb4107045681a3d135b563d81b3",
+  "comparisons": [
+    {
+      "condition": "nominal",
+      "step": 0,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 16,
+      "candidate_counts": [
+        16,
+        16,
+        16
+      ],
+      "baseline_rate": 1.0,
+      "candidate_mean_rate": 1.0,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 1.0,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.9789678733795881,
+        0.9789678733795881,
+        0.9789678733795881
+      ],
+      "peak_force_n": [
+        6.550026893615723,
+        6.550026893615723,
+        6.550026893615723
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "nominal",
+      "step": 20480,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 16,
+      "candidate_counts": [
+        16,
+        16,
+        16
+      ],
+      "baseline_rate": 1.0,
+      "candidate_mean_rate": 1.0,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 1.0,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.9789678733795881,
+        0.9789678733795881,
+        0.9789678733795881
+      ],
+      "peak_force_n": [
+        6.550026893615723,
+        6.550026893615723,
+        6.550026893615723
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "nominal",
+      "step": 40960,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 16,
+      "candidate_counts": [
+        16,
+        16,
+        16
+      ],
+      "baseline_rate": 1.0,
+      "candidate_mean_rate": 1.0,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 1.0,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.9789678733795881,
+        0.9789678733795881,
+        0.9789678733795881
+      ],
+      "peak_force_n": [
+        6.550026893615723,
+        6.550026893615723,
+        6.550026893615723
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "friction60",
+      "step": 0,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 15,
+      "candidate_counts": [
+        15,
+        15,
+        15
+      ],
+      "baseline_rate": 0.9375,
+      "candidate_mean_rate": 0.9375,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.9375,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.9781579719856381,
+        0.9781579719856381,
+        0.9781579719856381
+      ],
+      "peak_force_n": [
+        5.787261486053467,
+        5.787261486053467,
+        5.787261486053467
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "friction60",
+      "step": 20480,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 15,
+      "candidate_counts": [
+        15,
+        15,
+        15
+      ],
+      "baseline_rate": 0.9375,
+      "candidate_mean_rate": 0.9375,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.9375,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.9781579719856381,
+        0.9781579719856381,
+        0.9781579719856381
+      ],
+      "peak_force_n": [
+        5.787261486053467,
+        5.787261486053467,
+        5.787261486053467
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "friction60",
+      "step": 40960,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 15,
+      "candidate_counts": [
+        15,
+        15,
+        15
+      ],
+      "baseline_rate": 0.9375,
+      "candidate_mean_rate": 0.9375,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.9375,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.9781579719856381,
+        0.9781579719856381,
+        0.9781579719856381
+      ],
+      "peak_force_n": [
+        5.787261486053467,
+        5.787261486053467,
+        5.787261486053467
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "push960",
+      "step": 0,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 4,
+      "candidate_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_rate": 0.25,
+      "candidate_mean_rate": 0.25,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.25,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        1.2887679040431976,
+        1.2887679040431976,
+        1.2887679040431976
+      ],
+      "peak_force_n": [
+        11.085378646850586,
+        11.085378646850586,
+        11.085378646850586
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "push960",
+      "step": 0,
+      "metric": "clean_sustained_post_event_success",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 10,
+      "candidate_counts": [
+        10,
+        10,
+        10
+      ],
+      "baseline_rate": 0.625,
+      "candidate_mean_rate": 0.625,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.625,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        1.2887679040431976,
+        1.2887679040431976,
+        1.2887679040431976
+      ],
+      "peak_force_n": [
+        11.085378646850586,
+        11.085378646850586,
+        11.085378646850586
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "push960",
+      "step": 20480,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 4,
+      "candidate_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_rate": 0.25,
+      "candidate_mean_rate": 0.25,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.25,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        1.2887679040431976,
+        1.2887679040431976,
+        1.2887679040431976
+      ],
+      "peak_force_n": [
+        11.50556755065918,
+        11.318790435791016,
+        11.325921058654785
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "push960",
+      "step": 20480,
+      "metric": "clean_sustained_post_event_success",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 10,
+      "candidate_counts": [
+        10,
+        10,
+        10
+      ],
+      "baseline_rate": 0.625,
+      "candidate_mean_rate": 0.625,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.625,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        1.2887679040431976,
+        1.2887679040431976,
+        1.2887679040431976
+      ],
+      "peak_force_n": [
+        11.50556755065918,
+        11.318790435791016,
+        11.325921058654785
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "push960",
+      "step": 40960,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 4,
+      "candidate_counts": [
+        4,
+        4,
+        4
+      ],
+      "baseline_rate": 0.25,
+      "candidate_mean_rate": 0.25,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.25,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        1.2887679040431976,
+        1.2887679040431976,
+        1.2887679040431976
+      ],
+      "peak_force_n": [
+        11.317107200622559,
+        11.94736385345459,
+        11.281366348266602
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "push960",
+      "step": 40960,
+      "metric": "clean_sustained_post_event_success",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 10,
+      "candidate_counts": [
+        10,
+        10,
+        10
+      ],
+      "baseline_rate": 0.625,
+      "candidate_mean_rate": 0.625,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.625,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        1.2887679040431976,
+        1.2887679040431976,
+        1.2887679040431976
+      ],
+      "peak_force_n": [
+        11.317107200622559,
+        11.94736385345459,
+        11.281366348266602
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "mass200",
+      "step": 0,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 13,
+      "candidate_counts": [
+        13,
+        13,
+        13
+      ],
+      "baseline_rate": 0.8125,
+      "candidate_mean_rate": 0.8125,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.8125,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.7558049401268363,
+        0.7558049401268363,
+        0.7558049401268363
+      ],
+      "peak_force_n": [
+        7.136690616607666,
+        7.136690616607666,
+        7.136690616607666
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "mass200",
+      "step": 20480,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 13,
+      "candidate_counts": [
+        13,
+        13,
+        13
+      ],
+      "baseline_rate": 0.8125,
+      "candidate_mean_rate": 0.8125,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.8125,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.7558049401268363,
+        0.7558049401268363,
+        0.7558049401268363
+      ],
+      "peak_force_n": [
+        7.136690616607666,
+        7.136690616607666,
+        7.136690616607666
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "condition": "mass200",
+      "step": 40960,
+      "metric": "success30",
+      "n_cases": 16,
+      "n_runs": 3,
+      "baseline_count": 13,
+      "candidate_counts": [
+        13,
+        13,
+        13
+      ],
+      "baseline_rate": 0.8125,
+      "candidate_mean_rate": 0.8125,
+      "mean_difference": 0.0,
+      "per_run_difference": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gained_counts": [
+        0,
+        0,
+        0
+      ],
+      "lost_counts": [
+        0,
+        0,
+        0
+      ],
+      "paired_two_way_ci95": [
+        0.0,
+        0.0
+      ],
+      "draws": 10000,
+      "min_repeat_rate": 0.8125,
+      "repeat_rate_std": 0.0,
+      "gained_seeds": [
+        [],
+        [],
+        []
+      ],
+      "lost_seeds": [
+        [],
+        [],
+        []
+      ],
+      "max_penetration_mm": [
+        0.7558049401268363,
+        0.7558049401268363,
+        0.7558049401268363
+      ],
+      "peak_force_n": [
+        7.136690616607666,
+        7.136690616607666,
+        7.136690616607666
+      ],
+      "forbidden_counts": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "no_per_run_best_checkpoint_selection": true,
+  "held_out_opened": false,
+  "controller": "latched_motion_v1"
+}

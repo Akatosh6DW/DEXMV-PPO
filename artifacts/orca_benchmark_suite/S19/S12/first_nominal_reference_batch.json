@@ -1,0 +1,62 @@
+{
+  "seeds": [
+    260000,
+    260001,
+    260002,
+    260003,
+    260004,
+    260005,
+    260006,
+    260007
+  ],
+  "arms": {
+    "reference_original": {
+      "strict": {
+        "260000": 0,
+        "260001": 1,
+        "260002": 0,
+        "260003": 1,
+        "260004": 1,
+        "260005": 0,
+        "260006": 1,
+        "260007": 0
+      },
+      "physical": 8,
+      "episodes_sha256": "45dfab2834e5e76ec62df36eaa2df628832e7992b68da9a8075446e3246743b8"
+    },
+    "reference_R1": {
+      "strict": {
+        "260000": 1,
+        "260001": 1,
+        "260002": 1,
+        "260003": 1,
+        "260004": 1,
+        "260005": 1,
+        "260006": 1,
+        "260007": 1
+      },
+      "physical": 8,
+      "episodes_sha256": "ebc81d44d2ef5dc3e956e6aad4376012f88aa7da41ff97410a5a4c28f2715947"
+    }
+  },
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  },
+  "paired": {
+    "cases": 8,
+    "net_difference": 0.5,
+    "gained": 4,
+    "lost": 0,
+    "case_bootstrap_95": [
+      0.125,
+      0.875
+    ]
+  }
+}

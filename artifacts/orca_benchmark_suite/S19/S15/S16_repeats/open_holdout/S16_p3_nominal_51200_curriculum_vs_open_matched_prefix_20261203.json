@@ -1,0 +1,148 @@
+{
+  "count": 64,
+  "expected": 64,
+  "training_seed": 170101,
+  "paired_initial_qpos_equal": true,
+  "prefix_seeds": [
+    162000,
+    162001,
+    162002,
+    162003,
+    162004,
+    162005,
+    162006,
+    162007,
+    162008,
+    162009,
+    162010,
+    162011,
+    162012,
+    162013,
+    162014,
+    162015,
+    162016,
+    162017,
+    162018,
+    162019,
+    162020,
+    162021,
+    162022,
+    162023,
+    162024,
+    162025,
+    162026,
+    162027,
+    162028,
+    162029,
+    162030,
+    162031,
+    162032,
+    162033,
+    162034,
+    162035,
+    162036,
+    162037,
+    162038,
+    162039,
+    162040,
+    162041,
+    162042,
+    162043,
+    162044,
+    162045,
+    162046,
+    162047,
+    162048,
+    162049,
+    162050,
+    162051,
+    162052,
+    162053,
+    162054,
+    162055,
+    162056,
+    162057,
+    162058,
+    162059,
+    162060,
+    162061,
+    162062,
+    162063
+  ],
+  "counts": {
+    "ppo/curriculum": {
+      "strict": 0,
+      "valid_pair": 0,
+      "forbidden": 64,
+      "valid_end": 0
+    },
+    "ppo/open": {
+      "strict": 0,
+      "valid_pair": 0,
+      "forbidden": 64,
+      "valid_end": 0
+    },
+    "recovery/curriculum": {
+      "strict": 64,
+      "valid_pair": 64,
+      "forbidden": 0,
+      "valid_end": 64
+    },
+    "recovery/open": {
+      "strict": 64,
+      "valid_pair": 64,
+      "forbidden": 0,
+      "valid_end": 64
+    },
+    "residual/curriculum": {
+      "strict": 62,
+      "valid_pair": 62,
+      "forbidden": 0,
+      "valid_end": 62
+    },
+    "residual/open": {
+      "strict": 62,
+      "valid_pair": 63,
+      "forbidden": 0,
+      "valid_end": 62
+    }
+  },
+  "input_sha256": {
+    "ppo/curriculum": {
+      "path": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/curriculum/p3/nominal/step_000010240/episodes.json",
+      "checkpoint_sha256": "f1ade51133bc9edce76434bbb1abecd4402cd6febed629665142961e86016e38",
+      "run_config_sha256": "fe8f54d8017482a018066109eb4b37feccf37f5d35c909d8e56823e19a4a8e0d",
+      "prefix_sha256": "dbada11a67ef4086488e36cc7c1f9960c93db50425397aeaf50d2385432b9a0d"
+    },
+    "ppo/open": {
+      "path": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/ppo/open/p3/nominal/step_000010240/episodes.json",
+      "checkpoint_sha256": "fb4806115e1e06321e07fa887e3ad8763fe404d5331b8d73f718b6f3bcf4bc0c",
+      "run_config_sha256": "6152524c344f3146e3d2844271505e0ad91625eab4bd406049b5cc31bda5ba8a",
+      "prefix_sha256": "580bb3c660185448f4770225f1458f7a7ede42cecd47add3493e695c5767f9e3"
+    },
+    "recovery/curriculum": {
+      "path": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/recovery/curriculum/p3/nominal/step_000010240/episodes.json",
+      "checkpoint_sha256": "ab1dad62a3cf3753f7c4db63c620a099d70993dbd71cf8fb8c5247595d2b3ef4",
+      "run_config_sha256": "3f3a0dbfb24298da9e0aab992d16c271dd8b635f85ca4c2b23336bb3676c98ba",
+      "prefix_sha256": "d718e875d8556b17b70604a58dc291acec917a1c0d91fdb7da713ca267911573"
+    },
+    "recovery/open": {
+      "path": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/recovery/open/p3/nominal/step_000010240/episodes.json",
+      "checkpoint_sha256": "264c4aee88010582c054974406fadfcb85daadbdf56f42138899e7d01a3a86eb",
+      "run_config_sha256": "24b179b71c4df2c51dc1c09d2d2f008de7943a0b783b7e4d9d4e2c0867dd76fe",
+      "prefix_sha256": "4e6d12a4043e06b6119c500816e76aed1650ffba87d991e08a686c6bbae7c6ae"
+    },
+    "residual/curriculum": {
+      "path": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/residual/curriculum/p3/nominal/step_000010240/episodes.json",
+      "checkpoint_sha256": "c1b578d4fe88a8ea6c89e261334f24425fbe2c66240ccf87d3dd0b575baf5b4b",
+      "run_config_sha256": "308e41131812616d247179d10a596ccdca2499dbc1c79c7a0f38e36de6d41d7b",
+      "prefix_sha256": "4af591962a39e79934e3c6e01f1f3a22fad2268881b3d22083f8149f0ae3b67c"
+    },
+    "residual/open": {
+      "path": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/residual/open/p3/nominal/step_000010240/episodes.json",
+      "checkpoint_sha256": "f820f4a6f916307049f60eb2c773a628eaacc1f7ab944decf09fba9e89503a90",
+      "run_config_sha256": "a2098160e241c669a8153d84b4c28cd9b706b18dcdc1d6f14b55607385296ae5",
+      "prefix_sha256": "bffd0536868e7e177452c670f461ba414d93d8ec20a0cce5a3783d6625802385"
+    }
+  }
+}

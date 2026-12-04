@@ -1,0 +1,20 @@
+{
+  "environment": "AeroCubeGraspV2ForceCapsuleBottlePalmQbrResidualPriorAeroDirect",
+  "backend": "cpu",
+  "seed": 69000,
+  "steps": 128,
+  "prior_sha256": "2d8cb827742201edd92b010888f4c8d841067c24fc1c35c53ccd0e6cd4e6ea87",
+  "config_sha256": "ebdee29432daf24d0062b8d24401c1ab1543e816e794231261c985c7a05da8da",
+  "actuators": [
+    "hw_thumb_rot",
+    "hw_thumb_flex",
+    "hw_index",
+    "hw_middle",
+    "hw_ring",
+    "hw_pinky"
+  ],
+  "prior_frames": 122,
+  "hold_success_sec": 30.0,
+  "control_period_sec": 0.05,
+  "online_ppo_steps": 0
+}

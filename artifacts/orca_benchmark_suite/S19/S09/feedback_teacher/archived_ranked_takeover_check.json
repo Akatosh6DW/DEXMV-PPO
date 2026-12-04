@@ -1,0 +1,181 @@
+{
+  "seeds": [
+    90531,
+    90540
+  ],
+  "runs": {
+    "D46_ranked_student": [
+      {
+        "policy": "I27_phase_s13102",
+        "seed": 90531,
+        "action_rmse_rad": 0.025098841465916927,
+        "closed_hold_sec": 0.0,
+        "forced_hold_sec": 0.0,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "I27_phase_s13102",
+        "seed": 90540,
+        "action_rmse_rad": 0.027871777405775126,
+        "closed_hold_sec": 4.75,
+        "forced_hold_sec": 4.75,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B13_feedback_ranked_control",
+        "seed": 90531,
+        "action_rmse_rad": 0.04298679409400837,
+        "closed_hold_sec": 0.0,
+        "forced_hold_sec": 0.4000000059604645,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B13_feedback_ranked_control",
+        "seed": 90540,
+        "action_rmse_rad": 0.04877404344120753,
+        "closed_hold_sec": 1.25,
+        "forced_hold_sec": 19.149999618530273,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B12_feedback_ranked_recovery",
+        "seed": 90531,
+        "action_rmse_rad": 0.01374485416363595,
+        "closed_hold_sec": 0.0,
+        "forced_hold_sec": 0.30000001192092896,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B12_feedback_ranked_recovery",
+        "seed": 90540,
+        "action_rmse_rad": 0.023058516500591097,
+        "closed_hold_sec": 3.0,
+        "forced_hold_sec": 15.100000381469727,
+        "closed_success": false,
+        "forced_success": false
+      }
+    ],
+    "D47_window_student": [
+      {
+        "policy": "B14_feedback_recovery_window",
+        "seed": 90531,
+        "action_rmse_rad": 0.008919021590234067,
+        "closed_hold_sec": 0.0,
+        "forced_hold_sec": 5.25,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B14_feedback_recovery_window",
+        "seed": 90540,
+        "action_rmse_rad": 0.016016239282509375,
+        "closed_hold_sec": 0.0,
+        "forced_hold_sec": 18.149999618530273,
+        "closed_success": false,
+        "forced_success": false
+      }
+    ],
+    "D48_expert_student": [
+      {
+        "policy": "B15_feedback_recovery_experts",
+        "seed": 90531,
+        "action_rmse_rad": 0.004679717849463667,
+        "closed_hold_sec": 0.30000001192092896,
+        "forced_hold_sec": 10.0,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B15_feedback_recovery_experts",
+        "seed": 90540,
+        "action_rmse_rad": 0.0038026081272490102,
+        "closed_hold_sec": 16.55000114440918,
+        "forced_hold_sec": 21.25,
+        "closed_success": false,
+        "forced_success": false
+      }
+    ],
+    "D52_adapter_student": [
+      {
+        "policy": "B16_feedback_connections_only",
+        "seed": 90531,
+        "action_rmse_rad": 0.01323040504336182,
+        "closed_hold_sec": 0.45000001788139343,
+        "forced_hold_sec": 0.0,
+        "closed_success": false,
+        "forced_success": false
+      },
+      {
+        "policy": "B16_feedback_connections_only",
+        "seed": 90540,
+        "action_rmse_rad": 0.0036913046635827897,
+        "closed_hold_sec": 9.699999809265137,
+        "forced_hold_sec": 20.80000114440918,
+        "closed_success": false,
+        "forced_success": false
+      }
+    ]
+  },
+  "portfolio_replays": [
+    {
+      "run": "candidate",
+      "checkpoint_sha256": "d3f315f9c01ac31533ea9aba54260ec786a6476967bb7a196624a2060d76d683",
+      "teacher_forced_observations": false,
+      "teacher_trace_sha256": "337935e030c28519001bac7f7eb5f795b9d36c6a0bfbdbdfc981e16faf3c82e1",
+      "prefix_control_steps": 40,
+      "teacher_state_action_rmse_rad": 0.09873764948079661,
+      "teacher_prefix_action_rmse_rad": 0.03298112429302525,
+      "feedback_clamp_action_rmse_rad": 0.008691514194496373,
+      "native_replay_max_qpos_error": 5.9514586814302106e-08,
+      "native_replay_max_qvel_error": 4.18618199660159e-07,
+      "seed": 90531,
+      "success30": false,
+      "success15": false,
+      "hold_sec": 0.0,
+      "final_valid": false,
+      "duration_sec": 4.6000000000000005,
+      "initial_penetration_m": 0.0,
+      "max_released_penetration_m": 0.0011744842631742358,
+      "forbidden": false,
+      "released_rope_force_n": 0.0,
+      "peak_force_n": 9.830941200256348,
+      "residual_rms_rad": 0.0,
+      "selected_reference": 5,
+      "trace_sha256": "88b0b5f08636e1599eca9dc88390303238f4120dd158ba86fac53840c522d5c9"
+    },
+    {
+      "run": "candidate",
+      "checkpoint_sha256": "d3f315f9c01ac31533ea9aba54260ec786a6476967bb7a196624a2060d76d683",
+      "teacher_forced_observations": false,
+      "teacher_trace_sha256": "692e286a053aaaaa55f5f4a71f303fbac74a0741779935ec2757b82bcc481471",
+      "prefix_control_steps": 40,
+      "teacher_state_action_rmse_rad": 0.09044215792945517,
+      "teacher_prefix_action_rmse_rad": 0.031882418041628655,
+      "feedback_clamp_action_rmse_rad": 0.009311657025740657,
+      "native_replay_max_qpos_error": 5.956736215395608e-08,
+      "native_replay_max_qvel_error": 2.757927264340765e-08,
+      "seed": 90540,
+      "success30": true,
+      "success15": true,
+      "hold_sec": 37.0,
+      "final_valid": true,
+      "duration_sec": 40.0,
+      "initial_penetration_m": 0.0,
+      "max_released_penetration_m": 0.001665889867581427,
+      "forbidden": false,
+      "released_rope_force_n": 0.0,
+      "peak_force_n": 20.69234275817871,
+      "residual_rms_rad": 0.0,
+      "selected_reference": 3,
+      "trace_sha256": "08ae06406197883b1772bb1269c611d0b73808ee89202ab251502308679b0fc9"
+    }
+  ],
+  "total_student_trajectories": 24,
+  "portfolio_trajectories": 2,
+  "total_trajectories": 26
+}
