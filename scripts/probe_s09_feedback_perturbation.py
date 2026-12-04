@@ -24,6 +24,9 @@ from s09_suspension import SuspendedCylinder
 
 ROOT = Path(__file__).resolve().parents[1]
 BASE = ROOT / "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018"
+SEEDS = (90523, 90539, 90554, 90561)
+IMPULSES = (("none", (0, 0, 0)), ("x_pos", (.02, 0, 0)), ("x_neg", (-.02, 0, 0)),
+            ("z_pos", (0, 0, .02)), ("z_neg", (0, 0, -.02)))
 
 
 def impulse_state(env, state, delta):
@@ -112,63 +115,58 @@ def compare_trace(trace, nominal, oid, dof):
         position_deviation_4s_m=float(pos[79]) if active[:80].all() else None)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output", type=Path, required=True)
-    parser.add_argument("--smoke", action="store_true")
-    args = parser.parse_args()
+def run_diagnostic(output, policies, *, smoke=False, allow_failed_prefix=False, training_seeds=None):
     assert jax.default_backend() == "cpu"
     jax.config.update("jax_default_matmul_precision", "highest")
     model = ROOT/"artifacts/orca_benchmark_suite/S09/inputs/model.xml"
-    prefix_run = ROOT/"artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102"
-    runs = [prefix_run, BASE/"B07_feedback_early_recovery",
-            BASE/"B11_feedback_continue_control", BASE/"B10_feedback_student_corrections"]
-    seeds = [90523, 90539, 90554, 90561]
-    impulses = [("none", [0,0,0]), ("x_pos", [.02,0,0]), ("x_neg", [-.02,0,0]),
-                ("z_pos", [0,0,.02]), ("z_neg", [0,0,-.02])]
-    steps = 760
-    if args.smoke:
-        runs, seeds, impulses, steps = runs[:1], seeds[:1], impulses[:2], 80
+    prefix_run = next(iter(policies.values()))
+    prefix_label = next(iter(policies))
+    seeds, impulses, steps = (SEEDS[:1], IMPULSES[:2], 80) if smoke else (SEEDS, IMPULSES, 760)
+    if smoke:
+        policies = {prefix_label: prefix_run}
     manifest = json.loads((model.parent.parent/"demonstrations/dataset_manifest.json").read_text())
     split = manifest.get("train_episodes", len(manifest["seeds"])*3//4)
-    assert set(seeds).issubset(manifest["seeds"][:split])
+    eligible = manifest["seeds"][:split] if training_seeds is None else training_seeds
+    assert set(eligible).issubset(manifest["seeds"][:split]) and set(seeds).issubset(eligible)
     cfg = json.loads((prefix_run/"run_config.json").read_text())
     env = ModeConditionedGrasp(model, "pure")
     net, _ = runner.initialize_matched(env, cfg["seed"], cfg["std"])
     prefix_params = pickle.loads((prefix_run/"step_000000000/params.pkl").read_bytes())
     prefix_rollout, evaluate = make_rollout(env, net, 40), make_rollout(env, net, steps)
     reset = jax.jit(env.reset)
-    args.output.mkdir(parents=True, exist_ok=False)
-    source = args.output/"sources"
+    output.mkdir(parents=True, exist_ok=False)
+    source = output/"sources"
     source.mkdir()
     for name in (Path(__file__).name, "orca_s09_env.py", "orca_native_physics.py", "s09_suspension.py"):
         shutil.copyfile(ROOT/"scripts"/name, source/name)
     protocol = dict(seeds=seeds, impulses=impulses, impulse_unit="m/s", prefix_steps=40,
-        suffix_steps=steps, policy_updates=0, validation_or_test_used=False, smoke=args.smoke,
+        suffix_steps=steps, policy_updates=0, validation_or_test_used=False, smoke=smoke,
         model_sha256=digest(model), reference_sha256=digest(model.parent/"reference.npz"),
         source_sha256=digest(Path(__file__)), prefix_checkpoint_sha256=digest(prefix_run/"step_000000000/params.pkl"),
         replay_after_nominal_death="Hold the nominal policy's prediction on its frozen terminal state; exclude from feedback-causality comparisons",
         scope="Selected known training states, common I27 prefix; replay is a nondeployable diagnostic")
-    (args.output/"protocol.json").write_text(json.dumps(protocol, indent=2)+"\n")
-    initial = {}
+    (output/"protocol.json").write_text(json.dumps(protocol, indent=2)+"\n")
+    initial, prefix_checks = {}, {}
     for seed in seeds:
         start = reset(jax.random.PRNGKey(seed))
         state, trace = jax.device_get(prefix_rollout(prefix_params, start, jp.zeros((40,123)), jp.bool_(False)))
-        assert trace["alive"].all() and int(state.info["step"]) == 40
-        native_audit(model, start, trace)
-        initial[seed] = state
-        np.savez_compressed(args.output/f"prefix_seed{seed}.npz", **trace)
+        survived = bool(trace["alive"].all() and int(state.info["step"]) == 40)
+        if not survived and not allow_failed_prefix:
+            raise ValueError(f"The common phase-BC prefix stopped before intervention on seed {seed}")
+        prefix_checks[seed] = dict(survived=survived, **native_audit(model, start, trace))
+        if survived:
+            initial[seed] = state
+        np.savez_compressed(output/f"prefix_seed{seed}.npz", **trace)
     rows, policy_steps, native_steps = [], 0, 0
-    for run in runs:
+    for label_name, run in policies.items():
         config = json.loads((run/"run_config.json").read_text())
         for key in ("model_sha256", "reference_sha256", "env_config", "method"):
             assert config[key] == cfg[key], key
         checkpoint = run/"step_000000000/params.pkl"
         params = pickle.loads(checkpoint.read_bytes())
-        folder = args.output/run.name
+        folder = output/label_name
         folder.mkdir()
-        for seed in seeds:
-            state = initial[seed]
+        for seed, state in initial.items():
             _, nominal = jax.device_get(evaluate(params, state, jp.zeros((steps,123)), jp.bool_(False)))
             for label, delta in impulses:
                 changed = impulse_state(env, state, delta)
@@ -193,7 +191,7 @@ def main():
                     _, episodes = runner.summarize({k:v[None] for k,v in trace.items()}, [seed])
                     path = folder/f"seed{seed}_{label}_{'replay' if replay else 'feedback'}.npz"
                     np.savez_compressed(path, **trace)
-                    record = dict(run=run.name, impulse=label, replay=replay,
+                    record = dict(run=label_name, impulse=label, replay=replay,
                         nominal_alive_at_end=bool(nominal["alive"][-1]),
                         nominal_duration_sec=float(nominal["active"].sum()*.05),
                         checkpoint_sha256=digest(checkpoint), trace_sha256=digest(path),
@@ -202,11 +200,24 @@ def main():
                     policy_steps += int(trace["active"].sum())
                     native_steps += audit["native_steps"]
                     print(json.dumps(record), flush=True)
-            (args.output/"results.json").write_text(json.dumps(rows, indent=2)+"\n")
-    (args.output/"summary.json").write_text(json.dumps(dict(status="completed", smoke=args.smoke,
+    (output/"results.json").write_text(json.dumps(rows, indent=2)+"\n")
+    prefix_steps = sum(row["native_steps"] for row in prefix_checks.values())
+    (output/"summary.json").write_text(json.dumps(dict(status="completed", smoke=smoke,
         cases=len(rows), suffix_control_steps=policy_steps, suffix_native_validation_steps=native_steps,
-        prefix_control_steps=40*len(seeds), prefix_native_validation_steps=40*len(seeds),
+        prefix_control_steps=prefix_steps, prefix_native_validation_steps=prefix_steps,
+        prefix_checks=prefix_checks,
         policy_updates=0, scope=protocol["scope"]), indent=2)+"\n")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--smoke", action="store_true")
+    args = parser.parse_args()
+    runs = (ROOT/"artifacts/orca_benchmark_suite/S09/bc_repair/I27_phase_s13102",
+            BASE/"B07_feedback_early_recovery", BASE/"B11_feedback_continue_control",
+            BASE/"B10_feedback_student_corrections")
+    run_diagnostic(args.output, {run.name: run for run in runs}, smoke=args.smoke)
 
 
 if __name__ == "__main__":

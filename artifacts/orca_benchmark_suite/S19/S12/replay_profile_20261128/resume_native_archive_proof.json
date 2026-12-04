@@ -1,0 +1,44 @@
+{
+  "scope": "Native MuJoCo replay with archived target joint commands and a checkpoint journal.",
+  "archive": "artifacts/orca_benchmark_suite/S12/study_v2/evaluation/nominal/reference",
+  "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+  "archived_trajectory_sha256": {
+    "260000": "476c975db8a86a65827b2c590b654476d3d7ac8242bea3b0e275515dac0bcbc7",
+    "260001": "ed29f5d15ea2cd57e11cd2986bc0411472e8a5916427b91e0473e50e969a1f6a",
+    "260002": "20221963d5951aa768fffcb3aae8b28f3feefb1443b2d1ee8f26599f8f207016",
+    "260003": "bcbe06820aa2bdf87abae0e191024d5d00fc287eea6d7275819b36c6ddba9c43"
+  },
+  "ordered_groups": [
+    [
+      260000,
+      260001,
+      260002,
+      260003
+    ],
+    [
+      260002,
+      260003
+    ]
+  ],
+  "real_worker_processes_by_invocation": [
+    [
+      5,
+      23
+    ],
+    [
+      43,
+      61
+    ]
+  ],
+  "frame_counts": {
+    "260000": 480,
+    "260001": 480,
+    "260002": 480,
+    "260003": 480
+  },
+  "first_trace_exact": true,
+  "archive_scores_exact": true,
+  "elapsed_sec": 71.2252060600149,
+  "process_peak_rss_mib": 893.62109375,
+  "largest_worker_peak_rss_mib": 893.62109375
+}

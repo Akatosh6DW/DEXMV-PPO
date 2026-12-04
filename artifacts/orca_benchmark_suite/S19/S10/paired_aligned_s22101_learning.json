@@ -1,0 +1,526 @@
+{
+  "task": "S10",
+  "criterion": "success30",
+  "archived_protocol_sha256": "049817d2ce066a0e71b80604b6ed7c7df11db0880b167a61b2483d8579bd2c08",
+  "steps": [
+    0,
+    40960,
+    81920,
+    122880,
+    163840
+  ],
+  "threshold": 0.75,
+  "arms": {
+    "recovery_R1": {
+      "training_seed": 22101,
+      "model_sha256": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": "117f83e3376148fd660477b66bc8d86b6bf12168b9eb723e7bcdefe4a4117368",
+      "mapped_reference_sha256": "0b9fee43f4d07ac6dbbcdc0ad223e444085aa64ba92d3aea3f6086a3f05976e9",
+      "training_backend": "cpu",
+      "evaluation_backend": "cpu"
+    },
+    "residual_s22101": {
+      "training_seed": 22101,
+      "model_sha256": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": "117f83e3376148fd660477b66bc8d86b6bf12168b9eb723e7bcdefe4a4117368",
+      "mapped_reference_sha256": null,
+      "training_backend": "gpu",
+      "evaluation_backend": "cpu"
+    },
+    "ppo_s22101": {
+      "training_seed": 22101,
+      "model_sha256": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": "117f83e3376148fd660477b66bc8d86b6bf12168b9eb723e7bcdefe4a4117368",
+      "mapped_reference_sha256": null,
+      "training_backend": "gpu",
+      "evaluation_backend": "cpu"
+    },
+    "guided_s22101": {
+      "training_seed": 22101,
+      "model_sha256": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": "117f83e3376148fd660477b66bc8d86b6bf12168b9eb723e7bcdefe4a4117368",
+      "mapped_reference_sha256": null,
+      "training_backend": "gpu",
+      "evaluation_backend": "cpu"
+    }
+  },
+  "strata": {
+    "aligned": {
+      "cases": 128,
+      "curves": {
+        "recovery_R1": {
+          "points": {
+            "0": {
+              "success30": 124,
+              "cases": 128,
+              "mean_hold_sec": 36.22070313990116,
+              "forbidden_count": 0,
+              "evaluation_sha256": "b6ef8fbe8869cc6ec654c817a8738348cb9614836dfae68b0eb9dd07497d1699",
+              "checkpoint_sha256": "ad5d090669ea9677a87ed2d4eda609b70bb63e29e55ec6e7b18416d1d6e6a610"
+            },
+            "40960": {
+              "success30": 121,
+              "cases": 128,
+              "mean_hold_sec": 35.42421875707805,
+              "forbidden_count": 0,
+              "evaluation_sha256": "92633d614d71e0c25328ec0a45707f6524c00369ad011ee4fc8a2cbc915ba677",
+              "checkpoint_sha256": "9578e4af39fe0bd161fe7945cd0a9b348bfa366d7f84c44285ad90e07b4101b4"
+            },
+            "81920": {
+              "success30": 122,
+              "cases": 128,
+              "mean_hold_sec": 35.94414062798023,
+              "forbidden_count": 0,
+              "evaluation_sha256": "6b5141df22753fb88e128d3a143e4784d3839f5b09a8971b57dd4a6c1a592aa6",
+              "checkpoint_sha256": "d82e32093dd0bc8b8ecd1170d20e94c5bc3f9709d20f4c790b2df9413b52f095"
+            },
+            "122880": {
+              "success30": 122,
+              "cases": 128,
+              "mean_hold_sec": 35.709375005215406,
+              "forbidden_count": 0,
+              "evaluation_sha256": "be57903ca310f66c5e99f0483a5b7dccf0ed22c83e15620eaf1ca1fac580bdff",
+              "checkpoint_sha256": "ac1c979097d9178a93a00de5f1e0b089b0651d5886f9c03794b0b9adbfc557f4"
+            },
+            "163840": {
+              "success30": 124,
+              "cases": 128,
+              "mean_hold_sec": 36.33984376117587,
+              "forbidden_count": 0,
+              "evaluation_sha256": "b69b5b91b651af28f8940034a4fd6bf673878286be25d491cd292c8481058c06",
+              "checkpoint_sha256": "f4af419044b9d49752a88df888a3455f629ae8c5c3056f528287ab24ab888233"
+            }
+          },
+          "curve": {
+            "first": 0.96875,
+            "last": 0.96875,
+            "max": 0.96875,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 0.955078125
+          }
+        },
+        "residual_s22101": {
+          "points": {
+            "0": {
+              "success30": 118,
+              "cases": 128,
+              "mean_hold_sec": 35.51171877607703,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4c7751517ad8c6bdf245dee6275a935366bfd05ac247f3e22393996ba92e1f61",
+              "checkpoint_sha256": "1cea4cebbd80b9e56ccb2a1ebbe7076e20c09d1197ba1260683c28d0df3fccb2"
+            },
+            "40960": {
+              "success30": 113,
+              "cases": 128,
+              "mean_hold_sec": 35.24570317938924,
+              "forbidden_count": 0,
+              "evaluation_sha256": "98beea667dedc88a175c98def8dc970b17575f1b23575c38c19aa213f644f1c9",
+              "checkpoint_sha256": "7503218ca2293bc21485507cca5adadf161ec7bb759733a536abdc5ddad8d1ac"
+            },
+            "81920": {
+              "success30": 115,
+              "cases": 128,
+              "mean_hold_sec": 35.11328127793968,
+              "forbidden_count": 0,
+              "evaluation_sha256": "921d4e24769410a1a57bd4cf7975e292044075c44a34d636ec1f6d1e2579bcae",
+              "checkpoint_sha256": "0903d739fa92eee703f12d4b08eed28614a00187f72cf5064765585fb2c91857"
+            },
+            "122880": {
+              "success30": 119,
+              "cases": 128,
+              "mean_hold_sec": 35.84218752756715,
+              "forbidden_count": 0,
+              "evaluation_sha256": "60cb203cb7482589ff13b70b438485b7c53b85c4516e68e5b3e5fc1d89658c3d",
+              "checkpoint_sha256": "434223230cd6563474d39fda83ae8ecb12ba5253fbd302cec62f5910a04c45e5"
+            },
+            "163840": {
+              "success30": 115,
+              "cases": 128,
+              "mean_hold_sec": 35.14492191001773,
+              "forbidden_count": 0,
+              "evaluation_sha256": "bcdd62482d85b9099b02e9d23481ff2e38747df1656de8edaa8f07f029992e6e",
+              "checkpoint_sha256": "6984f3899c2c71c8f958193f7b0f4fa7e96255134fdc80f09f498b84f674c74f"
+            }
+          },
+          "curve": {
+            "first": 0.921875,
+            "last": 0.8984375,
+            "max": 0.9296875,
+            "best_step": 122880,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 0.9052734375
+          }
+        },
+        "ppo_s22101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 128,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "ee63b652dfe5f25d540426eb45b5f398ab105e5900d7b4f13ea1e42a64ae8a86",
+              "checkpoint_sha256": "c8fc74e508328e7bfdb644c949e559f87bdd458ffa7e79914488068bb8c73e56"
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 128,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8f005c63a628a3d79047a444c387049fa0ef06340df0aad88211610680251355",
+              "checkpoint_sha256": "983efe2c4647573b093d55de8f338546a3e5c4533f1f35074b93950f508c486d"
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 128,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "95320554e0a54142317d3cbda9249962861ce51d4cad126e07ccc97a3c83835f",
+              "checkpoint_sha256": "668e4534ccfd9c78966f61e370cd5c6f939ac965a4d0b63606a464f3a81d4154"
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 128,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8b37060793429d5d3a3ccc5f3a6f42d558e6782c96ad3a50c85fd6ce2e3d1337",
+              "checkpoint_sha256": "e31a8bc1a769574034e9dfa931a1b2e34a3520fa42cbc11ec86012a42e8d39ab"
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 128,
+              "mean_hold_sec": 0.055859375395812094,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4f30b25090343b1c3832822e61604d0cac4981908d4d884c173a170a81cad872",
+              "checkpoint_sha256": "7b828fe5b22c52188159de870d733c700d6a67e2f1c7e8c3a25abb7272476f06"
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.0,
+            "max": 0.0,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0
+          }
+        },
+        "guided_s22101": {
+          "points": {
+            "0": {
+              "success30": 123,
+              "cases": 128,
+              "mean_hold_sec": 36.10664062947035,
+              "forbidden_count": 0,
+              "evaluation_sha256": "ee504b4009af19068d321057355e879b97c5d20cfbc68df473717b37dd25d364",
+              "checkpoint_sha256": "4c3178bcfbdc5aebec4ef04b11496663432156b060286af7628f41799cf28140"
+            },
+            "40960": {
+              "success30": 122,
+              "cases": 128,
+              "mean_hold_sec": 36.153906267136335,
+              "forbidden_count": 0,
+              "evaluation_sha256": "527518c0be219eb91cff252bcc991082ad43130da2777b97a80e3e7f5c5882ed",
+              "checkpoint_sha256": "a65ae34f1887b8ffd08438774cc51035143508e6bb2b18a23442c11e53087ed8"
+            },
+            "81920": {
+              "success30": 120,
+              "cases": 128,
+              "mean_hold_sec": 35.530468763783574,
+              "forbidden_count": 0,
+              "evaluation_sha256": "559097a6cc09a83202611f556cd3bcc6f329f1d199b39c6eb0eff5febbd2a94e",
+              "checkpoint_sha256": "cbd9f5183523cae2fa8899b18ebed00ef2067e514391f23f57a57352fd32027e"
+            },
+            "122880": {
+              "success30": 121,
+              "cases": 128,
+              "mean_hold_sec": 35.54765626229346,
+              "forbidden_count": 0,
+              "evaluation_sha256": "67cc0ff53c147d57a5814cfe985fbc2286cccad7062b38ab34dd73f564dfda3e",
+              "checkpoint_sha256": "ba1614ae84f76198d53a6501d62683f1e4c1e6266edc3b8ef9a8ef4e46fa7f1d"
+            },
+            "163840": {
+              "success30": 122,
+              "cases": 128,
+              "mean_hold_sec": 35.86289064027369,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c0172db7c994ec20b5d6fde014b1be4891b2afb5050d06f23c7f92272299c771",
+              "checkpoint_sha256": "93fbc82774eeb04b1afe062c66dd06edea2f48a583ae1e35a18cf3b0ca003d2c"
+            }
+          },
+          "curve": {
+            "first": 0.9609375,
+            "last": 0.953125,
+            "max": 0.9609375,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 0.9482421875
+          }
+        }
+      },
+      "mapped_vs_controls": {
+        "residual_s22101": {
+          "0": {
+            "cases": 128,
+            "net_difference": 0.046875,
+            "gained": 6,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.015625,
+              0.0859375
+            ]
+          },
+          "40960": {
+            "cases": 128,
+            "net_difference": 0.0625,
+            "gained": 10,
+            "lost": 2,
+            "case_bootstrap_95": [
+              0.015625,
+              0.1171875
+            ]
+          },
+          "81920": {
+            "cases": 128,
+            "net_difference": 0.0546875,
+            "gained": 9,
+            "lost": 2,
+            "case_bootstrap_95": [
+              0.0078125,
+              0.1015625
+            ]
+          },
+          "122880": {
+            "cases": 128,
+            "net_difference": 0.0234375,
+            "gained": 6,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.0234375,
+              0.0703125
+            ]
+          },
+          "163840": {
+            "cases": 128,
+            "net_difference": 0.0703125,
+            "gained": 10,
+            "lost": 1,
+            "case_bootstrap_95": [
+              0.0234375,
+              0.125
+            ]
+          }
+        },
+        "ppo_s22101": {
+          "0": {
+            "cases": 128,
+            "net_difference": 0.96875,
+            "gained": 124,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9375,
+              0.9921875
+            ]
+          },
+          "40960": {
+            "cases": 128,
+            "net_difference": 0.9453125,
+            "gained": 121,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.90625,
+              0.984375
+            ]
+          },
+          "81920": {
+            "cases": 128,
+            "net_difference": 0.953125,
+            "gained": 122,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9140625,
+              0.984375
+            ]
+          },
+          "122880": {
+            "cases": 128,
+            "net_difference": 0.953125,
+            "gained": 122,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9140625,
+              0.984375
+            ]
+          },
+          "163840": {
+            "cases": 128,
+            "net_difference": 0.96875,
+            "gained": 124,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9375,
+              0.9921875
+            ]
+          }
+        },
+        "guided_s22101": {
+          "0": {
+            "cases": 128,
+            "net_difference": 0.0078125,
+            "gained": 4,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.03125,
+              0.046875
+            ]
+          },
+          "40960": {
+            "cases": 128,
+            "net_difference": -0.0078125,
+            "gained": 2,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.0390625,
+              0.0234375
+            ]
+          },
+          "81920": {
+            "cases": 128,
+            "net_difference": 0.015625,
+            "gained": 3,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.015625,
+              0.046875
+            ]
+          },
+          "122880": {
+            "cases": 128,
+            "net_difference": 0.0078125,
+            "gained": 3,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0234375,
+              0.0390625
+            ]
+          },
+          "163840": {
+            "cases": 128,
+            "net_difference": 0.015625,
+            "gained": 4,
+            "lost": 2,
+            "case_bootstrap_95": [
+              -0.0234375,
+              0.0546875
+            ]
+          }
+        }
+      },
+      "learning_curve_contrasts": {
+        "residual_s22101": {
+          "auc": {
+            "cases": 128,
+            "net_difference": 0.0498046875,
+            "gained": 18,
+            "lost": 4,
+            "case_bootstrap_95": [
+              0.01953125,
+              0.08203125
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 128,
+            "net_difference": 0.0029296875,
+            "gained": 12,
+            "lost": 10,
+            "case_bootstrap_95": [
+              -0.0283203125,
+              0.0341796875
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 128,
+            "net_difference": 0.0234375,
+            "gained": 9,
+            "lost": 6,
+            "case_bootstrap_95": [
+              -0.03125,
+              0.0859375
+            ]
+          }
+        },
+        "ppo_s22101": {
+          "auc": {
+            "cases": 128,
+            "net_difference": 0.955078125,
+            "gained": 127,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9257568359375,
+              0.98046875
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 128,
+            "net_difference": -0.013671875,
+            "gained": 3,
+            "lost": 8,
+            "case_bootstrap_95": [
+              -0.0361328125,
+              0.0068359375
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 128,
+            "net_difference": 0.0,
+            "gained": 3,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.0390625,
+              0.0390625
+            ]
+          }
+        },
+        "guided_s22101": {
+          "auc": {
+            "cases": 128,
+            "net_difference": 0.0068359375,
+            "gained": 6,
+            "lost": 4,
+            "case_bootstrap_95": [
+              -0.0107421875,
+              0.025390625
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 128,
+            "net_difference": -0.0009765625,
+            "gained": 7,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.03713378906249998,
+              0.0341796875
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 128,
+            "net_difference": 0.0078125,
+            "gained": 5,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.0546875,
+              0.078125
+            ]
+          }
+        }
+      }
+    }
+  }
+}

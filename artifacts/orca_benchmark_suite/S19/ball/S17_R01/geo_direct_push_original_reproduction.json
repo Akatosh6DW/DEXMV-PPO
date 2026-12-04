@@ -1,0 +1,25 @@
+{
+  "job": "geo_direct_push",
+  "rollouts": 144,
+  "verified_checkpoints": {
+    "0": {
+      "weight_bytes_match": true,
+      "action_mean_match": true,
+      "training_mean_return_delta": null,
+      "development_cases_match": true
+    },
+    "3": {
+      "weight_bytes_match": true,
+      "action_mean_match": true,
+      "training_mean_return_delta": 0.0,
+      "development_cases_match": true
+    },
+    "6": {
+      "weight_bytes_match": true,
+      "action_mean_match": true,
+      "training_mean_return_delta": 0.0,
+      "development_cases_match": true
+    }
+  },
+  "source_protocol_sha256": "fda2b2bcdc529a3950d28572ccedc68eedb8bf2a8c2bdf213b9367b78e009115"
+}

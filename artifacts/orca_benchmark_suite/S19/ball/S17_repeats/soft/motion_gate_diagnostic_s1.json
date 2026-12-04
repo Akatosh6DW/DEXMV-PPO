@@ -1,0 +1,2374 @@
+{
+  "protocol": {
+    "checkpoint_sha256": "36fa5218052f58355effda79541bcc72e7c26451b833aa860587e31a0d896878",
+    "parent_sha256": "3f12dec2a2a652db6fd53ce9686a023339e3cec008a7d65f05d750dd109779a4",
+    "plan_sha256": "1f184f157e51218c205f1cdc703d62590174ed63be79c9715cdd0f5b0b446c25",
+    "motion_speed_m_s": {
+      "registered": 0.035,
+      "lower_motion_threshold": 0.01
+    },
+    "earliest_sec": 5.7,
+    "mapping": {
+      "material": "soft",
+      "candidate": 3,
+      "mapping": [
+        0.0,
+        0.0,
+        0.3,
+        0.0
+      ],
+      "mode": "recovery",
+      "fit": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_map_R1/fit.json",
+      "fit_sha256": "06f369fce821fb0fe41297841fbb5f1d6426739e84dd4f4f146b7378ef50f2de",
+      "source_sha256": "1f184f157e51218c205f1cdc703d62590174ed63be79c9715cdd0f5b0b446c25",
+      "worker_sha256": "4391c06fd6d37d65f2e93be4ac16bfa0b38f2afe8e3432085850976906f5fe10",
+      "parent_sha256": "3f12dec2a2a652db6fd53ce9686a023339e3cec008a7d65f05d750dd109779a4"
+    },
+    "conditions": [
+      "nominal",
+      "single",
+      "compound"
+    ],
+    "seeds": [
+      176300,
+      176301,
+      176302,
+      176303,
+      176304,
+      176305
+    ]
+  },
+  "cases": {
+    "nominal": {
+      "registered": [
+        {
+          "seed": 176300,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.0821517731996269,
+            0.052416173085650185,
+            0.5473347409764084
+          ],
+          "final_clean_load_n": [
+            0.47207078870582814,
+            0.11363990432118572,
+            0.1824890263235029,
+            0.25310070712508215,
+            0.0
+          ],
+          "peak_force_n": 0.6861775228704651,
+          "peak_penetration_m": 0.0009265524987091718,
+          "peak_strain": 0.25152477608407764,
+          "post_release_peak_strain": 0.16997748911261656,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8489660754979617,
+          "return_sum": 235.96562167793394,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176301,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08115383449608686,
+            0.05125507676591172,
+            0.5477999855716459
+          ],
+          "final_clean_load_n": [
+            0.4312575363675539,
+            0.1061981435166915,
+            0.1501317668051606,
+            0.24895057554755956,
+            0.0
+          ],
+          "peak_force_n": 0.6800927771498556,
+          "peak_penetration_m": 0.0009246980867791089,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.15033946585111224,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 236.26788659163486,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176302,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08131696545214512,
+            0.0527370325938216,
+            0.5474200393925337
+          ],
+          "final_clean_load_n": [
+            0.46873297033873296,
+            0.11643047581526934,
+            0.17890101357364202,
+            0.24268939540852646,
+            0.0
+          ],
+          "peak_force_n": 0.7099295874729821,
+          "peak_penetration_m": 0.0009386286897642296,
+          "peak_strain": 0.2578740910754741,
+          "post_release_peak_strain": 0.15293232890596498,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8445995512235904,
+          "return_sum": 235.50816626394183,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176303,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08107177008366484,
+            0.05285025046099849,
+            0.5474060304019263
+          ],
+          "final_clean_load_n": [
+            0.4694967386792444,
+            0.11585707255564145,
+            0.17911016167967542,
+            0.243451921209836,
+            0.0
+          ],
+          "peak_force_n": 0.7110764543846639,
+          "peak_penetration_m": 0.0009391298340522625,
+          "peak_strain": 0.25846156117821695,
+          "post_release_peak_strain": 0.147043917319304,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.84401824504094,
+          "return_sum": 235.37233230004003,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176304,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08187343162402864,
+            0.05263994349056954,
+            0.5473787248486021
+          ],
+          "final_clean_load_n": [
+            0.4721803590430711,
+            0.11805188012707164,
+            0.18180988980555896,
+            0.2447758969056524,
+            0.0
+          ],
+          "peak_force_n": 0.6879518764268957,
+          "peak_penetration_m": 0.0009280865895987412,
+          "peak_strain": 0.25701272379002593,
+          "post_release_peak_strain": 0.1648008030967153,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8449066521250171,
+          "return_sum": 235.82553841078683,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176305,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08076929029763401,
+            0.05077943790907215,
+            0.5478751688951004
+          ],
+          "final_clean_load_n": [
+            0.422698987519929,
+            0.10295270096722947,
+            0.14492143424278092,
+            0.2489560916025209,
+            0.0
+          ],
+          "peak_force_n": 0.6377976029861995,
+          "peak_penetration_m": 0.000903211332147733,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.1432195526689074,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 235.96285184906702,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        }
+      ],
+      "lower_motion_threshold": [
+        {
+          "seed": 176300,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.0821517731996269,
+            0.052416173085650185,
+            0.5473347409764084
+          ],
+          "final_clean_load_n": [
+            0.47207078870582814,
+            0.11363990432118572,
+            0.1824890263235029,
+            0.25310070712508215,
+            0.0
+          ],
+          "peak_force_n": 0.6861775228704651,
+          "peak_penetration_m": 0.0009265524987091718,
+          "peak_strain": 0.25152477608407764,
+          "post_release_peak_strain": 0.16997748911261656,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8489660754979617,
+          "return_sum": 235.96562167793394,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176301,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08115383449608686,
+            0.05125507676591172,
+            0.5477999855716459
+          ],
+          "final_clean_load_n": [
+            0.4312575363675539,
+            0.1061981435166915,
+            0.1501317668051606,
+            0.24895057554755956,
+            0.0
+          ],
+          "peak_force_n": 0.6800927771498556,
+          "peak_penetration_m": 0.0009246980867791089,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.15033946585111224,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 236.26788659163486,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176302,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08131696545214512,
+            0.0527370325938216,
+            0.5474200393925337
+          ],
+          "final_clean_load_n": [
+            0.46873297033873296,
+            0.11643047581526934,
+            0.17890101357364202,
+            0.24268939540852646,
+            0.0
+          ],
+          "peak_force_n": 0.7099295874729821,
+          "peak_penetration_m": 0.0009386286897642296,
+          "peak_strain": 0.2578740910754741,
+          "post_release_peak_strain": 0.15293232890596498,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8445995512235904,
+          "return_sum": 235.50816626394183,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176303,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08107177008366484,
+            0.05285025046099849,
+            0.5474060304019263
+          ],
+          "final_clean_load_n": [
+            0.4694967386792444,
+            0.11585707255564145,
+            0.17911016167967542,
+            0.243451921209836,
+            0.0
+          ],
+          "peak_force_n": 0.7110764543846639,
+          "peak_penetration_m": 0.0009391298340522625,
+          "peak_strain": 0.25846156117821695,
+          "post_release_peak_strain": 0.147043917319304,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.84401824504094,
+          "return_sum": 235.37233230004003,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176304,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08187343162402864,
+            0.05263994349056954,
+            0.5473787248486021
+          ],
+          "final_clean_load_n": [
+            0.4721803590430711,
+            0.11805188012707164,
+            0.18180988980555896,
+            0.2447758969056524,
+            0.0
+          ],
+          "peak_force_n": 0.6879518764268957,
+          "peak_penetration_m": 0.0009280865895987412,
+          "peak_strain": 0.25701272379002593,
+          "post_release_peak_strain": 0.1648008030967153,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8449066521250171,
+          "return_sum": 235.82553841078683,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176305,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08076929029763401,
+            0.05077943790907215,
+            0.5478751688951004
+          ],
+          "final_clean_load_n": [
+            0.422698987519929,
+            0.10295270096722947,
+            0.14492143424278092,
+            0.2489560916025209,
+            0.0
+          ],
+          "peak_force_n": 0.6377976029861995,
+          "peak_penetration_m": 0.000903211332147733,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.1432195526689074,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 235.96285184906702,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [],
+          "sustained": false,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        }
+      ]
+    },
+    "single": {
+      "registered": [
+        {
+          "seed": 176300,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08208075633835603,
+            0.052514449441428086,
+            0.5476457664756911
+          ],
+          "final_clean_load_n": [
+            0.4514648041554511,
+            0.11738318491588187,
+            0.16418536180844068,
+            0.24316413805202944,
+            0.0
+          ],
+          "peak_force_n": 0.6861775228704651,
+          "peak_penetration_m": 0.0009265524987091718,
+          "peak_strain": 0.25152477608407764,
+          "post_release_peak_strain": 0.18640012255167027,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8489660754979617,
+          "return_sum": 235.90495454923226,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.6947114022071375,
+                -0.3967065258391813,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 55,
+          "requested_max_rad": 0.0027014934457838535,
+          "realized_max_rad": 0.0027014934457838535,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176301,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": false,
+          "lifted": true,
+          "survived": false,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 6.75,
+          "longest_hold_sec": 0.9000000000000002,
+          "terminal_hold_sec": 0.0,
+          "final_center_m": [
+            0.08327126314987467,
+            0.05253054314885608,
+            0.3773925070576476
+          ],
+          "final_clean_load_n": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_force_n": 0.6800927771498556,
+          "peak_penetration_m": 0.0009246980867791089,
+          "peak_strain": 0.324186659048471,
+          "post_release_peak_strain": 0.324186659048471,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.7873670541991995,
+          "return_sum": 91.31732682159404,
+          "strict_hold": false,
+          "full_quality": false,
+          "delivery": false,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.783161132050196,
+                -0.16327474160400765,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": null,
+              "sustained": false
+            }
+          ],
+          "sustained": false,
+          "gate_frames": 11,
+          "requested_max_rad": 0.0027597800362855196,
+          "realized_max_rad": 0.0027597800362855196,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176302,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08129962868473203,
+            0.052820230644746474,
+            0.547671657141931
+          ],
+          "final_clean_load_n": [
+            0.4497229393677314,
+            0.11859989765200535,
+            0.16917169044785235,
+            0.2310693428640451,
+            0.0
+          ],
+          "peak_force_n": 0.7099295874729821,
+          "peak_penetration_m": 0.0009386286897642296,
+          "peak_strain": 0.2578740910754741,
+          "post_release_peak_strain": 0.15293232890596498,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8445995512235904,
+          "return_sum": 235.54852581812426,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.7994132864806679,
+                0.030633272730442952,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176303,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": false,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 2.799999999999998,
+          "terminal_hold_sec": 2.799999999999998,
+          "final_center_m": [
+            0.08145591101859749,
+            0.05244640781812224,
+            0.5458186732765244
+          ],
+          "final_clean_load_n": [
+            0.5563148898495098,
+            0.10824798773442207,
+            0.176211855626241,
+            0.3360537985132329,
+            0.0
+          ],
+          "peak_force_n": 0.7110764543846639,
+          "peak_penetration_m": 0.0009391298340522625,
+          "peak_strain": 0.25846156117821695,
+          "post_release_peak_strain": 0.21367257530442318,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.84401824504094,
+          "return_sum": 233.20603924750878,
+          "strict_hold": false,
+          "full_quality": true,
+          "delivery": false,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.435805887192436,
+                -0.6708749724713345,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.0027133759576827288,
+          "realized_max_rad": 0.002713375724852085,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176304,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08201152441427507,
+            0.052468020064705925,
+            0.546809283330797
+          ],
+          "final_clean_load_n": [
+            0.4972490657870111,
+            0.11288043833250883,
+            0.1754900914944936,
+            0.281599224829318,
+            0.0
+          ],
+          "peak_force_n": 0.6879518764268957,
+          "peak_penetration_m": 0.0009280865895987412,
+          "peak_strain": 0.25701272379002593,
+          "post_release_peak_strain": 0.2001473075782757,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8449066521250171,
+          "return_sum": 236.06283074653086,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5927598598593928,
+                -0.5372483118070014,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.0027059027925133705,
+          "realized_max_rad": 0.0027059027925133705,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176305,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": false,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 2.849999999999998,
+          "terminal_hold_sec": 2.849999999999998,
+          "final_center_m": [
+            0.08067862525211125,
+            0.05078925127828084,
+            0.5478601022539242
+          ],
+          "final_clean_load_n": [
+            0.42594119844716544,
+            0.10527397282948697,
+            0.1437825386172642,
+            0.2528146175221622,
+            0.0
+          ],
+          "peak_force_n": 0.6377976029861995,
+          "peak_penetration_m": 0.000903211332147733,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.14823220897163925,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 234.5802535467606,
+          "strict_hold": false,
+          "full_quality": true,
+          "delivery": false,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.14344610685176495,
+                0.7870344429750658,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.0027049423661082983,
+          "realized_max_rad": 0.0027049423661082983,
+          "saturated_fraction": 0.0
+        }
+      ],
+      "lower_motion_threshold": [
+        {
+          "seed": 176300,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08207668598504599,
+            0.052514596103785394,
+            0.5476422247802567
+          ],
+          "final_clean_load_n": [
+            0.4518687048981715,
+            0.11760573452000253,
+            0.16452257292321099,
+            0.24306898825470274,
+            0.0
+          ],
+          "peak_force_n": 0.6861775228704651,
+          "peak_penetration_m": 0.0009265524987091718,
+          "peak_strain": 0.25152477608407764,
+          "post_release_peak_strain": 0.18640012255167027,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8489660754979617,
+          "return_sum": 235.90397509281843,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.6947114022071375,
+                -0.3967065258391813,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.002701463643461466,
+          "realized_max_rad": 0.002701463410630822,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176301,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": false,
+          "lifted": true,
+          "survived": false,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 6.75,
+          "longest_hold_sec": 0.9000000000000002,
+          "terminal_hold_sec": 0.0,
+          "final_center_m": [
+            0.08327126314987467,
+            0.05253054314885608,
+            0.3773925070576476
+          ],
+          "final_clean_load_n": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "peak_force_n": 0.6800927771498556,
+          "peak_penetration_m": 0.0009246980867791089,
+          "peak_strain": 0.324186659048471,
+          "post_release_peak_strain": 0.324186659048471,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.7873670541991995,
+          "return_sum": 91.31732682159404,
+          "strict_hold": false,
+          "full_quality": false,
+          "delivery": false,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.783161132050196,
+                -0.16327474160400765,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": null,
+              "sustained": false
+            }
+          ],
+          "sustained": false,
+          "gate_frames": 11,
+          "requested_max_rad": 0.0027597800362855196,
+          "realized_max_rad": 0.0027597800362855196,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176302,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08120158088026928,
+            0.05283673663686073,
+            0.5476632071411841
+          ],
+          "final_clean_load_n": [
+            0.4528615874175708,
+            0.12277257198527766,
+            0.16787371991369077,
+            0.2331807714129827,
+            0.0
+          ],
+          "peak_force_n": 0.7099295874729821,
+          "peak_penetration_m": 0.0009386286897642296,
+          "peak_strain": 0.2578740910754741,
+          "post_release_peak_strain": 0.15293232890596498,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8445995512235904,
+          "return_sum": 235.6339921250716,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.7994132864806679,
+                0.030633272730442952,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.00269907945767045,
+          "realized_max_rad": 0.00269907945767045,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176303,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": false,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 2.799999999999998,
+          "terminal_hold_sec": 2.799999999999998,
+          "final_center_m": [
+            0.08145591101859749,
+            0.05244640781812224,
+            0.5458186732765244
+          ],
+          "final_clean_load_n": [
+            0.5563148898495098,
+            0.10824798773442207,
+            0.176211855626241,
+            0.3360537985132329,
+            0.0
+          ],
+          "peak_force_n": 0.7110764543846639,
+          "peak_penetration_m": 0.0009391298340522625,
+          "peak_strain": 0.25846156117821695,
+          "post_release_peak_strain": 0.21367257530442318,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.84401824504094,
+          "return_sum": 233.20603924750878,
+          "strict_hold": false,
+          "full_quality": true,
+          "delivery": false,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.435805887192436,
+                -0.6708749724713345,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.0027133759576827288,
+          "realized_max_rad": 0.002713375724852085,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176304,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08201152441427507,
+            0.052468020064705925,
+            0.546809283330797
+          ],
+          "final_clean_load_n": [
+            0.4972490657870111,
+            0.11288043833250883,
+            0.1754900914944936,
+            0.281599224829318,
+            0.0
+          ],
+          "peak_force_n": 0.6879518764268957,
+          "peak_penetration_m": 0.0009280865895987412,
+          "peak_strain": 0.25701272379002593,
+          "post_release_peak_strain": 0.2001473075782757,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8449066521250171,
+          "return_sum": 236.06283074653086,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5927598598593928,
+                -0.5372483118070014,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.0027059027925133705,
+          "realized_max_rad": 0.0027059027925133705,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176305,
+          "jitter_m": 0.002,
+          "push_n": 0.8,
+          "preload": 0.25,
+          "success": false,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 2.849999999999998,
+          "terminal_hold_sec": 2.849999999999998,
+          "final_center_m": [
+            0.08067862525211125,
+            0.05078925127828084,
+            0.5478601022539242
+          ],
+          "final_clean_load_n": [
+            0.42594119844716544,
+            0.10527397282948697,
+            0.1437825386172642,
+            0.2528146175221622,
+            0.0
+          ],
+          "peak_force_n": 0.6377976029861995,
+          "peak_penetration_m": 0.000903211332147733,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.14823220897163925,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 234.5802535467606,
+          "strict_hold": false,
+          "full_quality": true,
+          "delivery": false,
+          "events": [
+            {
+              "start_sec": 6.15,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.14344610685176495,
+                0.7870344429750658,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 57,
+          "requested_max_rad": 0.0027049423661082983,
+          "realized_max_rad": 0.0027049423661082983,
+          "saturated_fraction": 0.0
+        }
+      ]
+    },
+    "compound": {
+      "registered": [
+        {
+          "seed": 176300,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08216228976529215,
+            0.05245809611750639,
+            0.54752634953747
+          ],
+          "final_clean_load_n": [
+            0.45897737078958967,
+            0.11555756893839864,
+            0.17240523809812414,
+            0.25009342564887,
+            0.0
+          ],
+          "peak_force_n": 0.6861775228704651,
+          "peak_penetration_m": 0.0009265524987091718,
+          "peak_strain": 0.25152477608407764,
+          "post_release_peak_strain": 0.16997748911261656,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8489660754979617,
+          "return_sum": 235.94985226459258,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176301,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08110392800670793,
+            0.05129087239483612,
+            0.5478390838357815
+          ],
+          "final_clean_load_n": [
+            0.42866726967956603,
+            0.11022317666301182,
+            0.15137104366827692,
+            0.2450155957665143,
+            0.0
+          ],
+          "peak_force_n": 0.6800927771498556,
+          "peak_penetration_m": 0.0009246980867791089,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.15033946585111224,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 236.42252346478716,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176302,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08129371224682083,
+            0.05278608528424143,
+            0.5475591866269549
+          ],
+          "final_clean_load_n": [
+            0.45930098900401584,
+            0.11933734110232067,
+            0.17407780536862316,
+            0.2371157954656099,
+            0.0
+          ],
+          "peak_force_n": 0.7099295874729821,
+          "peak_penetration_m": 0.0009386286897642296,
+          "peak_strain": 0.2578740910754741,
+          "post_release_peak_strain": 0.15293232890596498,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8445995512235904,
+          "return_sum": 235.52365965860918,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176303,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08103848239778311,
+            0.05289595799046864,
+            0.5475264942738718
+          ],
+          "final_clean_load_n": [
+            0.4620901569485687,
+            0.11950889934469075,
+            0.17589940718319808,
+            0.23723640602090076,
+            0.0
+          ],
+          "peak_force_n": 0.7110764543846639,
+          "peak_penetration_m": 0.0009391298340522625,
+          "peak_strain": 0.25846156117821695,
+          "post_release_peak_strain": 0.147043917319304,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.84401824504094,
+          "return_sum": 235.3973076993323,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176304,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08188100332682353,
+            0.05268710795695348,
+            0.547551892944574
+          ],
+          "final_clean_load_n": [
+            0.45913088499233345,
+            0.11875017879023154,
+            0.17469203553023283,
+            0.24129549642502185,
+            0.0
+          ],
+          "peak_force_n": 0.6879518764268957,
+          "peak_penetration_m": 0.0009280865895987412,
+          "peak_strain": 0.25701272379002593,
+          "post_release_peak_strain": 0.1648008030967153,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8449066521250171,
+          "return_sum": 235.7963155915575,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176305,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08076425562568669,
+            0.050814760625217434,
+            0.5479658049330912
+          ],
+          "final_clean_load_n": [
+            0.41388669831642,
+            0.10460792814390452,
+            0.13847717770963308,
+            0.24989753530286918,
+            0.0
+          ],
+          "peak_force_n": 0.6377976029861995,
+          "peak_penetration_m": 0.000903211332147733,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.1432195526689074,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 236.29474870491345,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 0,
+          "requested_max_rad": 0.0,
+          "realized_max_rad": 0.0,
+          "saturated_fraction": 0.0
+        }
+      ],
+      "lower_motion_threshold": [
+        {
+          "seed": 176300,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08207563702303497,
+            0.05246824267928334,
+            0.5475038809215993
+          ],
+          "final_clean_load_n": [
+            0.4625641516524377,
+            0.11898983612188363,
+            0.17123855083295636,
+            0.25302179320545237,
+            0.0
+          ],
+          "peak_force_n": 0.6861775228704651,
+          "peak_penetration_m": 0.0009265524987091718,
+          "peak_strain": 0.25152477608407764,
+          "post_release_peak_strain": 0.16997748911261656,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8489660754979617,
+          "return_sum": 236.01430796130285,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 63,
+          "requested_max_rad": 0.0027024641167372465,
+          "realized_max_rad": 0.0027024641167372465,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176301,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08101152560266811,
+            0.051304321548895034,
+            0.5478331188395905
+          ],
+          "final_clean_load_n": [
+            0.43145190869217953,
+            0.11391709455758924,
+            0.14931721052670704,
+            0.24696832046470238,
+            0.0
+          ],
+          "peak_force_n": 0.6800927771498556,
+          "peak_penetration_m": 0.0009246980867791089,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.15033946585111224,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 236.52138068518275,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 63,
+          "requested_max_rad": 0.0027035933453589678,
+          "realized_max_rad": 0.002703593112528324,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176302,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08121439144299156,
+            0.05279472920456985,
+            0.5475446300437454
+          ],
+          "final_clean_load_n": [
+            0.46231284887734747,
+            0.1223891815393004,
+            0.1722897688908313,
+            0.2404634078526139,
+            0.0
+          ],
+          "peak_force_n": 0.7099295874729821,
+          "peak_penetration_m": 0.0009386286897642296,
+          "peak_strain": 0.2578740910754741,
+          "post_release_peak_strain": 0.15293232890596498,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8445995512235904,
+          "return_sum": 235.5986452923893,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 63,
+          "requested_max_rad": 0.0026999253313988447,
+          "realized_max_rad": 0.0026999248657375574,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176303,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.080962553866352,
+            0.05290487459796287,
+            0.5475153296307969
+          ],
+          "final_clean_load_n": [
+            0.46471293892468,
+            0.12241054662245109,
+            0.17380061509287043,
+            0.24082094945156704,
+            0.0
+          ],
+          "peak_force_n": 0.7110764543846639,
+          "peak_penetration_m": 0.0009391298340522625,
+          "peak_strain": 0.25846156117821695,
+          "post_release_peak_strain": 0.147043917319304,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.84401824504094,
+          "return_sum": 235.47553311273137,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 63,
+          "requested_max_rad": 0.002699598204344511,
+          "realized_max_rad": 0.0026995979715138674,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176304,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08179057503416792,
+            0.05270182097078416,
+            0.5475341291767546
+          ],
+          "final_clean_load_n": [
+            0.4623478509639147,
+            0.12285882150317495,
+            0.17397383580036813,
+            0.24382002632660527,
+            0.0
+          ],
+          "peak_force_n": 0.6879518764268957,
+          "peak_penetration_m": 0.0009280865895987412,
+          "peak_strain": 0.25701272379002593,
+          "post_release_peak_strain": 0.1648008030967153,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8449066521250171,
+          "return_sum": 235.85368162242347,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 63,
+          "requested_max_rad": 0.0027006962336599827,
+          "realized_max_rad": 0.002700696000829339,
+          "saturated_fraction": 0.0
+        },
+        {
+          "seed": 176305,
+          "jitter_m": 0.002,
+          "push_n": 0.0,
+          "preload": 0.25,
+          "success": true,
+          "lifted": true,
+          "survived": true,
+          "numerical_ok": true,
+          "physics_error": null,
+          "simulated_sec": 9.05,
+          "longest_hold_sec": 3.7499999999999947,
+          "terminal_hold_sec": 3.7499999999999947,
+          "final_center_m": [
+            0.08069749861382108,
+            0.05083677225060493,
+            0.5479942593497369
+          ],
+          "final_clean_load_n": [
+            0.41203044887883067,
+            0.10712923233491395,
+            0.13168998317795214,
+            0.2556188634671172,
+            0.0
+          ],
+          "peak_force_n": 0.6377976029861995,
+          "peak_penetration_m": 0.000903211332147733,
+          "peak_strain": 0.25131337903884565,
+          "post_release_peak_strain": 0.1432195526689074,
+          "post_release_forbidden_force_n": 0.0,
+          "post_release_support_n": 0.0,
+          "min_volume_ratio": 0.8565244491058407,
+          "return_sum": 236.45893971750095,
+          "strict_hold": true,
+          "full_quality": true,
+          "delivery": true,
+          "events": [
+            {
+              "start_sec": 5.8500000000000005,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 6.9,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                0.0,
+                0.5,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            },
+            {
+              "start_sec": 7.95,
+              "duration_sec": 0.1,
+              "force_world_n": [
+                -0.5,
+                0.0,
+                0.0
+              ],
+              "ready": true,
+              "applied": true,
+              "recovery_sec": 0.0,
+              "sustained": true
+            }
+          ],
+          "sustained": true,
+          "gate_frames": 63,
+          "requested_max_rad": 0.0027060438878834248,
+          "realized_max_rad": 0.002706043655052781,
+          "saturated_fraction": 0.0
+        }
+      ]
+    }
+  },
+  "comparisons": {
+    "nominal": {
+      "delivery": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 6,
+        "registered_success": 6
+      },
+      "sustained": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 0,
+        "registered_success": 0
+      },
+      "full_quality": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 6,
+        "registered_success": 6
+      }
+    },
+    "single": {
+      "delivery": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 3,
+        "registered_success": 3
+      },
+      "sustained": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 5,
+        "registered_success": 5
+      },
+      "full_quality": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 5,
+        "registered_success": 5
+      }
+    },
+    "compound": {
+      "delivery": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 6,
+        "registered_success": 6
+      },
+      "sustained": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 6,
+        "registered_success": 6
+      },
+      "full_quality": {
+        "cases": 6,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ],
+        "lower_gate_success": 6,
+        "registered_success": 6
+      }
+    }
+  },
+  "complete": true
+}

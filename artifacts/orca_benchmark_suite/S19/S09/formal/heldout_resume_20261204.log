@@ -1,0 +1,569 @@
+available=5756636 required=4977148 pressure=0.0
+available=5754628 required=4977096 pressure=0.0
+available=6448516 required=5697344 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/recovery_R1_s9102', '--steps', '122880', '163840', '--strata', 'uniform', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+recovery_R1_s9102 uniform 122880 45 / 128
+recovery_R1_s9102 uniform 163840 47 / 128
+Peak charged bytes 719941632
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 720646144
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 105, 'expected_heldout': 300}
+Peak charged bytes 57815040
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 720646144
+memory.swap.current 0
+available=5712340 required=4968692 pressure=0.0
+available=5718472 required=4968680 pressure=0.0
+available=6358092 required=5610280 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/original_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'uniform', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+original_s9102 uniform 0 61 / 128
+original_s9102 uniform 40960 56 / 128
+original_s9102 uniform 81920 51 / 128
+original_s9102 uniform 122880 47 / 128
+original_s9102 uniform 163840 43 / 128
+Peak charged bytes 729964544
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 730152960
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 118, 'expected_heldout': 300}
+Peak charged bytes 50798592
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 730152960
+memory.swap.current 0
+available=4716692 required=4537180 pressure=0.0
+available=4715968 required=4533312 pressure=0.0
+available=4721816 required=4531692 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/guided_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'uniform', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+guided_s9102 uniform 0 3 / 128
+guided_s9102 uniform 40960 1 / 128
+guided_s9102 uniform 81920 0 / 128
+guided_s9102 uniform 122880 20 / 128
+guided_s9102 uniform 163840 24 / 128
+Peak charged bytes 703717376
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 708075520
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 123, 'expected_heldout': 300}
+Peak charged bytes 57667584
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 708075520
+memory.swap.current 0
+available=4844476 required=4714304 pressure=0.0
+available=4865092 required=4714304 pressure=0.0
+available=4869976 required=4714304 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/ppo_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'uniform', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+ppo_s9102 uniform 0 0 / 128
+ppo_s9102 uniform 40960 0 / 128
+ppo_s9102 uniform 81920 0 / 128
+ppo_s9102 uniform 122880 7 / 128
+ppo_s9102 uniform 163840 13 / 128
+Peak charged bytes 698146816
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 698703872
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 128, 'expected_heldout': 300}
+Peak charged bytes 51175424
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 698703872
+memory.swap.current 0
+available=4666296 required=4505068 pressure=0.0
+available=4668116 required=4505060 pressure=0.0
+available=4684288 required=4505052 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/recovery_R1_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'web', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+recovery_R1_s9102 web 40960 32 / 32
+recovery_R1_s9102 web 81920 32 / 32
+recovery_R1_s9102 web 122880 32 / 32
+recovery_R1_s9102 web 163840 32 / 32
+Peak charged bytes 722583552
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 727666688
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 132, 'expected_heldout': 300}
+Peak charged bytes 62308352
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 727666688
+memory.swap.current 0
+available=5048504 required=4501780 pressure=0.0
+available=5044436 required=4501776 pressure=0.0
+available=5038632 required=4501780 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/original_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'web', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+original_s9102 web 40960 32 / 32
+original_s9102 web 81920 32 / 32
+original_s9102 web 122880 32 / 32
+original_s9102 web 163840 32 / 32
+Peak charged bytes 722472960
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 722714624
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 136, 'expected_heldout': 300}
+Peak charged bytes 71241728
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 722714624
+memory.swap.current 0
+available=4986632 required=4506112 pressure=0.0
+available=4981552 required=4506108 pressure=0.0
+available=4997872 required=4506100 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/guided_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'web', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+guided_s9102 web 0 0 / 32
+guided_s9102 web 40960 0 / 32
+guided_s9102 web 81920 0 / 32
+guided_s9102 web 122880 0 / 32
+guided_s9102 web 163840 0 / 32
+Peak charged bytes 695123968
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695152640
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 141, 'expected_heldout': 300}
+Peak charged bytes 64868352
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695152640
+memory.swap.current 0
+available=4951252 required=4501860 pressure=0.0
+available=4962144 required=4501864 pressure=0.0
+available=4973564 required=4501860 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/ppo_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'web', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+ppo_s9102 web 0 0 / 32
+ppo_s9102 web 40960 0 / 32
+ppo_s9102 web 81920 0 / 32
+ppo_s9102 web 122880 0 / 32
+ppo_s9102 web 163840 0 / 32
+Peak charged bytes 695255040
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695480320
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 146, 'expected_heldout': 300}
+Peak charged bytes 52350976
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695480320
+memory.swap.current 0
+available=4939512 required=4501388 pressure=0.0
+available=4950012 required=4501384 pressure=0.0
+available=4975884 required=4501384 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/recovery_R1_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'x', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+recovery_R1_s9102 x 40960 32 / 32
+recovery_R1_s9102 x 81920 32 / 32
+recovery_R1_s9102 x 122880 32 / 32
+recovery_R1_s9102 x 163840 32 / 32
+Peak charged bytes 723812352
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 723943424
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 150, 'expected_heldout': 300}
+Peak charged bytes 60596224
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 723943424
+memory.swap.current 0
+available=4948524 required=4506600 pressure=0.0
+available=4966428 required=4506588 pressure=0.0
+available=4972008 required=4506588 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/original_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'x', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+original_s9102 x 40960 32 / 32
+original_s9102 x 81920 32 / 32
+original_s9102 x 122880 32 / 32
+original_s9102 x 163840 32 / 32
+Peak charged bytes 716075008
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 716210176
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 154, 'expected_heldout': 300}
+Peak charged bytes 60596224
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 716210176
+memory.swap.current 0
+available=4947724 required=4505444 pressure=0.0
+available=4975736 required=4505436 pressure=0.0
+available=4980232 required=4505440 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/guided_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'x', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+guided_s9102 x 0 0 / 32
+guided_s9102 x 40960 0 / 32
+guided_s9102 x 81920 1 / 32
+guided_s9102 x 122880 0 / 32
+guided_s9102 x 163840 3 / 32
+Peak charged bytes 697008128
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 697085952
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 159, 'expected_heldout': 300}
+Peak charged bytes 55640064
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 697085952
+memory.swap.current 0
+available=4926164 required=4504660 pressure=0.0
+available=4930016 required=4504660 pressure=0.0
+available=4943544 required=4504656 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/ppo_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'x', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+ppo_s9102 x 0 0 / 32
+ppo_s9102 x 40960 0 / 32
+ppo_s9102 x 81920 0 / 32
+ppo_s9102 x 122880 0 / 32
+ppo_s9102 x 163840 0 / 32
+Peak charged bytes 695144448
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695328768
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 164, 'expected_heldout': 300}
+Peak charged bytes 71585792
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695328768
+memory.swap.current 0
+available=4942928 required=4505656 pressure=0.0
+available=4925024 required=4505656 pressure=0.0
+available=4938396 required=4505648 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/recovery_R1_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'y', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+recovery_R1_s9102 y 40960 9 / 32
+recovery_R1_s9102 y 81920 9 / 32
+recovery_R1_s9102 y 122880 9 / 32
+recovery_R1_s9102 y 163840 15 / 32
+Peak charged bytes 718086144
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 718086144
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 168, 'expected_heldout': 300}
+Peak charged bytes 59035648
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 718086144
+memory.swap.current 0
+available=4941252 required=4503232 pressure=0.0
+available=4952136 required=4503220 pressure=0.0
+available=4940144 required=4503216 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/original_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'y', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+original_s9102 y 40960 30 / 32
+original_s9102 y 81920 30 / 32
+original_s9102 y 122880 30 / 32
+original_s9102 y 163840 28 / 32
+Peak charged bytes 726556672
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 726839296
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 172, 'expected_heldout': 300}
+Peak charged bytes 69070848
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 726839296
+memory.swap.current 0
+available=4896864 required=4502532 pressure=0.0
+available=4897556 required=4502524 pressure=0.0
+available=4912124 required=4502532 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/guided_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'y', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+guided_s9102 y 0 0 / 32
+guided_s9102 y 40960 0 / 32
+guided_s9102 y 81920 0 / 32
+guided_s9102 y 122880 0 / 32
+guided_s9102 y 163840 0 / 32
+Peak charged bytes 696352768
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 696487936
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 177, 'expected_heldout': 300}
+Peak charged bytes 70782976
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 696487936
+memory.swap.current 0
+available=4893200 required=4507388 pressure=0.0
+available=4900848 required=4507380 pressure=0.0
+available=4886312 required=4507380 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/ppo_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'y', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+ppo_s9102 y 0 0 / 32
+ppo_s9102 y 40960 0 / 32
+ppo_s9102 y 81920 0 / 32
+ppo_s9102 y 122880 27 / 32
+ppo_s9102 y 163840 0 / 32
+Peak charged bytes 698429440
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 698548224
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 182, 'expected_heldout': 300}
+Peak charged bytes 58245120
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 698548224
+memory.swap.current 0
+available=4874356 required=4504088 pressure=0.0
+available=4878076 required=4504092 pressure=0.0
+available=4883264 required=4504092 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/recovery_R1_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'z', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+recovery_R1_s9102 z 40960 0 / 32
+recovery_R1_s9102 z 81920 0 / 32
+recovery_R1_s9102 z 122880 0 / 32
+recovery_R1_s9102 z 163840 0 / 32
+Peak charged bytes 723304448
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 723390464
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 186, 'expected_heldout': 300}
+Peak charged bytes 57888768
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 723390464
+memory.swap.current 0
+available=4883100 required=4503428 pressure=0.0
+available=4885936 required=4503436 pressure=0.0
+available=4890480 required=4503436 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/original_s9102', '--steps', '40960', '81920', '122880', '163840', '--strata', 'z', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+original_s9102 z 40960 0 / 32
+original_s9102 z 81920 0 / 32
+original_s9102 z 122880 0 / 32
+original_s9102 z 163840 0 / 32
+Peak charged bytes 719458304
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 719552512
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 190, 'expected_heldout': 300}
+Peak charged bytes 69898240
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 719552512
+memory.swap.current 0
+available=4860548 required=4505160 pressure=0.0
+available=4896088 required=4505164 pressure=0.0
+available=4895808 required=4505156 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/guided_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'z', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+guided_s9102 z 0 0 / 32
+guided_s9102 z 40960 1 / 32
+guided_s9102 z 81920 0 / 32
+guided_s9102 z 122880 16 / 32
+guided_s9102 z 163840 5 / 32
+Peak charged bytes 700825600
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 700895232
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 195, 'expected_heldout': 300}
+Peak charged bytes 70713344
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 700895232
+memory.swap.current 0
+available=5016964 required=4652848 pressure=0.0
+available=5031436 required=4652848 pressure=0.0
+available=5020924 required=4652852 pressure=0.0
+Starting registered training ['scripts/evaluate_s19_pose.py', '--task', 'S09', '--run', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/train/ppo_s9102', '--steps', '0', '40960', '81920', '122880', '163840', '--strata', 'z', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/heldout', '--verify-archived-resets']
+ppo_s9102 z 0 0 / 32
+ppo_s9102 z 40960 0 / 32
+ppo_s9102 z 81920 0 / 32
+ppo_s9102 z 122880 0 / 32
+ppo_s9102 z 163840 0 / 32
+Peak charged bytes 695312384
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695332864
+memory.swap.current 0
+Starting registered training ['scripts/run_s19_pose_matrix.py', '--task', 'S09', '--report-only', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S09/formal/verified_progress.json']
+S09 {'verified_training': 8, 'expected_training': 12, 'verified_heldout': 200, 'expected_heldout': 300}
+Peak charged bytes 59400192
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 695332864
+memory.swap.current 0

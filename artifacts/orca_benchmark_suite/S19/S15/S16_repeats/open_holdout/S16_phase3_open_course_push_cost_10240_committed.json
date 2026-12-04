@@ -1,0 +1,275 @@
+{
+  "training_seed": 170101,
+  "phase": 3,
+  "step": 10240,
+  "cumulative_steps": 51200,
+  "metric": "success30",
+  "cases": 48,
+  "total_registered_cases": 64,
+  "matched_initial_states": true,
+  "seeds": [
+    162000,
+    162001,
+    162002,
+    162003,
+    162004,
+    162005,
+    162006,
+    162007,
+    162008,
+    162009,
+    162010,
+    162011,
+    162012,
+    162013,
+    162014,
+    162015,
+    162016,
+    162017,
+    162018,
+    162019,
+    162020,
+    162021,
+    162022,
+    162023,
+    162024,
+    162025,
+    162026,
+    162027,
+    162028,
+    162029,
+    162030,
+    162031,
+    162032,
+    162033,
+    162034,
+    162035,
+    162036,
+    162037,
+    162038,
+    162039,
+    162040,
+    162041,
+    162042,
+    162043,
+    162044,
+    162045,
+    162046,
+    162047
+  ],
+  "by_arm": {
+    "residual/open": {
+      "successes": {
+        "nominal": 46,
+        "push960": 24
+      },
+      "retained": 24,
+      "push_minus_nominal": {
+        "mean": -0.4583333333333333,
+        "case_bootstrap_95": [
+          -0.6041666666666666,
+          -0.3125
+        ]
+      },
+      "nominal_source": {
+        "path": "residual/open/p3/nominal/step_000010240/episodes.json",
+        "sha256": "cce1d1d7caaabc43371ff812dde5c1c19506ce1f8d5d00cc32acf0d3ce3c2d54"
+      },
+      "pushed_source": {
+        "path": "residual/open/p3/push960/step_000010240/episodes.json",
+        "sha256": "3bdd3e931bf09eacb87f7949d63e2b39475681bb989c2736969587564788f2db"
+      }
+    },
+    "residual/curriculum": {
+      "successes": {
+        "nominal": 47,
+        "push960": 25
+      },
+      "retained": 25,
+      "push_minus_nominal": {
+        "mean": -0.4583333333333333,
+        "case_bootstrap_95": [
+          -0.6041666666666666,
+          -0.3125
+        ]
+      },
+      "nominal_source": {
+        "path": "residual/curriculum/p3/nominal/step_000010240/replay_progress.json",
+        "sha256": "0280827b510a4a701bdfece49824811bd2c2fe2f5624698096b17d329322e582"
+      },
+      "pushed_source": {
+        "path": "residual/curriculum/p3/push960/step_000010240/episodes.json",
+        "sha256": "4926036d901b147cad227aa475059405bfe3a2b7635c610979d26fc4fcf7e840"
+      }
+    },
+    "recovery/open": {
+      "successes": {
+        "nominal": 48,
+        "push960": 44
+      },
+      "retained": 44,
+      "push_minus_nominal": {
+        "mean": -0.08333333333333333,
+        "case_bootstrap_95": [
+          -0.16666666666666666,
+          -0.020833333333333332
+        ]
+      },
+      "nominal_source": {
+        "path": "recovery/open/p3/nominal/step_000010240/episodes.json",
+        "sha256": "cd9f9ee43b1eed12545138908b94f490895e52b360fa106d0dd017ac26385396"
+      },
+      "pushed_source": {
+        "path": "recovery/open/p3/push960/step_000010240/episodes.json",
+        "sha256": "a619cf9526b0d2e29f5fb8bfd4c4b71556f775b6cc605e450ed01e5d6455976a"
+      }
+    },
+    "recovery/curriculum": {
+      "successes": {
+        "nominal": 48,
+        "push960": 44
+      },
+      "retained": 44,
+      "push_minus_nominal": {
+        "mean": -0.08333333333333333,
+        "case_bootstrap_95": [
+          -0.16666666666666666,
+          -0.020833333333333332
+        ]
+      },
+      "nominal_source": {
+        "path": "recovery/curriculum/p3/nominal/step_000010240/episodes.json",
+        "sha256": "802f6b820ee11510d62a6f275675724a88e90910abbb80785492a8c9b0093440"
+      },
+      "pushed_source": {
+        "path": "recovery/curriculum/p3/push960/step_000010240/episodes.json",
+        "sha256": "b615bfd79ecb2f30b47a5da41f850fd726b7b82f3a978346665cc68405f8f212"
+      }
+    }
+  },
+  "mapping_effect_by_curriculum": {
+    "open": {
+      "nominal_advantage": {
+        "mean": 0.041666666666666664,
+        "case_bootstrap_95": [
+          0.0,
+          0.10416666666666667
+        ]
+      },
+      "push_advantage": {
+        "mean": 0.4166666666666667,
+        "case_bootstrap_95": [
+          0.25,
+          0.5833333333333334
+        ]
+      },
+      "push_advantage_after_subtracting_zero": {
+        "mean": -0.020833333333333332,
+        "case_bootstrap_95": [
+          -0.10416666666666667,
+          0.041666666666666664
+        ]
+      },
+      "additional_advantage_under_push": {
+        "mean": 0.375,
+        "case_bootstrap_95": [
+          0.20833333333333334,
+          0.5416666666666666
+        ]
+      },
+      "additional_advantage_under_push_after_subtracting_zero": {
+        "mean": -0.0625,
+        "case_bootstrap_95": [
+          -0.16666666666666666,
+          0.020833333333333332
+        ]
+      }
+    },
+    "curriculum": {
+      "nominal_advantage": {
+        "mean": 0.020833333333333332,
+        "case_bootstrap_95": [
+          0.0,
+          0.0625
+        ]
+      },
+      "push_advantage": {
+        "mean": 0.3958333333333333,
+        "case_bootstrap_95": [
+          0.22916666666666666,
+          0.5625
+        ]
+      },
+      "push_advantage_after_subtracting_zero": {
+        "mean": -0.041666666666666664,
+        "case_bootstrap_95": [
+          -0.14583333333333334,
+          0.0625
+        ]
+      },
+      "additional_advantage_under_push": {
+        "mean": 0.375,
+        "case_bootstrap_95": [
+          0.20833333333333334,
+          0.5416666666666666
+        ]
+      },
+      "additional_advantage_under_push_after_subtracting_zero": {
+        "mean": -0.0625,
+        "case_bootstrap_95": [
+          -0.16666666666666666,
+          0.041666666666666664
+        ]
+      }
+    }
+  },
+  "zero": {
+    "shared_weight_sha256": "af5d57d77db850893bb8c22a10cea9b7f8ee0b47348097f3c4967b79bbbaeef4",
+    "sources": {
+      "residual": {
+        "nominal": {
+          "path": "residual/curriculum/p1/nominal/step_000000000/episodes.json",
+          "sha256": "52be56458301ec21cb61bcfc01f630d4c247b5a1913564f8c1107b8e82483010"
+        },
+        "push960": {
+          "path": "residual/curriculum/p1/push960/step_000000000/episodes.json",
+          "sha256": "4074874322f953d93f0ec89cc63e0a2480825fa677886f4e5bdf6c0fe107aaee"
+        }
+      },
+      "recovery": {
+        "nominal": {
+          "path": "recovery/curriculum/p1/nominal/step_000000000/episodes.json",
+          "sha256": "8463b9b72cbeaf9c4fb336034c0d4b5ca877a3f2a4b9d3188f9a3b30250927ec"
+        },
+        "push960": {
+          "path": "recovery/curriculum/p1/push960/step_000000000/episodes.json",
+          "sha256": "2daa1fb235f419eb350c36d351a9317c6d9aa5f6cb719265efc8a82fc8206f16"
+        }
+      }
+    },
+    "push_advantage": {
+      "mean": 0.4375,
+      "case_bootstrap_95": [
+        0.2708333333333333,
+        0.6041666666666666
+      ]
+    },
+    "additional_advantage_under_push": {
+      "mean": 0.4375,
+      "case_bootstrap_95": [
+        0.2708333333333333,
+        0.6041666666666666
+      ]
+    },
+    "successes": {
+      "residual": {
+        "nominal": 48,
+        "push960": 24
+      },
+      "recovery": {
+        "nominal": 48,
+        "push960": 45
+      }
+    }
+  }
+}

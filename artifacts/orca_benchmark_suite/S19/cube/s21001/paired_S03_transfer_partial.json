@@ -1,0 +1,109 @@
+{
+  "complete": false,
+  "training_seed": 21001,
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "panels": {
+    "X_cuboid/163840": {
+      "complete": false,
+      "case_coverage": {
+        "mapped": 160,
+        "original": 0,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29",
+        "original": null
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 25,
+          "original": 0
+        }
+      }
+    },
+    "X_cuboid/655360": {
+      "complete": false,
+      "case_coverage": {
+        "mapped": 0,
+        "original": 0,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": null,
+        "original": null
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 0,
+          "original": 0
+        }
+      }
+    },
+    "X_sphere/163840": {
+      "complete": false,
+      "case_coverage": {
+        "mapped": 0,
+        "original": 0,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": null,
+        "original": null
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 0,
+          "original": 0
+        }
+      }
+    },
+    "X_sphere/655360": {
+      "complete": false,
+      "case_coverage": {
+        "mapped": 0,
+        "original": 0,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": null,
+        "original": null
+      },
+      "modes": {
+        "evaluation": {
+          "mapped": 0,
+          "original": 0
+        }
+      }
+    },
+    "mechanism/655360": {
+      "complete": false,
+      "case_coverage": {
+        "mapped": 0,
+        "original": 0,
+        "expected": 200
+      },
+      "weights": {
+        "mapped": null,
+        "original": null
+      },
+      "modes": {
+        "nominal_closed": {
+          "mapped": 0,
+          "original": 0
+        },
+        "nominal_replay": {
+          "mapped": 0,
+          "original": 0
+        },
+        "pushed_closed": {
+          "mapped": 0,
+          "original": 0
+        },
+        "pushed_replay": {
+          "mapped": 0,
+          "original": 0
+        }
+      }
+    }
+  }
+}

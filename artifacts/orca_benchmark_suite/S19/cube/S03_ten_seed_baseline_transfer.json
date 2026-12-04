@@ -1,0 +1,538 @@
+{
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010
+  ],
+  "online_steps": [
+    163840,
+    655360
+  ],
+  "within_arm_budget_effects": {
+    "X_cuboid": {
+      "163840/655360": {
+        "original": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "exact_common_initial_qpos": true,
+          "paired_cases": 2000,
+          "before": 472,
+          "after": 308,
+          "gained": 238,
+          "lost": 402,
+          "net_difference": -0.082,
+          "crossed_bootstrap_95": [
+            -0.15150000000000002,
+            -0.013487500000000173
+          ],
+          "gained_by_earlier_outcome": {
+            "hold_under_30s": 234,
+            "invalid_final_frame": 4
+          },
+          "lost_by_later_outcome": {
+            "hold_under_30s": 391,
+            "invalid_final_frame": 11
+          }
+        },
+        "guided": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "exact_common_initial_qpos": true,
+          "paired_cases": 2000,
+          "before": 256,
+          "after": 267,
+          "gained": 267,
+          "lost": 256,
+          "net_difference": 0.0055,
+          "crossed_bootstrap_95": [
+            -0.17350000000000002,
+            0.255
+          ],
+          "gained_by_earlier_outcome": {
+            "hold_under_30s": 267
+          },
+          "lost_by_later_outcome": {
+            "hold_under_30s": 256
+          }
+        },
+        "pure": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "exact_common_initial_qpos": true,
+          "paired_cases": 2000,
+          "before": 842,
+          "after": 1982,
+          "gained": 1148,
+          "lost": 8,
+          "net_difference": 0.57,
+          "crossed_bootstrap_95": [
+            0.31648750000000003,
+            0.8220000000000001
+          ],
+          "gained_by_earlier_outcome": {
+            "hold_under_30s": 1147,
+            "invalid_final_frame": 1
+          },
+          "lost_by_later_outcome": {
+            "hold_under_30s": 8
+          }
+        }
+      }
+    },
+    "X_sphere": {
+      "163840/655360": {
+        "original": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "exact_common_initial_qpos": true,
+          "paired_cases": 2000,
+          "before": 0,
+          "after": 2,
+          "gained": 2,
+          "lost": 0,
+          "net_difference": 0.001,
+          "crossed_bootstrap_95": [
+            0.0,
+            0.004
+          ],
+          "gained_by_earlier_outcome": {
+            "hold_under_30s": 2
+          },
+          "lost_by_later_outcome": {}
+        },
+        "guided": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "exact_common_initial_qpos": true,
+          "paired_cases": 2000,
+          "before": 0,
+          "after": 0,
+          "gained": 0,
+          "lost": 0,
+          "net_difference": 0.0,
+          "crossed_bootstrap_95": [
+            0.0,
+            0.0
+          ],
+          "gained_by_earlier_outcome": {},
+          "lost_by_later_outcome": {}
+        },
+        "pure": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "exact_common_initial_qpos": true,
+          "paired_cases": 2000,
+          "before": 88,
+          "after": 0,
+          "gained": 0,
+          "lost": 88,
+          "net_difference": -0.044,
+          "crossed_bootstrap_95": [
+            -0.141,
+            0.0
+          ],
+          "gained_by_earlier_outcome": {},
+          "lost_by_later_outcome": {
+            "hold_under_30s": 88
+          }
+        }
+      }
+    }
+  },
+  "shape_phase_transitions": {
+    "X_cuboid/655360": {
+      "earlier_to_later": {
+        "original/163840": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "paired_cases": 2000,
+          "before": {
+            "never_acquired": 162,
+            "acquired_under_30s": 1349,
+            "held_30s_failed_strict": 17,
+            "strict_success": 472
+          },
+          "after": {
+            "never_acquired": 551,
+            "acquired_under_30s": 1116,
+            "held_30s_failed_strict": 25,
+            "strict_success": 308
+          },
+          "phase_transition": {
+            "never_acquired": {
+              "never_acquired": 86,
+              "acquired_under_30s": 48,
+              "held_30s_failed_strict": 4,
+              "strict_success": 24
+            },
+            "acquired_under_30s": {
+              "never_acquired": 227,
+              "acquired_under_30s": 902,
+              "held_30s_failed_strict": 10,
+              "strict_success": 210
+            },
+            "held_30s_failed_strict": {
+              "never_acquired": 9,
+              "acquired_under_30s": 4,
+              "held_30s_failed_strict": 0,
+              "strict_success": 4
+            },
+            "strict_success": {
+              "never_acquired": 229,
+              "acquired_under_30s": 162,
+              "held_30s_failed_strict": 11,
+              "strict_success": 70
+            }
+          }
+        },
+        "guided/163840": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "paired_cases": 2000,
+          "before": {
+            "never_acquired": 406,
+            "acquired_under_30s": 1288,
+            "held_30s_failed_strict": 50,
+            "strict_success": 256
+          },
+          "after": {
+            "never_acquired": 1461,
+            "acquired_under_30s": 223,
+            "held_30s_failed_strict": 49,
+            "strict_success": 267
+          },
+          "phase_transition": {
+            "never_acquired": {
+              "never_acquired": 171,
+              "acquired_under_30s": 34,
+              "held_30s_failed_strict": 1,
+              "strict_success": 200
+            },
+            "acquired_under_30s": {
+              "never_acquired": 1023,
+              "acquired_under_30s": 150,
+              "held_30s_failed_strict": 48,
+              "strict_success": 67
+            },
+            "held_30s_failed_strict": {
+              "never_acquired": 49,
+              "acquired_under_30s": 1,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "strict_success": {
+              "never_acquired": 218,
+              "acquired_under_30s": 38,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            }
+          }
+        },
+        "pure/163840": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "paired_cases": 2000,
+          "before": {
+            "never_acquired": 43,
+            "acquired_under_30s": 1114,
+            "held_30s_failed_strict": 1,
+            "strict_success": 842
+          },
+          "after": {
+            "never_acquired": 0,
+            "acquired_under_30s": 18,
+            "held_30s_failed_strict": 0,
+            "strict_success": 1982
+          },
+          "phase_transition": {
+            "never_acquired": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 43
+            },
+            "acquired_under_30s": {
+              "never_acquired": 0,
+              "acquired_under_30s": 10,
+              "held_30s_failed_strict": 0,
+              "strict_success": 1104
+            },
+            "held_30s_failed_strict": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 1
+            },
+            "strict_success": {
+              "never_acquired": 0,
+              "acquired_under_30s": 8,
+              "held_30s_failed_strict": 0,
+              "strict_success": 834
+            }
+          }
+        }
+      }
+    },
+    "X_sphere/655360": {
+      "earlier_to_later": {
+        "original/163840": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "paired_cases": 2000,
+          "before": {
+            "never_acquired": 911,
+            "acquired_under_30s": 1089,
+            "held_30s_failed_strict": 0,
+            "strict_success": 0
+          },
+          "after": {
+            "never_acquired": 205,
+            "acquired_under_30s": 1787,
+            "held_30s_failed_strict": 6,
+            "strict_success": 2
+          },
+          "phase_transition": {
+            "never_acquired": {
+              "never_acquired": 153,
+              "acquired_under_30s": 755,
+              "held_30s_failed_strict": 3,
+              "strict_success": 0
+            },
+            "acquired_under_30s": {
+              "never_acquired": 52,
+              "acquired_under_30s": 1032,
+              "held_30s_failed_strict": 3,
+              "strict_success": 2
+            },
+            "held_30s_failed_strict": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "strict_success": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            }
+          }
+        },
+        "guided/163840": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "paired_cases": 2000,
+          "before": {
+            "never_acquired": 1733,
+            "acquired_under_30s": 267,
+            "held_30s_failed_strict": 0,
+            "strict_success": 0
+          },
+          "after": {
+            "never_acquired": 2000,
+            "acquired_under_30s": 0,
+            "held_30s_failed_strict": 0,
+            "strict_success": 0
+          },
+          "phase_transition": {
+            "never_acquired": {
+              "never_acquired": 1733,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "acquired_under_30s": {
+              "never_acquired": 267,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "held_30s_failed_strict": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "strict_success": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            }
+          }
+        },
+        "pure/163840": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "paired_cases": 2000,
+          "before": {
+            "never_acquired": 711,
+            "acquired_under_30s": 1201,
+            "held_30s_failed_strict": 0,
+            "strict_success": 88
+          },
+          "after": {
+            "never_acquired": 1356,
+            "acquired_under_30s": 644,
+            "held_30s_failed_strict": 0,
+            "strict_success": 0
+          },
+          "phase_transition": {
+            "never_acquired": {
+              "never_acquired": 535,
+              "acquired_under_30s": 176,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "acquired_under_30s": {
+              "never_acquired": 773,
+              "acquired_under_30s": 428,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "held_30s_failed_strict": {
+              "never_acquired": 0,
+              "acquired_under_30s": 0,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            },
+            "strict_success": {
+              "never_acquired": 48,
+              "acquired_under_30s": 40,
+              "held_30s_failed_strict": 0,
+              "strict_success": 0
+            }
+          }
+        }
+      }
+    }
+  }
+}

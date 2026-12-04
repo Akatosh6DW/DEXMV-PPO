@@ -1,0 +1,500 @@
+{
+  "online_steps": 163840,
+  "cases_per_seed": 200,
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010
+  ],
+  "successes": {
+    "B0_nominal/163840": {
+      "recovery_R1": 1889,
+      "original": 1702,
+      "guided": 1612,
+      "pure": 565
+    },
+    "B3_friction/163840": {
+      "recovery_R1": 1999,
+      "original": 1985,
+      "guided": 1972,
+      "pure": 271
+    }
+  },
+  "crossed_comparisons": {
+    "B0_nominal/163840": {
+      "original": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 196,
+              "comparator": 173
+            },
+            "21002": {
+              "recovery": 174,
+              "comparator": 172
+            },
+            "21003": {
+              "recovery": 184,
+              "comparator": 171
+            },
+            "21004": {
+              "recovery": 191,
+              "comparator": 170
+            },
+            "21005": {
+              "recovery": 192,
+              "comparator": 149
+            },
+            "21006": {
+              "recovery": 183,
+              "comparator": 176
+            },
+            "21007": {
+              "recovery": 195,
+              "comparator": 160
+            },
+            "21008": {
+              "recovery": 196,
+              "comparator": 192
+            },
+            "21009": {
+              "recovery": 183,
+              "comparator": 162
+            },
+            "21010": {
+              "recovery": 195,
+              "comparator": 177
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.0935,
+          "crossed_bootstrap_95": [
+            0.0494875,
+            0.14350000000000002
+          ],
+          "seed_test_p": 0.001953125
+        }
+      },
+      "guided": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 196,
+              "comparator": 199
+            },
+            "21002": {
+              "recovery": 174,
+              "comparator": 197
+            },
+            "21003": {
+              "recovery": 184,
+              "comparator": 199
+            },
+            "21004": {
+              "recovery": 191,
+              "comparator": 88
+            },
+            "21005": {
+              "recovery": 192,
+              "comparator": 142
+            },
+            "21006": {
+              "recovery": 183,
+              "comparator": 200
+            },
+            "21007": {
+              "recovery": 195,
+              "comparator": 132
+            },
+            "21008": {
+              "recovery": 196,
+              "comparator": 108
+            },
+            "21009": {
+              "recovery": 183,
+              "comparator": 149
+            },
+            "21010": {
+              "recovery": 195,
+              "comparator": 198
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.1385,
+          "crossed_bootstrap_95": [
+            0.0034875000000000006,
+            0.281
+          ],
+          "seed_test_p": 0.099609375
+        }
+      },
+      "pure": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 196,
+              "comparator": 134
+            },
+            "21002": {
+              "recovery": 174,
+              "comparator": 36
+            },
+            "21003": {
+              "recovery": 184,
+              "comparator": 0
+            },
+            "21004": {
+              "recovery": 191,
+              "comparator": 75
+            },
+            "21005": {
+              "recovery": 192,
+              "comparator": 0
+            },
+            "21006": {
+              "recovery": 183,
+              "comparator": 0
+            },
+            "21007": {
+              "recovery": 195,
+              "comparator": 70
+            },
+            "21008": {
+              "recovery": 196,
+              "comparator": 54
+            },
+            "21009": {
+              "recovery": 183,
+              "comparator": 57
+            },
+            "21010": {
+              "recovery": 195,
+              "comparator": 139
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.662,
+          "crossed_bootstrap_95": [
+            0.519,
+            0.8020125
+          ],
+          "seed_test_p": 0.001953125
+        }
+      }
+    },
+    "B3_friction/163840": {
+      "original": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21002": {
+              "recovery": 200,
+              "comparator": 197
+            },
+            "21003": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21004": {
+              "recovery": 200,
+              "comparator": 194
+            },
+            "21005": {
+              "recovery": 200,
+              "comparator": 197
+            },
+            "21006": {
+              "recovery": 200,
+              "comparator": 199
+            },
+            "21007": {
+              "recovery": 200,
+              "comparator": 199
+            },
+            "21008": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21009": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21010": {
+              "recovery": 199,
+              "comparator": 199
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.007,
+          "crossed_bootstrap_95": [
+            0.0005,
+            0.016
+          ],
+          "seed_test_p": 0.0625
+        }
+      },
+      "guided": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 200,
+              "comparator": 197
+            },
+            "21002": {
+              "recovery": 200,
+              "comparator": 199
+            },
+            "21003": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21004": {
+              "recovery": 200,
+              "comparator": 196
+            },
+            "21005": {
+              "recovery": 200,
+              "comparator": 198
+            },
+            "21006": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21007": {
+              "recovery": 200,
+              "comparator": 197
+            },
+            "21008": {
+              "recovery": 200,
+              "comparator": 193
+            },
+            "21009": {
+              "recovery": 200,
+              "comparator": 199
+            },
+            "21010": {
+              "recovery": 199,
+              "comparator": 193
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.0135,
+          "crossed_bootstrap_95": [
+            0.004987500000000003,
+            0.025
+          ],
+          "seed_test_p": 0.0078125
+        }
+      },
+      "pure": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 200,
+              "comparator": 37
+            },
+            "21002": {
+              "recovery": 200,
+              "comparator": 32
+            },
+            "21003": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21004": {
+              "recovery": 200,
+              "comparator": 26
+            },
+            "21005": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21006": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21007": {
+              "recovery": 200,
+              "comparator": 80
+            },
+            "21008": {
+              "recovery": 200,
+              "comparator": 49
+            },
+            "21009": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21010": {
+              "recovery": 199,
+              "comparator": 47
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.864,
+          "crossed_bootstrap_95": [
+            0.7794875,
+            0.9440000000000002
+          ],
+          "seed_test_p": 0.001953125
+        }
+      }
+    }
+  },
+  "relative_change_from_nominal": {
+    "B3_friction/163840": {
+      "original": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "difference": -0.0865,
+        "cases_per_training_seed": 200,
+        "crossed_bootstrap_95": [
+          -0.137,
+          -0.0415
+        ]
+      },
+      "guided": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "difference": -0.125,
+        "cases_per_training_seed": 200,
+        "crossed_bootstrap_95": [
+          -0.2635125,
+          0.0075
+        ]
+      },
+      "pure": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "difference": 0.202,
+        "cases_per_training_seed": 200,
+        "crossed_bootstrap_95": [
+          0.0874875,
+          0.328
+        ]
+      }
+    }
+  },
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c"
+}

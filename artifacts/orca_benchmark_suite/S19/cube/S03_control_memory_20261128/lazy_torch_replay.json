@@ -1,0 +1,30 @@
+{
+  "package_sha256": "ddac44d5864294856a4fbe85c94f3fb3517decca3e6cd3669631a4b5560d3434",
+  "exact_match": true,
+  "torch_loaded": false,
+  "arm": "recovery_R1",
+  "condition": "B1_position",
+  "online_steps": 655360,
+  "cases": 40,
+  "batches": [
+    {
+      "first_seed": 71000,
+      "source_job_sha256": "b90f67437be3fb912528a1fe4396eb1500a16055c9e17ee60b032299a2f80a11",
+      "evidence": [
+        "initial_states.npz",
+        "preview_trajectories.npz"
+      ],
+      "archived_sec": 12.798510202992475,
+      "reused_sec": 12.795163913979195
+    },
+    {
+      "first_seed": 71020,
+      "source_job_sha256": "b7b2695973aa1b4c991304f3f4c50c7086ca6b6c45fe3e7965f85eae1d8dc249",
+      "evidence": [
+        "initial_states.npz"
+      ],
+      "archived_sec": 9.997286503989017,
+      "reused_sec": 9.864778051996836
+    }
+  ]
+}

@@ -1,0 +1,175 @@
+{
+  "compares_checkpoints_selected_on_development": true,
+  "benchmarks": {
+    "B0_nominal": {
+      "arms": {
+        "recovery_R1": {
+          "step": 20480,
+          "success30": 3,
+          "cases": 64,
+          "mean_hold_sec": 10.67265634983778,
+          "sha256": "71022cac0cf4ceb2983cb2e6accabdcf847500230cb5fda9580b450c08bdb628"
+        },
+        "original": {
+          "step": 61440,
+          "success30": 46,
+          "cases": 64,
+          "mean_hold_sec": 30.921874672174454,
+          "sha256": "e551b6b0028124bfb570a87d1f34626bc195e2c33ca4494dd4ee235ed5886179"
+        }
+      },
+      "paired": {
+        "cases": 64,
+        "net_difference": -0.671875,
+        "gained": 0,
+        "lost": 43,
+        "case_bootstrap_95": [
+          -0.78125,
+          -0.546875
+        ]
+      }
+    },
+    "B1_position": {
+      "arms": {
+        "recovery_R1": {
+          "step": 20480,
+          "success30": 3,
+          "cases": 32,
+          "mean_hold_sec": 9.293749986216426,
+          "sha256": "7256f57780a610ac01f82ae1da6accb87b32ddba66f6bf760527471e8920e6a3"
+        },
+        "original": {
+          "step": 61440,
+          "success30": 17,
+          "cases": 32,
+          "mean_hold_sec": 20.76406228542328,
+          "sha256": "857f3d422a0ed842ab365ad5853276a4b9dfded275c7c68eac997ba8b6e776b1"
+        }
+      },
+      "paired": {
+        "cases": 32,
+        "net_difference": -0.4375,
+        "gained": 3,
+        "lost": 17,
+        "case_bootstrap_95": [
+          -0.65625,
+          -0.21875
+        ]
+      }
+    },
+    "B2_yaw": {
+      "arms": {
+        "recovery_R1": {
+          "step": 20480,
+          "success30": 3,
+          "cases": 32,
+          "mean_hold_sec": 12.423437550663948,
+          "sha256": "1454b3309795de8ef3a40af68f94a2fd4a149a930d1c17adc2857781f8eab89d"
+        },
+        "original": {
+          "step": 61440,
+          "success30": 21,
+          "cases": 32,
+          "mean_hold_sec": 27.751562118530273,
+          "sha256": "8d3056dc9dc3aeebcda9b1801c080d38c4db9834f99b4fb8afcceae4131277f2"
+        }
+      },
+      "paired": {
+        "cases": 32,
+        "net_difference": -0.5625,
+        "gained": 2,
+        "lost": 20,
+        "case_bootstrap_95": [
+          -0.75,
+          -0.34375
+        ]
+      }
+    },
+    "B3_friction": {
+      "arms": {
+        "recovery_R1": {
+          "step": 20480,
+          "success30": 0,
+          "cases": 32,
+          "mean_hold_sec": 0.0,
+          "sha256": "267d08d81c63ee67877394e4652da8974cd8848762df9a4178eeed1753bd3400"
+        },
+        "original": {
+          "step": 61440,
+          "success30": 0,
+          "cases": 32,
+          "mean_hold_sec": 0.0,
+          "sha256": "e174bcb34521b8062c31c1de660e0d0ec9edf8b9bdbc621a13f4999d422dee26"
+        }
+      },
+      "paired": {
+        "cases": 32,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "B4_mass": {
+      "arms": {
+        "recovery_R1": {
+          "step": 20480,
+          "success30": 0,
+          "cases": 32,
+          "mean_hold_sec": 9.61562517285347,
+          "sha256": "936361b4526ed6ecded73acc2a9fdff33d48d51fb4131a7bff9fd192df1703bf"
+        },
+        "original": {
+          "step": 61440,
+          "success30": 0,
+          "cases": 32,
+          "mean_hold_sec": 17.393750250339508,
+          "sha256": "b32a07845f05c6d79ffaf1e3ccc0d97fe284da18607d89ea98fd766786ebbbb2"
+        }
+      },
+      "paired": {
+        "cases": 32,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "B5_push": {
+      "arms": {
+        "recovery_R1": {
+          "step": 20480,
+          "success30": 1,
+          "cases": 32,
+          "mean_hold_sec": 11.079687610268593,
+          "sha256": "9050b669d6050ff68d5a39631389d9bea30f73a988342970bc14b9502fd0b7e6",
+          "clean_recovery": 1
+        },
+        "original": {
+          "step": 61440,
+          "success30": 23,
+          "cases": 32,
+          "mean_hold_sec": 29.9046870470047,
+          "sha256": "9ee00dbd907419b9921b7b29256ac47c1715ff6c3c8c1a9d9a136ea12f8857ba",
+          "clean_recovery": 23
+        }
+      },
+      "paired": {
+        "cases": 32,
+        "net_difference": -0.6875,
+        "gained": 0,
+        "lost": 22,
+        "case_bootstrap_95": [
+          -0.84375,
+          -0.53125
+        ]
+      }
+    }
+  }
+}

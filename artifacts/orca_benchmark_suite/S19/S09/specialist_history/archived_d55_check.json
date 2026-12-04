@@ -1,0 +1,80 @@
+{
+  "seeds": [
+    130024,
+    130025,
+    130026,
+    130027,
+    130028,
+    130029,
+    130030,
+    130031
+  ],
+  "source_checkpoint_sha256": "76abebdb3faebfd1d63ff40a38153a24c2b86a5af0b58d6756244abd5cdd0459",
+  "native_audit_sha256": "89352625dd889e864af6adfd9fc523511747deb1aeefc8788167340772352de8",
+  "trajectories_sha256": "665990d97f4879d910c76c2b339b5b9470c4c4d6ea0c0ad7118014ef423a4e91",
+  "exact_e105_fields": true,
+  "policy_updates": 0,
+  "case": {
+    "seed": 130027,
+    "success30": false,
+    "success15": false,
+    "hold_sec": 5.950000286102295,
+    "final_valid": false,
+    "duration_sec": 37.75,
+    "initial_penetration_m": 0.0,
+    "max_released_penetration_m": 0.014763855375349522,
+    "forbidden": false,
+    "released_rope_force_n": 0.0,
+    "peak_force_n": 224.09368896484375,
+    "residual_rms_rad": 0.0,
+    "selected_reference": 2,
+    "failure_gates": {
+      "success30": false,
+      "active_duration_sec": 37.75,
+      "best_hold_sec": 5.950000286102295,
+      "released_invalid_sec": 27.25,
+      "valid_streak_breaks": 3,
+      "valid_reconstruction_disagreement_frames": 0,
+      "unreconstructed_breaks": 0,
+      "invalid_seconds_by_gate": {
+        "thumb_load_le_0_02n": 0.25,
+        "opposing_load_le_0_02n": 24.700000000000003,
+        "height_loss_ge_15mm": 0.15000000000000002,
+        "penetration_gt_3mm": 2.5500000000000003,
+        "forbidden_contact": 0.0,
+        "initial_penetration_gt_1mm": 0.0,
+        "rope_force_nonzero": 0.0,
+        "no_longer_alive": 0.05
+      },
+      "break_events_by_gate": {
+        "thumb_load_le_0_02n": 1,
+        "opposing_load_le_0_02n": 1,
+        "height_loss_ge_15mm": 0,
+        "penetration_gt_3mm": 2,
+        "forbidden_contact": 0,
+        "initial_penetration_gt_1mm": 0,
+        "rope_force_nonzero": 0,
+        "no_longer_alive": 0
+      },
+      "max_released_height_loss_m": 0.06752234697341919,
+      "max_released_depth_m": 0.014763855375349522,
+      "ever_released_forbidden": false
+    },
+    "effective_target_residual_rms_rad": 0.0,
+    "max_effective_target_residual_rad": 0.0,
+    "valid_streak_break_events": 3,
+    "total_valid_grasp_sec": 7.5,
+    "max_all_penetration_m": 0.014763855375349522,
+    "max_pre_release_penetration_m": 0.001964583992958069,
+    "peak_pre_release_force_n": 28.748180389404297,
+    "peak_released_force_n": 224.09368896484375,
+    "p95_released_control_peak_force_n": 54.64371109008789,
+    "pre_release_forbidden_contact": false,
+    "valid_contact_load_below_0_2n_fraction": 0.0,
+    "success30_all_depth_le_3mm": false
+  },
+  "peak_force_interval_end_s": 3.6500000000000004,
+  "released_max_depth_interval_ends_s": [
+    3.6500000000000004
+  ]
+}

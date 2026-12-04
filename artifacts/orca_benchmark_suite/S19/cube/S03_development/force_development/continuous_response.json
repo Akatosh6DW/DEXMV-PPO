@@ -1,0 +1,254 @@
+{
+  "scope": "S03 zero-residual force calibration, matched pre-push poses within each reference",
+  "independent_training_seeds": 0,
+  "calibration_cases": [
+    62000,
+    62001,
+    62002,
+    62003,
+    62004,
+    62005,
+    62006,
+    62007,
+    62008,
+    62009,
+    62010,
+    62011,
+    62012,
+    62013,
+    62014,
+    62015
+  ],
+  "frames": [
+    200,
+    223
+  ],
+  "calibration_sha256": "a02657926b10cc8045a07ca14466536375c13435f3c47795cf1822d382690a17",
+  "frozen_test_force_n": 0.15,
+  "forces": {
+    "0.15": {
+      "forces_by_arm": {
+        "original": {
+          "preview_peak_xy_excursion_mm": [
+            0.7754857540130615,
+            0.3231680989265442,
+            0.3251402974128723,
+            0.3730572462081909
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 0.3490987718105316,
+            "minimum": 0.3231680989265442,
+            "maximum": 0.7754857540130615
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 11,
+          "config_sha256": "df21143bf175686225eeb4e157589c704f03e4583b62934e211e56dee29f2661",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "20cc4865fa98f1760b89611ab8bf757561bd2ab829402ce3cb175ca18352f60e",
+          "previews_sha256": "598f71de091e185bb88f24944013c9ea376a304f6ddcb29e9d0d9039990a9985"
+        },
+        "recovery_R1": {
+          "preview_peak_xy_excursion_mm": [
+            0.7450904250144958,
+            0.3487113416194916,
+            0.4542052149772644,
+            0.3311462998390198
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 0.4014582633972168,
+            "minimum": 0.3311462998390198,
+            "maximum": 0.7450904250144958
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 13,
+          "config_sha256": "4838be8ac6777ce8316a67f543205951e41cb112ca25ba00ea6e8560a9916d48",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "b2a40e0c0d054bcf4992bc2c9b98557910294d8d425dc6a18936040942c04bb2",
+          "previews_sha256": "964503e8ed834ef22e87ab05e8d139dfa0a590bf9fedc1fcf9e0258e4f78f865"
+        }
+      },
+      "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+      "preview_cases": [
+        62000,
+        62001,
+        62002,
+        62003
+      ],
+      "recovery_minus_original_excursion_mm": {
+        "median": -0.002426043152809143,
+        "minimum": -0.04191094636917114,
+        "maximum": 0.1290649175643921
+      }
+    },
+    "0.3": {
+      "forces_by_arm": {
+        "original": {
+          "preview_peak_xy_excursion_mm": [
+            0.9546913504600525,
+            0.7007659673690796,
+            0.6947763562202454,
+            0.7511267066001892
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 0.725946307182312,
+            "minimum": 0.6947763562202454,
+            "maximum": 0.9546913504600525
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 11,
+          "config_sha256": "0b891ef5c4044dbd180d01b3720310241b091a0ddb46670147ced7411d856149",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "5e94f8fe9a034aaaea6d39897b67c7db79c75d901240a0df1890d913030ed80f",
+          "previews_sha256": "eadf8058a787bcf9065821f22ef6da7b2984f090e03eb10e35469a6498bcd88c"
+        },
+        "recovery_R1": {
+          "preview_peak_xy_excursion_mm": [
+            0.9247363209724426,
+            0.7276644110679626,
+            0.7822849154472351,
+            0.7047231793403625
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 0.7549746632575989,
+            "minimum": 0.7047231793403625,
+            "maximum": 0.9247363209724426
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 12,
+          "config_sha256": "583dadd964ee247803dc139c3b62650e4535b9708022e3951f7d54332277233e",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "69d25b1bc7e31a313c660f51db12acae963e7283ce0ed2c6bcd6e727bc60ffe8",
+          "previews_sha256": "962956df51712206765c0796accdc1f0d47236bba497e7f7cfde3891886237a0"
+        }
+      },
+      "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+      "preview_cases": [
+        62000,
+        62001,
+        62002,
+        62003
+      ],
+      "recovery_minus_original_excursion_mm": {
+        "median": -0.0015282928943634033,
+        "minimum": -0.04640352725982666,
+        "maximum": 0.08750855922698975
+      }
+    },
+    "0.6": {
+      "forces_by_arm": {
+        "original": {
+          "preview_peak_xy_excursion_mm": [
+            1.5329443216323853,
+            1.4560199975967407,
+            1.4343218803405762,
+            1.5029807090759277
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 1.4795002937316895,
+            "minimum": 1.4343218803405762,
+            "maximum": 1.5329443216323853
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 11,
+          "config_sha256": "7333d52a83ffc9e2ad1dc44082032c04a138b9676c9df5ea813b7376393c2a4a",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "9e5d30225481895ee6b041bbd9227a1fc0ce9419df235ca03394cd59fc526ee6",
+          "previews_sha256": "2911a65965d7b81a33a0ddbbf9e89127a381cb8e7fab1046c05431dbbf80c626"
+        },
+        "recovery_R1": {
+          "preview_peak_xy_excursion_mm": [
+            1.535457730293274,
+            1.48482084274292,
+            1.513572335243225,
+            1.4542232751846313
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 1.4991965293884277,
+            "minimum": 1.4542232751846313,
+            "maximum": 1.535457730293274
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 12,
+          "config_sha256": "1741566c6ef0761e747dcf0ca02cdb481c3626f2c3568c70d15f0b7aa9f4d72a",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "f35cb9842c0f406a30fe2e5f6e410947be92e1dc73681c3b9b6644a820c598ff",
+          "previews_sha256": "b4174c9178f9a0d58c86ac675c78f0f040e0074fdec78841c4ff155e530716d1"
+        }
+      },
+      "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+      "preview_cases": [
+        62000,
+        62001,
+        62002,
+        62003
+      ],
+      "recovery_minus_original_excursion_mm": {
+        "median": 0.015657126903533936,
+        "minimum": -0.04875743389129639,
+        "maximum": 0.07925045490264893
+      }
+    },
+    "1.2": {
+      "forces_by_arm": {
+        "original": {
+          "preview_peak_xy_excursion_mm": [
+            2.95869517326355,
+            2.978482246398926,
+            2.923741340637207,
+            3.023733139038086
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 2.9685888290405273,
+            "minimum": 2.923741340637207,
+            "maximum": 3.023733139038086
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 12,
+          "config_sha256": "1556db09fc82f21211f8402c184979814358112711ce5331d30e6a3ffc0518ef",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "6ac9d5308c7b32f03b5acc5d3cc88505a9562042b09a5a9b72d45d4c70c70aec",
+          "previews_sha256": "2377dcb8b2f6e8ae5075b28afee94521d7d3a39c6d28af7c54e10b82429d9575"
+        },
+        "recovery_R1": {
+          "preview_peak_xy_excursion_mm": [
+            2.9694302082061768,
+            3.0075132846832275,
+            2.9755797386169434,
+            2.968665599822998
+          ],
+          "preview_excursion_summary_mm": {
+            "median": 2.9725050926208496,
+            "minimum": 2.968665599822998,
+            "maximum": 3.0075132846832275
+          },
+          "effective_residual_max_rad": 1.1920928955078125e-07,
+          "pre_and_post_valid": 16,
+          "strict_success": 12,
+          "config_sha256": "02c67fbd45fc7b3913e33deea03413c187d53271576e5004fe3a64532d75d6f9",
+          "initial_states_sha256": "35a4ce445d7a03528fc46085bea01725e38542c609dbadc351fe374c3e5a5659",
+          "episodes_sha256": "e7ba4db655289ae71da7edaa996d9af7255931dd20cd21bb5b92644f3183624f",
+          "previews_sha256": "a84ca8f61560a15ee726b1918cc3cf95bc9e0caa8f9f8e8646f2df24794b4acc"
+        }
+      },
+      "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+      "preview_cases": [
+        62000,
+        62001,
+        62002,
+        62003
+      ],
+      "recovery_minus_original_excursion_mm": {
+        "median": 0.019883036613464355,
+        "minimum": -0.05506753921508789,
+        "maximum": 0.05183839797973633
+      }
+    }
+  }
+}

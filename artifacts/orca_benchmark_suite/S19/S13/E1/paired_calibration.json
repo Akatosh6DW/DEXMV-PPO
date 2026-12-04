@@ -1,0 +1,1929 @@
+{
+  "scope": "paired calibration seeds; development only",
+  "cases_per_group": 4,
+  "physical_episode_commits": 112,
+  "groups": {
+    "noise": [
+      {
+        "task": "S07",
+        "method": "bc",
+        "std": "0.0",
+        "identities_sha256": {
+          "historical": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97",
+          "rerun": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 2,
+            "hold_under_30_seconds": 2,
+            "final_frame_invalid": 2,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 2,
+            "hold_under_30_seconds": 2,
+            "final_frame_invalid": 2,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "bc",
+        "std": "0.01",
+        "identities_sha256": {
+          "historical": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97",
+          "rerun": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 2,
+            "hold_under_30_seconds": 2,
+            "final_frame_invalid": 2,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 2,
+            "hold_under_30_seconds": 2,
+            "final_frame_invalid": 2,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "bc",
+        "std": "0.03",
+        "identities_sha256": {
+          "historical": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97",
+          "rerun": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 1,
+            "rerun": 1,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 1,
+            "rerun": 1,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "bc",
+        "std": "0.1",
+        "identities_sha256": {
+          "historical": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97",
+          "rerun": "4fb55dc5d323db44eab2976e9c12ed2fcf62f17520af1f55bcd63de74f060a97"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "residual",
+        "std": "0.0",
+        "identities_sha256": {
+          "historical": "ea82fa6107722514ee377e6b897bf129753f12acceb05efb06e718b942c16373",
+          "rerun": "a3bb06e223362fc8d14f12476bb7bff4151599200c33d69bec53e85adc0dec98"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "residual",
+        "std": "0.01",
+        "identities_sha256": {
+          "historical": "ea82fa6107722514ee377e6b897bf129753f12acceb05efb06e718b942c16373",
+          "rerun": "a3bb06e223362fc8d14f12476bb7bff4151599200c33d69bec53e85adc0dec98"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 4,
+            "gained_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 2,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "residual",
+        "std": "0.03",
+        "identities_sha256": {
+          "historical": "ea82fa6107722514ee377e6b897bf129753f12acceb05efb06e718b942c16373",
+          "rerun": "a3bb06e223362fc8d14f12476bb7bff4151599200c33d69bec53e85adc0dec98"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 3,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 1,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002
+            ]
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 1,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002
+            ]
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 1,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002
+            ]
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 4,
+            "gained_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 3,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 1,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 2,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "method": "residual",
+        "std": "0.1",
+        "identities_sha256": {
+          "historical": "ea82fa6107722514ee377e6b897bf129753f12acceb05efb06e718b942c16373",
+          "rerun": "a3bb06e223362fc8d14f12476bb7bff4151599200c33d69bec53e85adc0dec98"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 3,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 3,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "post_event_success": {
+            "historical": 3,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "maintained": {
+            "historical": 3,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "dropped": {
+            "historical": 1,
+            "rerun": 2,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 3,
+            "hold_under_30_seconds": 1,
+            "final_frame_invalid": 1,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "bc",
+        "std": "0.0",
+        "identities_sha256": {
+          "historical": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf",
+          "rerun": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "bc",
+        "std": "0.01",
+        "identities_sha256": {
+          "historical": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf",
+          "rerun": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 3,
+            "hold_under_30_seconds": 1,
+            "final_frame_invalid": 1,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "bc",
+        "std": "0.03",
+        "identities_sha256": {
+          "historical": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf",
+          "rerun": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 3,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 3,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132003
+            ]
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "bc",
+        "std": "0.1",
+        "identities_sha256": {
+          "historical": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf",
+          "rerun": "53b68a76219948aedca591e7ed0989057724c6ef3ab8ceeb38f9b5d2155fafbf"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 0,
+            "rerun": 1,
+            "gained_seeds": [
+              132002
+            ],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 4,
+            "rerun": 3,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132001
+            ]
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "residual",
+        "std": "0.0",
+        "identities_sha256": {
+          "historical": "f8b2912411832181273283f2a455de8c16721198fa6d0585698dccf1a4904655",
+          "rerun": "da5749c886fd418bf2686a96132aba3bd21e1767a42f11629252b51358119f01"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "residual",
+        "std": "0.01",
+        "identities_sha256": {
+          "historical": "f8b2912411832181273283f2a455de8c16721198fa6d0585698dccf1a4904655",
+          "rerun": "da5749c886fd418bf2686a96132aba3bd21e1767a42f11629252b51358119f01"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132003
+            ],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132003
+            ],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132003
+            ],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132003
+            ],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 3,
+            "hold_under_30_seconds": 1,
+            "final_frame_invalid": 1,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "residual",
+        "std": "0.03",
+        "identities_sha256": {
+          "historical": "f8b2912411832181273283f2a455de8c16721198fa6d0585698dccf1a4904655",
+          "rerun": "da5749c886fd418bf2686a96132aba3bd21e1767a42f11629252b51358119f01"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "method": "residual",
+        "std": "0.1",
+        "identities_sha256": {
+          "historical": "f8b2912411832181273283f2a455de8c16721198fa6d0585698dccf1a4904655",
+          "rerun": "da5749c886fd418bf2686a96132aba3bd21e1767a42f11629252b51358119f01"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 3,
+            "hold_under_30_seconds": 1,
+            "final_frame_invalid": 1,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      }
+    ],
+    "disturbance": [
+      {
+        "task": "S07",
+        "disturbance_id": "nominal",
+        "identities_sha256": {
+          "historical": "ea82fa6107722514ee377e6b897bf129753f12acceb05efb06e718b942c16373",
+          "rerun": "a3bb06e223362fc8d14f12476bb7bff4151599200c33d69bec53e85adc0dec98"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "disturbance_id": "friction_0.6",
+        "identities_sha256": {
+          "historical": "40bf1b2a57d184b0a51aa83b5f12fc45f6d96a54f989927c751258afe9f7f79d",
+          "rerun": "2357053bd0d4c2ad730c5365a5d084dbf670961630788bc4dcbf42ab2519a8bd"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "post_event_success": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "maintained": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "dropped": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 1,
+            "hold_under_30_seconds": 3,
+            "final_frame_invalid": 3,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "disturbance_id": "friction_0.8",
+        "identities_sha256": {
+          "historical": "51298cd22858f133e8ecc7c312725a86667b9ac7818a73b7cc612bb77a4e1804",
+          "rerun": "ee41f3fe0f449429de5007a9647da9fcd8b8cd2776f3c5b08d5111e614754e6e"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "post_event_success": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "maintained": {
+            "historical": 1,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000
+            ]
+          },
+          "dropped": {
+            "historical": 3,
+            "rerun": 4,
+            "gained_seeds": [
+              132000
+            ],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 1,
+            "hold_under_30_seconds": 3,
+            "final_frame_invalid": 3,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "disturbance_id": "push_0.15",
+        "identities_sha256": {
+          "historical": "26264d750a78ac02d9805f259f096855886b2d07bd9e561c0538bc57417b9cac",
+          "rerun": "edd3776db5a12b08db786a366760221e300e2c1ce07f6c12b39f8e21a779705f"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "disturbance_id": "push_0.3",
+        "identities_sha256": {
+          "historical": "efc0f335499faab030820ac4d0471dcd442ccf79e432f5a5f5ac11c5e6b7dde0",
+          "rerun": "a744802a72455eafd323c3cb0b937ac883a289581c82ca9eaad5d03cc3539022"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "disturbance_id": "push_0.6",
+        "identities_sha256": {
+          "historical": "dcb525de0cd75349a8594569ff2935a950bd1385804993280362e229c446547c",
+          "rerun": "56ee3407c15ce2f6951a6dbae1063892ec999a171b59eb7d187e6b14f88a3c23"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132001,
+              132002,
+              132003
+            ]
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 1,
+            "force_applied": 4,
+            "full_force_window": 4
+          }
+        }
+      },
+      {
+        "task": "S07",
+        "disturbance_id": "mass_2",
+        "identities_sha256": {
+          "historical": "8c25b9378b94af3c08ceea42641aea3ed83c8a42bb214fed180177205b38bc59",
+          "rerun": "a03e149adc55e98442c26fb2ed3d763bff9e6c3bb57f99b2f67d76707bad0dae"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 3,
+            "rerun": 2,
+            "gained_seeds": [
+              132002
+            ],
+            "lost_seeds": [
+              132000,
+              132003
+            ]
+          },
+          "post_event_success": {
+            "historical": 3,
+            "rerun": 1,
+            "gained_seeds": [],
+            "lost_seeds": [
+              132000,
+              132003
+            ]
+          },
+          "maintained": {
+            "historical": 3,
+            "rerun": 2,
+            "gained_seeds": [
+              132002
+            ],
+            "lost_seeds": [
+              132000,
+              132003
+            ]
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 3,
+            "gained_seeds": [
+              132000,
+              132002,
+              132003
+            ],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 0,
+            "hold_under_30_seconds": 4,
+            "final_frame_invalid": 4,
+            "release_quality_failure": 1,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "nominal",
+        "identities_sha256": {
+          "historical": "f8b2912411832181273283f2a455de8c16721198fa6d0585698dccf1a4904655",
+          "rerun": "da5749c886fd418bf2686a96132aba3bd21e1767a42f11629252b51358119f01"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "friction_0.6",
+        "identities_sha256": {
+          "historical": "b8df6a0c01dd93c6585ce871fe7077ea21b3c6141b1a3770217892475a2800c0",
+          "rerun": "97ec39ddba4eb800bf956ade407bb72e25a29754f56202a1b15337882b058251"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 2,
+            "rerun": 2,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 2,
+            "hold_under_30_seconds": 2,
+            "final_frame_invalid": 2,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 2,
+            "hold_under_30_seconds": 2,
+            "final_frame_invalid": 2,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "friction_0.8",
+        "identities_sha256": {
+          "historical": "744b2c842c6db7ac29a29d442973dceb3786b250823a975008965b453c3084f6",
+          "rerun": "290a18a3700d780ab1ebc5b6b00bcafdfea5264f1c449c2b775128fedc4d8bc3"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "push_0.15",
+        "identities_sha256": {
+          "historical": "5b417d474cf069f959af8977782e5d8f9b99a56035f1fd0edb4543db4d2e5a37",
+          "rerun": "46d111058dd7612778deffd25f171cf3015b0fd87cca01b7cf79802ab3d2ef36"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "push_0.3",
+        "identities_sha256": {
+          "historical": "35636237ca11cc1f7c7c40a5cc5b05c2033cf58bde3325392e5c32ba44860154",
+          "rerun": "ee3c854965c0f042894b1aeba3eb59cee202b62cdff7d72e33dc103fbe87ed11"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "push_0.6",
+        "identities_sha256": {
+          "historical": "a3498e57fc1015305fa179c3747a5da9c0ed8eefafb4d25e39a71733b0c1b2f0",
+          "rerun": "563e6e63630f8ef45f072aec34dd6a7a20987a2718b40a1c007ee404845680df"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 4,
+            "full_force_window": 4
+          }
+        }
+      },
+      {
+        "task": "S08",
+        "disturbance_id": "mass_2",
+        "identities_sha256": {
+          "historical": "e83852862d6eb4b7c8f5965883a435d603d3404d3c9e34528d20cd81a8718de7",
+          "rerun": "750e097a397a9b933166349f17af493f5f6f3c7110722e75798dc6ce2958ccd7"
+        },
+        "outcomes": {
+          "episode_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "pre_event_valid": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "post_event_success": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "maintained": {
+            "historical": 4,
+            "rerun": 4,
+            "gained_seeds": [],
+            "lost_seeds": []
+          },
+          "dropped": {
+            "historical": 0,
+            "rerun": 0,
+            "gained_seeds": [],
+            "lost_seeds": []
+          }
+        },
+        "trace_checks": {
+          "historical": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          },
+          "rerun": {
+            "passed": 4,
+            "hold_under_30_seconds": 0,
+            "final_frame_invalid": 0,
+            "release_quality_failure": 0,
+            "force_applied": 0,
+            "full_force_window": 0
+          }
+        }
+      }
+    ]
+  },
+  "sources": {
+    "noise": {
+      "historical": "a3c7149e68fe44409c63928e55699e65ed8d82181b3442bb6bf3c8988fa5ab27",
+      "rerun": "97a01a2179e70ca29b4fc2b750946dbcf3e20e64968deb36546deb8ca5390bd2"
+    },
+    "disturbance": {
+      "historical": "bb13b5eed865ca9059976576aeeef43eac4108245769fa54f6e4de9e0853a16b",
+      "rerun": "0bf4de06dd7a51aa842a366bf08f09c104e0a65b98d41422568f145bbe1d0e38"
+    }
+  }
+}

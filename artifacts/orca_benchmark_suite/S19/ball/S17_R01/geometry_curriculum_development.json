@@ -1,0 +1,602 @@
+{
+  "complete": true,
+  "expected_modes": [
+    "original",
+    "recovery"
+  ],
+  "development_seeds": [
+    171000,
+    171001,
+    171002,
+    171003,
+    171004,
+    171005,
+    171006,
+    171007
+  ],
+  "threshold": 0.75,
+  "comparisons": {
+    "original": {
+      "budgets": [
+        0,
+        72,
+        144,
+        216,
+        288
+      ],
+      "training_seed": 501,
+      "curves": {
+        "nominal_delivery": {
+          "direct": {
+            "counts": [
+              0,
+              0,
+              8,
+              6,
+              7
+            ],
+            "first": 0.0,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 144,
+            "first_confirmed_step": 144,
+            "first_threshold_step": 144,
+            "sustained_onset_step": 144,
+            "confirmation_step": 216,
+            "n_checkpoints": 5,
+            "auc": 0.546875
+          },
+          "course": {
+            "counts": [
+              0,
+              1,
+              6,
+              7,
+              5
+            ],
+            "first": 0.0,
+            "last": 0.625,
+            "max": 0.875,
+            "best_step": 216,
+            "first_confirmed_step": 144,
+            "first_threshold_step": 144,
+            "sustained_onset_step": 144,
+            "confirmation_step": 216,
+            "n_checkpoints": 5,
+            "auc": 0.515625
+          },
+          "course_minus_direct_auc": -0.03125,
+          "checkpoints": {
+            "0": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "72": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 1,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.375
+              ]
+            },
+            "144": {
+              "cases": 8,
+              "net_difference": -0.25,
+              "gained": 0,
+              "lost": 2,
+              "case_bootstrap_95": [
+                -0.625,
+                0.0
+              ]
+            },
+            "216": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 1,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.375
+              ]
+            },
+            "288": {
+              "cases": 8,
+              "net_difference": -0.25,
+              "gained": 0,
+              "lost": 2,
+              "case_bootstrap_95": [
+                -0.625,
+                0.0
+              ]
+            }
+          }
+        },
+        "single_delivery": {
+          "direct": {
+            "counts": [
+              0,
+              0,
+              2,
+              1,
+              4
+            ],
+            "first": 0.0,
+            "last": 0.5,
+            "max": 0.5,
+            "best_step": 288,
+            "first_confirmed_step": null,
+            "first_threshold_step": null,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.15625
+          },
+          "course": {
+            "counts": [
+              0,
+              1,
+              3,
+              1,
+              1
+            ],
+            "first": 0.0,
+            "last": 0.125,
+            "max": 0.375,
+            "best_step": 144,
+            "first_confirmed_step": null,
+            "first_threshold_step": null,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.171875
+          },
+          "course_minus_direct_auc": 0.015625,
+          "checkpoints": {
+            "0": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "72": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 1,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.375
+              ]
+            },
+            "144": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 2,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.25,
+                0.5
+              ]
+            },
+            "216": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "288": {
+              "cases": 8,
+              "net_difference": -0.375,
+              "gained": 0,
+              "lost": 3,
+              "case_bootstrap_95": [
+                -0.75,
+                0.0
+              ]
+            }
+          }
+        },
+        "single_sustained": {
+          "direct": {
+            "counts": [
+              0,
+              0,
+              5,
+              5,
+              7
+            ],
+            "first": 0.0,
+            "last": 0.875,
+            "max": 0.875,
+            "best_step": 288,
+            "first_confirmed_step": null,
+            "first_threshold_step": 288,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.421875
+          },
+          "course": {
+            "counts": [
+              0,
+              1,
+              3,
+              4,
+              4
+            ],
+            "first": 0.0,
+            "last": 0.5,
+            "max": 0.5,
+            "best_step": 216,
+            "first_confirmed_step": null,
+            "first_threshold_step": null,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.3125
+          },
+          "course_minus_direct_auc": -0.109375,
+          "checkpoints": {
+            "0": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "72": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 1,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.375
+              ]
+            },
+            "144": {
+              "cases": 8,
+              "net_difference": -0.25,
+              "gained": 0,
+              "lost": 2,
+              "case_bootstrap_95": [
+                -0.625,
+                0.0
+              ]
+            },
+            "216": {
+              "cases": 8,
+              "net_difference": -0.125,
+              "gained": 0,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.375,
+                0.0
+              ]
+            },
+            "288": {
+              "cases": 8,
+              "net_difference": -0.375,
+              "gained": 0,
+              "lost": 3,
+              "case_bootstrap_95": [
+                -0.75,
+                -0.125
+              ]
+            }
+          }
+        }
+      }
+    },
+    "recovery": {
+      "budgets": [
+        0,
+        72,
+        144,
+        216,
+        288
+      ],
+      "training_seed": 501,
+      "curves": {
+        "nominal_delivery": {
+          "direct": {
+            "counts": [
+              7,
+              8,
+              7,
+              7,
+              7
+            ],
+            "first": 0.875,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 72,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 72,
+            "n_checkpoints": 5,
+            "auc": 0.90625
+          },
+          "course": {
+            "counts": [
+              7,
+              8,
+              8,
+              7,
+              7
+            ],
+            "first": 0.875,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 72,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 72,
+            "n_checkpoints": 5,
+            "auc": 0.9375
+          },
+          "course_minus_direct_auc": 0.03125,
+          "checkpoints": {
+            "0": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "72": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "144": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 1,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.375
+              ]
+            },
+            "216": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 1,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.375,
+                0.375
+              ]
+            },
+            "288": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        },
+        "single_delivery": {
+          "direct": {
+            "counts": [
+              2,
+              5,
+              5,
+              5,
+              7
+            ],
+            "first": 0.25,
+            "last": 0.875,
+            "max": 0.875,
+            "best_step": 288,
+            "first_confirmed_step": null,
+            "first_threshold_step": 288,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.609375
+          },
+          "course": {
+            "counts": [
+              2,
+              4,
+              5,
+              3,
+              6
+            ],
+            "first": 0.25,
+            "last": 0.75,
+            "max": 0.75,
+            "best_step": 288,
+            "first_confirmed_step": null,
+            "first_threshold_step": 288,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.5
+          },
+          "course_minus_direct_auc": -0.109375,
+          "checkpoints": {
+            "0": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "72": {
+              "cases": 8,
+              "net_difference": -0.125,
+              "gained": 0,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.375,
+                0.0
+              ]
+            },
+            "144": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 1,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.375,
+                0.375
+              ]
+            },
+            "216": {
+              "cases": 8,
+              "net_difference": -0.25,
+              "gained": 1,
+              "lost": 3,
+              "case_bootstrap_95": [
+                -0.75,
+                0.25
+              ]
+            },
+            "288": {
+              "cases": 8,
+              "net_difference": -0.125,
+              "gained": 0,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.375,
+                0.0
+              ]
+            }
+          }
+        },
+        "single_sustained": {
+          "direct": {
+            "counts": [
+              7,
+              8,
+              7,
+              7,
+              7
+            ],
+            "first": 0.875,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 72,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 72,
+            "n_checkpoints": 5,
+            "auc": 0.90625
+          },
+          "course": {
+            "counts": [
+              7,
+              8,
+              8,
+              7,
+              7
+            ],
+            "first": 0.875,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 72,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 72,
+            "n_checkpoints": 5,
+            "auc": 0.9375
+          },
+          "course_minus_direct_auc": 0.03125,
+          "checkpoints": {
+            "0": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "72": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            },
+            "144": {
+              "cases": 8,
+              "net_difference": 0.125,
+              "gained": 1,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.375
+              ]
+            },
+            "216": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 1,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.375,
+                0.375
+              ]
+            },
+            "288": {
+              "cases": 8,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}

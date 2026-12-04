@@ -1,0 +1,117 @@
+{
+  "cases": 12,
+  "groups": [
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 0.0,
+        "jitter": 0.002,
+        "push": 0.65,
+        "preload": 0.5
+      },
+      "cases": 4,
+      "results": {
+        "original": {
+          "success": 3,
+          "full_quality": 2,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.27275472587375904
+        },
+        "recovery": {
+          "success": 4,
+          "full_quality": 3,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.29200309743483926
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 1,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 1,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 0.0,
+        "jitter": 0.002,
+        "push": 0.8,
+        "preload": 0.5
+      },
+      "cases": 4,
+      "results": {
+        "original": {
+          "success": 2,
+          "full_quality": 1,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.27275472587375904
+        },
+        "recovery": {
+          "success": 4,
+          "full_quality": 3,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.29200309743483926
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 2,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 2,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 0.0,
+        "jitter": 0.002,
+        "push": 0.9,
+        "preload": 0.5
+      },
+      "cases": 4,
+      "results": {
+        "original": {
+          "success": 1,
+          "full_quality": 0,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.2884822310459899
+        },
+        "recovery": {
+          "success": 2,
+          "full_quality": 1,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.29200309743483926
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 1,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 1,
+          "original_only": 0
+        }
+      }
+    }
+  ],
+  "original_outcomes_reproduced": 12
+}

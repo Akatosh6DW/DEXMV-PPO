@@ -1,0 +1,39 @@
+{
+  "training_seed": 7101,
+  "metric": "success30",
+  "steps": {
+    "0": {
+      "old": 37.0,
+      "R1": 11.0,
+      "cases": 64,
+      "net_difference": -0.40625,
+      "gained": 3,
+      "lost": 29,
+      "case_bootstrap_95": [
+        -0.546875,
+        -0.265625
+      ]
+    },
+    "163840": {
+      "old": 43.0,
+      "R1": 1.0,
+      "cases": 64,
+      "net_difference": -0.65625,
+      "gained": 0,
+      "lost": 42,
+      "case_bootstrap_95": [
+        -0.765625,
+        -0.546875
+      ]
+    }
+  },
+  "model_sha256": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+  "training_backend": {
+    "original": "gpu",
+    "recovery_R1": "cpu"
+  },
+  "protocol_sha256": {
+    "original": "f8b556fd8fdc4dfc776713bbc1c5ef1ab8d2e1d65fa9c10c249cca1417fa480e",
+    "recovery_R1": "bf3d32c096056370a8db0bb751bfa74427506dc91c9106745ffb557a10916db7"
+  }
+}

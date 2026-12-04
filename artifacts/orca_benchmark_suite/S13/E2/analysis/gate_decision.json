@@ -1,0 +1,74 @@
+{
+  "tasks": [
+    {
+      "task": "S07",
+      "primary_anchors": 32,
+      "independent_anchors": 20,
+      "independent_unique_initial_seeds": 17,
+      "measurable_fraction": 1.0,
+      "median_direction_score_range": 0.00017909519374365,
+      "physical_amplitude_asymmetry_fraction": 0.0,
+      "mixed_benefit_harm_fraction": 0.4567307692307692,
+      "repeat_spearman": 0.0373134328358209,
+      "repeat_mae": 0.0003327826658884522,
+      "horizon_spearman": {
+        "8_20": 0.740840735098229,
+        "8_40": 0.5025949618123298,
+        "20_40": 0.7668879369268475
+      },
+      "disjoint_tail_spearman": 0.8530204131136991,
+      "long_validation_split": "independent",
+      "independent_spearman": -0.24085003681642,
+      "independent_mse": 0.0036087129258745654,
+      "isotropic_direction_baseline_mse": 0.0036089717311568515,
+      "mse_gain_cluster_ci95": [
+        -1.105798189512262e-07,
+        1.066924220503151e-06
+      ],
+      "selected_diagnostic": {
+        "task": "S07",
+        "kind": "diagonal",
+        "alpha": 10.0,
+        "cv_mse": 2.363324599569402e-06
+      },
+      "decision": "not_yet_supported",
+      "limit": "This pilot diagnostic does not establish impossibility; correlated anchors are grouped by acquisition seed."
+    },
+    {
+      "task": "S08",
+      "primary_anchors": 32,
+      "independent_anchors": 20,
+      "independent_unique_initial_seeds": 15,
+      "measurable_fraction": 1.0,
+      "median_direction_score_range": 0.0011210739612578999,
+      "physical_amplitude_asymmetry_fraction": 0.0,
+      "mixed_benefit_harm_fraction": 0.5913461538461539,
+      "repeat_spearman": 0.7213126720104948,
+      "repeat_mae": 0.0002526938915252585,
+      "horizon_spearman": {
+        "8_20": 0.8744051266593572,
+        "8_40": 0.8631605797173786,
+        "20_40": 0.9929258737853032
+      },
+      "disjoint_tail_spearman": 0.9712031291496963,
+      "long_validation_split": "independent",
+      "independent_spearman": 0.016649276481236566,
+      "independent_mse": 1.9862173311671196e-06,
+      "isotropic_direction_baseline_mse": 1.7466819303870947e-06,
+      "mse_gain_cluster_ci95": [
+        -4.1228218375735044e-07,
+        -1.1155403765414113e-07
+      ],
+      "selected_diagnostic": {
+        "task": "S08",
+        "kind": "quadratic",
+        "alpha": 1.0,
+        "cv_mse": 3.5229278703196434e-06
+      },
+      "decision": "not_yet_supported",
+      "limit": "This pilot diagnostic does not establish impossibility; correlated anchors are grouped by acquisition seed."
+    }
+  ],
+  "criterion": "measurable >=95%, repeat rank >0.5, independent H40-disjoint-tail rank >0.3, >=6 independent initial seed groups, positive seed-cluster 95% CI for independent directional MSE gain",
+  "next": "E3 only if its task's gate is supported; otherwise document uncertainty and diagnose before expansion"
+}

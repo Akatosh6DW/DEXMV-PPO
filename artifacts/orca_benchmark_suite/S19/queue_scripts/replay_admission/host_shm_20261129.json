@@ -1,0 +1,80 @@
+{
+  "measured_at": "2026-11-29T01:00:09+08:00",
+  "host_memory_kib": {
+    "MemTotal": 15972252,
+    "MemAvailable": 1481400,
+    "Shmem": 6599168,
+    "SwapFree": 652
+  },
+  "shm_total_bytes": 8177790976,
+  "shm_allocated_bytes": 8002977792,
+  "code_deleted_shm_unique": 3839,
+  "code_deleted_shm_allocated_bytes": 7998578688,
+  "code_processes": {
+    "823029": {
+      "objects": 10,
+      "allocated_bytes": 1622016
+    },
+    "823076": {
+      "objects": 34,
+      "allocated_bytes": 28905472
+    },
+    "823103": {
+      "objects": 12,
+      "allocated_bytes": 6508544
+    },
+    "823176": {
+      "objects": 3800,
+      "allocated_bytes": 7969177600
+    },
+    "823219": {
+      "objects": 13,
+      "allocated_bytes": 21254144
+    },
+    "824256": {
+      "objects": 1,
+      "allocated_bytes": 2097152
+    }
+  },
+  "queues": {
+    "dexmv-s19-serial-queue.service": {
+      "memory_current_bytes": 15228928,
+      "swap_current_bytes": 0,
+      "populated": true,
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      }
+    },
+    "dexmv-shared-replay-admission.service": {
+      "memory_current_bytes": 10940416,
+      "swap_current_bytes": 0,
+      "populated": true,
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      }
+    },
+    "dexmv-s12-bounded-panels.service": {
+      "memory_current_bytes": 11124736,
+      "swap_current_bytes": 0,
+      "populated": true,
+      "memory_events": {
+        "low": 0,
+        "high": 0,
+        "max": 0,
+        "oom": 0,
+        "oom_kill": 0,
+        "oom_group_kill": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "T07_residual_dt25": {
+    "archive_config_sha256": "4151d8e67d63885727f890a1266a60a73d08960b698c6e5b03fdfb0cdb856928",
+    "recipe": {
+      "seed": 6101,
+      "steps": 20480,
+      "eval_count": 4,
+      "eval_start": 61000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 10240
+    },
+    "archival_curve": {
+      "steps": [
+        0
+      ],
+      "counts": [
+        0
+      ],
+      "episodes": 4,
+      "convergence": null
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P07_dt25/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P07_dt25/reference.npz",
+    "archival_stop": {
+      "last_committed_step": 0,
+      "reason": "invalid_native_physics",
+      "source_log_sha256": "aa4c06fb4956c926e4679c1c2da0c3964a69eaee860cd14a9cae8c10226e2dcf"
+    }
+  }
+}

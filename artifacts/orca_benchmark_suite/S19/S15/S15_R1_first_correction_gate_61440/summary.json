@@ -1,0 +1,62 @@
+{
+  "scope": "Completed saved callbacks, not necessarily completed training; no new rollout",
+  "rows": [
+    {
+      "job": "adapt",
+      "step": 61440,
+      "seed": 161000,
+      "pre_event_valid": true,
+      "reached_pre_event": true,
+      "gate_closed_entire_pre_event": true,
+      "first_nonzero_gate_input_sec": 10.050000190734863,
+      "gate_open_fraction_3_to_10": 0.0,
+      "gate_max_3_to_10": 0.0,
+      "cannot_correct_observed_pre_event_failure": false
+    },
+    {
+      "job": "adapt",
+      "step": 61440,
+      "seed": 161001,
+      "pre_event_valid": true,
+      "reached_pre_event": true,
+      "gate_closed_entire_pre_event": true,
+      "first_nonzero_gate_input_sec": 10.050000190734863,
+      "gate_open_fraction_3_to_10": 0.0,
+      "gate_max_3_to_10": 0.0,
+      "cannot_correct_observed_pre_event_failure": false
+    },
+    {
+      "job": "adapt",
+      "step": 61440,
+      "seed": 161002,
+      "pre_event_valid": true,
+      "reached_pre_event": true,
+      "gate_closed_entire_pre_event": true,
+      "first_nonzero_gate_input_sec": 10.050000190734863,
+      "gate_open_fraction_3_to_10": 0.0,
+      "gate_max_3_to_10": 0.0,
+      "cannot_correct_observed_pre_event_failure": false
+    },
+    {
+      "job": "adapt",
+      "step": 61440,
+      "seed": 161003,
+      "pre_event_valid": true,
+      "reached_pre_event": true,
+      "gate_closed_entire_pre_event": true,
+      "first_nonzero_gate_input_sec": 10.050000190734863,
+      "gate_open_fraction_3_to_10": 0.0,
+      "gate_max_3_to_10": 0.0,
+      "cannot_correct_observed_pre_event_failure": false
+    }
+  ],
+  "source_sha256": {
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/run_config.json": "a10fddc084f84f852c5078c42b9b446d57a2fd5c8fdc8bd2a8605015158631d5",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000061440/push960_preview.npz": "42143cc397f7343a07454c4c6fcfbfeded4e695a0e8a391876db79e3c4cdaaef",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt/step_000061440/push960_episodes.json": "78bc2e2e5c9f2228f1f6173e9ee86e8b276bf32b481d3482b155c67cd5617b70",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/audit_s15_correction_gate.py": "b21492f3f155051a0258eebd40fa39b551bc8a78004d1ded8ed750b07124a190",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s15_controllers.py": "7241b805039508dbc84840c57c33ed97c7194ca1811f1afd22faef91118fd7bb",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/run_s14_motion_residual.py": "3cc14557979fa1ed9df518dcb64deebcbf9545763a0e5cb4841643b45dba8af6"
+  },
+  "limitation": "Only stored previews, not all evaluation cases. Does not claim all gates are always closed."
+}

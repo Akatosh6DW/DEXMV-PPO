@@ -1,0 +1,78 @@
+{
+  "conditions": {
+    "nominal": {
+      "historical_rows_sha256": "795377a2191bd9228231f32fb2db17968be10ce285d71fdc268e74893ce9e6e1",
+      "current_rows_sha256": "fbc451af6e683dce412d609b5a3265822be5fcaa769d5b5e1bf825cc86639d05",
+      "fully_matched_score_rows": 64,
+      "cases": 64,
+      "changes": []
+    },
+    "single": {
+      "historical_rows_sha256": "0cdf8db908be73193815b2cf7fb71cf94e76d078ed91b948db30fa720dd1b577",
+      "current_rows_sha256": "f44bb8ee1510de28b8116c9bfd69e7a751398a2b0f2c910364dce68c23196c05",
+      "fully_matched_score_rows": 64,
+      "cases": 64,
+      "changes": []
+    },
+    "compound_effective": {
+      "historical_rows_sha256": "5bbd306611827ee8e6dbe0793455585a0cb9e95411a76d9d96afc59beee2a1c6",
+      "current_rows_sha256": "3bd8d916f57405566c19650992c86f9325b0c359142a389146c4dae243fbe065",
+      "fully_matched_score_rows": 62,
+      "cases": 64,
+      "changes": [
+        {
+          "seed": 176003,
+          "score_changes": {
+            "lifted": [
+              true,
+              false
+            ],
+            "strict_hold": [
+              true,
+              false
+            ]
+          },
+          "peak_strain": [
+            0.7009977976433901,
+            0.9974239789178506
+          ],
+          "terminal_hold_sec": [
+            3.7499999999999947,
+            0.0
+          ],
+          "min_volume_ratio": [
+            0.36078621773125086,
+            -0.2036740631582523
+          ]
+        },
+        {
+          "seed": 176033,
+          "score_changes": {
+            "lifted": [
+              true,
+              false
+            ],
+            "strict_hold": [
+              true,
+              false
+            ]
+          },
+          "peak_strain": [
+            0.38243827594449553,
+            0.9994044107897663
+          ],
+          "terminal_hold_sec": [
+            3.7499999999999947,
+            0.0
+          ],
+          "min_volume_ratio": [
+            0.6873056762605926,
+            -0.20505909718357243
+          ]
+        }
+      ]
+    }
+  },
+  "archive_weights": "563884d7e896cbda9ec984020e604db1eeaa60e88457dec49d84fb09c81b2b5d",
+  "replay_used_weights": "bb70b2708339419460984d8871adc92260955c489cf2ace72620adeae7911464"
+}

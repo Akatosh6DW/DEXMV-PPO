@@ -1,0 +1,31 @@
+S15 base available=5250896 required=4838960 pressure=0.0 gate_waiters=dexmv-s19-s03-controls-isolated.service
+S15 base available=5240508 required=4838960 pressure=0.0 gate_waiters=dexmv-s19-s03-controls-isolated.service
+S15 base available=5241624 required=4838956 pressure=0.0 gate_waiters=dexmv-s19-s03-controls-isolated.service
+S15 admitted alongside the active S16 reservation available=5241624 required=4838956 pressure=0.0 gate_waiters=dexmv-s19-s03-controls-isolated.service
+Starting registered training ['scripts/run_s19_s15_matrix.py', '--repeat', '1', '--method', 'recovery', '--base-only']
+START /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base
+S15 yielded during the other replay’s reservation handoff
+Peak charged bytes 1221541888
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 1228484608
+memory.swap.current 0
+S15 base available=5929496 required=4205452 pressure=0.0
+S15 base available=6025460 required=4205456 pressure=0.0
+S15 base available=6031332 required=4202728 pressure=0.0
+Starting registered training ['scripts/run_s19_s15_matrix.py', '--repeat', '1', '--method', 'recovery', '--base-only']
+START /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base
+COMPLETE /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base
+Peak charged bytes 1236279296
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 1269755904
+memory.swap.current 0

@@ -1,0 +1,178 @@
+{
+  "training_seed": 170101,
+  "phase": 3,
+  "step": 10240,
+  "cumulative_steps": 51200,
+  "metric": "success30",
+  "cases": 32,
+  "total_registered_cases": 64,
+  "matched_initial_states": true,
+  "seeds": [
+    162000,
+    162001,
+    162002,
+    162003,
+    162004,
+    162005,
+    162006,
+    162007,
+    162008,
+    162009,
+    162010,
+    162011,
+    162012,
+    162013,
+    162014,
+    162015,
+    162016,
+    162017,
+    162018,
+    162019,
+    162020,
+    162021,
+    162022,
+    162023,
+    162024,
+    162025,
+    162026,
+    162027,
+    162028,
+    162029,
+    162030,
+    162031
+  ],
+  "by_arm": {
+    "residual/open": {
+      "successes": {
+        "nominal": 30,
+        "push960": 17
+      },
+      "retained": 17,
+      "push_minus_nominal": {
+        "mean": -0.40625,
+        "case_bootstrap_95": [
+          -0.5625,
+          -0.25
+        ]
+      },
+      "nominal_source": {
+        "path": "residual/open/p3/nominal/step_000010240/replay_progress.json",
+        "sha256": "317296de1f3d8649958a8d06363f39e8a0d48c13a603617eec66d5ce84acc44c"
+      },
+      "pushed_source": {
+        "path": "residual/open/p3/push960/step_000010240/episodes.json",
+        "sha256": "3bdd3e931bf09eacb87f7949d63e2b39475681bb989c2736969587564788f2db"
+      }
+    },
+    "recovery/open": {
+      "successes": {
+        "nominal": 32,
+        "push960": 28
+      },
+      "retained": 28,
+      "push_minus_nominal": {
+        "mean": -0.125,
+        "case_bootstrap_95": [
+          -0.25,
+          -0.03125
+        ]
+      },
+      "nominal_source": {
+        "path": "recovery/open/p3/nominal/step_000010240/episodes.json",
+        "sha256": "cd9f9ee43b1eed12545138908b94f490895e52b360fa106d0dd017ac26385396"
+      },
+      "pushed_source": {
+        "path": "recovery/open/p3/push960/step_000010240/episodes.json",
+        "sha256": "a619cf9526b0d2e29f5fb8bfd4c4b71556f775b6cc605e450ed01e5d6455976a"
+      }
+    }
+  },
+  "mapping_effect_by_curriculum": {
+    "open": {
+      "nominal_advantage": {
+        "mean": 0.0625,
+        "case_bootstrap_95": [
+          0.0,
+          0.15625
+        ]
+      },
+      "push_advantage": {
+        "mean": 0.34375,
+        "case_bootstrap_95": [
+          0.15625,
+          0.53125
+        ]
+      },
+      "push_advantage_after_subtracting_zero": {
+        "mean": -0.03125,
+        "case_bootstrap_95": [
+          -0.125,
+          0.0625
+        ]
+      },
+      "additional_advantage_under_push": {
+        "mean": 0.28125,
+        "case_bootstrap_95": [
+          0.09375,
+          0.46875
+        ]
+      },
+      "additional_advantage_under_push_after_subtracting_zero": {
+        "mean": -0.09375,
+        "case_bootstrap_95": [
+          -0.21875,
+          0.03125
+        ]
+      }
+    }
+  },
+  "zero": {
+    "shared_weight_sha256": "af5d57d77db850893bb8c22a10cea9b7f8ee0b47348097f3c4967b79bbbaeef4",
+    "sources": {
+      "residual": {
+        "nominal": {
+          "path": "residual/curriculum/p1/nominal/step_000000000/episodes.json",
+          "sha256": "52be56458301ec21cb61bcfc01f630d4c247b5a1913564f8c1107b8e82483010"
+        },
+        "push960": {
+          "path": "residual/curriculum/p1/push960/step_000000000/episodes.json",
+          "sha256": "4074874322f953d93f0ec89cc63e0a2480825fa677886f4e5bdf6c0fe107aaee"
+        }
+      },
+      "recovery": {
+        "nominal": {
+          "path": "recovery/curriculum/p1/nominal/step_000000000/episodes.json",
+          "sha256": "8463b9b72cbeaf9c4fb336034c0d4b5ca877a3f2a4b9d3188f9a3b30250927ec"
+        },
+        "push960": {
+          "path": "recovery/curriculum/p1/push960/step_000000000/episodes.json",
+          "sha256": "2daa1fb235f419eb350c36d351a9317c6d9aa5f6cb719265efc8a82fc8206f16"
+        }
+      }
+    },
+    "push_advantage": {
+      "mean": 0.375,
+      "case_bootstrap_95": [
+        0.1875,
+        0.59375
+      ]
+    },
+    "additional_advantage_under_push": {
+      "mean": 0.375,
+      "case_bootstrap_95": [
+        0.1875,
+        0.59375
+      ]
+    },
+    "successes": {
+      "residual": {
+        "nominal": 32,
+        "push960": 17
+      },
+      "recovery": {
+        "nominal": 32,
+        "push960": 29
+      }
+    }
+  }
+}

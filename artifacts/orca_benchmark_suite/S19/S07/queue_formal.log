@@ -1,0 +1,117 @@
+2026-11-22T23:45:34+08:00 S07 waiting for the serial experiment queue
+2026-11-23T01:03:01+08:00 S07 waiting for the serial experiment queue
+2026-11-27T01:50:19+08:00 S07 starts
+Archived S07 panels audited: 86
+TRAIN pure_s7101
+WAIT S07 memory 3811052 < 4800000 KiB
+2026-11-27T01:51:19+08:00 S07 starts
+Archived S07 panels audited: 86
+TRAIN pure_s7101
+WAIT S07 memory 3750880 < 4800000 KiB
+WAIT S07 memory 1896296 < 4800000 KiB
+WAIT S07 memory 3175124 < 4800000 KiB
+WAIT S07 memory 2060748 < 4800000 KiB
+WAIT S07 memory 3051412 < 4800000 KiB
+WAIT S07 memory 1863428 < 4800000 KiB
+WAIT S07 memory 2751264 < 4800000 KiB
+WAIT S07 memory 2171552 < 4800000 KiB
+WAIT S07 memory 3047944 < 4800000 KiB
+WAIT S07 memory 2331556 < 4800000 KiB
+WAIT S07 memory 2264768 < 4800000 KiB
+TRAIN guided_s7101
+WAIT S07 memory 4089288 < 4800000 KiB
+TRAIN original_s7101
+TRAIN pure_s7102
+WAIT S07 memory 4048684 < 4800000 KiB
+TRAIN guided_s7102
+WAIT S07 memory 4218452 < 4800000 KiB
+TRAIN original_s7102
+WAIT S07 memory 3851412 < 4800000 KiB
+WAIT S07 memory 3829972 < 4800000 KiB
+WAIT S07 memory 3042036 < 4800000 KiB
+WAIT S07 memory 2444076 < 4800000 KiB
+WAIT S07 memory 2307084 < 4800000 KiB
+WAIT S07 memory 4340932 < 4800000 KiB
+WAIT S07 memory 1809992 < 4800000 KiB
+WAIT S07 memory 2636024 < 4800000 KiB
+WAIT S07 memory 4267240 < 4800000 KiB
+TRAIN recovery_R1_s7102
+WAIT S07 memory 2957592 < 4800000 KiB
+WAIT S07 memory 4002328 < 4800000 KiB
+WAIT S07 memory 3873008 < 4800000 KiB
+WAIT S07 memory 4346224 < 4800000 KiB
+TRAIN pure_s7103
+WAIT S07 memory 3691964 < 4800000 KiB
+TRAIN guided_s7103
+WAIT S07 memory 3819756 < 4800000 KiB
+TRAIN original_s7103
+WAIT S07 memory 3618588 < 4800000 KiB
+WAIT S07 memory 3543584 < 4800000 KiB
+TRAIN recovery_R1_s7103
+TEST pure_s7101
+B0_nominal 0 0.0 None
+B0_nominal 20480 0.0 None
+B0_nominal 40960 0.0 None
+B0_nominal 61440 0.0 None
+B0_nominal 81920 0.0 None
+B0_nominal 102400 0.0 None
+B0_nominal 122880 0.0 None
+B0_nominal 143360 0.0 None
+B0_nominal 163840 0.0 None
+B1_position 163840 0.0 None
+B2_yaw 163840 0.0 None
+B3_friction 163840 0.0 None
+B4_mass 163840 0.0 None
+B5_push 163840 0.0 0.0
+TEST guided_s7101
+B0_nominal 0 0.59375 None
+B0_nominal 20480 0.0 None
+B0_nominal 40960 0.0 None
+B0_nominal 61440 0.0 None
+B0_nominal 81920 0.0 None
+B0_nominal 102400 0.0 None
+B0_nominal 122880 0.0 None
+B0_nominal 143360 0.0 None
+B0_nominal 163840 0.0 None
+B1_position 163840 0.0 None
+B2_yaw 163840 0.0 None
+B3_friction 163840 0.0 None
+B4_mass 163840 0.0 None
+B5_push 163840 0.0 0.0
+B1_position 0 0.625 None
+B1_position 20480 0.0 None
+B2_yaw 0 0.46875 None
+B2_yaw 20480 0.0 None
+B3_friction 0 0.03125 None
+B3_friction 20480 0.0 None
+B4_mass 0 0.0 None
+B4_mass 20480 0.0 None
+B5_push 0 0.5625 0.5625
+B5_push 20480 0.0 0.0
+TEST original_s7101
+B0_nominal 0 0.578125 None
+B0_nominal 20480 0.546875 None
+B0_nominal 40960 0.53125 None
+B0_nominal 61440 0.625 None
+B0_nominal 81920 0.609375 None
+B0_nominal 102400 0.671875 None
+B0_nominal 122880 0.734375 None
+B0_nominal 143360 0.734375 None
+B0_nominal 163840 0.78125 None
+B1_position 163840 0.53125 None
+B2_yaw 163840 0.875 None
+B3_friction 163840 0.0 None
+B4_mass 163840 0.0 None
+B5_push 163840 0.8125 0.8125
+WAIT S07 memory 4352360 < 4800000 KiB
+WAIT S07 memory 3012336 < 4800000 KiB
+WAIT S07 memory 3840984 < 4800000 KiB
+B1_position 81920 0.5 None
+B2_yaw 81920 0.78125 None
+B3_friction 81920 0.0 None
+B4_mass 81920 0.03125 None
+B5_push 81920 0.6875 0.6875
+WAIT S07 memory 4593792 < 4800000 KiB
+B0_nominal 81920 0.578125 None
+WAIT S07 memory 3066680 < 4800000 KiB
+WAIT S07 memory 4159156 < 4800000 KiB

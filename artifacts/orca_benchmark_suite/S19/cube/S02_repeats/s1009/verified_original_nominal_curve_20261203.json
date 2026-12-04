@@ -1,0 +1,68 @@
+{
+  "training_seed": 1009,
+  "method": "original",
+  "condition": "B0_nominal",
+  "case_count": 200,
+  "complete": true,
+  "strict_counts": [
+    136,
+    126,
+    133,
+    145,
+    147
+  ],
+  "steps": [
+    0,
+    40960,
+    81920,
+    122880,
+    163840
+  ],
+  "exact_initial_states_across_budgets": true,
+  "convergence": {
+    "first": 0.68,
+    "last": 0.735,
+    "max": 0.735,
+    "best_step": 163840,
+    "first_confirmed_step": null,
+    "first_threshold_step": null,
+    "sustained_onset_step": null,
+    "confirmation_step": null,
+    "first_step_sustained_to_end": null,
+    "confirmation_step_sustained_to_end": null,
+    "n_checkpoints": 5,
+    "auc": 0.681875
+  },
+  "changes_from_step_zero": [
+    {
+      "improved": 21,
+      "lost": 31
+    },
+    {
+      "improved": 29,
+      "lost": 32
+    },
+    {
+      "improved": 36,
+      "lost": 27
+    },
+    {
+      "improved": 43,
+      "lost": 32
+    }
+  ],
+  "source_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000000000_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000000000.json": "0da1e42b3270c91166395ba90cbbff11194fdd77fefcedabfd2d587f29982c67",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000040960_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000040960.json": "c67c5f579a98536c4c16d943fe25129551a10d02b5d848814eb2d5ae6b682518",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000081920_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000081920.json": "79b76af675a48a8944a024da0b5629407dcace52b938055690727e7febc82571",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000122880_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/B0_nominal_step_000122880.json": "c8c936cf4cb52d18396ae7a9a448271c0871533b6924c389a401c45f8f8090eb",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original_nominal_curve_start/protocol.json": "0c30b007a83af355e9638fc0da17c3e2afe40c3c5404337b0bf65999196a6a00",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B0_nominal_step_000163840.json": "6dff21ce1e6b701a7d0c7016644bbacedf1fb523953db0045ff03049995a368d",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/protocol.json": "26d9fa5a02d0a9b79663cce80efaafb983eabe424572972617c6e22f8b0721fc"
+  }
+}

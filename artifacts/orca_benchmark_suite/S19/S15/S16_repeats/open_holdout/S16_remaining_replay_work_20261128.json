@@ -1,0 +1,896 @@
+{
+  "ready_physical_panels": 63,
+  "pending_training_stages": [
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "run": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/S16_C03_approach_s170101"
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "run": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/residual/S16_C03_approach_s170101"
+    }
+  ],
+  "raw_future_panels_under_currently_verified_links": 75,
+  "virtual_future_panels": 18,
+  "saved_partial_cases": 16,
+  "remaining_cases_if_pending_training_has_no_additional_reuse": 4784,
+  "evaluation_protocol_sha256": "89d6c467afab8bd5f95101bc943f3e965c59ce5cbdb2855b3600c7aad23325a7",
+  "formal_verified_panels": 75,
+  "formal_expected_panels": 168,
+  "nodes": [
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "historical",
+        "curriculum",
+        2,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "historical",
+        "curriculum",
+        2,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "historical",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "ppo",
+        "curriculum",
+        2,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "ppo",
+        "curriculum",
+        2,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "residual",
+        "curriculum",
+        2,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "residual",
+        "curriculum",
+        2,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "curriculum",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 1,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 1,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 1,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 1,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 1,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 1,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 1,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 1,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 1,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 1,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 1,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "historical",
+        "open",
+        1,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "historical",
+        "open",
+        1,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "ppo",
+        "open",
+        1,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "ppo",
+        "open",
+        1,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "residual",
+        "open",
+        1,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "residual",
+        "open",
+        1,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "historical",
+        "open",
+        2,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "historical",
+        "open",
+        2,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "historical",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "ppo",
+        "open",
+        2,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "ppo",
+        "open",
+        2,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "residual",
+        "open",
+        2,
+        "nominal",
+        20480
+      ]
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 3,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": true,
+      "reuse_parent": [
+        "residual",
+        "open",
+        2,
+        "push960",
+        20480
+      ]
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "residual",
+      "series": "open",
+      "phase": 3,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "historical",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": false
+    },
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": false
+    },
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": false
+    },
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": false
+    },
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": false
+    },
+    {
+      "arm": "ppo",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": false
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 0,
+      "training_ready": false
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": false
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": false
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 0,
+      "training_ready": false
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": false
+    },
+    {
+      "arm": "residual",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": false
+    },
+    {
+      "arm": "recovery",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "recovery",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "nominal",
+      "stage_step": 20480,
+      "training_ready": true
+    },
+    {
+      "arm": "recovery",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 10240,
+      "training_ready": true
+    },
+    {
+      "arm": "recovery",
+      "series": "approach-wide",
+      "phase": 2,
+      "condition": "push960",
+      "stage_step": 20480,
+      "training_ready": true
+    }
+  ]
+}

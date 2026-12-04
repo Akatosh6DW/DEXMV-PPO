@@ -41,13 +41,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--smoke", action="store_true")
+    parser.add_argument("--collector", type=Path, default=BASE / "D44_teacher_full_pool")
+    parser.add_argument("--portfolio", type=Path, default=BASE / "confirmation_portfolio_20261019/candidate")
+    parser.add_argument("--record-early-failure", action="store_true",
+                        help="Keep portfolio warm-up failures in the attempted training-state cohort")
     parser.add_argument("--intervention-step", type=int, choices=(40, 80), default=40,
                         help="Object velocity intervention at 2s or 4s; teacher prefix remains 2s")
     args = parser.parse_args()
     assert jax.default_backend() == "cpu"
     jax.config.update("jax_default_matmul_precision", "highest")
-    collector = BASE / "D44_teacher_full_pool"
-    run = BASE / "confirmation_portfolio_20261019/candidate"
+    collector, run = args.collector.resolve(), args.portfolio.resolve()
     checkpoint = run / "params.pkl"
     cfg = json.loads((run / "run_config.json").read_text())
     assert cfg["policy_architecture"] == ARCHITECTURE and cfg["method"] == "guided"
@@ -55,7 +58,10 @@ def main():
     assert digest(model) == cfg["model_sha256"]
     assert digest(model.parent / "reference.npz") == cfg["reference_sha256"]
     cases, collection_path = load_cases(collector, True)
-    assert [r["seed"] for r in cases] == [90531, 90540]
+    if collector == BASE / "D44_teacher_full_pool":
+        assert [r["seed"] for r in cases] == [90531, 90540]
+    elif not 1 <= len(cases) <= 2 or len({r["seed"] for r in cases}) != len(cases):
+        raise ValueError("Expected one or two distinct verified D44 teacher traces")
     manifest = json.loads((model.parent.parent / "demonstrations/dataset_manifest.json").read_text())
     split = manifest.get("train_episodes", len(manifest["seeds"]) * 3 // 4)
     assert {r["seed"] for r in cases}.issubset(manifest["seeds"][:split])
@@ -82,11 +88,11 @@ def main():
         collection_sha256=digest(collection_path), model_sha256=digest(model),
         reference_sha256=digest(model.parent / "reference.npz"), smoke=args.smoke,
         execution_sources={name: digest(sources / name) for name in names},
-        scope="Two predeclared training cases; existing learned teacher with historical dev-based expert selection; not new video or heldout",
+        scope="Verified D44 training states and an existing portfolio selected on development cases",
         replay_after_nominal_death="Frozen terminal observation; exclude those times from feedback causality")
     (args.output / "protocol.json").write_text(json.dumps(protocol, indent=2) + "\n")
     params = pickle.loads(checkpoint.read_bytes())
-    rows = []
+    rows, interventions = [], {}
     with expert_networks():
         env = ModeConditionedGrasp(model, "pure")
         net, _ = runner.initialize_matched(env, cfg["seed"], cfg["std"])
@@ -103,17 +109,26 @@ def main():
             assert int(state.info["step"]) == 40 and prefix["alive"].all()
             np.testing.assert_array_equal(prefix["action"], teacher["action"][0, :40])
             np.testing.assert_allclose(prefix["qpos"], teacher["qpos"][0, :40], atol=3e-6, rtol=0)
-            native_audit(model, start, prefix)
-            np.savez_compressed(args.output / f"prefix_seed{case['seed']}.npz", **prefix)
+            seed = case["seed"]
+            prefix_path = args.output / f"prefix_seed{seed}.npz"
+            prefix_audit = native_audit(model, start, prefix)
+            np.savez_compressed(prefix_path, **prefix)
+            check = dict(reached_intervention=True, prefix=prefix_audit, prefix_sha256=digest(prefix_path),
+                         teacher_trace_sha256=case["trace_sha256"])
+            interventions[seed] = check
             if args.intervention_step > 40:
                 warmup_steps = args.intervention_step - 40
                 warmup = make_rollout(env, net, warmup_steps)
                 warm_state, trace = jax.device_get(warmup(params, state, jp.zeros((warmup_steps, 123)), jp.bool_(False)))
-                # Both predeclared cases must reach the intervention; do not
-                # silently remove an early failure from the denominator.
-                assert trace["alive"].all() and int(warm_state.info["step"]) == args.intervention_step
-                native_audit(model, state, trace)
-                np.savez_compressed(args.output / f"warmup_seed{case['seed']}.npz", **trace)
+                reached = bool(trace["alive"].all() and int(warm_state.info["step"]) == args.intervention_step)
+                warmup_path = args.output / f"warmup_seed{seed}.npz"
+                check.update(reached_intervention=reached, warmup=native_audit(model, state, trace))
+                np.savez_compressed(warmup_path, **trace)
+                check["warmup_sha256"] = digest(warmup_path)
+                if not reached:
+                    if not args.record_early_failure:
+                        raise ValueError(f"The portfolio terminated before the intervention for seed {seed}")
+                    continue
                 state = warm_state
             _, nominal = jax.device_get(evaluate(params, state, jp.zeros((steps, 123)), jp.bool_(False)))
             for label, delta in impulses:
@@ -139,11 +154,16 @@ def main():
                     rows.append(row)
                     (args.output / "results.json").write_text(json.dumps(rows, indent=2) + "\n")
                     print(json.dumps(row), flush=True)
+    (args.output / "results.json").write_text(json.dumps(rows, indent=2) + "\n")
+    checks_path = args.output / "intervention_checks.json"
+    checks_path.write_text(json.dumps(interventions, indent=2) + "\n")
     summary = dict(status="completed", smoke=args.smoke, cases=len(rows), policy_updates=0,
         control_steps=sum(r["native_steps"] for r in rows),
         native_validation_steps=sum(r["native_steps"] for r in rows),
-        prefix_control_steps=40 * len(cases),
-        learned_warmup_control_steps=(args.intervention_step - 40) * len(cases),
+        prefix_control_steps=sum(check["prefix"]["native_steps"] for check in interventions.values()),
+        learned_warmup_control_steps=sum(check.get("warmup", {}).get("native_steps", 0) for check in interventions.values()),
+        failed_before_intervention=[seed for seed, check in interventions.items() if not check["reached_intervention"]],
+        intervention_checks_sha256=digest(checks_path),
         protocol_sha256=digest(args.output / "protocol.json"),
         results_sha256=digest(args.output / "results.json"))
     (args.output / "summary.json").write_text(json.dumps(summary, indent=2) + "\n")

@@ -1,0 +1,95 @@
+{
+  "complete": false,
+  "verified_cases": 0,
+  "expected_cases": 17,
+  "case_summaries": {},
+  "physical_rollouts": 0,
+  "original_calibrations": {
+    "P01_pad_ik": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "46d60bcda1a3fa55521ba51aa19789869c524664e97d4abdbaaf64d196544282"
+    },
+    "P02_full_rotation": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "3558fc8a4a511df1c1d2030ef1ea4cec20f873ae3962e1386e7cb21402217dfd"
+    },
+    "P03_source_x_up": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "9b3617ce46be1332885b1ad33c187b2bbb09785d900ac92a9ff81cdd9deeddfd"
+    },
+    "P04_source_negative_y": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "8b1f54d827090157d1684b6e879ce3c0dda4469ac0af51884139064aa11b56f2"
+    },
+    "P05_mount_alignment": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "6b343bd4f7676cb3de63266e7783e7ad2c78596da39378aae2f2fb002d1ff994"
+    },
+    "P06_close_before_release": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "dd276dd1170183933bd725e0e5bc61499ea9a719ba0cd1931563a21e7b6847f5"
+    },
+    "P07_bounded_refinement": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "3e41d1b76c358b712631283b715c83f184540fd052861681fefc7b5b5aab4f41"
+    },
+    "P08_refinement_bound24": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "19a3868aa54e34c390998e7fdda9ca9f8eb5228bad455618e992ca3bebc4b5bd"
+    },
+    "P09_long_refinement": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "59ecf05aa7a406679f218e269d9a3084fd3a82fc3cb14ca59ca35a3be7af4ebf"
+    },
+    "P10_negative_y_mount": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "c2fd6005919b1bfe94fbb6f6b5647c9e86b2e1f47b9d41e80707051d05595d59"
+    },
+    "P11_source_up_refinement": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "ca308ee4b2ff2cbfddeaa9a567446f036d03389a6e9b247a70107d5f056e1df6"
+    },
+    "P12_refinement_bound40": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "4a7fa82e8e4da9c18661b2689744ac297a4c63bf3ac451ef06879f4f48dede59"
+    },
+    "P13_free_wrist": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "d8bf87936d0a9968e84191eeabedd67aa26a153aecf4cf5359adff2c56777d26"
+    },
+    "P14_free_wrist_workspace": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "2f6e46b9080d4ac470de2d7eca42f3a6bed3bd3061898301e5a6f8dd630ace17"
+    },
+    "P15_original_mount_baseline": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "41c0fdf722b5a4d2b0f152470e6bbaec19fb8f94a777a841287ad1cffdae9690"
+    },
+    "P16_nonpad_clearance": {
+      "cases": 4,
+      "exact_archive_match": true,
+      "calibration_sha256": "4ef14c135715f891564700d0744fdd40c75bb8b819cde1f1f100decde6b85a55"
+    },
+    "P17_original_mount_refinement": {
+      "cases": 8,
+      "exact_archive_match": true,
+      "calibration_sha256": "6f25da34396bc57c63e6989b0835cac6319b7fe8ab5f5274b7393619ca766f6b"
+    }
+  },
+  "calibration_rollouts": 96
+}

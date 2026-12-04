@@ -1,0 +1,224 @@
+{
+  "scope": "S17 first training seed, curriculum phase 3, registered full nominal test",
+  "cases": 64,
+  "common_test_seeds": [
+    172000,
+    172001,
+    172002,
+    172003,
+    172004,
+    172005,
+    172006,
+    172007,
+    172008,
+    172009,
+    172010,
+    172011,
+    172012,
+    172013,
+    172014,
+    172015,
+    172016,
+    172017,
+    172018,
+    172019,
+    172020,
+    172021,
+    172022,
+    172023,
+    172024,
+    172025,
+    172026,
+    172027,
+    172028,
+    172029,
+    172030,
+    172031,
+    172032,
+    172033,
+    172034,
+    172035,
+    172036,
+    172037,
+    172038,
+    172039,
+    172040,
+    172041,
+    172042,
+    172043,
+    172044,
+    172045,
+    172046,
+    172047,
+    172048,
+    172049,
+    172050,
+    172051,
+    172052,
+    172053,
+    172054,
+    172055,
+    172056,
+    172057,
+    172058,
+    172059,
+    172060,
+    172061,
+    172062,
+    172063
+  ],
+  "identical_jitter_vectors": true,
+  "per_cumulative_step": {
+    "40960": {
+      "arms": {
+        "original": {
+          "delivery": 61,
+          "lifted": 64,
+          "strict_hold": 64,
+          "full_quality": 61,
+          "numerical_ok": 64,
+          "strain_exceeded_among_delivery_failures": 3
+        },
+        "recovery": {
+          "delivery": 52,
+          "lifted": 64,
+          "strict_hold": 64,
+          "full_quality": 52,
+          "numerical_ok": 64,
+          "strain_exceeded_among_delivery_failures": 12
+        }
+      },
+      "R1_minus_original": {
+        "percentage_points": -14.0625,
+        "case_bootstrap_95_pp": [
+          -25.0,
+          -3.125
+        ]
+      },
+      "R1_only": [
+        172008,
+        172042,
+        172060
+      ],
+      "original_only": [
+        172004,
+        172006,
+        172009,
+        172010,
+        172014,
+        172022,
+        172025,
+        172032,
+        172052,
+        172054,
+        172056,
+        172057
+      ]
+    },
+    "51200": {
+      "arms": {
+        "original": {
+          "delivery": 60,
+          "lifted": 64,
+          "strict_hold": 64,
+          "full_quality": 60,
+          "numerical_ok": 64,
+          "strain_exceeded_among_delivery_failures": 4
+        },
+        "recovery": {
+          "delivery": 53,
+          "lifted": 62,
+          "strict_hold": 62,
+          "full_quality": 53,
+          "numerical_ok": 64,
+          "strain_exceeded_among_delivery_failures": 10
+        }
+      },
+      "R1_minus_original": {
+        "percentage_points": -10.9375,
+        "case_bootstrap_95_pp": [
+          -20.3125,
+          -3.125
+        ]
+      },
+      "R1_only": [
+        172008
+      ],
+      "original_only": [
+        172004,
+        172014,
+        172022,
+        172025,
+        172028,
+        172041,
+        172046,
+        172054
+      ]
+    },
+    "61440": {
+      "arms": {
+        "original": {
+          "delivery": 60,
+          "lifted": 64,
+          "strict_hold": 64,
+          "full_quality": 60,
+          "numerical_ok": 64,
+          "strain_exceeded_among_delivery_failures": 4
+        },
+        "recovery": {
+          "delivery": 53,
+          "lifted": 64,
+          "strict_hold": 64,
+          "full_quality": 53,
+          "numerical_ok": 64,
+          "strain_exceeded_among_delivery_failures": 11
+        }
+      },
+      "R1_minus_original": {
+        "percentage_points": -10.9375,
+        "case_bootstrap_95_pp": [
+          -21.875,
+          0.0
+        ]
+      },
+      "R1_only": [
+        172021,
+        172042,
+        172060
+      ],
+      "original_only": [
+        172004,
+        172009,
+        172010,
+        172014,
+        172016,
+        172022,
+        172025,
+        172052,
+        172054,
+        172057
+      ]
+    }
+  },
+  "endpoint_gain_difference_adjusted_for_phase_entry": {
+    "percentage_points": 3.125,
+    "case_bootstrap_95_pp": [
+      -4.6875,
+      10.9375
+    ]
+  },
+  "sources_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_original_course_s0_p2/step_000000000/nominal/episodes.json": "2117d176fed677f3f8253ee28991eaf2b6d1b17f2126a1884654276c980410c0",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_original_course_s0_p2/step_000010240/nominal/episodes.json": "ac56f40d9269ee637fd2687007a814592b2e58c4cd7ec30d7cb942eb63577c6a",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_original_course_s0_p2/step_000020480/nominal/episodes.json": "fc52dcbfd929459433393d271b4f8595f4386cb8a6e6904207cd268544927a71",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_original_course_s0_p2/protocol.json": "057ee9beeebe8c37c746a587a2c7fcb8ec48403076db0753df9067e2834a8ee6",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_original_course_s0_p2/complete.json": "293f45c818be74be4e07b1c272b7239fac3a6d5b8845d187d5aff77e7fdebd63",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_original_course_s0_p2/metrics.jsonl": "3ab3aeedc2ec1781e3da6ac52e9814f05105b941b19658f6f2ac75bc4f33aac6",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_course_s0_p2/step_000000000/nominal/episodes.json": "097cae71d924ab5f27e37a39ad2e255b84c0a0e3ee15880ef8a291e23942b946",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_course_s0_p2/step_000010240/nominal/episodes.json": "c0b5cadf62e2dfedff8195658438dcb5686045789c192d52f969d90e372d3e01",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_course_s0_p2/step_000020480/nominal/episodes.json": "b020e305a269c998d5a3a5633ef6b50b656b0181a78b26777caf2fe2f157a8c7",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_course_s0_p2/protocol.json": "d7dbe7595c14e6598552f07b2ddab9f49e13cc16c52e527115e3bb1815780c40",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_course_s0_p2/complete.json": "293f45c818be74be4e07b1c272b7239fac3a6d5b8845d187d5aff77e7fdebd63",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_course_s0_p2/metrics.jsonl": "03cefebad0fe6f5fffdee291146d44f9f781e1e733ec107301d07b5e1e559f46"
+  }
+}

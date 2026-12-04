@@ -1,0 +1,27 @@
+{
+  "scope": "Isolated recipe per controller; no policy released",
+  "control_steps_per_arm": 160,
+  "updates_per_arm": 8,
+  "runs": {
+    "original": {
+      "backend": "gpu",
+      "devices": [
+        "cuda:0"
+      ],
+      "checkpoint_sha256": "37d56c6d8f8f4561827f75d9a506d49f168833cb8de5426dd36e40e8733bbec6",
+      "collection_seconds": 2.134004638000988,
+      "update_median_seconds": 0.0006246035009098705,
+      "throughput_sha256": "c695e17d156005b00f3ca9a7eaf9270c1a4310fc7b71e133c29953f3461a1d13"
+    },
+    "recovery_R1": {
+      "backend": "gpu",
+      "devices": [
+        "cuda:0"
+      ],
+      "checkpoint_sha256": "122d55a2e001014d423f30152defb1a451239af568cb3a16ea8d65c88212be83",
+      "collection_seconds": 2.097310828001355,
+      "update_median_seconds": 0.0006586035005966551,
+      "throughput_sha256": "cc61e5275f822d895829ec63e868f8997f5ad48a034f8342f1977f4c402c9bc0"
+    }
+  }
+}

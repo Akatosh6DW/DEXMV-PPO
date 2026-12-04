@@ -1,0 +1,71 @@
+{
+  "protocol_sha256": "f53a8225818d4c2fab949994b41ee9487da4c640aac18b8e221b2f59693f72bb",
+  "runs": {
+    "phase/original": {
+      "actor_sha256": "fe610ee3d7f9e9ca632716aa31a28083af3d918faca49174ab7e2eeb9d57207c",
+      "scores": {
+        "nominal_delivery": 6,
+        "nominal_lifted": 8,
+        "nominal_strict_hold": 8,
+        "nominal_full_quality": 6,
+        "nominal_sustained": 0,
+        "single_delivery": 1,
+        "single_lifted": 8,
+        "single_strict_hold": 2,
+        "single_full_quality": 5,
+        "single_sustained": 5
+      }
+    },
+    "geometry/original": {
+      "actor_sha256": "25a2300029e1821d8320a352ea9a266bcf7d78f8cd6eb8c902446930efb03be0",
+      "scores": {
+        "nominal_delivery": 0,
+        "nominal_lifted": 3,
+        "nominal_strict_hold": 0,
+        "nominal_full_quality": 5,
+        "nominal_sustained": 0,
+        "single_delivery": 0,
+        "single_lifted": 3,
+        "single_strict_hold": 0,
+        "single_full_quality": 5,
+        "single_sustained": 0
+      }
+    },
+    "phase/recovery": {
+      "actor_sha256": "31659a70fa8fd12655d2380212e73af3e16a40be3a2077743d9680d4aa166019",
+      "scores": {
+        "nominal_delivery": 7,
+        "nominal_lifted": 8,
+        "nominal_strict_hold": 8,
+        "nominal_full_quality": 7,
+        "nominal_sustained": 0,
+        "single_delivery": 2,
+        "single_lifted": 8,
+        "single_strict_hold": 3,
+        "single_full_quality": 7,
+        "single_sustained": 7
+      }
+    },
+    "geometry/recovery": {
+      "actor_sha256": "75c0c3095132c4f012b4ed309d873258f16ebe28b9262105899eff1e7b4e86a4",
+      "scores": {
+        "nominal_delivery": 7,
+        "nominal_lifted": 8,
+        "nominal_strict_hold": 8,
+        "nominal_full_quality": 7,
+        "nominal_sustained": 0,
+        "single_delivery": 2,
+        "single_lifted": 8,
+        "single_strict_hold": 3,
+        "single_full_quality": 7,
+        "single_sustained": 7
+      }
+    }
+  },
+  "replayed_cases": 64,
+  "mapped_initial_policy_comparison": {
+    "max_absolute_phase_weight_difference": 2.9632128750733955e-08,
+    "max_absolute_feedback_weight_difference": 0.0,
+    "same_development_outcomes": true
+  }
+}

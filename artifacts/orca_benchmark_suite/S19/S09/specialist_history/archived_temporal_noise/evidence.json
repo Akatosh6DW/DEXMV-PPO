@@ -1,0 +1,60 @@
+{
+  "status": "verified",
+  "comparisons": [
+    {
+      "method": "hold4",
+      "control": "independent",
+      "delta_pp": 9.375,
+      "low_pp": -1.5625,
+      "high_pp": 21.875,
+      "seeds_improved": 5,
+      "seeds_worse": 2
+    },
+    {
+      "method": "independent",
+      "control": "deterministic",
+      "delta_pp": -35.9375,
+      "low_pp": -51.5625,
+      "high_pp": -20.3125,
+      "seeds_improved": 0,
+      "seeds_worse": 14
+    },
+    {
+      "method": "hold4",
+      "control": "deterministic",
+      "delta_pp": -26.5625,
+      "low_pp": -42.1875,
+      "high_pp": -12.5,
+      "seeds_improved": 0,
+      "seeds_worse": 9
+    }
+  ],
+  "summary_sha256": "ff85b619bfd40fa0fd8b8ff680dcaa309c5fe5453b30a7a1c3886aa12660b302",
+  "episodes_sha256": "bde4b90f0e7dc68d6b6bcca68aba3e7e53d650f12710e38bc254f1a526f2a4c4",
+  "audits_sha256": "8434e792bc22d5e648cefa49147862633577b9d25d6b24165df2c8eba3af1031",
+  "source_sha256": "c60cbff1ce7eae98681782a00730acf92ee4c5842d0c342e9adebe79f16e64df",
+  "physical_interactions": 56021,
+  "native_validation_interactions": 56021,
+  "uncertainty": "10000 paired percentile bootstrap draws over 32 initial-state clusters; retain both noise draws in each cluster",
+  "scope": "Frozen-policy diagnostic, not learned-policy generalization or independent PPO training replicates",
+  "lost_success_timing": [
+    {
+      "arm": "independent",
+      "lost": 23,
+      "died_before_release": 0,
+      "ever_valid": 21,
+      "held_at_least_10s": 11,
+      "released_depth_over_3mm": 1,
+      "survived_full_episode": 11
+    },
+    {
+      "arm": "hold4",
+      "lost": 17,
+      "died_before_release": 0,
+      "ever_valid": 16,
+      "held_at_least_10s": 5,
+      "released_depth_over_3mm": 0,
+      "survived_full_episode": 5
+    }
+  ]
+}

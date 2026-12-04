@@ -1,0 +1,78 @@
+{
+  "seed": 1001,
+  "step": 163840,
+  "conditions": {
+    "B0_nominal": {
+      "original": 138.0,
+      "mapped": 154.0,
+      "cases": 200,
+      "net_difference": 0.08,
+      "gained": 45,
+      "lost": 29,
+      "case_bootstrap_95": [
+        -0.005,
+        0.165
+      ]
+    },
+    "B1_position": {
+      "original": 83.0,
+      "mapped": 83.0,
+      "cases": 200,
+      "net_difference": 0.0,
+      "gained": 31,
+      "lost": 31,
+      "case_bootstrap_95": [
+        -0.075,
+        0.075
+      ]
+    },
+    "B2_yaw": {
+      "original": 121.0,
+      "mapped": 153.0,
+      "cases": 200,
+      "net_difference": 0.16,
+      "gained": 42,
+      "lost": 10,
+      "case_bootstrap_95": [
+        0.095,
+        0.225
+      ]
+    },
+    "B3_friction": {
+      "original": 189.0,
+      "mapped": 198.0,
+      "cases": 200,
+      "net_difference": 0.045,
+      "gained": 10,
+      "lost": 1,
+      "case_bootstrap_95": [
+        0.015,
+        0.08
+      ]
+    },
+    "B4_mass": {
+      "original": 40.0,
+      "mapped": 32.0,
+      "cases": 200,
+      "net_difference": -0.04,
+      "gained": 22,
+      "lost": 30,
+      "case_bootstrap_95": [
+        -0.11,
+        0.03
+      ]
+    },
+    "B5_push": {
+      "original": 140.0,
+      "mapped": 154.0,
+      "cases": 200,
+      "net_difference": 0.07,
+      "gained": 45,
+      "lost": 31,
+      "case_bootstrap_95": [
+        -0.015,
+        0.155
+      ]
+    }
+  }
+}

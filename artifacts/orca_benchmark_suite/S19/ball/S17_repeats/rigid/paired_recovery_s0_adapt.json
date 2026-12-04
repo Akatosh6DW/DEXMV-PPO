@@ -1,0 +1,173 @@
+{
+  "material": "rigid",
+  "stage": "adapt",
+  "baseline": "residual_s0_adapt",
+  "seed": 17021,
+  "cases": 64,
+  "archived_control": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/F01_registered/rigid/residual_s0_adapt",
+  "conditions": {
+    "nominal": {
+      "metric": "delivery",
+      "steps": {
+        "0": {
+          "archived": 64.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "20480": {
+          "archived": 64.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "archived": 64.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "61440": {
+          "archived": 64.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "curves": {
+        "archived": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 4,
+          "auc": 1.0
+        },
+        "mapped": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 4,
+          "auc": 1.0
+        }
+      }
+    },
+    "single": {
+      "metric": "sustained",
+      "steps": {
+        "0": {
+          "archived": 58.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.09375,
+          "gained": 6,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.03125,
+            0.171875
+          ]
+        },
+        "20480": {
+          "archived": 59.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.078125,
+          "gained": 5,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.015625,
+            0.15625
+          ]
+        },
+        "40960": {
+          "archived": 60.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0625,
+          "gained": 4,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        },
+        "61440": {
+          "archived": 60.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0625,
+          "gained": 4,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.015625,
+            0.125
+          ]
+        }
+      },
+      "curves": {
+        "archived": {
+          "first": 0.90625,
+          "last": 0.9375,
+          "max": 0.9375,
+          "best_step": 40960,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 4,
+          "auc": 0.9270833333333334
+        },
+        "mapped": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 4,
+          "auc": 1.0
+        }
+      }
+    },
+    "compound": {
+      "metric": "sustained",
+      "steps": {
+        "61440": {
+          "archived": 64.0,
+          "mapped": 64.0,
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    }
+  }
+}

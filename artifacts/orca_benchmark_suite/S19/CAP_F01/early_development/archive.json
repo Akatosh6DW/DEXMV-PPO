@@ -1,0 +1,390 @@
+{
+  "CAP25_residual_train_smoke": {
+    "config_sha256": "8ebb9f10393014a0120b850f71b75150f62176353c268d678492c36a400769cc",
+    "seeds": [
+      18400,
+      18401,
+      18402,
+      18403
+    ],
+    "episodes": 12,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "3ebf2680067104add8c5189b491ebace6322292ebd6560178d7b611657bd4804",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 22.413393020629883,
+          "mean_final_degrees": -1.7706525325775146,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 10.480208396911621,
+          "max_penetration_mm": 0.8821104764938354,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.102532386779785,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 4.7961344120012654
+        }
+      },
+      {
+        "step": 8192,
+        "trace_sha256": "af5d39ad2639a0a9e57eb42d09cb57c3b45924dfb2d2b64bbccc87fad2e45e9d",
+        "row": {
+          "step": 8192,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 43.75795364379883,
+          "mean_final_degrees": 1.0708003044128418,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 12.495194435119629,
+          "max_penetration_mm": 0.9932449460029602,
+          "forbidden_fraction": 0.0,
+          "mean_return": 11.99085521697998,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 28.274755664999248
+        }
+      },
+      {
+        "step": 16384,
+        "trace_sha256": "cfa89da18555112b4590b0af629a13ce86f3b24d89f71f89d396e0d5a067497c",
+        "row": {
+          "step": 16384,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 42.33088302612305,
+          "mean_final_degrees": -1.8497282266616821,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 12.38089656829834,
+          "max_penetration_mm": 0.9677454233169556,
+          "forbidden_fraction": 0.0,
+          "mean_return": 12.19931411743164,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 43.147289463999186
+        }
+      }
+    ]
+  },
+  "CAP26_pure_train_smoke": {
+    "config_sha256": "0c83feebe5be21ff07612bb2308ef51d071ccad3e95eeafd9f6894a21b5e7137",
+    "seeds": [
+      18400,
+      18401,
+      18402,
+      18403
+    ],
+    "episodes": 12,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "3fdf0692ece5b3feea0ca123ef05e709fea7495941000f3b5c141f82e161d500",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 1.9895673990249634,
+          "mean_final_degrees": 1.9895673990249634,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 0.0,
+          "max_penetration_mm": 0.0,
+          "forbidden_fraction": 0.0,
+          "mean_return": 16.072086334228516,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 5.088962483001524
+        }
+      },
+      {
+        "step": 8192,
+        "trace_sha256": "a0401478d585bee9289f1001705930be758b493a2b5ecc09e8da433093a15d76",
+        "row": {
+          "step": 8192,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 5.405659198760986,
+          "mean_final_degrees": 5.293756484985352,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 10.674805641174316,
+          "max_penetration_mm": 0.7461696863174438,
+          "forbidden_fraction": 0.0,
+          "mean_return": 27.156930923461914,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 29.49901369500003
+        }
+      },
+      {
+        "step": 16384,
+        "trace_sha256": "5420cd0a593fc95be00713d822f799a53a9999ce43bed70c77e05897acf8c09e",
+        "row": {
+          "step": 16384,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 44.17868423461914,
+          "mean_final_degrees": 44.15033721923828,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 17.402667999267578,
+          "max_penetration_mm": 1.3576273918151855,
+          "forbidden_fraction": 0.0,
+          "mean_return": 34.57964324951172,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 48.29574135400253
+        }
+      }
+    ]
+  },
+  "CAP28_video_teacher_dataset": {
+    "config_sha256": "0eae2f35d3e9fc73e04450a3bc7d57f4cfb5d4b4e6f8db2212c5ccff33c954d4",
+    "seeds": [
+      18100,
+      18101,
+      18102,
+      18103,
+      18104,
+      18105,
+      18106,
+      18107,
+      18108,
+      18109,
+      18110,
+      18111,
+      18112,
+      18113,
+      18114,
+      18115,
+      18116,
+      18117,
+      18118,
+      18119,
+      18120,
+      18121,
+      18122,
+      18123,
+      18124,
+      18125,
+      18126,
+      18127,
+      18128,
+      18129,
+      18130,
+      18131
+    ],
+    "episodes": 32,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "5942c58ee57958e4b1dd7c31c21c399fbc042102cad272e7df69c316ade87acb",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 22.41338539123535,
+          "mean_final_degrees": -1.7706525325775146,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 10.48022174835205,
+          "max_penetration_mm": 0.8821114897727966,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.102531433105469,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 16.286482315001194
+        }
+      }
+    ]
+  },
+  "CAP29_bc_smoke": {
+    "config_sha256": "0f6a41d9ac050419ab9c79cbaee665c2d73ddab82bff78db8ae249b668a62acd",
+    "seeds": [
+      18400,
+      18401,
+      18402,
+      18403
+    ],
+    "episodes": 4,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "979ce24e4d1946e6a5da28c66c67743080762ba5f48559e532330aab11407d35",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 1.5233039855957031,
+          "mean_final_degrees": 1.5233039855957031,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 67.89319610595703,
+          "max_penetration_mm": 0.8764675259590149,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.253994941711426,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 3.6267943259990716
+        }
+      }
+    ]
+  },
+  "CAP30_guided_train_smoke": {
+    "config_sha256": "ba543eed3623f48df61c0c02613377187cace22010bed78c2dc64f44040607a4",
+    "seeds": [
+      18400,
+      18401,
+      18402,
+      18403
+    ],
+    "episodes": 12,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "979ce24e4d1946e6a5da28c66c67743080762ba5f48559e532330aab11407d35",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 1.5233039855957031,
+          "mean_final_degrees": 1.5233039855957031,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 67.89319610595703,
+          "max_penetration_mm": 0.8764675259590149,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.253994941711426,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 5.248884149001242
+        }
+      },
+      {
+        "step": 8192,
+        "trace_sha256": "51783c727f3512e8e1771af511dc3aa5e5061e4e7be24cf88027c6160af65ce6",
+        "row": {
+          "step": 8192,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 9.279681205749512,
+          "mean_final_degrees": -1.011370301246643,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 64.59130859375,
+          "max_penetration_mm": 1.1506168842315674,
+          "forbidden_fraction": 0.0,
+          "mean_return": 11.64544677734375,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 29.992338739000843
+        }
+      },
+      {
+        "step": 16384,
+        "trace_sha256": "0ea5900a2251ebb26e645a44425332678eba2cb83a05e7a642c4575e4d5bfc97",
+        "row": {
+          "step": 16384,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 14.880073547363281,
+          "mean_final_degrees": -1.0396839380264282,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 66.04086303710938,
+          "max_penetration_mm": 1.4941214323043823,
+          "forbidden_fraction": 0.0,
+          "mean_return": 11.448522567749023,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 49.169895704002556
+        }
+      }
+    ]
+  },
+  "CAP31_auditable_residual_smoke": {
+    "config_sha256": "2ff4b8bb2f0f064c2149c1ba0b8d443cb6f847a90d5123b434dc894397de0614",
+    "seeds": [
+      18400,
+      18401
+    ],
+    "episodes": 4,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "b68ff9b8ab2d02d0219807995bc61456d94881c596f0bce0b7e1917caa5e0865",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 22.413393020629883,
+          "mean_final_degrees": -1.7706525325775146,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 10.480208396911621,
+          "max_penetration_mm": 0.8821104764938354,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.102532386779785,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 3.767395070997736
+        }
+      },
+      {
+        "step": 4096,
+        "trace_sha256": "3c9f9b03d62689f5289195ae987ad6fb0ee383bdc4bf1425fc7090659a8c852b",
+        "row": {
+          "step": 4096,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 40.845802307128906,
+          "mean_final_degrees": 0.4871523678302765,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 13.625040054321289,
+          "max_penetration_mm": 0.9985470771789551,
+          "forbidden_fraction": 0.0,
+          "mean_return": 11.915635108947754,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 19.611185195997678
+        }
+      }
+    ]
+  },
+  "CAP35_auditable_bc_smoke": {
+    "config_sha256": "52370b0435318ce4355eace966d2dc9afd56f62556c8e1d677c4348b0e841511",
+    "seeds": [
+      18400,
+      18401
+    ],
+    "episodes": 2,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "6a8926f7b14f2be03fd70fc0f17d90ed68ad5f8dbd794a61b9c43ad5615e4259",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 1.5193570852279663,
+          "mean_final_degrees": 1.5193570852279663,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 67.89319610595703,
+          "max_penetration_mm": 0.8764675259590149,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.299732208251953,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 2.4603942350004218
+        }
+      }
+    ]
+  },
+  "CAP36_auditable_guided_initialization": {
+    "config_sha256": "89b02d94bd1c2fcb6a002b908ae4eca89775327c29ac837294bc668648983c61",
+    "seeds": [
+      18400,
+      18401
+    ],
+    "episodes": 2,
+    "checkpoints": [
+      {
+        "step": 0,
+        "trace_sha256": "6a8926f7b14f2be03fd70fc0f17d90ed68ad5f8dbd794a61b9c43ad5615e4259",
+        "row": {
+          "step": 0,
+          "success": 0.0,
+          "release_rate": 0.0,
+          "mean_max_degrees": 1.5193570852279663,
+          "mean_final_degrees": 1.5193570852279663,
+          "mean_best_hold_s": 0.0,
+          "peak_force_n": 67.89319610595703,
+          "max_penetration_mm": 0.8764675259590149,
+          "forbidden_fraction": 0.0,
+          "mean_return": 10.299732208251953,
+          "terminal_failure_rate": 0.0,
+          "elapsed_sec": 2.475676469002792
+        }
+      }
+    ]
+  }
+}

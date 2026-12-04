@@ -1,0 +1,74 @@
+{
+  "training_steps": 0,
+  "role": "phase development cases and one geometry worker rollout",
+  "results": {
+    "original": {
+      "summary": {
+        "starts": 8,
+        "nominal_delivery": 6,
+        "nominal_lifted": 8,
+        "nominal_strict_hold": 8,
+        "nominal_full_quality": 6,
+        "nominal_sustained": 0,
+        "single_delivery": 1,
+        "single_lifted": 8,
+        "single_strict_hold": 2,
+        "single_full_quality": 5,
+        "single_sustained": 5
+      },
+      "fit": {
+        "max_normalized_action_error": 4.2845850430073273e-08
+      },
+      "hand": {
+        "matched_source_sha256": {
+          "S07": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+          "S09": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+          "S10": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128"
+        },
+        "hand_joints": 17,
+        "hand_actuators": 17,
+        "hand_geoms": 73,
+        "pinky_actuators": [
+          "right_p-abd_actuator",
+          "right_p-mcp_actuator",
+          "right_p-pip_actuator"
+        ]
+      },
+      "near_course_zero_action_rollout_return": 2.2747985782722315
+    },
+    "recovery": {
+      "summary": {
+        "starts": 8,
+        "nominal_delivery": 7,
+        "nominal_lifted": 8,
+        "nominal_strict_hold": 8,
+        "nominal_full_quality": 7,
+        "nominal_sustained": 0,
+        "single_delivery": 2,
+        "single_lifted": 8,
+        "single_strict_hold": 3,
+        "single_full_quality": 7,
+        "single_sustained": 7
+      },
+      "fit": {
+        "max_normalized_action_error": 9.547918011776346e-15
+      },
+      "hand": {
+        "matched_source_sha256": {
+          "S07": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+          "S09": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+          "S10": "38262f073ff9b604930794f3eb41c95d1377ad4c4f2359a1a39bcd3b100b6128"
+        },
+        "hand_joints": 17,
+        "hand_actuators": 17,
+        "hand_geoms": 73,
+        "pinky_actuators": [
+          "right_p-abd_actuator",
+          "right_p-mcp_actuator",
+          "right_p-pip_actuator"
+        ]
+      },
+      "near_course_zero_action_rollout_return": 12.149600275438175
+    }
+  }
+}

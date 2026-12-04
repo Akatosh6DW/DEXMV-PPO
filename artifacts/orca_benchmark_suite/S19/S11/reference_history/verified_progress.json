@@ -1,0 +1,170 @@
+{
+  "expected_pairs": 22,
+  "verified_pairs": 22,
+  "probes": {
+    "P01_root_motion_retry1_grip0": {
+      "cases": 2,
+      "selected_scale": 1.0,
+      "original": {
+        "released": 0,
+        "success": 0,
+        "moving_max_degrees": [
+          117.4599682469144
+        ],
+        "moving_max_lift_m": [
+          0.0009297992364242296
+        ]
+      },
+      "recovery": {
+        "released": 1,
+        "success": 0,
+        "moving_max_degrees": [
+          490.7618023048009
+        ],
+        "moving_max_lift_m": [
+          0.00863557177895462
+        ]
+      }
+    },
+    "P02_grip_phase_grip1": {
+      "cases": 4,
+      "selected_scale": 1.0,
+      "original": {
+        "released": 0,
+        "success": 0,
+        "moving_max_degrees": [
+          78.13513444427167,
+          78.13513444427836
+        ],
+        "moving_max_lift_m": [
+          0.0006171192782945901,
+          0.0006171192782946503
+        ]
+      },
+      "recovery": {
+        "released": 0,
+        "success": 0,
+        "moving_max_degrees": [
+          473.8401287091062,
+          473.8353012967271
+        ],
+        "moving_max_lift_m": [
+          0.003767789607011643,
+          0.003767775500444903
+        ]
+      }
+    },
+    "P02_grip_phase_grip2": {
+      "cases": 4,
+      "selected_scale": 1.0,
+      "original": {
+        "released": 0,
+        "success": 0,
+        "moving_max_degrees": [
+          2.387921883644839,
+          2.387921883644839
+        ],
+        "moving_max_lift_m": [
+          1.4837209826550756e-05,
+          1.4837209826550756e-05
+        ]
+      },
+      "recovery": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          490.80871558881137,
+          490.8138030398516
+        ],
+        "moving_max_lift_m": [
+          0.008673532740759852,
+          0.008674275102785328
+        ]
+      }
+    },
+    "P03_contact_fit_grip0": {
+      "cases": 4,
+      "selected_scale": 1.0,
+      "original": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          490.7617202587811,
+          490.7650294511176
+        ],
+        "moving_max_lift_m": [
+          0.008635595437458512,
+          0.008635522066928728
+        ]
+      },
+      "recovery": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          491.42914863919543,
+          491.4288548070748
+        ],
+        "moving_max_lift_m": [
+          0.0086795386243496,
+          0.008679554011253265
+        ]
+      }
+    },
+    "P04_grip_root_translation_grip0": {
+      "cases": 4,
+      "selected_scale": 1.0,
+      "original": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          490.755268086895,
+          490.7554595223351
+        ],
+        "moving_max_lift_m": [
+          0.008636285972426341,
+          0.008636327693077062
+        ]
+      },
+      "recovery": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          491.42227483918435,
+          491.42246863129344
+        ],
+        "moving_max_lift_m": [
+          0.00868358712142362,
+          0.008683583567937768
+        ]
+      }
+    },
+    "P05_contact_preload_grip2": {
+      "cases": 4,
+      "selected_scale": 1.0,
+      "original": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          491.7435245356136,
+          491.7435245356205
+        ],
+        "moving_max_lift_m": [
+          0.008736705490420467,
+          0.008736705490420233
+        ]
+      },
+      "recovery": {
+        "released": 2,
+        "success": 0,
+        "moving_max_degrees": [
+          491.7758483364807,
+          491.7758618752086
+        ],
+        "moving_max_lift_m": [
+          0.008764046797258429,
+          0.008764046222257
+        ]
+      }
+    }
+  }
+}

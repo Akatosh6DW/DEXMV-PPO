@@ -1,0 +1,150 @@
+{
+  "complete": false,
+  "frozen_protocol_sha256": "4f1e93f99893609019f04db712a3c206f185cf45fe91a4d0a1a391a29f75b1e4",
+  "cases_per_checkpoint": 64,
+  "training_seeds": [
+    41001,
+    41002,
+    41003
+  ],
+  "convergence_steps": [
+    0,
+    163840,
+    327680,
+    491520,
+    655360
+  ],
+  "mapped_label_control_steps": null,
+  "verified_heldout_panels": 0,
+  "expected_heldout_panels": 120,
+  "development_training": {},
+  "verified_archived_endpoints": {
+    "artifacts/orca_cylinder_study/eval/B0_nominal/ppo/s41001/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/ppo/s41001/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/ppo/s41001/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/ppo/s41001/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/ppo/s41001/b655360": 2,
+    "artifacts/orca_cylinder_study/eval/B5_push/ppo/s41001/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/guided/s41001/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/guided/s41001/b163840": 3,
+    "artifacts/orca_cylinder_study/eval/B5_push/guided/s41001/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/guided/s41001/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/guided/s41001/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/guided/s41001/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/residual/s41001/b163840": 27,
+    "artifacts/orca_cylinder_study/eval/B1_position/residual/s41001/b163840": 16,
+    "artifacts/orca_cylinder_study/eval/B5_push/residual/s41001/b163840": 29,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/residual/s41001/b655360": 54,
+    "artifacts/orca_cylinder_study/eval/B1_position/residual/s41001/b655360": 26,
+    "artifacts/orca_cylinder_study/eval/B5_push/residual/s41001/b655360": 54,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/bc/s41001/b0": 34,
+    "artifacts/orca_cylinder_study/eval/B1_position/bc/s41001/b0": 17,
+    "artifacts/orca_cylinder_study/eval/B5_push/bc/s41001/b0": 32,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/ppo/s41002/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/ppo/s41002/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/ppo/s41002/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/ppo/s41002/b655360": 25,
+    "artifacts/orca_cylinder_study/eval/B1_position/ppo/s41002/b655360": 27,
+    "artifacts/orca_cylinder_study/eval/B5_push/ppo/s41002/b655360": 25,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/guided/s41002/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/guided/s41002/b163840": 1,
+    "artifacts/orca_cylinder_study/eval/B5_push/guided/s41002/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/guided/s41002/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/guided/s41002/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/guided/s41002/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/residual/s41002/b163840": 35,
+    "artifacts/orca_cylinder_study/eval/B1_position/residual/s41002/b163840": 17,
+    "artifacts/orca_cylinder_study/eval/B5_push/residual/s41002/b163840": 37,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/residual/s41002/b655360": 38,
+    "artifacts/orca_cylinder_study/eval/B1_position/residual/s41002/b655360": 21,
+    "artifacts/orca_cylinder_study/eval/B5_push/residual/s41002/b655360": 38,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/bc/s41002/b0": 23,
+    "artifacts/orca_cylinder_study/eval/B1_position/bc/s41002/b0": 11,
+    "artifacts/orca_cylinder_study/eval/B5_push/bc/s41002/b0": 22,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/ppo/s41003/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/ppo/s41003/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/ppo/s41003/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/ppo/s41003/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/ppo/s41003/b655360": 3,
+    "artifacts/orca_cylinder_study/eval/B5_push/ppo/s41003/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/guided/s41003/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/guided/s41003/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/guided/s41003/b163840": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/guided/s41003/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B1_position/guided/s41003/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B5_push/guided/s41003/b655360": 0,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/residual/s41003/b163840": 33,
+    "artifacts/orca_cylinder_study/eval/B1_position/residual/s41003/b163840": 18,
+    "artifacts/orca_cylinder_study/eval/B5_push/residual/s41003/b163840": 34,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/residual/s41003/b655360": 43,
+    "artifacts/orca_cylinder_study/eval/B1_position/residual/s41003/b655360": 24,
+    "artifacts/orca_cylinder_study/eval/B5_push/residual/s41003/b655360": 43,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/bc/s41003/b0": 28,
+    "artifacts/orca_cylinder_study/eval/B1_position/bc/s41003/b0": 13,
+    "artifacts/orca_cylinder_study/eval/B5_push/bc/s41003/b0": 29,
+    "artifacts/orca_cylinder_study/eval/B0_nominal/zero/s41001/b0": 36,
+    "artifacts/orca_cylinder_study/eval/B1_position/zero/s41001/b0": 14,
+    "artifacts/orca_cylinder_study/eval/B5_push/zero/s41001/b0": 34
+  },
+  "cpu_reruns": {
+    "pure/s41001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s41001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s41001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s41001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s41002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s41002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s41002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s41002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s41003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s41003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s41003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s41003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s41001/gain0": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s41001/gain0": {
+      "complete": false,
+      "checkpoints": {}
+    }
+  },
+  "paired_checkpoint_differences": {},
+  "paired_nominal_convergence": {},
+  "paired_nominal_curve_effects": {}
+}

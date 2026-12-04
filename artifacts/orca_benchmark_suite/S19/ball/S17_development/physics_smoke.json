@@ -1,0 +1,153 @@
+{
+  "episodes": {
+    "rigid": {
+      "material": "rigid",
+      "mode": "original",
+      "seed": 4300,
+      "model_sha256": "62ac0e0c1014acf45f478dea2707a60e81c8915aa5fad2ab8289884d386d5443",
+      "equal_common_fields": true,
+      "archived": {
+        "seed": 4300,
+        "jitter_m": 0.002,
+        "push_n": 0.0,
+        "preload": 0.5,
+        "success": true,
+        "lifted": true,
+        "survived": true,
+        "numerical_ok": true,
+        "longest_hold_sec": 3.8499999999999943,
+        "terminal_hold_sec": 3.8499999999999943,
+        "final_center_m": [
+          0.08014754978212324,
+          0.05163775445862947,
+          0.5544470240600718
+        ],
+        "final_clean_load_n": [
+          1.005998164599198,
+          0.11798103272334838,
+          0.32539201985133315,
+          0.7917761108151489,
+          0.0
+        ],
+        "peak_force_n": 1.94565102236436,
+        "peak_penetration_m": 0.00040802957556941577,
+        "peak_strain": 0.0,
+        "post_release_peak_strain": 0.0,
+        "post_release_forbidden_force_n": 0.0,
+        "post_release_support_n": 0.0,
+        "min_volume_ratio": 1.0,
+        "return_sum": 245.03272286474265
+      },
+      "observed": {
+        "seed": 4300,
+        "jitter_m": 0.002,
+        "push_n": 0.0,
+        "preload": 0.5,
+        "success": true,
+        "lifted": true,
+        "survived": true,
+        "numerical_ok": true,
+        "physics_error": null,
+        "simulated_sec": 9.05,
+        "longest_hold_sec": 3.8499999999999943,
+        "terminal_hold_sec": 3.8499999999999943,
+        "final_center_m": [
+          0.08014754978212324,
+          0.05163775445862947,
+          0.5544470240600718
+        ],
+        "final_clean_load_n": [
+          1.005998164599198,
+          0.11798103272334838,
+          0.32539201985133315,
+          0.7917761108151489,
+          0.0
+        ],
+        "peak_force_n": 1.94565102236436,
+        "peak_penetration_m": 0.00040802957556941577,
+        "peak_strain": 0.0,
+        "post_release_peak_strain": 0.0,
+        "post_release_forbidden_force_n": 0.0,
+        "post_release_support_n": 0.0,
+        "min_volume_ratio": 1.0,
+        "return_sum": 245.03272286474265
+      }
+    },
+    "soft": {
+      "material": "soft",
+      "mode": "recovery",
+      "seed": 4300,
+      "model_sha256": "565f79de36a5c976b7f77a757d069ba6d422b0746f88edec7cdb656474637255",
+      "equal_common_fields": false,
+      "archived": {
+        "seed": 4300,
+        "jitter_m": 0.002,
+        "push_n": 0.0,
+        "preload": 0.5,
+        "success": true,
+        "lifted": true,
+        "survived": true,
+        "numerical_ok": true,
+        "physics_error": null,
+        "simulated_sec": 9.05,
+        "longest_hold_sec": 3.7499999999999947,
+        "terminal_hold_sec": 3.7499999999999947,
+        "final_center_m": [
+          0.08053146622322993,
+          0.05022187611944741,
+          0.5485931993455168
+        ],
+        "final_clean_load_n": [
+          0.41344661245829706,
+          0.09683438691834442,
+          0.13652194627790862,
+          0.266174302191714,
+          0.0
+        ],
+        "peak_force_n": 0.4872745078644489,
+        "peak_penetration_m": 0.000813191774133663,
+        "peak_strain": 0.2513133790379669,
+        "post_release_peak_strain": 0.13497743181472321,
+        "post_release_forbidden_force_n": 0.0,
+        "post_release_support_n": 0.0,
+        "min_volume_ratio": 0.8565244491047992,
+        "return_sum": 236.45328263203265
+      },
+      "observed": {
+        "seed": 4300,
+        "jitter_m": 0.002,
+        "push_n": 0.0,
+        "preload": 0.5,
+        "success": true,
+        "lifted": true,
+        "survived": true,
+        "numerical_ok": true,
+        "physics_error": null,
+        "simulated_sec": 9.05,
+        "longest_hold_sec": 3.7999999999999945,
+        "terminal_hold_sec": 3.7999999999999945,
+        "final_center_m": [
+          0.08073415123288932,
+          0.04952713798680377,
+          0.5498948095984592
+        ],
+        "final_clean_load_n": [
+          0.46112006370580294,
+          0.10920188613940096,
+          0.14254314752720293,
+          0.31815749370706686,
+          0.0
+        ],
+        "peak_force_n": 0.49255959715664777,
+        "peak_penetration_m": 0.0008170127138934042,
+        "peak_strain": 0.2841584947005509,
+        "post_release_peak_strain": 0.17185109725598424,
+        "post_release_forbidden_force_n": 0.0,
+        "post_release_support_n": 0.0,
+        "min_volume_ratio": 0.7550812487874099,
+        "return_sum": 240.66046576799323
+      }
+    }
+  },
+  "training_steps": 0
+}

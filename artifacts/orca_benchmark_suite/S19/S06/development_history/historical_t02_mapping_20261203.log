@@ -1,0 +1,97 @@
+S06 historical mapping admission available=5035968 required=4773212 pressure=0.0
+S06 historical mapping admission available=5033652 required=4773204 pressure=0.0
+S06 historical mapping admission available=5042892 required=4773184 pressure=0.0
+B0_nominal 0 4.8 nominal 0 ready 4 recoverable 3
+WARNING: Nan, Inf or huge value in QACC at DOF 20. The simulation is unstable. Time = 11.6450.
+
+ERROR:2026-12-03 07:22:31,468:jax._src.callback:94: jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 92, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ^^^^^^^^^^^^^^^
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 70, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 121, in <lambda>
+    return jax.pure_callback(lambda *a: self.batched(mode, *a), self.output_spec,
+                                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 116, in batched
+    values = [self.single(mode, *(a[index] for a in arrays)) for index in np.ndindex(batch_shape)]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 116, in <listcomp>
+    values = [self.single(mode, *(a[index] for a in arrays)) for index in np.ndindex(batch_shape)]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 80, in single
+    return self._single(mode, *arrays)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s05_env.py", line 39, in _single
+    return super()._single(mode, *arrays)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_suite_env.py", line 79, in _single
+    raise FloatingPointError("Invalid physics or automatic MuJoCo reset")
+FloatingPointError: Invalid physics or automatic MuJoCo reset
+ERROR:jax._src.callback:jax.pure_callback failed
+Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 92, in pure_callback_impl
+    return tree_util.tree_map(np.asarray, callback(*args))
+                                          ^^^^^^^^^^^^^^^
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 70, in __call__
+    return tree_util.tree_leaves(self.callback_func(*args, **kwargs))
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 121, in <lambda>
+    return jax.pure_callback(lambda *a: self.batched(mode, *a), self.output_spec,
+                                        ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 116, in batched
+    values = [self.single(mode, *(a[index] for a in arrays)) for index in np.ndindex(batch_shape)]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 116, in <listcomp>
+    values = [self.single(mode, *(a[index] for a in arrays)) for index in np.ndindex(batch_shape)]
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 80, in single
+    return self._single(mode, *arrays)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s05_env.py", line 39, in _single
+    return super()._single(mode, *arrays)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_suite_env.py", line 79, in _single
+    raise FloatingPointError("Invalid physics or automatic MuJoCo reset")
+FloatingPointError: Invalid physics or automatic MuJoCo reset
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/s19_cube_retarget.py", line 377, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/s19_cube_retarget.py", line 336, in main
+    nominal, ready, values = jax.device_get(evaluate(refs[candidate], axes, keys, force/.15))
+                                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: INTERNAL: CpuCallback error calling callback: Traceback (most recent call last):
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 851, in _wrapped_callback
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 223, in _callback
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 95, in pure_callback_impl
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/callback.py", line 70, in __call__
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 121, in <lambda>
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 116, in batched
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 116, in <listcomp>
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py", line 80, in single
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s05_env.py", line 39, in _single
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/orca_suite_env.py", line 79, in _single
+FloatingPointError: Invalid physics or automatic MuJoCo reset
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/queue_scripts/runtime/pad_followup.py", line 87, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/queue_scripts/runtime/pad_followup.py", line 59, in main
+    prepare_labels(task, model, reference, folder, template, None,
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_pad_history.py", line 169, in prepare_labels
+    run('s19_cube_retarget.py', '--task', task, '--model', model, '--reference', source,
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_pad_history.py", line 145, in run
+    subprocess.run([sys.executable, '-u', ROOT/'scripts'/script, *map(str, options)], cwd=ROOT, check=True)
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/home/ll/miniconda3/envs/aero_rl/bin/python', '-u', PosixPath('/home/ll/SRTP/DEXMV-PPO/scripts/s19_cube_retarget.py'), '--task', 'S06', '--model', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P03_refine/model.xml', '--reference', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S06/P03_refine/reference.npz', '--output', '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S06/development_history/mapping/4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072/train', '--benchmarks', 'B0_nominal', '--seed-start', '64580', '--count', '4', '--force', '4.8', '9.6', '--candidates', '0', '1', '2', '3', '4', '5', '6', '7', '8']' returned non-zero exit status 1.
+Probe peak non-file bytes: 723951616
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+memory.peak 727896064
+memory.swap.current 0

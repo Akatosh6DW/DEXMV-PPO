@@ -1,0 +1,1402 @@
+{
+  "scope": "S17 soft ball, registered nominal delivery in curriculum and full-start training",
+  "steps": [
+    0,
+    10240,
+    20480,
+    30720,
+    40960,
+    51200,
+    61440
+  ],
+  "training_seeds_per_arm": 3,
+  "heldout_seeds": [
+    172000,
+    172001,
+    172002,
+    172003,
+    172004,
+    172005,
+    172006,
+    172007,
+    172008,
+    172009,
+    172010,
+    172011,
+    172012,
+    172013,
+    172014,
+    172015,
+    172016,
+    172017,
+    172018,
+    172019,
+    172020,
+    172021,
+    172022,
+    172023,
+    172024,
+    172025,
+    172026,
+    172027,
+    172028,
+    172029,
+    172030,
+    172031,
+    172032,
+    172033,
+    172034,
+    172035,
+    172036,
+    172037,
+    172038,
+    172039,
+    172040,
+    172041,
+    172042,
+    172043,
+    172044,
+    172045,
+    172046,
+    172047,
+    172048,
+    172049,
+    172050,
+    172051,
+    172052,
+    172053,
+    172054,
+    172055,
+    172056,
+    172057,
+    172058,
+    172059,
+    172060,
+    172061,
+    172062,
+    172063
+  ],
+  "strain_threshold": 0.3,
+  "pre_release_definition": "episode peak exceeds the limit and post-release peak does not; other failure labels can overlap",
+  "paired_bootstrap_scope": "crossed replicate slots and common held-out resets; three training seeds",
+  "aggregate_counts": {
+    "original/course": {
+      "delivery": [
+        183,
+        181,
+        177,
+        182,
+        178,
+        182,
+        181
+      ],
+      "strict_hold": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "lifted": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "numerical_ok": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "full_quality": [
+        183,
+        181,
+        177,
+        182,
+        178,
+        182,
+        181
+      ],
+      "failure": [
+        9,
+        11,
+        15,
+        10,
+        14,
+        10,
+        11
+      ],
+      "no_strict_hold": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "pre_release_strain_only_in_time": [
+        9,
+        11,
+        14,
+        10,
+        14,
+        10,
+        11
+      ],
+      "post_release_strain_exceeded": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "failure_with_pre_release_strain_and_strict_hold": [
+        9,
+        11,
+        14,
+        10,
+        14,
+        10,
+        11
+      ],
+      "failure_with_strict_hold_without_observed_strain_excess": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "original/matched": {
+      "delivery": [
+        183,
+        184,
+        179,
+        173,
+        180,
+        176,
+        179
+      ],
+      "strict_hold": [
+        192,
+        192,
+        192,
+        191,
+        192,
+        192,
+        192
+      ],
+      "lifted": [
+        192,
+        192,
+        192,
+        191,
+        192,
+        192,
+        192
+      ],
+      "numerical_ok": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "full_quality": [
+        183,
+        184,
+        179,
+        173,
+        180,
+        176,
+        179
+      ],
+      "failure": [
+        9,
+        8,
+        13,
+        19,
+        12,
+        16,
+        13
+      ],
+      "no_strict_hold": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      "pre_release_strain_only_in_time": [
+        9,
+        8,
+        13,
+        18,
+        12,
+        15,
+        12
+      ],
+      "post_release_strain_exceeded": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "failure_with_pre_release_strain_and_strict_hold": [
+        9,
+        8,
+        13,
+        17,
+        12,
+        15,
+        12
+      ],
+      "failure_with_strict_hold_without_observed_strain_excess": [
+        0,
+        0,
+        0,
+        1,
+        0,
+        1,
+        1
+      ]
+    },
+    "recovery/course": {
+      "delivery": [
+        171,
+        167,
+        164,
+        160,
+        161,
+        160,
+        162
+      ],
+      "strict_hold": [
+        192,
+        191,
+        190,
+        191,
+        190,
+        188,
+        190
+      ],
+      "lifted": [
+        192,
+        191,
+        190,
+        191,
+        190,
+        188,
+        190
+      ],
+      "numerical_ok": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "full_quality": [
+        171,
+        167,
+        164,
+        160,
+        161,
+        160,
+        162
+      ],
+      "failure": [
+        21,
+        25,
+        28,
+        32,
+        31,
+        32,
+        30
+      ],
+      "no_strict_hold": [
+        0,
+        1,
+        2,
+        1,
+        2,
+        4,
+        2
+      ],
+      "pre_release_strain_only_in_time": [
+        21,
+        25,
+        27,
+        32,
+        31,
+        31,
+        30
+      ],
+      "post_release_strain_exceeded": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "failure_with_pre_release_strain_and_strict_hold": [
+        21,
+        24,
+        25,
+        31,
+        29,
+        27,
+        28
+      ],
+      "failure_with_strict_hold_without_observed_strain_excess": [
+        0,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    "recovery/matched": {
+      "delivery": [
+        171,
+        161,
+        158,
+        164,
+        163,
+        162,
+        167
+      ],
+      "strict_hold": [
+        192,
+        190,
+        189,
+        190,
+        191,
+        191,
+        192
+      ],
+      "lifted": [
+        192,
+        190,
+        189,
+        190,
+        191,
+        191,
+        192
+      ],
+      "numerical_ok": [
+        192,
+        192,
+        192,
+        192,
+        192,
+        192,
+        192
+      ],
+      "full_quality": [
+        171,
+        161,
+        158,
+        164,
+        163,
+        162,
+        167
+      ],
+      "failure": [
+        21,
+        31,
+        34,
+        28,
+        29,
+        30,
+        25
+      ],
+      "no_strict_hold": [
+        0,
+        2,
+        3,
+        2,
+        1,
+        1,
+        0
+      ],
+      "pre_release_strain_only_in_time": [
+        21,
+        31,
+        33,
+        28,
+        27,
+        30,
+        25
+      ],
+      "post_release_strain_exceeded": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "failure_with_pre_release_strain_and_strict_hold": [
+        21,
+        29,
+        30,
+        26,
+        26,
+        29,
+        25
+      ],
+      "failure_with_strict_hold_without_observed_strain_excess": [
+        0,
+        0,
+        1,
+        0,
+        2,
+        0,
+        0
+      ]
+    }
+  },
+  "R1_minus_original": {
+    "course": {
+      "delivery": {
+        "zero": {
+          "pp": -6.25,
+          "crossed_bootstrap_95_pp": [
+            -15.625,
+            1.5625
+          ]
+        },
+        "end": {
+          "pp": -9.895833333333332,
+          "crossed_bootstrap_95_pp": [
+            -19.270833333333332,
+            -1.5624999999999996
+          ]
+        },
+        "gain_from_zero": {
+          "pp": -3.6458333333333335,
+          "crossed_bootstrap_95_pp": [
+            -13.020833333333332,
+            5.729166666666666
+          ]
+        }
+      },
+      "strict_hold": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": -1.0416666666666665,
+          "crossed_bootstrap_95_pp": [
+            -4.166666666666666,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": -1.0416666666666665,
+          "crossed_bootstrap_95_pp": [
+            -4.166666666666666,
+            0.0
+          ]
+        }
+      },
+      "lifted": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": -1.0416666666666665,
+          "crossed_bootstrap_95_pp": [
+            -4.166666666666666,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": -1.0416666666666665,
+          "crossed_bootstrap_95_pp": [
+            -4.166666666666666,
+            0.0
+          ]
+        }
+      },
+      "numerical_ok": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full_quality": {
+        "zero": {
+          "pp": -6.25,
+          "crossed_bootstrap_95_pp": [
+            -15.625,
+            1.5625
+          ]
+        },
+        "end": {
+          "pp": -9.895833333333332,
+          "crossed_bootstrap_95_pp": [
+            -19.270833333333332,
+            -1.5624999999999996
+          ]
+        },
+        "gain_from_zero": {
+          "pp": -3.6458333333333335,
+          "crossed_bootstrap_95_pp": [
+            -13.020833333333332,
+            5.729166666666666
+          ]
+        }
+      },
+      "failure": {
+        "zero": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -1.5625,
+            15.625
+          ]
+        },
+        "end": {
+          "pp": 9.895833333333332,
+          "crossed_bootstrap_95_pp": [
+            1.5624999999999996,
+            19.270833333333332
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 3.6458333333333335,
+          "crossed_bootstrap_95_pp": [
+            -5.729166666666666,
+            13.020833333333332
+          ]
+        }
+      },
+      "no_strict_hold": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 1.0416666666666665,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            4.166666666666666
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 1.0416666666666665,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            4.166666666666666
+          ]
+        }
+      },
+      "pre_release_strain_only_in_time": {
+        "zero": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -1.5625,
+            15.625
+          ]
+        },
+        "end": {
+          "pp": 9.895833333333332,
+          "crossed_bootstrap_95_pp": [
+            1.5624999999999996,
+            19.270833333333332
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 3.6458333333333335,
+          "crossed_bootstrap_95_pp": [
+            -5.729166666666666,
+            13.020833333333332
+          ]
+        }
+      },
+      "post_release_strain_exceeded": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "failure_with_pre_release_strain_and_strict_hold": {
+        "zero": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -1.5625,
+            15.625
+          ]
+        },
+        "end": {
+          "pp": 8.854166666666668,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            17.708333333333332
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 2.604166666666667,
+          "crossed_bootstrap_95_pp": [
+            -6.25,
+            11.458333333333334
+          ]
+        }
+      },
+      "failure_with_strict_hold_without_observed_strain_excess": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "matched": {
+      "delivery": {
+        "zero": {
+          "pp": -6.25,
+          "crossed_bootstrap_95_pp": [
+            -15.625,
+            1.5625
+          ]
+        },
+        "end": {
+          "pp": -6.25,
+          "crossed_bootstrap_95_pp": [
+            -16.145833333333332,
+            3.1249999999999996
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            -8.333333333333332,
+            8.854166666666668
+          ]
+        }
+      },
+      "strict_hold": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "lifted": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "numerical_ok": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "full_quality": {
+        "zero": {
+          "pp": -6.25,
+          "crossed_bootstrap_95_pp": [
+            -15.625,
+            1.5625
+          ]
+        },
+        "end": {
+          "pp": -6.25,
+          "crossed_bootstrap_95_pp": [
+            -16.145833333333332,
+            3.1249999999999996
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            -8.333333333333332,
+            8.854166666666668
+          ]
+        }
+      },
+      "failure": {
+        "zero": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -1.5625,
+            15.625
+          ]
+        },
+        "end": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -3.1249999999999996,
+            16.145833333333332
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            -8.854166666666668,
+            8.333333333333332
+          ]
+        }
+      },
+      "no_strict_hold": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "pre_release_strain_only_in_time": {
+        "zero": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -1.5625,
+            15.625
+          ]
+        },
+        "end": {
+          "pp": 6.770833333333333,
+          "crossed_bootstrap_95_pp": [
+            -1.562500000000001,
+            16.145833333333336
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.5208333333333333,
+          "crossed_bootstrap_95_pp": [
+            -7.8125,
+            8.333333333333334
+          ]
+        }
+      },
+      "post_release_strain_exceeded": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "failure_with_pre_release_strain_and_strict_hold": {
+        "zero": {
+          "pp": 6.25,
+          "crossed_bootstrap_95_pp": [
+            -1.5625,
+            15.625
+          ]
+        },
+        "end": {
+          "pp": 6.770833333333333,
+          "crossed_bootstrap_95_pp": [
+            -1.562500000000001,
+            16.145833333333336
+          ]
+        },
+        "gain_from_zero": {
+          "pp": 0.5208333333333333,
+          "crossed_bootstrap_95_pp": [
+            -7.8125,
+            8.333333333333334
+          ]
+        }
+      },
+      "failure_with_strict_hold_without_observed_strain_excess": {
+        "zero": {
+          "pp": 0.0,
+          "crossed_bootstrap_95_pp": [
+            0.0,
+            0.0
+          ]
+        },
+        "end": {
+          "pp": -0.5208333333333333,
+          "crossed_bootstrap_95_pp": [
+            -2.6041666666666665,
+            0.0
+          ]
+        },
+        "gain_from_zero": {
+          "pp": -0.5208333333333333,
+          "crossed_bootstrap_95_pp": [
+            -2.6041666666666665,
+            0.0
+          ]
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "S17_course_vs_full_start_three_seed_20261204.json": "cec061740075892ec85841373f09f36118c92c9dbb7215b73bfb60f56814b994",
+    "soft/heldout_original_course_s0_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_course_s0_p0/step_000010240/nominal/episodes.json": "1bed1cb894feaec752e03e1d608d10e1afedf29a55d1fb24682b8c7e41e18bde",
+    "soft/heldout_original_course_s0_p0/step_000020480/nominal/episodes.json": "7aa46a3ca6c0696b9805ad32e7186c962fb8851ce2da0666299091c42368b922",
+    "soft/heldout_original_course_s0_p1/step_000010240/nominal/episodes.json": "93a9ca8ef66acbe593230611d3fc585170f54a7332fd235b6f7fcd090f05cd07",
+    "soft/heldout_original_course_s0_p1/step_000020480/nominal/episodes.json": "2117d176fed677f3f8253ee28991eaf2b6d1b17f2126a1884654276c980410c0",
+    "soft/heldout_original_course_s0_p2/step_000010240/nominal/episodes.json": "ac56f40d9269ee637fd2687007a814592b2e58c4cd7ec30d7cb942eb63577c6a",
+    "soft/heldout_original_course_s0_p2/step_000020480/nominal/episodes.json": "fc52dcbfd929459433393d271b4f8595f4386cb8a6e6904207cd268544927a71",
+    "soft/heldout_original_course_s1_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_course_s1_p0/step_000010240/nominal/episodes.json": "e6ba022d209cc7f9a5eba1d52fa9d185bb69822e22693c67c34333610ceb90b4",
+    "soft/heldout_original_course_s1_p0/step_000020480/nominal/episodes.json": "50a6a58407f6ec93af92fbda9556d5c0a61492d66b0a49e119f362427efadf16",
+    "soft/heldout_original_course_s1_p1/step_000010240/nominal/episodes.json": "e4f9a32c244dbec2988af57a510418783b589cb26f0af0344606ccae5d4c5a24",
+    "soft/heldout_original_course_s1_p1/step_000020480/nominal/episodes.json": "e38927ea6faa82de1a4935ef49159af5a254bc024aac38251969276b9fc38437",
+    "soft/heldout_original_course_s1_p2/step_000010240/nominal/episodes.json": "6432e7080171751b3d1b0aa64d943ce2dfcda86386694d82cab632fe13362c7f",
+    "soft/heldout_original_course_s1_p2/step_000020480/nominal/episodes.json": "771af5c5910d7c149427b364a72121deef53f91dd52ae46e7799bca9389c2deb",
+    "soft/heldout_original_course_s2_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_course_s2_p0/step_000010240/nominal/episodes.json": "ae4843cc5a5248bb8727f0ead55ca444f494d9e36c81c53b5302f929b7f59ad8",
+    "soft/heldout_original_course_s2_p0/step_000020480/nominal/episodes.json": "e6a55c8d308687775e2b5f181455cbe6dd1ff07aecdbc5a1317bccf7f9b3597b",
+    "soft/heldout_original_course_s2_p1/step_000010240/nominal/episodes.json": "a35b6ff715af205448a6a93a83815cb73c60feb7e5af4118ad03706444da25dd",
+    "soft/heldout_original_course_s2_p1/step_000020480/nominal/episodes.json": "7b2020a80d59910bfaa7f49a4faacdfa0cb5e333435373c5dd3720ae77231a9e",
+    "soft/heldout_original_course_s2_p2/step_000010240/nominal/episodes.json": "a8fbbd1d30aada88c9af9c2ff8f906b0ace61217f36202a18fec3bc3321e06dc",
+    "soft/heldout_original_course_s2_p2/step_000020480/nominal/episodes.json": "6349d9c70bf559016ed23ea6bc46a38c9524baae286cc41eda0bf0f810a04b0a",
+    "soft/heldout_original_matched_s0_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_matched_s0_p0/step_000010240/nominal/episodes.json": "a3b08c51f8c352da171ffe56ed7b10047c1c7ca6206e4cd3e119cec9103bf8ba",
+    "soft/heldout_original_matched_s0_p0/step_000020480/nominal/episodes.json": "66a19b62fde9ab0ca4b0663ea5774edcf012e073e4b6de112644dd563a4dc665",
+    "soft/heldout_original_matched_s0_p1/step_000010240/nominal/episodes.json": "45b1eac84ac5f0cbdc3782cea95873bc5156210c673dc50c4e3083685e405b63",
+    "soft/heldout_original_matched_s0_p1/step_000020480/nominal/episodes.json": "5ab5285b6eb1278ad42394324fe0a6d51a66c80513f4cea9017fdee462d26eba",
+    "soft/heldout_original_matched_s0_p2/step_000010240/nominal/episodes.json": "b8dcc900c0976fca7b9e2311526370be6e353ec5864ed097304322c7e73941a9",
+    "soft/heldout_original_matched_s0_p2/step_000020480/nominal/episodes.json": "f9d8e7156d7f93a7f029c3e64e796793c82976dd60111081a8205f6ea89ba097",
+    "soft/heldout_original_matched_s1_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_matched_s1_p0/step_000010240/nominal/episodes.json": "920051cb7492625072c93f38beefa951e21b3af2ee49ae87a9969578fdaad9b3",
+    "soft/heldout_original_matched_s1_p0/step_000020480/nominal/episodes.json": "b9769d58151e55d8888625121771a745bec82437720d60a66729d235c299b14c",
+    "soft/heldout_original_matched_s1_p1/step_000010240/nominal/episodes.json": "ee4ed05ce022d8a22343b15763bf365b9145453aecd87bb7d5d75dced2a96b4e",
+    "soft/heldout_original_matched_s1_p1/step_000020480/nominal/episodes.json": "468f4c833bbe0890f9807c76f7587aee9bdd6f93dde7f724d9a9c8361be5d63c",
+    "soft/heldout_original_matched_s1_p2/step_000010240/nominal/episodes.json": "e31423a237e566da9202c2345cd7b27312201bf4c259685140e7de02e87b3f2c",
+    "soft/heldout_original_matched_s1_p2/step_000020480/nominal/episodes.json": "8cd38f9ac425b74be8abbaca553967259308a0988bdbc71ab3022d9f25624018",
+    "soft/heldout_original_matched_s2_p0/step_000000000/nominal/episodes.json": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+    "soft/heldout_original_matched_s2_p0/step_000010240/nominal/episodes.json": "f88d3b5416c394c2071865b48b23a2d26185c291567174a6ed126941485744e6",
+    "soft/heldout_original_matched_s2_p0/step_000020480/nominal/episodes.json": "fe9105829766d667d336b6e6c9885149cfafa32eea5ce7173fa0a814e9bfaef4",
+    "soft/heldout_original_matched_s2_p1/step_000010240/nominal/episodes.json": "78608f3a48d681b8dd4d9913ad40639b3711b7c67bab586e08ceb1a5ca6fcf76",
+    "soft/heldout_original_matched_s2_p1/step_000020480/nominal/episodes.json": "3284ed900c1025dbf9ba14693cadec9c2bae454782e65e89b03e9c234a6004fd",
+    "soft/heldout_original_matched_s2_p2/step_000010240/nominal/episodes.json": "ab953e20569eae8193f893176b6dc426f0fa815a57e7eb2449b0c940e6e65763",
+    "soft/heldout_original_matched_s2_p2/step_000020480/nominal/episodes.json": "349ff465c6298a63b8059b6abf67814bbdc5e2e188200a1cbf70ad23dd1efa2c",
+    "soft/heldout_recovery_course_s0_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_course_s0_p0/step_000010240/nominal/episodes.json": "90fae74667f229cf46ec269826ef670ccc8cc293f3502aff2d89a01ea691d2a5",
+    "soft/heldout_recovery_course_s0_p0/step_000020480/nominal/episodes.json": "6cad38d733018f872cfd6e85ab23774f6dec209fc0ab6f811bb15bb65f5d79d8",
+    "soft/heldout_recovery_course_s0_p1/step_000010240/nominal/episodes.json": "88fe53c4bcd958c09be8a3c2926d92a9bf25325dcd75362faa05e5601f2bd6d5",
+    "soft/heldout_recovery_course_s0_p1/step_000020480/nominal/episodes.json": "097cae71d924ab5f27e37a39ad2e255b84c0a0e3ee15880ef8a291e23942b946",
+    "soft/heldout_recovery_course_s0_p2/step_000010240/nominal/episodes.json": "c0b5cadf62e2dfedff8195658438dcb5686045789c192d52f969d90e372d3e01",
+    "soft/heldout_recovery_course_s0_p2/step_000020480/nominal/episodes.json": "b020e305a269c998d5a3a5633ef6b50b656b0181a78b26777caf2fe2f157a8c7",
+    "soft/heldout_recovery_course_s1_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_course_s1_p0/step_000010240/nominal/episodes.json": "975b9f0faa87c818ff85bb9958a5c570bc43193febce340ddff5c84b7beebe5a",
+    "soft/heldout_recovery_course_s1_p0/step_000020480/nominal/episodes.json": "e6ed0bf1f9eeb5fc9a595dce4b9163becc42a58d98922047b6f9b39902f8ab6b",
+    "soft/heldout_recovery_course_s1_p1/step_000010240/nominal/episodes.json": "a7d763f0d25070b41da2423f9dedfeb797a6e5fdf510cc4087fa1a8bbe6226a1",
+    "soft/heldout_recovery_course_s1_p1/step_000020480/nominal/episodes.json": "fe1ace7d8ad3517949a652a0954e4a457e0c85bb5323ff72958667e6012cba0d",
+    "soft/heldout_recovery_course_s1_p2/step_000010240/nominal/episodes.json": "a6b387bf136f1ac7adc1f8dab94e77e8c9c77f1125fc45cd2a6014f9152b8d37",
+    "soft/heldout_recovery_course_s1_p2/step_000020480/nominal/episodes.json": "35513ed32b7d362f6e41ec637dbfe4b0f753d32a701b4192a75f6d5cffbb09df",
+    "soft/heldout_recovery_course_s2_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_course_s2_p0/step_000010240/nominal/episodes.json": "4a7e163a94e8ed62227e9959824fe32bb9256e68eeca1c3ff9a91a7cef1e637e",
+    "soft/heldout_recovery_course_s2_p0/step_000020480/nominal/episodes.json": "f55c62dffda6c5d3c4f3b3d026bcc7ca7ad234f18d1eeeb14d9846cd156cdced",
+    "soft/heldout_recovery_course_s2_p1/step_000010240/nominal/episodes.json": "41b060ccd873501816ecaeb095be8ba5f00bd32741f86e4d442aee55cd731773",
+    "soft/heldout_recovery_course_s2_p1/step_000020480/nominal/episodes.json": "ce5b9ff5934e2ef5a39844bd93784178f9ee55904fff6bf81a2bda18efb60479",
+    "soft/heldout_recovery_course_s2_p2/step_000010240/nominal/episodes.json": "210fa646f74b1cf15df3ad839b179fe50c88cd8bba60c9ff6d054ad52a85a6e1",
+    "soft/heldout_recovery_course_s2_p2/step_000020480/nominal/episodes.json": "833207bf86078f4ca69b271b19b29a06d755fa54f3f8d6e3eb1bdf923f987fc3",
+    "soft/heldout_recovery_matched_s0_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_matched_s0_p0/step_000010240/nominal/episodes.json": "c925d880384c753bbc0ce815b0a77799379cf58d714d325a03aefa7c7948e803",
+    "soft/heldout_recovery_matched_s0_p0/step_000020480/nominal/episodes.json": "cd4c85778137ca9ebc6500085448b36b0b673982fba3efd680e7ce6845d31a20",
+    "soft/heldout_recovery_matched_s0_p1/step_000010240/nominal/episodes.json": "d4700db5c96b31714cca0d17ad957ae700d7d8958a4e7051fe87da17f70eab27",
+    "soft/heldout_recovery_matched_s0_p1/step_000020480/nominal/episodes.json": "ba7a9e69d63eeadb0fbe8fbf5503bc550c7b00c11ef4336b7f4427c1ae2ea850",
+    "soft/heldout_recovery_matched_s0_p2/step_000010240/nominal/episodes.json": "26e6eb1ed9ed363b5e511321600dc1f135dec2257f441c834f87910f440b83f1",
+    "soft/heldout_recovery_matched_s0_p2/step_000020480/nominal/episodes.json": "5fd929d1a75dcfe52a2b4caa87f61e7de995fdd728d9ac1d89398082f61b1650",
+    "soft/heldout_recovery_matched_s1_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_matched_s1_p0/step_000010240/nominal/episodes.json": "98d4987d9f29d2f7856a16b6d7e07512db60e9f5fb7fff80b1c970fa4b6af513",
+    "soft/heldout_recovery_matched_s1_p0/step_000020480/nominal/episodes.json": "72eee72cc8ffe11425b97651e0178259571e85e7ae0d2b9adb6de9d335243653",
+    "soft/heldout_recovery_matched_s1_p1/step_000010240/nominal/episodes.json": "9670e70663bc5ed5218c8ac1975d7ed2a7bcca36a4cab1ac96d8b0602db0d16b",
+    "soft/heldout_recovery_matched_s1_p1/step_000020480/nominal/episodes.json": "db53b9150d0887071624548634c6b038032b1198cda129ccb912a1cc56370951",
+    "soft/heldout_recovery_matched_s1_p2/step_000010240/nominal/episodes.json": "b9176147e16105bcb17ece810b16abdf3a1b64a3a03736aa83dac3cad0ad7c79",
+    "soft/heldout_recovery_matched_s1_p2/step_000020480/nominal/episodes.json": "78844ab73f22e80d778d913a3510022894b79c1f41fe98b1383f7abf81ae0d9e",
+    "soft/heldout_recovery_matched_s2_p0/step_000000000/nominal/episodes.json": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+    "soft/heldout_recovery_matched_s2_p0/step_000010240/nominal/episodes.json": "9c3cb0eab7ff3589aaa7f58322f8939beeb080f252a41af7a1cfb53102aa05c2",
+    "soft/heldout_recovery_matched_s2_p0/step_000020480/nominal/episodes.json": "07a30222841076b9d6e6e66975918b9bdf8d89ab48a46bcd9b319c07b8c52400",
+    "soft/heldout_recovery_matched_s2_p1/step_000010240/nominal/episodes.json": "c4211d408014a8252e76d810cf2185d154b0f8451861204e7f74b859514afd09",
+    "soft/heldout_recovery_matched_s2_p1/step_000020480/nominal/episodes.json": "b4662a531bada089575035479cd7413a68236385a19a698dce77e02e42fc949a",
+    "soft/heldout_recovery_matched_s2_p2/step_000010240/nominal/episodes.json": "6659995ec144e1ad1af38a7f8a4806113028e7e627d12f5d8261e3f0473ebdf9",
+    "soft/heldout_recovery_matched_s2_p2/step_000020480/nominal/episodes.json": "c3180d841d5099cc529ae776c4f05922f304e92073e5f0643caa5940af608963"
+  },
+  "saved_terminal_traces": {
+    "scope": "Saved previews selected by the evaluator, with repeated test resets; diagnostic only",
+    "records": [
+      {
+        "arm": "original_course_s0_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.25131337903826667
+      },
+      {
+        "arm": "original_course_s1_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.2513133790381943
+      },
+      {
+        "arm": "original_course_s2_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.2513133790379295
+      },
+      {
+        "arm": "original_matched_s0_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.25131337903780127
+      },
+      {
+        "arm": "original_matched_s1_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.25131337903829776
+      },
+      {
+        "arm": "original_matched_s2_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.2513133790377907
+      },
+      {
+        "arm": "original_matched_s2_p2",
+        "seed": 171006,
+        "delivery": false,
+        "first_overstrain": {
+          "time_sec": 4.2,
+          "strain": 0.3192881887398451,
+          "finger_load_n": {
+            "thumb": 0.37332454494484657,
+            "index": 0.49628872924832623,
+            "middle": 0.0,
+            "ring": 0.0,
+            "pinky": 0.0
+          }
+        },
+        "peak_sec": 4.2,
+        "peak_strain": 0.3192881887398451
+      },
+      {
+        "arm": "recovery_course_s0_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.25131337903774886
+      },
+      {
+        "arm": "recovery_course_s0_p2",
+        "seed": 171002,
+        "delivery": false,
+        "first_overstrain": {
+          "time_sec": 3.0500000000000003,
+          "strain": 0.5822271034032549,
+          "finger_load_n": {
+            "thumb": 0.09913637273552885,
+            "index": 0.22750564853877597,
+            "middle": 0.0,
+            "ring": 0.0,
+            "pinky": 0.0
+          }
+        },
+        "peak_sec": 3.0500000000000003,
+        "peak_strain": 0.5822271034032549
+      },
+      {
+        "arm": "recovery_course_s1_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.25131337903817186
+      },
+      {
+        "arm": "recovery_course_s1_p2",
+        "seed": 171002,
+        "delivery": false,
+        "first_overstrain": {
+          "time_sec": 3.0500000000000003,
+          "strain": 0.5578654593769659,
+          "finger_load_n": {
+            "thumb": 0.16692342819535008,
+            "index": 0.2812402909021485,
+            "middle": 0.0,
+            "ring": 0.0,
+            "pinky": 0.0
+          }
+        },
+        "peak_sec": 3.0500000000000003,
+        "peak_strain": 0.5578654593769659
+      },
+      {
+        "arm": "recovery_course_s2_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.2513133790380546
+      },
+      {
+        "arm": "recovery_matched_s0_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.2513133790379761
+      },
+      {
+        "arm": "recovery_matched_s1_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.251313379037967
+      },
+      {
+        "arm": "recovery_matched_s1_p2",
+        "seed": 171002,
+        "delivery": false,
+        "first_overstrain": {
+          "time_sec": 3.0500000000000003,
+          "strain": 0.5718795919853178,
+          "finger_load_n": {
+            "thumb": 0.14744989138096345,
+            "index": 0.24776890290872716,
+            "middle": 0.0,
+            "ring": 0.0,
+            "pinky": 0.0
+          }
+        },
+        "peak_sec": 3.0500000000000003,
+        "peak_strain": 0.5718795919853178
+      },
+      {
+        "arm": "recovery_matched_s2_p2",
+        "seed": 171000,
+        "delivery": true,
+        "first_overstrain": null,
+        "peak_sec": 0.1,
+        "peak_strain": 0.25131337903744233
+      },
+      {
+        "arm": "recovery_matched_s2_p2",
+        "seed": 171003,
+        "delivery": false,
+        "first_overstrain": {
+          "time_sec": 4.2,
+          "strain": 0.39887065408356637,
+          "finger_load_n": {
+            "thumb": 0.44147005476601037,
+            "index": 0.533385270516243,
+            "middle": 0.06268930328137302,
+            "ring": 0.0,
+            "pinky": 0.0
+          }
+        },
+        "peak_sec": 4.2,
+        "peak_strain": 0.39887065408356637
+      }
+    ],
+    "sha256_paths_relative_to_ball": {
+      "S17_repeats/soft/original_course_s0_p2/step_000020480/nominal/trajectory_171000.npz": "5b5a880a3399d5029202c1368b577462fd19aac664984848b762af6fd964cd9c",
+      "S17_repeats/soft/original_course_s1_p2/step_000020480/nominal/trajectory_171000.npz": "1d72f80f67079ab40a07209ebca4c747d61dc2d6c1bff3b6d91d82cd9e75b41d",
+      "S17_repeats/soft/original_course_s2_p2/step_000020480/nominal/trajectory_171000.npz": "890498b4ff77a6d01843e22eb8a06d9dcf971fc94dda98ffc71136cf14c40e02",
+      "S17_repeats/soft/original_matched_s0_p2/step_000020480/nominal/trajectory_171000.npz": "b2a784505fc10f23db08a71671c0f8241060e7053ddc9b309ca40882596ecc73",
+      "S17_repeats/soft/original_matched_s1_p2/step_000020480/nominal/trajectory_171000.npz": "f49e2784075a3ac5e8259fb49bda71ccb32a5e3e5ac11ae0074c79fb4f620dac",
+      "S17_repeats/soft/original_matched_s2_p2/step_000020480/nominal/trajectory_171000.npz": "9376c34cc75ddc5b7a675ec1b7916b66807555d1a993a13a037c12adaa7e6115",
+      "S17_repeats/soft/original_matched_s2_p2/step_000020480/nominal/trajectory_171006.npz": "a467ad973d7fd6943a86b48d8690f60c41709ee22337c7e3c816c537601038ba",
+      "S17_repeats/soft/recovery_course_s0_p2/step_000020480/nominal/trajectory_171000.npz": "d01d6ef95f9be0f667e50efe402ecae502bdfd4405e60cb87171801aa9a4d62d",
+      "S17_repeats/soft/recovery_course_s0_p2/step_000020480/nominal/trajectory_171002.npz": "755c7d615bebeb7daec774847bb0b1564ae08ba0a79f398d2d171117382146f3",
+      "S17_repeats/soft/recovery_course_s1_p2/step_000020480/nominal/trajectory_171000.npz": "6c2839fb5c7a157f92d44a36dbb787aada5995ad6438ddc994895a8bf7e88221",
+      "S17_repeats/soft/recovery_course_s1_p2/step_000020480/nominal/trajectory_171002.npz": "b63c491018acf980bf7be69f5344a9541fddb10225d79c43773bf9ace5914eff",
+      "S17_repeats/soft/recovery_course_s2_p2/step_000020480/nominal/trajectory_171000.npz": "facc9db1935c03691330c9cde9e27bde2ac7371c05cc8d10bcd59ab3fa8b3b31",
+      "S17_repeats/soft/recovery_matched_s0_p2/step_000020480/nominal/trajectory_171000.npz": "4da13fcb3f41d04be09e8f7dbb9af54b12908b087582f9c51b853146bea4736e",
+      "S17_repeats/soft/recovery_matched_s1_p2/step_000020480/nominal/trajectory_171000.npz": "cd2bd6390be83438f758577100509fe31ea4df74cb3a1975ddddd5b7eda5c53c",
+      "S17_repeats/soft/recovery_matched_s1_p2/step_000020480/nominal/trajectory_171002.npz": "6c04f6536d8ef230606a11d7fc0987e9e06913fdd9e97a26b031f4f3c50f37ea",
+      "S17_repeats/soft/recovery_matched_s2_p2/step_000020480/nominal/trajectory_171000.npz": "1ccbd8db4880343422ea043eb1e235559731dd979c1c8989d943c00295ce5821",
+      "S17_repeats/soft/recovery_matched_s2_p2/step_000020480/nominal/trajectory_171003.npz": "328e3f247877f62263208dca7e8fe14ce2e7d83f5eb1c1495db704618da0c3ac"
+    }
+  },
+  "legacy_phase_bc_development": {
+    "scope": "Original early development score; measured strain check is a supplemental diagnostic",
+    "ablation_protocol_sha256": "a3208797a5c9365e62e41ab9492004b6d267f4f0486bbfda52127477037c44c1",
+    "ablation_progress_sha256": "a90949e536086bf0425bb124a00bb9e80ae6a0db7d71f1e9cd7860ac7ddc64a8",
+    "panels": {
+      "soft/phase_bc": [
+        {
+          "step": 0,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 2,
+          "passed_legacy_but_overstrain": 0,
+          "full_hold_and_measured_strain_at_most_limit": 2,
+          "episodes_sha256": "51e03b03db0c4232d0941c81e84b6525d7778a01e23f7974f8dbe4f218deba17"
+        },
+        {
+          "step": 5120,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 3,
+          "passed_legacy_but_overstrain": 1,
+          "full_hold_and_measured_strain_at_most_limit": 2,
+          "episodes_sha256": "e854276cd2472d057e4c1b27e3fa6bf60431529973ce3be1c143d3980e5a5173"
+        },
+        {
+          "step": 10240,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 4,
+          "passed_legacy_but_overstrain": 1,
+          "full_hold_and_measured_strain_at_most_limit": 3,
+          "episodes_sha256": "b8432ddc8984f7bc576bc8ae7640d0c56b19fa615369327d5f6c80c29b1e0d5e"
+        }
+      ],
+      "soft/recovery_phase_bc": [
+        {
+          "step": 0,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 4,
+          "passed_legacy_but_overstrain": 3,
+          "full_hold_and_measured_strain_at_most_limit": 1,
+          "episodes_sha256": "a10db65ecb1eb8e6121e21809328a183b63000533b0886128b326755e04350c9"
+        },
+        {
+          "step": 5120,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 2,
+          "passed_legacy_but_overstrain": 1,
+          "full_hold_and_measured_strain_at_most_limit": 1,
+          "episodes_sha256": "a9158d2f884d93d721a9a52a71345747e030bae94f4a7e713dcb0e1b1b6420e4"
+        },
+        {
+          "step": 10240,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 2,
+          "passed_legacy_but_overstrain": 0,
+          "full_hold_and_measured_strain_at_most_limit": 2,
+          "episodes_sha256": "8befaeaeab438c7a6b259a40fd54c03f6ebb633d258787aac3deab0eb7d5b55e"
+        }
+      ],
+      "soft/phase_bc_retry": [
+        {
+          "step": 0,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 2,
+          "passed_legacy_but_overstrain": 0,
+          "full_hold_and_measured_strain_at_most_limit": 2,
+          "episodes_sha256": "51e03b03db0c4232d0941c81e84b6525d7778a01e23f7974f8dbe4f218deba17"
+        },
+        {
+          "step": 2560,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 2,
+          "passed_legacy_but_overstrain": 1,
+          "full_hold_and_measured_strain_at_most_limit": 1,
+          "episodes_sha256": "7bbba838c0df5367c1fb06a11731455a8bec79b70d5b7dd6942989d7ecca2ad9"
+        }
+      ],
+      "soft/recovery_phase_bc_retry": [
+        {
+          "step": 0,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 4,
+          "passed_legacy_but_overstrain": 3,
+          "full_hold_and_measured_strain_at_most_limit": 1,
+          "episodes_sha256": "a10db65ecb1eb8e6121e21809328a183b63000533b0886128b326755e04350c9"
+        },
+        {
+          "step": 2560,
+          "heldout": false,
+          "cases": 4,
+          "legacy_pass": 4,
+          "passed_legacy_but_overstrain": 2,
+          "full_hold_and_measured_strain_at_most_limit": 2,
+          "episodes_sha256": "c6a4d590936dcf57c9c0e667bf9afbe56c825ba9681f5cddba9fedb7436442fa"
+        }
+      ]
+    }
+  }
+}

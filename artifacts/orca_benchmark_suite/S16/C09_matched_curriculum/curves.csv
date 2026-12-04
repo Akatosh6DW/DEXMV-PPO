@@ -1,0 +1,19 @@
+series,stage,run,training_reset,lower_fraction,upper_fraction,cumulative_steps,nominal_success,sustained_push,training_domain_short_hold
+Curriculum,1,S16_C02_near_s170101,near,0.95,1.0,0,0.0,0.0,0.5
+Curriculum,1,S16_C02_near_s170101,near,0.95,1.0,10240,0.0,0.0,1.0
+Curriculum,1,S16_C02_near_s170101,near,0.95,1.0,20480,0.0,0.0,1.0
+Curriculum,2,S16_C05_gradual_approach_s170101,approach,0.78,0.96,20480,0.0,0.0,0.25
+Curriculum,2,S16_C05_gradual_approach_s170101,approach,0.78,0.96,30720,0.0,0.0,1.0
+Curriculum,2,S16_C05_gradual_approach_s170101,approach,0.78,0.96,40960,0.0,0.0,1.0
+Curriculum,3,S16_C07_transfer_open_s170101,open,0.0,0.0,40960,0.0,0.0,0.0
+Curriculum,3,S16_C07_transfer_open_s170101,open,0.0,0.0,51200,0.0,0.0,0.0
+Curriculum,3,S16_C07_transfer_open_s170101,open,0.0,0.0,61440,0.0,0.0,0.0
+Open-start control,1,S16_C04_open_control_s170101,open,0.0,0.0,0,0.0,0.0,0.0
+Open-start control,1,S16_C04_open_control_s170101,open,0.0,0.0,10240,0.0,0.0,0.0
+Open-start control,1,S16_C04_open_control_s170101,open,0.0,0.0,20480,0.0,0.0,0.0
+Open-start control,2,S16_C06_open_control_phase2_s170101,open,0.0,0.0,20480,0.0,0.0,0.0
+Open-start control,2,S16_C06_open_control_phase2_s170101,open,0.0,0.0,30720,0.0,0.0,0.0
+Open-start control,2,S16_C06_open_control_phase2_s170101,open,0.0,0.0,40960,0.0,0.0,0.0
+Open-start control,3,S16_C08_open_control_phase3_s170101,open,0.0,0.0,40960,0.0,0.0,0.0
+Open-start control,3,S16_C08_open_control_phase3_s170101,open,0.0,0.0,51200,0.0,0.0,0.0
+Open-start control,3,S16_C08_open_control_phase3_s170101,open,0.0,0.0,61440,0.0,0.0,0.0

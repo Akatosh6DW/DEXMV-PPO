@@ -1,0 +1,63 @@
+{
+  "metric": "historical_full_hold_success",
+  "reset_qpos_equal": true,
+  "heldout_resets": 16,
+  "checkpoints": {
+    "0": {
+      "cumulative_online_steps": 0,
+      "original": 0,
+      "recovery": 16,
+      "archived": 0,
+      "recovery_only": 16,
+      "original_only": 0,
+      "terminal": {
+        "original": 0,
+        "recovery": 10,
+        "archived": 0
+      },
+      "lifted": {
+        "original": 0,
+        "recovery": 0,
+        "archived": 0
+      }
+    },
+    "2048": {
+      "cumulative_online_steps": 2048,
+      "original": 0,
+      "recovery": 16,
+      "archived": 0,
+      "recovery_only": 16,
+      "original_only": 0,
+      "terminal": {
+        "original": 0,
+        "recovery": 11,
+        "archived": 0
+      },
+      "lifted": {
+        "original": 0,
+        "recovery": 0,
+        "archived": 0
+      }
+    }
+  },
+  "curves": {
+    "original": {
+      "normalized_auc": 0.0,
+      "confirmed_75pct_cumulative_steps": null
+    },
+    "recovery": {
+      "normalized_auc": 1.0,
+      "confirmed_75pct_cumulative_steps": 0
+    }
+  },
+  "terminal_curves": {
+    "original": {
+      "normalized_auc": 0.0,
+      "confirmed_75pct_cumulative_steps": null
+    },
+    "recovery": {
+      "normalized_auc": 0.65625,
+      "confirmed_75pct_cumulative_steps": null
+    }
+  }
+}

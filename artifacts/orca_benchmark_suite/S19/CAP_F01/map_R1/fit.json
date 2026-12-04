@@ -1,0 +1,98 @@
+{
+  "source_sha256": "96085c363ea08af8d707455702bf337e73495e2f0a21ef443a9e2020f84b0599",
+  "model_sha256": "028a998366fc3e2b653db2741270e3f1e477a07fb697701ce134d7aba1c9b408",
+  "grip_fit_sha256": "6c38682dd954f5b87721d33613698cf1cb3051b3d1e5ff45a60e5159713f1630",
+  "candidates": [
+    [
+      0.0,
+      0.0
+    ],
+    [
+      0.5,
+      0.0
+    ],
+    [
+      1.0,
+      0.0
+    ],
+    [
+      1.5,
+      0.0
+    ],
+    [
+      1.0,
+      -0.25
+    ],
+    [
+      1.0,
+      0.25
+    ]
+  ],
+  "train_seeds": [
+    28640,
+    28641,
+    28642,
+    28643,
+    28644,
+    28645,
+    28646,
+    28647
+  ],
+  "validation_seeds": [
+    28660,
+    28661,
+    28662,
+    28663
+  ],
+  "hold_steps": [
+    0,
+    2,
+    5
+  ],
+  "hold_start": 54,
+  "phase_end_angle_deg": 180.0,
+  "phase_min_retained_fraction": 0.65,
+  "methods": {
+    "nominal": {
+      "candidate": 5,
+      "reference_sha256": "2e233f1f71bb2f8c3473b2e2a6e2fa47a97ee505120d6042beda63b96873ad65",
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.6304903030395508
+        },
+        {
+          "epoch": 100,
+          "loss": 0.005659117829054594
+        }
+      ],
+      "validation_counts": [
+        4,
+        4,
+        4
+      ]
+    },
+    "recovery": {
+      "candidate": 5,
+      "reference_sha256": "2e233f1f71bb2f8c3473b2e2a6e2fa47a97ee505120d6042beda63b96873ad65",
+      "loss": [
+        {
+          "epoch": 1,
+          "loss": 0.6697549223899841
+        },
+        {
+          "epoch": 100,
+          "loss": 0.006547173019498587
+        }
+      ],
+      "validation_counts": [
+        4,
+        4,
+        4
+      ]
+    }
+  },
+  "labels": 216,
+  "train_controls": 57600,
+  "validation_controls": 28800
+}

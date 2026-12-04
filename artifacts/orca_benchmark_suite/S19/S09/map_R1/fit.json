@@ -1,0 +1,115 @@
+{
+  "task": "S09",
+  "source_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+  "model_sha256": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+  "train_labels_sha256": "417d03dd8db595cc15a7db7ed7a807d39b429927db85faa4a50fbb68ed9b8888",
+  "valid_labels_sha256": "19739893abb99f43692cf6424f1157896f5c96f862a7fc389146c29bea33daa5",
+  "methods": {
+    "original": {
+      "candidate_ids": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "validation": {
+        "count": 4,
+        "nominal": 2,
+        "recovery": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fit_loss": [],
+      "sha256": "64ae10e20c074a043e65d6af7cca23c28e6c85acd548cada2aaab5a8d9784497"
+    },
+    "fixed": {
+      "candidate_ids": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "validation": {
+        "count": 4,
+        "nominal": 2,
+        "recovery": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fit_loss": [],
+      "sha256": "b08945278551a26a406478ae2fd0090c92e5c0899b3672acf6cad11b6ba522fc"
+    },
+    "nominal": {
+      "candidate_ids": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "validation": {
+        "count": 4,
+        "nominal": 2,
+        "recovery": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fit_loss": [
+        {
+          "epoch": 1,
+          "loss": 0.6419717073440552
+        },
+        {
+          "epoch": 100,
+          "loss": 0.2385462522506714
+        }
+      ],
+      "sha256": "1f490196d11bed651cca36f2a424f1a9205d9195ad5fbd6217a4e6d10842f1df"
+    },
+    "recovery": {
+      "candidate_ids": [
+        4,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "validation": {
+        "count": 4,
+        "nominal": 2,
+        "recovery": [
+          2,
+          2,
+          2,
+          2
+        ]
+      },
+      "fit_loss": [
+        {
+          "epoch": 1,
+          "loss": 0.669856071472168
+        },
+        {
+          "epoch": 100,
+          "loss": 0.22570352256298065
+        }
+      ],
+      "sha256": "b4bdb70cc40037b9e54fb3f2d08e955bd2b72acbd8578aff25b36533afc6ff87"
+    }
+  }
+}

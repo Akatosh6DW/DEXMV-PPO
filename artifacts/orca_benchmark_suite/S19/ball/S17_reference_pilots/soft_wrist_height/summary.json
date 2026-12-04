@@ -1,0 +1,376 @@
+{
+  "cases": 60,
+  "groups": [
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": -2,
+        "jitter": 0.002,
+        "push": 0.0,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 6,
+          "full_quality": 5,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.2596123545008242
+        },
+        "recovery": {
+          "success": 6,
+          "full_quality": 5,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.26580390452744357
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": -2,
+        "jitter": 0.002,
+        "push": 0.8,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 1,
+          "full_quality": 1,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.30626494179636854
+        },
+        "recovery": {
+          "success": 2,
+          "full_quality": 1,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.35771716571140866
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 1,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 0,
+        "jitter": 0.002,
+        "push": 0.0,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 6,
+          "full_quality": 5,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.26727012746987183
+        },
+        "recovery": {
+          "success": 6,
+          "full_quality": 5,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.28040121127272843
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 0,
+        "jitter": 0.002,
+        "push": 0.8,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 4,
+          "full_quality": 3,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.26727012746987183
+        },
+        "recovery": {
+          "success": 5,
+          "full_quality": 4,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.28040121127272843
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 1,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 1,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 2,
+        "jitter": 0.002,
+        "push": 0.0,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 6,
+          "full_quality": 4,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.2809798008290669
+        },
+        "recovery": {
+          "success": 6,
+          "full_quality": 3,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.32893449953000603
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 1
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 2,
+        "jitter": 0.002,
+        "push": 0.8,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 5,
+          "full_quality": 3,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.28453640138301184
+        },
+        "recovery": {
+          "success": 5,
+          "full_quality": 2,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.3389432821328364
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 1,
+          "original_only": 1
+        },
+        "full_quality": {
+          "recovery_only": 1,
+          "original_only": 2
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 4,
+        "jitter": 0.002,
+        "push": 0.0,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 6,
+          "full_quality": 3,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.31968995023639496
+        },
+        "recovery": {
+          "success": 6,
+          "full_quality": 1,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.36187466573782295
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 0
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 2
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 4,
+        "jitter": 0.002,
+        "push": 0.8,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 2,
+          "full_quality": 2,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.3317040704086672
+        },
+        "recovery": {
+          "success": 1,
+          "full_quality": 1,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.37070375524857857
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 1
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 1
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 6,
+        "jitter": 0.002,
+        "push": 0.0,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 5,
+          "full_quality": 0,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.3666065001420267
+        },
+        "recovery": {
+          "success": 0,
+          "full_quality": 0,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.40210376849582025
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 5
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 0
+        }
+      }
+    },
+    {
+      "settings": {
+        "young": 10000.0,
+        "timestep": 0.001,
+        "damping": 0.00025,
+        "opening": 1.0,
+        "height_mm": 6,
+        "jitter": 0.002,
+        "push": 0.8,
+        "preload": 0.5
+      },
+      "cases": 6,
+      "results": {
+        "original": {
+          "success": 1,
+          "full_quality": 0,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.4115771980110025
+        },
+        "recovery": {
+          "success": 0,
+          "full_quality": 0,
+          "numerical_failures": 0,
+          "mean_peak_strain": 0.4426747967196221
+        }
+      },
+      "paired": {
+        "success": {
+          "recovery_only": 0,
+          "original_only": 1
+        },
+        "full_quality": {
+          "recovery_only": 0,
+          "original_only": 0
+        }
+      }
+    }
+  ],
+  "original_outcomes_reproduced": 60
+}

@@ -1,0 +1,72 @@
+{
+  "condition": "stiff20kpa",
+  "steps": 51200,
+  "cases": 16,
+  "strict": 0,
+  "physical": 0,
+  "matched_initial_offsets": true,
+  "evaluation_quality": {
+    "failed": 16,
+    "physical_hold": 0,
+    "ended_before_support_retracted": [
+      263000,
+      263001,
+      263002,
+      263003,
+      263004,
+      263005,
+      263006,
+      263007,
+      263008,
+      263009,
+      263010,
+      263011,
+      263012,
+      263013,
+      263014,
+      263015
+    ],
+    "forbidden_limit_exceeded": [
+      263001,
+      263002,
+      263003,
+      263004,
+      263005,
+      263006,
+      263007,
+      263008,
+      263009,
+      263011,
+      263012,
+      263013,
+      263014,
+      263015
+    ],
+    "strain_limit_exceeded": [
+      263000,
+      263001,
+      263009,
+      263013
+    ],
+    "depth_limit_exceeded": [],
+    "force_limit_exceeded": []
+  },
+  "zero_step_reference_outcomes": {
+    "reference_original": {
+      "strict": 4,
+      "physical": 16
+    },
+    "reference_R1": {
+      "strict": 9,
+      "physical": 16
+    }
+  },
+  "exact_prior_batch_scores": 8,
+  "exact_preview_fields": 24,
+  "source_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/replay_profile_20261203/lean_stiff20kpa_ppo_end_cpu_parity.json": "ba5dc0eb481eab60d31a258d4e25bdfd2c440f5c54d41a0576d23434d82996c3",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/ppo_s25211/step_000051200/episodes.json": "20e20520b2b0c45720f798867ec8c4f34fa80392069b897f33566e2435b43c2a",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_original/step_000000000/episodes.json": "fac5953ea48d654676342d68ad37ad07d2d8c8225bffcedd09587c3e5d2db444",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/reference_R1/step_000000000/episodes.json": "714576cea2cb1b24c07ccb0f7cddb2331426e4a878dd9865a9a80d4ffc67b836"
+  }
+}

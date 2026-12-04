@@ -1,0 +1,70 @@
+{
+  "condition": "push960",
+  "phase": 1,
+  "online_steps": 10240,
+  "cases": 16,
+  "expected_cases": 64,
+  "seed_ids": [
+    162000,
+    162001,
+    162002,
+    162003,
+    162004,
+    162005,
+    162006,
+    162007,
+    162008,
+    162009,
+    162010,
+    162011,
+    162012,
+    162013,
+    162014,
+    162015
+  ],
+  "exact_common_initial_qpos": true,
+  "source_checkpoint_sha256": "8497adcc6c56b9788cced8a74ffcb34b47f25a6e6dccb90cd3cc88d99b205528",
+  "source_prefix_sha256": "49c60ff2459d731a7b3602d8dd45e6041111bc767a64382f18dae714fbfd5f57",
+  "counts": {
+    "residual/open": {
+      "clean_sustained_post_event_success": 12,
+      "success30": 9,
+      "pre_event_valid": 15,
+      "final_valid": 13
+    },
+    "residual/curriculum": {
+      "clean_sustained_post_event_success": 13,
+      "success30": 9,
+      "pre_event_valid": 16,
+      "final_valid": 13
+    },
+    "recovery/curriculum": {
+      "clean_sustained_post_event_success": 15,
+      "success30": 14,
+      "pre_event_valid": 15,
+      "final_valid": 15
+    },
+    "recovery/open": {
+      "clean_sustained_post_event_success": 16,
+      "success30": 15,
+      "pre_event_valid": 16,
+      "final_valid": 16
+    },
+    "ppo/curriculum": {
+      "clean_sustained_post_event_success": 0,
+      "success30": 0,
+      "pre_event_valid": 0,
+      "final_valid": 0
+    }
+  },
+  "paired_curriculum_comparisons": {
+    "residual": {
+      "curriculum_only": 1,
+      "open_only": 0
+    },
+    "recovery": {
+      "curriculum_only": 0,
+      "open_only": 1
+    }
+  }
+}

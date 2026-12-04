@@ -1,0 +1,391 @@
+{
+  "steps": [
+    0,
+    40960
+  ],
+  "complete": true,
+  "invalidated_legacy_variants": [],
+  "panel_sha256": {
+    "open": "6bffd789c83b5a80addaed84338ec911d0c017975f463c056b425404fdb65d15",
+    "original_uniform": "d5dab08cbf2e92f4ebe8dc063fa30fc304f77c8e5b4a3f80430f4b0a515bef33",
+    "original_balanced": "b21c081ee228a8142b8c2e0f64f89ee672d22c487737a7e55062bd001b9770b3",
+    "recovery_uniform": "b32ed1340ceb35caad83a06ca8b01aca0296229aa2fdfff72a88fd2e3b0f7399",
+    "recovery_balanced": "17c17d8cc61fb1df3e93060bda8f46439d219c9703417194dd79b9d136e9462a"
+  },
+  "counts": {
+    "open": {
+      "0": {
+        "heldout": 51,
+        "development": 26
+      },
+      "40960": {
+        "heldout": 46,
+        "development": 25
+      }
+    },
+    "original_uniform": {
+      "0": {
+        "heldout": 51,
+        "development": 26
+      },
+      "40960": {
+        "heldout": 47,
+        "development": 24
+      }
+    },
+    "original_balanced": {
+      "0": {
+        "heldout": 51,
+        "development": 26
+      },
+      "40960": {
+        "heldout": 48,
+        "development": 23
+      }
+    },
+    "recovery_uniform": {
+      "0": {
+        "heldout": 51,
+        "development": 26
+      },
+      "40960": {
+        "heldout": 49,
+        "development": 24
+      }
+    },
+    "recovery_balanced": {
+      "0": {
+        "heldout": 51,
+        "development": 26
+      },
+      "40960": {
+        "heldout": 49,
+        "development": 24
+      }
+    }
+  },
+  "comparisons": {
+    "recovery_uniform/original_uniform": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.015625,
+          "gained": 4,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.0234375,
+            0.0546875
+          ]
+        }
+      }
+    },
+    "recovery_balanced/original_balanced": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": 0.015625,
+          "gained": 2,
+          "lost": 1,
+          "case_bootstrap_95": [
+            -0.03125,
+            0.0625
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.0078125,
+          "gained": 2,
+          "lost": 1,
+          "case_bootstrap_95": [
+            -0.015625,
+            0.0390625
+          ]
+        }
+      }
+    },
+    "recovery_balanced/recovery_uniform": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 1,
+          "lost": 1,
+          "case_bootstrap_95": [
+            -0.046875,
+            0.046875
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 2,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.03125,
+            0.03125
+          ]
+        }
+      }
+    },
+    "recovery_uniform/open": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": -0.015625,
+          "gained": 0,
+          "lost": 1,
+          "case_bootstrap_95": [
+            -0.046875,
+            0.0
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.0234375,
+          "gained": 5,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.015625,
+            0.0625
+          ]
+        }
+      }
+    },
+    "recovery_balanced/open": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": -0.015625,
+          "gained": 1,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.0625,
+            0.03125
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.0234375,
+          "gained": 5,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.015625,
+            0.0625
+          ]
+        }
+      }
+    },
+    "original_uniform/open": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": -0.015625,
+          "gained": 0,
+          "lost": 1,
+          "case_bootstrap_95": [
+            -0.046875,
+            0.0
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.0078125,
+          "gained": 3,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.0234375,
+            0.0390625
+          ]
+        }
+      }
+    },
+    "original_balanced/open": {
+      "development": {
+        "0": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 64,
+          "net_difference": -0.03125,
+          "gained": 0,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.078125,
+            0.0
+          ]
+        }
+      },
+      "heldout": {
+        "0": {
+          "cases": 128,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "40960": {
+          "cases": 128,
+          "net_difference": 0.015625,
+          "gained": 4,
+          "lost": 2,
+          "case_bootstrap_95": [
+            -0.0234375,
+            0.0546875
+          ]
+        }
+      }
+    }
+  }
+}

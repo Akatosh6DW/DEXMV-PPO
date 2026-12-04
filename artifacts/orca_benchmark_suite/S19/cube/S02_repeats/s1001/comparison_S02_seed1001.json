@@ -1,0 +1,295 @@
+{
+  "training_seed": 1001,
+  "archived_protocol_sha256": "e23fe90ff3e959860ed79d200abb280dceef488372baa15b589ac49ec9bf6044",
+  "training_budget": 163840,
+  "terminal_cases_per_condition": 200,
+  "development": {
+    "pure": {
+      "curve": {
+        "0": 0.0,
+        "40960": 0.0,
+        "81920": 0.0,
+        "122880": 0.0,
+        "163840": 0.0
+      },
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.0
+      }
+    },
+    "guided": {
+      "curve": {
+        "0": 0.25,
+        "40960": 1.0,
+        "81920": 0.625,
+        "122880": 0.25,
+        "163840": 0.25
+      },
+      "convergence": {
+        "first": 0.25,
+        "last": 0.25,
+        "max": 1.0,
+        "best_step": 40960,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.53125
+      }
+    },
+    "original": {
+      "curve": {
+        "0": 0.625,
+        "40960": 0.375,
+        "81920": 0.75,
+        "122880": 0.875,
+        "163840": 0.75
+      },
+      "convergence": {
+        "first": 0.625,
+        "last": 0.75,
+        "max": 0.875,
+        "best_step": 122880,
+        "first_confirmed_step": 81920,
+        "n_checkpoints": 5,
+        "auc": 0.671875
+      }
+    },
+    "linear": {
+      "curve": {
+        "0": 0.25,
+        "40960": 0.25,
+        "81920": 0.25,
+        "122880": 0.25,
+        "163840": 0.25
+      },
+      "convergence": {
+        "first": 0.25,
+        "last": 0.25,
+        "max": 0.25,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.25
+      }
+    },
+    "unrefined": {
+      "curve": {
+        "0": 0.125,
+        "40960": 0.125,
+        "81920": 0.25,
+        "122880": 0.375,
+        "163840": 0.25
+      },
+      "convergence": {
+        "first": 0.125,
+        "last": 0.25,
+        "max": 0.375,
+        "best_step": 122880,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.234375
+      }
+    },
+    "recovery_R1": {
+      "curve": {
+        "0": 0.75,
+        "40960": 0.75,
+        "81920": 0.75,
+        "122880": 0.625,
+        "163840": 0.75
+      },
+      "convergence": {
+        "first": 0.75,
+        "last": 0.75,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "n_checkpoints": 5,
+        "auc": 0.71875
+      }
+    }
+  },
+  "heldout": {
+    "pure": {
+      "complete": true,
+      "successes": {
+        "B0_nominal": 0,
+        "B1_position": 0,
+        "B2_yaw": 0,
+        "B3_friction": 0,
+        "B4_mass": 0,
+        "B5_push": 0
+      }
+    },
+    "guided": {
+      "complete": false,
+      "successes": {
+        "B0_nominal": 30
+      }
+    },
+    "original": {
+      "complete": true,
+      "successes": {
+        "B0_nominal": 138,
+        "B1_position": 83,
+        "B2_yaw": 121,
+        "B3_friction": 189,
+        "B4_mass": 40,
+        "B5_push": 140
+      }
+    },
+    "recovery_R1": {
+      "complete": true,
+      "successes": {
+        "B0_nominal": 154,
+        "B1_position": 83,
+        "B2_yaw": 153,
+        "B3_friction": 198,
+        "B4_mass": 32,
+        "B5_push": 154
+      }
+    }
+  },
+  "paired_vs_R1": {
+    "pure": {
+      "B0_nominal": {
+        "cases": 200,
+        "net_difference": 0.77,
+        "gained": 154,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.71,
+          0.825
+        ]
+      },
+      "B1_position": {
+        "cases": 200,
+        "net_difference": 0.415,
+        "gained": 83,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.35,
+          0.485
+        ]
+      },
+      "B2_yaw": {
+        "cases": 200,
+        "net_difference": 0.765,
+        "gained": 153,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.705,
+          0.825
+        ]
+      },
+      "B3_friction": {
+        "cases": 200,
+        "net_difference": 0.99,
+        "gained": 198,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.975,
+          1.0
+        ]
+      },
+      "B4_mass": {
+        "cases": 200,
+        "net_difference": 0.16,
+        "gained": 32,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.11,
+          0.21
+        ]
+      },
+      "B5_push": {
+        "cases": 200,
+        "net_difference": 0.77,
+        "gained": 154,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.71,
+          0.825
+        ]
+      }
+    },
+    "guided": {
+      "B0_nominal": {
+        "cases": 200,
+        "net_difference": 0.62,
+        "gained": 132,
+        "lost": 8,
+        "case_bootstrap_95": [
+          0.54,
+          0.695
+        ]
+      }
+    },
+    "original": {
+      "B0_nominal": {
+        "cases": 200,
+        "net_difference": 0.08,
+        "gained": 45,
+        "lost": 29,
+        "case_bootstrap_95": [
+          -0.005,
+          0.165
+        ]
+      },
+      "B1_position": {
+        "cases": 200,
+        "net_difference": 0.0,
+        "gained": 31,
+        "lost": 31,
+        "case_bootstrap_95": [
+          -0.075,
+          0.075
+        ]
+      },
+      "B2_yaw": {
+        "cases": 200,
+        "net_difference": 0.16,
+        "gained": 42,
+        "lost": 10,
+        "case_bootstrap_95": [
+          0.095,
+          0.225
+        ]
+      },
+      "B3_friction": {
+        "cases": 200,
+        "net_difference": 0.045,
+        "gained": 10,
+        "lost": 1,
+        "case_bootstrap_95": [
+          0.015,
+          0.08
+        ]
+      },
+      "B4_mass": {
+        "cases": 200,
+        "net_difference": -0.04,
+        "gained": 22,
+        "lost": 30,
+        "case_bootstrap_95": [
+          -0.11,
+          0.03
+        ]
+      },
+      "B5_push": {
+        "cases": 200,
+        "net_difference": 0.07,
+        "gained": 45,
+        "lost": 31,
+        "case_bootstrap_95": [
+          -0.015,
+          0.155
+        ]
+      }
+    }
+  }
+}

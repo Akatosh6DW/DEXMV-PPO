@@ -1,0 +1,175 @@
+{
+  "complete": false,
+  "frozen_protocol_sha256": "27ffca8ca229555832f48fdb74f98cb40676639362f25389ee795d02b2cb2459",
+  "cases_per_checkpoint": 64,
+  "training_seeds": [
+    51001,
+    51002,
+    51003
+  ],
+  "convergence_steps": [
+    0,
+    163840,
+    327680,
+    491520,
+    655360
+  ],
+  "mapped_label_control_steps": {
+    "fit_sha256": "820b69c879d90bee3e6dff125ef3ca7496a2c8a868b329f602a7e173853e993c",
+    "train": 119664,
+    "validation": 79776
+  },
+  "verified_heldout_panels": 0,
+  "expected_heldout_panels": 120,
+  "development_training": {
+    "recovery_R1/s51001": {
+      "complete": false,
+      "expected_steps": [
+        0,
+        163840,
+        327680,
+        491520,
+        655360
+      ],
+      "dev_cases": 16,
+      "successes": {
+        "0": 0,
+        "163840": 0
+      },
+      "checkpoint_sha256": {
+        "0": "b965b056ea9745629f6189422c39a61be95ad37db1d27679b3afb87c88d7f517",
+        "163840": "3476bbe68d7812b8ef5f447fd27c9d4f51aa853a877ccc95c1e8365088b61dd3"
+      },
+      "durable_ppo_state": true
+    }
+  },
+  "verified_archived_endpoints": {
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51001_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51001_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51001_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51001_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51001_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51001_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51001_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51001_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51001_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51001_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51001_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51001_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51001_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51001_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51001_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51001_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51001_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51001_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51001_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51001_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51001_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51002_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51002_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51002_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51002_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51002_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51002_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51002_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51002_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51002_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51002_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51002_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51002_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51002_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51002_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51002_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51002_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51002_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51002_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51002_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51002_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51002_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51003_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51003_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51003_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51003_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51003_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/ppo_s51003_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51003_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51003_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51003_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51003_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51003_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/guided_s51003_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51003_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51003_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/bc_s51003_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51003_163840_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51003_163840_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51003_163840_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51003_655360_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51003_655360_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/residual_s51003_655360_B5_push": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/zero_B0_nominal": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/zero_B1_position": 0,
+    "artifacts/orca_cylinder_raw_video_20261009/eval/zero_B5_push": 0
+  },
+  "cpu_reruns": {
+    "pure/s51001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s51001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s51001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s51001/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s51002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s51002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s51002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s51002/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "pure/s51003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "guided/s51003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s51003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s51003/gain1": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "original/s51001/gain0": {
+      "complete": false,
+      "checkpoints": {}
+    },
+    "recovery_R1/s51001/gain0": {
+      "complete": false,
+      "checkpoints": {}
+    }
+  },
+  "paired_checkpoint_differences": {},
+  "paired_nominal_convergence": {},
+  "paired_nominal_curve_effects": {}
+}

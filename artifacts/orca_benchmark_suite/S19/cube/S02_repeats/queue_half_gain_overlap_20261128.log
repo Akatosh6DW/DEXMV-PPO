@@ -1,0 +1,46 @@
+S02 half-gain admission: waiting for dexmv-s19-r01-phase-overlap.service
+S02 half-gain admission: waiting for dexmv-s19-r01-phase-overlap.service
+S02 half-gain admission: available=4759492 KiB required=4609672 KiB, peer_growth=546440 KiB, pressure=0.0
+S02 half-gain admission: available=4757692 KiB required=4609592 KiB, peer_growth=546360 KiB, pressure=0.0
+S02 half-gain admission: available=4744444 KiB required=4597580 KiB, peer_growth=534348 KiB, pressure=0.0
+B0_nominal 163840 0.66 None
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/queue_scripts/s02-half-gain-isolated.py", line 164, in <module>
+    evaluate()
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/queue_scripts/s02-half-gain-isolated.py", line 113, in evaluate
+    verify_batching(output/'batch_equivalence.json')
+  File "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/queue_scripts/s02-half-gain-isolated.py", line 101, in verify_batching
+    np.testing.assert_allclose(after[field], value, atol=1e-6, rtol=1e-7,
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 1711, in assert_allclose
+    assert_array_compare(compare, actual, desired, err_msg=str(err_msg),
+  File "/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/numpy/testing/_private/utils.py", line 919, in assert_array_compare
+    raise AssertionError(msg)
+AssertionError: 
+Not equal to tolerance rtol=1e-07, atol=1e-06
+S02 seed 40024: substep_force_peak_n
+Mismatched elements: 1 / 1 (100%)
+Max absolute difference among violations: 1.8119812e-05
+Max relative difference among violations: 1.250358e-06
+ ACTUAL: array(14.491681)
+ DESIRED: array(14.491699)
+S02 cgroup peak bytes 1221586944
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+
+S02 half-gain admission: available=5052880 KiB required=4627868 KiB, peer_growth=564636 KiB, pressure=0.0
+S02 half-gain admission: available=5028140 KiB required=4625380 KiB, peer_growth=562148 KiB, pressure=0.0
+S02 half-gain admission: available=5026116 KiB required=4612208 KiB, peer_growth=548976 KiB, pressure=0.0
+B0_nominal 163840 0.725 None
+mapped panels left: 42
+S02 cgroup peak bytes 1257168896
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+

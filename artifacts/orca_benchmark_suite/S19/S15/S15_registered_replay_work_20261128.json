@@ -1,0 +1,413 @@
+{
+  "protocol_sha256": "89d6c467afab8bd5f95101bc943f3e965c59ce5cbdb2855b3600c7aad23325a7",
+  "fit_sha256": "4a582ad3afe0d0be54407b26f3205d6b5b8124848c26509909055c9b0f3d18c5",
+  "provenance_sources": 85,
+  "historical_jobs": 18,
+  "logical_methods": [
+    "recovery",
+    "nominal",
+    "residual",
+    "guided",
+    "ppo"
+  ],
+  "physical_methods": [
+    "recovery",
+    "residual",
+    "guided",
+    "ppo"
+  ],
+  "reference_aliases": {
+    "nominal": "recovery"
+  },
+  "physical_training_stages": 24,
+  "finished_training_stages": 0,
+  "physical_online_training_steps": 2703360,
+  "unique_heldout_panels": 264,
+  "initial_states_per_panel": 64,
+  "work": [
+    {
+      "repeat": 1,
+      "method": "recovery",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base"
+    },
+    {
+      "repeat": 1,
+      "method": "recovery",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt"
+    },
+    {
+      "repeat": 1,
+      "method": "residual",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base"
+    },
+    {
+      "repeat": 1,
+      "method": "residual",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt"
+    },
+    {
+      "repeat": 1,
+      "method": "guided",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base"
+    },
+    {
+      "repeat": 1,
+      "method": "guided",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt"
+    },
+    {
+      "repeat": 1,
+      "method": "ppo",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/base"
+    },
+    {
+      "repeat": 1,
+      "method": "ppo",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/adapt"
+    },
+    {
+      "repeat": 2,
+      "method": "recovery",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/recovery/base"
+    },
+    {
+      "repeat": 2,
+      "method": "recovery",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/recovery/adapt"
+    },
+    {
+      "repeat": 2,
+      "method": "residual",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/residual/base"
+    },
+    {
+      "repeat": 2,
+      "method": "residual",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/residual/adapt"
+    },
+    {
+      "repeat": 2,
+      "method": "guided",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/guided/base"
+    },
+    {
+      "repeat": 2,
+      "method": "guided",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/guided/adapt"
+    },
+    {
+      "repeat": 2,
+      "method": "ppo",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/ppo/base"
+    },
+    {
+      "repeat": 2,
+      "method": "ppo",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/ppo/adapt"
+    },
+    {
+      "repeat": 3,
+      "method": "recovery",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/base"
+    },
+    {
+      "repeat": 3,
+      "method": "recovery",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/adapt"
+    },
+    {
+      "repeat": 3,
+      "method": "residual",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/residual/base"
+    },
+    {
+      "repeat": 3,
+      "method": "residual",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/residual/adapt"
+    },
+    {
+      "repeat": 3,
+      "method": "guided",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/guided/base"
+    },
+    {
+      "repeat": 3,
+      "method": "guided",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/guided/adapt"
+    },
+    {
+      "repeat": 3,
+      "method": "ppo",
+      "stage": "base",
+      "online_steps": 163840,
+      "independent_curve_steps": [
+        0,
+        10240,
+        20480,
+        40960,
+        81920,
+        163840
+      ],
+      "independent_replays": 13,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/ppo/base"
+    },
+    {
+      "repeat": 3,
+      "method": "ppo",
+      "stage": "adapt",
+      "online_steps": 61440,
+      "independent_curve_steps": [
+        0,
+        20480,
+        40960,
+        61440
+      ],
+      "independent_replays": 9,
+      "training_completed": false,
+      "output": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/ppo/adapt"
+    }
+  ]
+}

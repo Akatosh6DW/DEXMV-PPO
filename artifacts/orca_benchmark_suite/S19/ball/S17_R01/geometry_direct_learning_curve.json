@@ -1,0 +1,158 @@
+{
+  "complete": true,
+  "expected_checkpoints": 5,
+  "checkpoints": {
+    "0": {
+      "recovery": {
+        "deliveries": 59,
+        "starts": 64,
+        "weight_sha256": "30bb2eaf9687ac91de0aefd5acc6efce55f857a4779c90369be5856bc201178d",
+        "run": "recovery/geo_direct_learning_curve/batch_000"
+      },
+      "original": {
+        "deliveries": 0,
+        "starts": 64,
+        "weight_sha256": "b274fdcbe266e5eed0eb2dbfafe46524a8b13fa37ffdc02488427acf1b1e3700",
+        "run": "original/geo_direct_learning_curve/batch_000"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": 0.921875,
+        "gained": 59,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.859375,
+          0.984375
+        ]
+      }
+    },
+    "72": {
+      "recovery": {
+        "deliveries": 60,
+        "starts": 64,
+        "weight_sha256": "8bd96930c60ae68606462c30175e72f75a35b0bafa333254ff1eafbafe0c2006",
+        "run": "recovery/geo_direct_learning_curve/batch_003"
+      },
+      "original": {
+        "deliveries": 15,
+        "starts": 64,
+        "weight_sha256": "8adbca161456109dedb18cd6692922c5b47d06da594961bdddc240c7a81c72bf",
+        "run": "original/geo_direct_learning_curve/batch_003"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": 0.703125,
+        "gained": 46,
+        "lost": 1,
+        "case_bootstrap_95": [
+          0.578125,
+          0.8125
+        ]
+      }
+    },
+    "144": {
+      "recovery": {
+        "deliveries": 60,
+        "starts": 64,
+        "weight_sha256": "a436de627d92b334d496178d30618116b6b22237686865e8c88cca1535b593bb",
+        "run": "recovery/geo_direct_learning_curve/batch_006"
+      },
+      "original": {
+        "deliveries": 63,
+        "starts": 64,
+        "weight_sha256": "c7042f471935b1dff9da036b9dd528a658c8d800ec1f9121cd0941f4a5e0346c",
+        "run": "original/geo_direct_learning_curve/batch_006"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": -0.046875,
+        "gained": 1,
+        "lost": 4,
+        "case_bootstrap_95": [
+          -0.125,
+          0.015625
+        ]
+      }
+    },
+    "216": {
+      "recovery": {
+        "deliveries": 56,
+        "starts": 64,
+        "weight_sha256": "2aca5eabbd2d583739c2e649959d8bfadf42cba72a562d8e76410480261598bd",
+        "run": "recovery/geo_direct_learning_curve/batch_009"
+      },
+      "original": {
+        "deliveries": 58,
+        "starts": 64,
+        "weight_sha256": "78b3c4929bd4bc8292feb16d7c1ba705b5e324c2248d914e8db384402894500f",
+        "run": "original/geo_direct_learning_curve/batch_009"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": -0.03125,
+        "gained": 3,
+        "lost": 5,
+        "case_bootstrap_95": [
+          -0.125,
+          0.046875
+        ]
+      }
+    },
+    "288": {
+      "recovery": {
+        "deliveries": 59,
+        "starts": 64,
+        "weight_sha256": "4177af6f26b9a52dde38ae6f3cd6d75177355d574ecb88e6019e3cd14fe389b6",
+        "run": "recovery/geo_direct_heldout"
+      },
+      "original": {
+        "deliveries": 60,
+        "starts": 64,
+        "weight_sha256": "e6a4f490df70af728f83c9bddebf537af9adf038c8b08eb7330947bcf74a7f35",
+        "run": "original/geo_direct_heldout"
+      },
+      "paired_delivery": {
+        "cases": 64,
+        "net_difference": -0.015625,
+        "gained": 2,
+        "lost": 3,
+        "case_bootstrap_95": [
+          -0.09375,
+          0.046875
+        ]
+      }
+    }
+  },
+  "convergence": {
+    "recovery": {
+      "first": 0.921875,
+      "last": 0.921875,
+      "max": 0.9375,
+      "best_step": 72,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 72,
+      "n_checkpoints": 5,
+      "auc": 0.91796875
+    },
+    "original": {
+      "first": 0.0,
+      "last": 0.9375,
+      "max": 0.984375,
+      "best_step": 144,
+      "first_confirmed_step": 144,
+      "first_threshold_step": 144,
+      "sustained_onset_step": 144,
+      "confirmation_step": 216,
+      "n_checkpoints": 5,
+      "auc": 0.6484375
+    }
+  },
+  "paired_convergence": {
+    "auc_delta": 0.26953125,
+    "above_start_auc_delta": -0.65234375,
+    "original_confirmation": 216,
+    "recovery_confirmation": 72
+  }
+}

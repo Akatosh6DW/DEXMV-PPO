@@ -1,0 +1,58 @@
+R01 BC+PPO admission: available=6225188 KiB required=5851440 KiB, S03_growth=346416 KiB, pressure=0.0, blockers=[]
+R01 BC+PPO admission: available=6233340 KiB required=5851396 KiB, S03_growth=346372 KiB, pressure=0.0, blockers=[]
+Starting the six remaining registered pairs: available=6237788 KiB required=5844172 KiB, S03_growth=339148 KiB, pressure=0.0, blockers=[]
+Verified 14 archived R01 recipes, two replay arms per recipe
+START original bc_base
+START recovery bc_base
+START original bc_push
+START recovery bc_push
+START original bc_base_effective_friction
+R01 BC+PPO yielding at 6771960 KiB and memory pressure 0.9
+R01 BC+PPO sampled peak 1089 MiB
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+
+R01 BC+PPO admission: available=6114308 KiB required=4408112 KiB, S03_growth=475952 KiB, pressure=0.0, blockers=[]
+R01 BC+PPO admission: available=6120276 KiB required=4407720 KiB, S03_growth=475560 KiB, pressure=0.0, blockers=[]
+Starting the six remaining registered pairs: available=6049520 KiB required=4369072 KiB, S03_growth=436912 KiB, pressure=0.0, blockers=[]
+Verified 14 archived R01 recipes, two replay arms per recipe
+START original bc_base
+START recovery bc_base
+START original bc_push
+START recovery bc_push
+START original bc_base_effective_friction
+original bc_base_effective_friction compound_effective delivery 45 sustained 45
+START recovery bc_base_effective_friction
+recovery bc_base_effective_friction compound_effective delivery 50 sustained 50
+START original bc_base_heldout
+original bc_base_heldout nominal delivery 61 sustained 0
+original bc_base_heldout single delivery 23 sustained 41
+original bc_base_heldout compound delivery 61 sustained 61
+START recovery bc_base_heldout
+recovery bc_base_heldout nominal delivery 59 sustained 0
+recovery bc_base_heldout single delivery 24 sustained 44
+recovery bc_base_heldout compound delivery 59 sustained 59
+START original bc_push_effective_friction
+original bc_push_effective_friction compound_effective delivery 43 sustained 43
+START recovery bc_push_effective_friction
+recovery bc_push_effective_friction compound_effective delivery 52 sustained 52
+START original bc_push_heldout
+original bc_push_heldout nominal delivery 61 sustained 0
+original bc_push_heldout single delivery 22 sustained 41
+original bc_push_heldout compound delivery 61 sustained 61
+START recovery bc_push_heldout
+recovery bc_push_heldout nominal delivery 59 sustained 0
+recovery bc_push_heldout single delivery 24 sustained 45
+recovery bc_push_heldout compound delivery 59 sustained 59
+R01 BC+PPO sampled peak 108 MiB
+low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+

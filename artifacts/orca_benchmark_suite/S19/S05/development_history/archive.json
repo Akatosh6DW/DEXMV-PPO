@@ -1,0 +1,268 @@
+{
+  "T01_residual_probe": {
+    "archive_config_sha256": "2162ab7196234c3ac101ad967ce839e30e71d30625d6d5e0767f9b66c62e9ddd",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 0.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P09_long_refinement/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P09_long_refinement/reference.npz"
+  },
+  "T02_residual_std03": {
+    "archive_config_sha256": "5088deb48d2e8f1552c04d4972716ef7906fbdd0ecd86dbb01fe1ad0f46c4f04",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.3,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 0.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P09_long_refinement/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P09_long_refinement/reference.npz"
+  },
+  "T03_source_up_residual": {
+    "archive_config_sha256": "0289e53bf6c641b1f3e5e349ea954eeae435a01f783cfc290423f45b23c88e51",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 0.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P12_refinement_bound40/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P12_refinement_bound40/reference.npz"
+  },
+  "T04_height_feedback": {
+    "archive_config_sha256": "dcd4853d04e7e10f5dc1bb5573069ef49c90b84d36fed9695e6b2a002e4581e4",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.0,
+        "last": 0.0,
+        "max": 0.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P12_refinement_bound40/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P12_refinement_bound40/reference.npz"
+  },
+  "T05_original_mount_residual": {
+    "archive_config_sha256": "0c27a4295143d127f01e993f8d80fbc0d1752f61b72f472b7fcb146712926a1f",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        1,
+        0,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.25,
+        "last": 0.0,
+        "max": 0.25,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.0625
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P19_impratio_ablation/impratio_2/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P19_impratio_ablation/impratio_2/reference.npz"
+  },
+  "T06_learning_rate": {
+    "archive_config_sha256": "cdc11a6e465850414f7a126106d382e3bb6376b3b267c4a54fdd847c9261e4c9",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0003,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        1,
+        1,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.25,
+        "last": 0.0,
+        "max": 0.25,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 3,
+        "auc": 0.1875
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P19_impratio_ablation/impratio_2/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P19_impratio_ablation/impratio_2/reference.npz"
+  },
+  "T07_pad_residual": {
+    "archive_config_sha256": "4b19bd4e0c59cf2cd9cf6ae575caa07d6df64a9fd277ebb53ebb5fef75066855",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        4,
+        4,
+        4
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "n_checkpoints": 3,
+        "auc": 1.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P20_impratio_narrow/impratio_2.2/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P20_impratio_narrow/impratio_2.2/reference.npz"
+  }
+}

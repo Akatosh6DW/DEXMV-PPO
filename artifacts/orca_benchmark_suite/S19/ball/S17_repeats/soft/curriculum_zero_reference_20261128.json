@@ -1,0 +1,171 @@
+{
+  "material": "soft",
+  "condition": "nominal",
+  "seeds": [
+    172000,
+    172001,
+    172002,
+    172003,
+    172004,
+    172005,
+    172006,
+    172007,
+    172008,
+    172009,
+    172010,
+    172011,
+    172012,
+    172013,
+    172014,
+    172015,
+    172016,
+    172017,
+    172018,
+    172019,
+    172020,
+    172021,
+    172022,
+    172023,
+    172024,
+    172025,
+    172026,
+    172027,
+    172028,
+    172029,
+    172030,
+    172031,
+    172032,
+    172033,
+    172034,
+    172035,
+    172036,
+    172037,
+    172038,
+    172039,
+    172040,
+    172041,
+    172042,
+    172043,
+    172044,
+    172045,
+    172046,
+    172047,
+    172048,
+    172049,
+    172050,
+    172051,
+    172052,
+    172053,
+    172054,
+    172055,
+    172056,
+    172057,
+    172058,
+    172059,
+    172060,
+    172061,
+    172062,
+    172063
+  ],
+  "anchors": {
+    "original": {
+      "mapping": [
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "episodes_sha256": "fc6f6d93ffdae2de98d241ab8b651fa446b46c01b036737105874440baf23d9b",
+      "summary_sha256": "d028a4fb4eaff23874eb088fa75dd46d76fd5752bc21104125b13f0dc3bbbd72",
+      "checked": [
+        172000,
+        172017,
+        172032,
+        172063
+      ],
+      "path": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/F01_registered/soft/heldout/residual_s0_base/000000000/nominal",
+      "qualification": "exact_native_replay",
+      "successes": 61
+    },
+    "recovery": {
+      "mapping": [
+        0.0,
+        0.0,
+        0.3,
+        0.0
+      ],
+      "episodes_sha256": "8ef9cc0a83f26525988388b1c16d8ec2eaf2a3ada7c91b23e556ff0c052cb594",
+      "summary_sha256": "d85f0ac493b8936338270620a949dd3b7936c4413232140dc3d951a07b244c33",
+      "checked": [
+        172000,
+        172017,
+        172032,
+        172063
+      ],
+      "path": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/ball/S17_repeats/soft/heldout_recovery_s0_base/step_000000000/nominal",
+      "qualification": "exact_native_replay",
+      "successes": 57
+    }
+  },
+  "source_plan_sha256": "1f184f157e51218c205f1cdc703d62590174ed63be79c9715cdd0f5b0b446c25",
+  "fit_sha256": "06f369fce821fb0fe41297841fbb5f1d6426739e84dd4f4f146b7378ef50f2de",
+  "worker_sha256": "4391c06fd6d37d65f2e93be4ac16bfa0b38f2afe8e3432085850976906f5fe10",
+  "replay_sources": {
+    "s19_ball_worker.py": "4391c06fd6d37d65f2e93be4ac16bfa0b38f2afe8e3432085850976906f5fe10",
+    "s17_formal_replay.py": "a01391e011e0e6327817eba2ad503e15d2beb1d94c7a8284fd495bc52a15066a",
+    "s17_ball.py": "3ea90af236c6788fb2ed630314b7980df43d4f72b0f87a78804199d4a5629676",
+    "s17_formal_control.py": "53f4e749d8afc40373b6121f5a8c063610532613ab4275cee386a01307fa9f01",
+    "s19_ball_timing.py": "c4d4085a3ab14892587c360f7586ad66e45a8333c51ab072447cac4f7b31ab55",
+    "probe_s17_ball.py": "8ccb6ba8fceb3ae7cb4127e1161c621375840b91192805bd0fabcbdee9f8d9f4"
+  },
+  "eligible_jobs": {
+    "soft/original_course_s0_p0": {
+      "stage": "course",
+      "online_steps": 20480
+    },
+    "soft/recovery_course_s0_p0": {
+      "stage": "course",
+      "online_steps": 20480
+    },
+    "soft/original_matched_s0_p0": {
+      "stage": "matched",
+      "online_steps": 20480
+    },
+    "soft/recovery_matched_s0_p0": {
+      "stage": "matched",
+      "online_steps": 20480
+    },
+    "soft/original_course_s1_p0": {
+      "stage": "course",
+      "online_steps": 20480
+    },
+    "soft/recovery_course_s1_p0": {
+      "stage": "course",
+      "online_steps": 20480
+    },
+    "soft/original_matched_s1_p0": {
+      "stage": "matched",
+      "online_steps": 20480
+    },
+    "soft/recovery_matched_s1_p0": {
+      "stage": "matched",
+      "online_steps": 20480
+    },
+    "soft/original_course_s2_p0": {
+      "stage": "course",
+      "online_steps": 20480
+    },
+    "soft/recovery_course_s2_p0": {
+      "stage": "course",
+      "online_steps": 20480
+    },
+    "soft/original_matched_s2_p0": {
+      "stage": "matched",
+      "online_steps": 20480
+    },
+    "soft/recovery_matched_s2_p0": {
+      "stage": "matched",
+      "online_steps": 20480
+    }
+  }
+}

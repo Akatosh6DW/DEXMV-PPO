@@ -1,0 +1,115 @@
+{
+  "scope": "S16 wide approach, four registered development resets",
+  "training_seed": 170101,
+  "development_seeds": [
+    161024,
+    161025,
+    161026,
+    161027
+  ],
+  "exact_initial_qpos": true,
+  "records": {
+    "recovery": [
+      {
+        "step": 0,
+        "cumulative_steps": 20480,
+        "nominal_success30": 4,
+        "push960": {
+          "event_applied": 4,
+          "pre_event_valid": 4,
+          "clean_sustained_post_event_success": 4,
+          "success30": 3
+        }
+      },
+      {
+        "step": 10240,
+        "cumulative_steps": 30720,
+        "nominal_success30": 4,
+        "push960": {
+          "event_applied": 4,
+          "pre_event_valid": 4,
+          "clean_sustained_post_event_success": 4,
+          "success30": 3
+        }
+      },
+      {
+        "step": 20480,
+        "cumulative_steps": 40960,
+        "nominal_success30": 4,
+        "push960": {
+          "event_applied": 4,
+          "pre_event_valid": 4,
+          "clean_sustained_post_event_success": 4,
+          "success30": 4
+        }
+      }
+    ],
+    "residual": [
+      {
+        "step": 0,
+        "cumulative_steps": 20480,
+        "nominal_success30": 4,
+        "push960": {
+          "event_applied": 4,
+          "pre_event_valid": 4,
+          "clean_sustained_post_event_success": 2,
+          "success30": 2
+        }
+      },
+      {
+        "step": 10240,
+        "cumulative_steps": 30720,
+        "nominal_success30": 4,
+        "push960": {
+          "event_applied": 4,
+          "pre_event_valid": 4,
+          "clean_sustained_post_event_success": 2,
+          "success30": 1
+        }
+      },
+      {
+        "step": 20480,
+        "cumulative_steps": 40960,
+        "nominal_success30": 4,
+        "push960": {
+          "event_applied": 4,
+          "pre_event_valid": 4,
+          "clean_sustained_post_event_success": 2,
+          "success30": 1
+        }
+      }
+    ]
+  },
+  "source_sha256": {
+    "recovery/S16_C03_approach_s170101/run_config.json": "f4033e02f9e1458e1302aba1c26f3f7c5d4129da08647cc31495925a58f8df43",
+    "recovery/S16_C03_approach_s170101/summary.json": "ab1dcadf5c42b3df7cf95c12da85a96dbd7ac7e3df98de6438a819a17df1c307",
+    "recovery/S16_C02_near_s170101/step_000020480/params.pkl": "87ca452b99a458832176191a1f178bbe431333a6dbe2d9e35aed1d2bc67f88cd",
+    "recovery/S16_C03_approach_s170101/step_000000000/params.pkl": "87ca452b99a458832176191a1f178bbe431333a6dbe2d9e35aed1d2bc67f88cd",
+    "recovery/S16_C03_approach_s170101/step_000000000/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "recovery/S16_C03_approach_s170101/step_000000000/episodes.json": "7ef51f23b53bad29e3c89e7054d8755ad6ff53e684e7c63344e6939d8d9f892d",
+    "recovery/S16_C03_approach_s170101/step_000000000/push960_episodes.json": "daca7c83ef56a7fa9860121634d3082f09b04e834a050ca41fe95737dbe45820",
+    "recovery/S16_C03_approach_s170101/step_000010240/params.pkl": "23f03b328d5c9ee09006bf9c473ad5ebfc4c5988a9f5565e8a8fb732a14cd86a",
+    "recovery/S16_C03_approach_s170101/step_000010240/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "recovery/S16_C03_approach_s170101/step_000010240/episodes.json": "911b90ffeef6d978fd78c3f9a16a2fb4d27cae8ed2c00d3b8c4a5080faacb954",
+    "recovery/S16_C03_approach_s170101/step_000010240/push960_episodes.json": "0327fad5e6ed5c5eab2656b5ffe238f33faba5fc6f3733893fc9a62f254673bd",
+    "recovery/S16_C03_approach_s170101/step_000020480/params.pkl": "7e61d1c8d702bdf53da6a2680c28738575480e8d0d1d47e348e10d1df110d3cd",
+    "recovery/S16_C03_approach_s170101/step_000020480/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "recovery/S16_C03_approach_s170101/step_000020480/episodes.json": "d3d34933ab3a5ca21bfc5cd275430bd147971d9d1ee1a49811f612d7faad2e56",
+    "recovery/S16_C03_approach_s170101/step_000020480/push960_episodes.json": "6569de1d4fbdeda955dd0e58338c81eb6e3a50775f0e5b2098fe32c889cb9c2c",
+    "residual/S16_C03_approach_s170101/run_config.json": "f7285bd4f8ffb605df051ded51118f407d82cc4a40aaea52f6affe2eb004a469",
+    "residual/S16_C03_approach_s170101/summary.json": "641817fb4204a0027f8023dc5af6cb7ff881b0dda56732b5a9cddd38657d976c",
+    "residual/S16_C02_near_s170101/step_000020480/params.pkl": "34523bb3f5db73357a668f9431974a157eca6599931178574a8fa313fa5859de",
+    "residual/S16_C03_approach_s170101/step_000000000/params.pkl": "34523bb3f5db73357a668f9431974a157eca6599931178574a8fa313fa5859de",
+    "residual/S16_C03_approach_s170101/step_000000000/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "residual/S16_C03_approach_s170101/step_000000000/episodes.json": "933eff8992f9ceb2aa61cc66db023f4b8bbf3b680d77a793ac1ef5f202e2368c",
+    "residual/S16_C03_approach_s170101/step_000000000/push960_episodes.json": "c739a795b15d59a55a0352e4b761f8fb4eae1eeb3fbef6c23d2d30c5b21d3f83",
+    "residual/S16_C03_approach_s170101/step_000010240/params.pkl": "54aefaeb50d00816d08517e59c86bbec3f17ac410b40bc51f3cd5feb34666c48",
+    "residual/S16_C03_approach_s170101/step_000010240/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "residual/S16_C03_approach_s170101/step_000010240/episodes.json": "61518dea2081c032789ba6c3c75d56d5a77bb3d8bca50b5c30febac057abc418",
+    "residual/S16_C03_approach_s170101/step_000010240/push960_episodes.json": "f420913807f0ce559dc963265172fd0dc82c2657e919881e4f85f340e3c5ed4f",
+    "residual/S16_C03_approach_s170101/step_000020480/params.pkl": "b96f42a04efd505475eb665af8270553e378ebfc009ffd21b5b601b7232cdc54",
+    "residual/S16_C03_approach_s170101/step_000020480/initial_states.npz": "da300a60292e1307a59fa38a6aa0873d802bf04f8a62f95358ac1639b519c09c",
+    "residual/S16_C03_approach_s170101/step_000020480/episodes.json": "77a5cccaab86f17d48af41175106acbfe575c5e2ab8c7b2808d70a55c6b71724",
+    "residual/S16_C03_approach_s170101/step_000020480/push960_episodes.json": "b5c3f686c96f1c46020ab023386968f4c3932e79a13de73fde9e58b13c0eb139"
+  }
+}

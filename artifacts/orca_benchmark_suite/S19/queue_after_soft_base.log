@@ -1,0 +1,52 @@
+S07 matched heldout
+B2_yaw 163840 0.0 None
+B3_friction 163840 0.0 None
+B4_mass 163840 0.0 None
+B5_push 163840 0.03125 0.03125
+B0_nominal 0 0.578125 None
+B0_nominal 163840 0.671875 None
+B1_position 163840 0.6875 None
+B2_yaw 163840 0.75 None
+B3_friction 163840 0.0 None
+B4_mass 163840 0.03125 None
+B5_push 163840 0.5625 0.5625
+S02 remaining controls for seed 1001
+B1_position 163840 0.305 None
+B2_yaw 163840 0.115 None
+B3_friction 163840 1.0 None
+B4_mass 163840 0.0 None
+B5_push 163840 0.16 0.145
+B0_nominal 163840 0.43 None
+B1_position 163840 0.365 None
+B2_yaw 163840 0.455 None
+B3_friction 163840 0.995 None
+B4_mass 163840 0.21 None
+B5_push 163840 0.44 0.44
+B0_nominal 163840 0.245 None
+B1_position 163840 0.1 None
+B2_yaw 163840 0.23 None
+B3_friction 163840 0.575 None
+B4_mass 163840 0.075 None
+B5_push 163840 0.25 0.25
+S17 soft recovery adaptation
+START soft/recovery_s0_adapt
+DONE soft/recovery_s0_adapt {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0} {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+0 nominal 0.859375 0.0
+0 single 0.46875 0.765625
+0 compound 0.859375 0.859375
+10240 nominal 0.859375 0.0
+Nan, Inf or huge value in QACC at DOF 0. The simulation is unstable. Time = 6.9420.
+10240 single 0.46875 0.765625
+10240 compound 0.859375 0.859375
+20480 nominal 0.859375 0.0
+20480 single 0.46875 0.765625
+20480 compound 0.859375 0.859375
+40960 nominal 0.859375 0.0
+40960 single 0.46875 0.765625
+40960 compound 0.859375 0.859375
+61440 nominal 0.859375 0.0
+61440 single 0.46875 0.765625
+61440 compound 0.859375 0.859375
+nominal [(0, 61.0, 55.0), (20480, 61.0, 55.0), (40960, 61.0, 55.0), (61440, 61.0, 55.0)]
+single [(0, 53.0, 49.0), (20480, 53.0, 49.0), (40960, 53.0, 49.0), (61440, 53.0, 49.0)]
+compound [(61440, 61.0, 55.0)]

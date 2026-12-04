@@ -1,0 +1,32 @@
+{
+  "complete": true,
+  "protocol_sha256": "73ccae6b3807aa49a1e080f65142651c9946a5e8b59f02a0f6ec8c6042be2806",
+  "cases": 200,
+  "arms": {
+    "nominal": {
+      "verified": 200,
+      "outcomes": {
+        "success": 195,
+        "hold_under_30s": 5
+      }
+    },
+    "recovery": {
+      "verified": 200,
+      "outcomes": {
+        "success": 192,
+        "hold_under_30s": 8
+      }
+    }
+  },
+  "nominal_outcomes_reproduced": 200,
+  "recovery_vs_nominal": {
+    "cases": 200,
+    "net_difference": -0.015,
+    "gained": 3,
+    "lost": 6,
+    "case_bootstrap_95": [
+      -0.045,
+      0.015
+    ]
+  }
+}

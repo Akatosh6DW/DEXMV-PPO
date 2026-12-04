@@ -1,0 +1,100 @@
+{
+  "S05": {
+    "archived_recipes": 9,
+    "unique_mapping_inputs": 4,
+    "ready_fits": 1,
+    "bindings": {
+      "918e79cce884d80cba1042607477cb02234b5273fbd38f628460e0f3d1e7734d": {
+        "model_sha256": "d27273fa3f0f04fbe14987128628d041b6d8742adc26dd9137d8a9e5d1a09936",
+        "reference_sha256": "bd6d3968a2b4f5f5029972e89577fa42ef7320a3f3c2c37d64e481fa42045de5",
+        "recipes": [
+          "T01_residual_probe",
+          "T02_residual_std03"
+        ],
+        "fit_ready": false,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S05/development_history/mapping/918e79cce884d80cba1042607477cb02234b5273fbd38f628460e0f3d1e7734d/fit/fit.json"
+      },
+      "8063a4cd034568b11b296f4c8a0e48061de4fbc85bc3db196c8484e0bd94b847": {
+        "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+        "reference_sha256": "d2cce958c5b2ce20c1fb6c9a293b32594003a0f0062e552b395fc92c37a65ede",
+        "recipes": [
+          "T03_source_up_residual",
+          "T04_height_feedback"
+        ],
+        "fit_ready": false,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S05/development_history/mapping/8063a4cd034568b11b296f4c8a0e48061de4fbc85bc3db196c8484e0bd94b847/fit/fit.json"
+      },
+      "3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0": {
+        "model_sha256": "dbdd14487fc9ca3b248493b2edc25bc0e68f17a55235a364072eff62780eb53a",
+        "reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+        "recipes": [
+          "T05_original_mount_residual",
+          "T06_learning_rate"
+        ],
+        "fit_ready": false,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S05/development_history/mapping/3fd7580f72860449a53b9e6931f303ae41c5b0369012f487adae1934e96c91f0/fit/fit.json"
+      },
+      "cc63a3bf47f1cb777241bd20c425055c8e2aebad15cee7dc314797417187e30c": {
+        "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+        "reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+        "recipes": [
+          "T07_pad_residual",
+          "T09_pad_guided",
+          "T10_pad_guided_long"
+        ],
+        "fit_ready": true,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S05/map_R1/fit.json"
+      }
+    }
+  },
+  "S06": {
+    "archived_recipes": 11,
+    "unique_mapping_inputs": 4,
+    "ready_fits": 1,
+    "bindings": {
+      "4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072": {
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+        "recipes": [
+          "T02_residual_probe_retry"
+        ],
+        "fit_ready": false,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S06/development_history/mapping/4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072/fit/fit.json"
+      },
+      "d0b37a1d4f12ead576ed4c87b4a789f8f335d5d144ce5f12a9fad3db327e6cc3": {
+        "model_sha256": "230152aecc75d5bc20ff88e5a93e844761b6a2dcc4534393b70aec0725fe19f4",
+        "reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+        "recipes": [
+          "T03_residual_solver",
+          "T05_residual_lr3e5",
+          "T04_guided_probe",
+          "T06_guided_std03"
+        ],
+        "fit_ready": false,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S06/development_history/mapping/d0b37a1d4f12ead576ed4c87b4a789f8f335d5d144ce5f12a9fad3db327e6cc3/fit/fit.json"
+      },
+      "664deff66b2cb497787cf8d89ec144c8f9618fcca7b536e3ea30c6ad9a8b9ca3": {
+        "model_sha256": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+        "reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+        "recipes": [
+          "T08_residual_implicit",
+          "T09_guided_implicit",
+          "T11_guided_bc20k",
+          "T12_guided_lr1e5",
+          "T13_guided_std01"
+        ],
+        "fit_ready": true,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S06/map_R1/fit.json"
+      },
+      "02d8aa03daaf1469935c32fff02cab4ddb487917e0c81aaaf06ee62b7d072b89": {
+        "model_sha256": "ce5e2d2625cb696298580acb48be4d476d366faa835f64144cb9112f765531a8",
+        "reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+        "recipes": [
+          "T07_residual_dt25"
+        ],
+        "fit_ready": false,
+        "fit_path": "artifacts/orca_benchmark_suite/S19/S06/development_history/mapping/02d8aa03daaf1469935c32fff02cab4ddb487917e0c81aaaf06ee62b7d072b89/fit/fit.json"
+      }
+    }
+  }
+}

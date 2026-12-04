@@ -1,0 +1,16 @@
+{
+  "physical_model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+  "registered_collector_sha256": "7953a4f6393de5d261631a3a3a9ae1bb2f639c7721a4c2f2c574f67e4b5fcebc",
+  "guard_source_sha256": "3ee78e2716a48e1d77dab56969202601f69db43fa036097c9e85cf14e8b6f26a",
+  "shape": "2 reset slots x 2 correction branches x 2 solver callbacks",
+  "healthy_branches_equal": 3,
+  "source_fields_equal": 13,
+  "synthetic_warning_record_once": true,
+  "failure_batch_index": [
+    1,
+    0
+  ],
+  "jax_version": "0.9.0.1"
+}
+WARNING: Nan, Inf or huge value in QACC at DOF 17. The simulation is unstable. Time = 0.0000.
+

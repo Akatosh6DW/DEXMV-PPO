@@ -1,0 +1,132 @@
+{
+  "cases": 64,
+  "scores": {
+    "delivery": 47,
+    "sustained": 47,
+    "strict_hold": 58,
+    "full_quality": 47,
+    "numerical_ok": 64
+  },
+  "comparisons": {
+    "reference": {
+      "delivery": {
+        "cases": 64,
+        "net_difference": 0.03125,
+        "gained": 13,
+        "lost": 11,
+        "case_bootstrap_95": [
+          -0.125,
+          0.1875
+        ]
+      },
+      "sustained": {
+        "cases": 64,
+        "net_difference": 0.03125,
+        "gained": 13,
+        "lost": 11,
+        "case_bootstrap_95": [
+          -0.125,
+          0.1875
+        ]
+      },
+      "strict_hold": {
+        "cases": 64,
+        "net_difference": -0.03125,
+        "gained": 3,
+        "lost": 5,
+        "case_bootstrap_95": [
+          -0.125,
+          0.0625
+        ]
+      },
+      "full_quality": {
+        "cases": 64,
+        "net_difference": 0.03125,
+        "gained": 13,
+        "lost": 11,
+        "case_bootstrap_95": [
+          -0.125,
+          0.1875
+        ]
+      },
+      "numerical_ok": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "linear_reference": {
+      "delivery": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 11,
+        "lost": 11,
+        "case_bootstrap_95": [
+          -0.140625,
+          0.140625
+        ]
+      },
+      "sustained": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 11,
+        "lost": 11,
+        "case_bootstrap_95": [
+          -0.140625,
+          0.140625
+        ]
+      },
+      "strict_hold": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 5,
+        "lost": 5,
+        "case_bootstrap_95": [
+          -0.09375,
+          0.09375
+        ]
+      },
+      "full_quality": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 11,
+        "lost": 11,
+        "case_bootstrap_95": [
+          -0.140625,
+          0.140625
+        ]
+      },
+      "numerical_ok": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "archival_counts": {
+    "reference": {
+      "delivery": 45,
+      "sustained": 45,
+      "strict_hold": 60,
+      "full_quality": 45,
+      "numerical_ok": 64
+    },
+    "linear_reference": {
+      "delivery": 47,
+      "sustained": 47,
+      "strict_hold": 58,
+      "full_quality": 47,
+      "numerical_ok": 64
+    }
+  }
+}

@@ -1,0 +1,39 @@
+2026-11-23T00:36:16+08:00 direct early recovery label smoke
+/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+E1123 00:38:26.347438  310425 slow_operation_alarm.cc:73] 
+********************************
+[Compiling module jit_segment for CPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+E1123 00:45:28.205760  310350 slow_operation_alarm.cc:140] The operation took 9m1.858405367s
+
+********************************
+[Compiling module jit_segment for CPU] Very slow compile? If you want to file a bug, run with envvar XLA_FLAGS=--xla_dump_to=/tmp/foo and attach the results.
+********************************
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/label_s19_aero_retarget.py", line 226, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/label_s19_aero_retarget.py", line 206, in main
+    rows = measure(reset, segment, short_ticks, episode, jp.asarray(bank[index]),
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/label_s19_aero_retarget.py", line 101, in measure
+    prefix, longest, first, _, _, eligible, nonfinite = jax.device_get(raw)
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: too many values to unpack (expected 7)
+2026-11-23T00:46:40+08:00 Corrected label replay waits for the D02 archive panel
+2026-11-23T00:47:40+08:00 START corrected direct
+/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+69000 0 100 False [None, None]
+69000 4 100 False [None, None]
+69000 6 50 True [0.0, 0.0]
+DONE {'labels': 6, 'offline_physics_steps': 1300, 'online_ppo_steps': 0}
+Original zero-action physics parity verified
+2026-11-23T00:48:28+08:00 START corrected bridge
+/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+69000 0 100 False [None, None]
+69000 4 100 False [None, None]
+69000 6 56 False [0.0, 0.0]
+DONE {'labels': 6, 'offline_physics_steps': 1157, 'online_ppo_steps': 0}
+Original zero-action physics parity verified

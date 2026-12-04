@@ -1,0 +1,86 @@
+{
+  "matched_qpos": true,
+  "cases": [
+    62000,
+    62001,
+    62002,
+    62003,
+    62004,
+    62005,
+    62006,
+    62007,
+    62008,
+    62009,
+    62010,
+    62011,
+    62012,
+    62013,
+    62014,
+    62015
+  ],
+  "results": {
+    "original": {
+      "selected_force_n": 0.15,
+      "ladder": [
+        {
+          "force_n": 0.15,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        },
+        {
+          "force_n": 0.3,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        },
+        {
+          "force_n": 0.6,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        },
+        {
+          "force_n": 1.2,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        }
+      ],
+      "rule": "closest reference-only conditional survival to 0.5; ties take smallest force",
+      "informative": false
+    },
+    "recovery_R1": {
+      "selected_force_n": 0.15,
+      "ladder": [
+        {
+          "force_n": 0.15,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        },
+        {
+          "force_n": 0.3,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        },
+        {
+          "force_n": 0.6,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        },
+        {
+          "force_n": 1.2,
+          "pre_valid": 16,
+          "total": 16,
+          "post_valid_rate": 1.0
+        }
+      ],
+      "rule": "closest reference-only conditional survival to 0.5; ties take smallest force",
+      "informative": false
+    }
+  },
+  "frozen_test_force_n": 0.15
+}

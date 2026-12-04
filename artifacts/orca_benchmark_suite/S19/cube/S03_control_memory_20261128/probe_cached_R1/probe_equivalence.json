@@ -1,0 +1,62 @@
+{
+  "original_job_sha256": "cdfb11fb38494fe1b9fcf3d0b5d734882313b03854ef726f565307ddcde1a681",
+  "arm": "recovery_R1",
+  "exact_match": true,
+  "cases": 20,
+  "modes": [
+    "nominal_closed",
+    "nominal_replay",
+    "pushed_closed",
+    "pushed_replay"
+  ],
+  "memory_samples": [
+    {
+      "mode": "nominal_closed",
+      "before": {
+        "nonfile_bytes": 1007169536,
+        "current_bytes": 1012166656
+      },
+      "after": {
+        "nonfile_bytes": 1007169536,
+        "current_bytes": 1009766400
+      },
+      "seconds": 14.672151436010608
+    },
+    {
+      "mode": "nominal_replay",
+      "before": {
+        "nonfile_bytes": 1038196736,
+        "current_bytes": 1045479424
+      },
+      "after": {
+        "nonfile_bytes": 1038196736,
+        "current_bytes": 1044422656
+      },
+      "seconds": 14.433817712997552
+    },
+    {
+      "mode": "pushed_closed",
+      "before": {
+        "nonfile_bytes": 1089658880,
+        "current_bytes": 1098305536
+      },
+      "after": {
+        "nonfile_bytes": 1089658880,
+        "current_bytes": 1097035776
+      },
+      "seconds": 14.713579291012138
+    },
+    {
+      "mode": "pushed_replay",
+      "before": {
+        "nonfile_bytes": 1095958528,
+        "current_bytes": 1106894848
+      },
+      "after": {
+        "nonfile_bytes": 1095958528,
+        "current_bytes": 1105768448
+      },
+      "seconds": 14.485101396974642
+    }
+  ]
+}

@@ -12,7 +12,7 @@ from s12_physics_worker import read_message, write_message
 
 
 class PhysicsPool:
-    def __init__(self, cfg, count):
+    def __init__(self, cfg, count, worker_path=None):
         if count<1 or count>8:
             raise ValueError("Use 1..8 isolated physics workers")
         self.processes = []
@@ -20,13 +20,15 @@ class PhysicsPool:
         self.threads = ThreadPoolExecutor(max_workers=count)
         atexit.register(self.close)
         try:
+            worker_path = worker_path or Path(__file__).with_name("s12_physics_worker.py")
+            config = cfg if isinstance(cfg, dict) else asdict(cfg)
             for _ in range(count):
-                p = subprocess.Popen([sys.executable, str(Path(__file__).with_name("s12_physics_worker.py"))],
+                p = subprocess.Popen([sys.executable, str(worker_path)],
                     stdin=subprocess.PIPE, stdout=subprocess.PIPE)
                 self.processes.append(p)
-                write_message(p.stdin, asdict(cfg))
+                write_message(p.stdin, config)
                 ready = read_message(p.stdout)
-                if not ready["ready"] or ready["config"] != asdict(cfg):
+                if not ready["ready"] or ready["config"] != config:
                     raise RuntimeError("Physics worker handshake mismatch")
         except BaseException:
             self.close()

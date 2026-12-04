@@ -1,0 +1,3837 @@
+{
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "arm": "original",
+  "budgets": [
+    163840,
+    655360
+  ],
+  "scope": "first four archived preview trajectories per complete panel",
+  "conditions": {
+    "B0_nominal": {
+      "summary": {
+        "matched_first_block_preview_cases": 32,
+        "later_held_30_final_frame_failed": {},
+        "preview_losses_from_earlier_strict_success": {},
+        "preview_gains_from_earlier_invalid_final_frame": {
+          "forbidden_contact": 4
+        }
+      },
+      "training_seeds": {
+        "21001": {
+          "163840": {
+            "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+            "preview_sha256": "a5ad32a8d353228aab222e1e664c52fcd138541188f44af61e10d15db27a38ac",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.23196637630462646,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.347264766693115,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.3822615146636963,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -7.295489311218262,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756",
+            "preview_sha256": "7a2d7d2ce8ef38a87df3a39ef2dea9e934b24080cca40831a4827be84ab3df09",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.922881722450256,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.168359398841858,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.113359212875366,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.400908946990967,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21002": {
+          "163840": {
+            "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+            "preview_sha256": "1ae6e47bd14f8cc516abeab2ad0cb20d4a51c1eb664ddd177cc06a8de97e2556",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.602283239364624,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.176616668701172,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.7509142160415649,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.072979092597961,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "608352d5e164573aa897631338757b34938d62c9a9a27a9b249dd0b0d3ab1620",
+            "preview_sha256": "ec95ec2dfdd2d1bb51162df87cd7547f9222bfcd75d6253455d8f3ab6cc287a4",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.6648383140563965,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.960909485816956,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.6270002126693726,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.720679759979248,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21003": {
+          "163840": {
+            "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+            "preview_sha256": "2a14b27d1e16060da7027b833dc954a026331db8a18ff394f788502da1b5196a",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.466354846954346,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.9666403532028198,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.9858967065811157,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -5.528479814529419,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "a3527b81b0a6ee408136503950d5f28fdb64c11ff80d78760ea73d4db3371318",
+            "preview_sha256": "7dbcd7fe62ac9ba8b73d68f0676f280830ec935b36673e1c0ccf7c04ce2d1b9e",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.528539419174194,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.363181233406067,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.5515536069869995,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.436748266220093,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21004": {
+          "163840": {
+            "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+            "preview_sha256": "774f64e748f560e753d9064cd4112fde6dbb8506970deeafa06de3210d3c788c",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9291172027587891,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.3469904661178589,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.741364598274231,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.7868916988372803,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "5ee433eb49b83622fd949c802337b3a418e060fe754b8bd64bc2e11cba3d9024",
+            "preview_sha256": "36d65cf2cc329135e057a317f074f7951c751a2a24fbddac19fb3eb16c5cc730",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.493789911270142,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.2652060985565186,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.9119083881378174,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.1885017156600952,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21005": {
+          "163840": {
+            "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+            "preview_sha256": "a4b0258384cfecfc4da55bc63ab42b75a52de96273bac4e803f07e01e12d5cca",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.5413910150527954,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.022858381271362305,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.319902181625366,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -8.793845772743225,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "52bb7c1de3e43723108d01ce1c7cbc8ae2c8027359c0d851bc04f2b56ea7684f",
+            "preview_sha256": "ef2fb0a84a98d4bc3473b2e00731916163cc5b3de1ad7c1160b696049c6ac537",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.3802837133407593,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.031524062156677,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.5576353073120117,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.6226003170013428,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21006": {
+          "163840": {
+            "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+            "preview_sha256": "e2c1f314054658aa1af00f56644b5719375da69b0efa298027b1ba4862b6c269",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.7186233997344971,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9679198265075684,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.575848579406738,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.3762563467025757,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "90e3baa16d49a8cd9f7a50567c7a3296b9ab9c9b0a7e6c9300e9ab1335c55049",
+            "preview_sha256": "6a5110519cbd2331869c84d313b195013e4995413795d561d99c4c846632df9c",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.428880453109741,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.375295877456665,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.6982595920562744,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.8830299377441406,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21007": {
+          "163840": {
+            "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+            "preview_sha256": "d73eaea3e2c92bfc26b6b26742f3b2a1ca2d17dbcc53328d8c2cf9b3d7836e23",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9398907423019409,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.6725192070007324,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.8485486507415771,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.816815257072449,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "74a4f59f784259cf0b9bb9298a9fccce079b555911264dc9ad2b6267b2b0081e",
+            "preview_sha256": "b4f05b14ef2d4eebd7bdfcd104b2da491f445125a0cf88ed5816f5c0a9063032",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.609422922134399,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.616620182991028,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.4367719888687134,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.90802526473999,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21008": {
+          "163840": {
+            "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+            "preview_sha256": "5c5d151b87e6a229cecb6d59700529a3169e3c2ce68329ee1cdf203b2a31a8f4",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.17887353897094727,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.5303045511245728,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.13658607006073,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.417583346366882,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "33e24a080f6ebe7caeffbc08bf21b49bd04fed66b220873b2309457522f9e9b2",
+            "preview_sha256": "f0378ff998775ac0c19222f6e2c509e311bf5f806f753e05df102bd64a88846f",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.951879382133484,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.9704909324646,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.6308765411376953,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.707749605178833,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "B1_position": {
+      "summary": {
+        "matched_first_block_preview_cases": 32,
+        "later_held_30_final_frame_failed": {
+          "forbidden_contact": 4
+        },
+        "preview_losses_from_earlier_strict_success": {},
+        "preview_gains_from_earlier_invalid_final_frame": {}
+      },
+      "training_seeds": {
+        "21001": {
+          "163840": {
+            "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+            "preview_sha256": "4a01856523195d56ef4c38bc888c4662b7f630f482c37f68290027e5c6425834",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.2825727462768555,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.0416507720947266,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.5408843755722046,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -5.606234073638916,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756",
+            "preview_sha256": "d829d84e28025e1dd6870028724cf79aa7bcf61bca05db6a52d3e9d2c8ecdbe7",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.10764598846435547,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.0073184967041016,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.552409052848816,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.47451257705688477,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21002": {
+          "163840": {
+            "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+            "preview_sha256": "566ad56bcf9fb9588d86a865e407eb61ab1bf8a9ae9670a59fac569421b6e2c7",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.171739935874939,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.7618218660354614,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.6755590438842773,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.4458298683166504,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "608352d5e164573aa897631338757b34938d62c9a9a27a9b249dd0b0d3ab1620",
+            "preview_sha256": "4d31f3d0c66a52edea1df71e1c55a5274bc1daca7bb50da7b82c25cc8bea09b6",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.149458646774292,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.5909055471420288,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.4192800521850586,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.9265711307525635,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21003": {
+          "163840": {
+            "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+            "preview_sha256": "55d63ab1c315a92f7c3f57712c245edf4ef550292d857c59ab7bc14c60f7b3c0",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.7238577604293823,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.2335628271102905,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.2168904542922974,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.606511116027832,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "a3527b81b0a6ee408136503950d5f28fdb64c11ff80d78760ea73d4db3371318",
+            "preview_sha256": "1787b465386604a40da6adb94131d9cacff021b8c0302f40616a1cf2d2f0c416",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.6349831819534302,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.13574957847595215,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.540758371353149,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.8426328897476196,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21004": {
+          "163840": {
+            "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+            "preview_sha256": "85f6e35aecd481a2a17ea6a8a80890c9d29f43bfb67c7f8ee3b2589dec799792",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.011924982070923,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 153,
+                "height_relative_to_spawn_mm": -92.81505644321442,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.297133207321167,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.2805949449539185,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "5ee433eb49b83622fd949c802337b3a418e060fe754b8bd64bc2e11cba3d9024",
+            "preview_sha256": "f38312226f28dbb7a0020298e8f6230031d61b9a63cbce38f320a4d48e3ecf83",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.31936168670654297,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.4722177982330322,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.518777132034302,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.8982717990875244,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21005": {
+          "163840": {
+            "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+            "preview_sha256": "c5406f22d4e0bd0ee1831fd02d9d131cb9cb834ece5df51f9d73ffbfe327817d",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.4277249574661255,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.731082797050476,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.2330304384231567,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.2965391874313354,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "52bb7c1de3e43723108d01ce1c7cbc8ae2c8027359c0d851bc04f2b56ea7684f",
+            "preview_sha256": "0708a59161636da64e8442ac6a6f4aad382e6dc7447cee00e3245b190eccef11",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.44126808643341064,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9239017963409424,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.736468195915222,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.9811371564865112,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21006": {
+          "163840": {
+            "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+            "preview_sha256": "e9eab1396401a4bef3849e2bd1c89e3ab935173a97d596f9a50aae78ce1b42c1",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.6530921459198,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.9898861646652222,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.410549998283386,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.5659610033035278,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "90e3baa16d49a8cd9f7a50567c7a3296b9ab9c9b0a7e6c9300e9ab1335c55049",
+            "preview_sha256": "29e10b965b81806e6b12a54671971b38a323209f3b718aadaece5892ce3fb4ef",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.29553472995758057,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.7437467575073242,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.030885338783264,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.0359883308410645,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21007": {
+          "163840": {
+            "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+            "preview_sha256": "ae5b6624e904c7d65373f27fa16adcacfde59836bbd24ab9c906ff125ed07a57",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.0231306552886963,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.626940608024597,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.527926445007324,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.6088167428970337,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "74a4f59f784259cf0b9bb9298a9fccce079b555911264dc9ad2b6267b2b0081e",
+            "preview_sha256": "5d4bcd7b0ed92253883315fe33a708110a71f42f912d51b3d18fd488d7a9ea1b",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.6054192781448364,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.857129693031311,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.15611469745636,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.8576871156692505,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21008": {
+          "163840": {
+            "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+            "preview_sha256": "ff05d5f2750bb5710d907570cbc07cfce9d5035419e1354cb642b26485acb56c",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.3608485460281372,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.2109577655792236,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.1729936599731445,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.5563646554946899,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "33e24a080f6ebe7caeffbc08bf21b49bd04fed66b220873b2309457522f9e9b2",
+            "preview_sha256": "18a5a06cb56950d0350b73f74664886ea7605931c2fb0cdc089efdd16becaead",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.25582313537597656,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.8600056171417236,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.7784000635147095,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.12634015083313,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "B2_yaw": {
+      "summary": {
+        "matched_first_block_preview_cases": 32,
+        "later_held_30_final_frame_failed": {
+          "forbidden_contact": 2
+        },
+        "preview_losses_from_earlier_strict_success": {
+          "forbidden_contact": 1
+        },
+        "preview_gains_from_earlier_invalid_final_frame": {
+          "forbidden_contact": 1,
+          "terminated_after_drop": 5,
+          "below_retention_height": 3
+        }
+      },
+      "training_seeds": {
+        "21001": {
+          "163840": {
+            "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+            "preview_sha256": "7e8a5172b160c158470551397310020c194693e30bd5412e2dbb0eb92e5be1ae",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.44898688793182373,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.3587197065353394,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.450798034667969,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 786,
+                "height_relative_to_spawn_mm": -92.4416184425354,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756",
+            "preview_sha256": "3458fb821cc9b4a9701bd7c9c2910a27ef9a22667d95c86c7277a17d95ac9432",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.9825845956802368,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.507109522819519,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.3671090602874756,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.7671496868133545,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21002": {
+          "163840": {
+            "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+            "preview_sha256": "2fba389f4b54f7819b42280094efa7a5527a4b83bdbaa03c72c84933528934c8",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.555129885673523,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.224404692649841,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.7818849086761475,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -12.720286846160889,
+                "diagnosis": "below_retention_height"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "608352d5e164573aa897631338757b34938d62c9a9a27a9b249dd0b0d3ab1620",
+            "preview_sha256": "466539b669f07559951b8936248816ad50702873c817414a5fffef25dd461193",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.2350529432296753,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.7298202514648438,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.3207176923751831,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -6.472960114479065,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21003": {
+          "163840": {
+            "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+            "preview_sha256": "0b68d18f51fbbff7285dcc20e0fd22d8840934307dff396c9a52a906bb741659",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.9233524799346924,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.730073571205139,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -5.823716521263123,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 772,
+                "height_relative_to_spawn_mm": -61.73299252986908,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "a3527b81b0a6ee408136503950d5f28fdb64c11ff80d78760ea73d4db3371318",
+            "preview_sha256": "b2845f61b0d49b729f3ef413263b45f55fb710fca515ddbc3e339cef0ca5be6f",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.104539752006531,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.729032516479492,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.1600425243377686,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -6.777092814445496,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21004": {
+          "163840": {
+            "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+            "preview_sha256": "b77f452e177e9214aa511b7ddc986aadbb6d3f599f1ddd0f2a74ca1bf126b4a1",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.8928945064544678,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.7522146701812744,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.2868534326553345,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 777,
+                "height_relative_to_spawn_mm": -84.23015475273132,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "5ee433eb49b83622fd949c802337b3a418e060fe754b8bd64bc2e11cba3d9024",
+            "preview_sha256": "54270011d53d0c56efbf831b124a1ee8fb63f0e58e845afc747fd7f0d49b5aac",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.6936808824539185,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.564104437828064,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.2624690532684326,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -7.442831993103027,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21005": {
+          "163840": {
+            "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+            "preview_sha256": "e43f29f8e6ea373f77f4573fac82276b85c16e1a2e446282ce87df85a1675757",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.5977383852005005,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.8807331323623657,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -5.3680092096328735,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 787,
+                "height_relative_to_spawn_mm": -65.81763923168182,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "52bb7c1de3e43723108d01ce1c7cbc8ae2c8027359c0d851bc04f2b56ea7684f",
+            "preview_sha256": "9e8ad80bf4d71e1c4cfc1b323717ba6232569eb5b792cadb89ca114a07762c78",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.5733323097229,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.003803849220276,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.0575672388076782,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -8.033916354179382,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21006": {
+          "163840": {
+            "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+            "preview_sha256": "6c608f3dd54253d28fe453a5c42421e3a65c4f2f25c5c2188210e54660b339fa",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.1235326528549194,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.0639469623565674,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.7433505058288574,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -12.698858976364136,
+                "diagnosis": "below_retention_height"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "90e3baa16d49a8cd9f7a50567c7a3296b9ab9c9b0a7e6c9300e9ab1335c55049",
+            "preview_sha256": "cee5a4ff7c2de21482b650f93368966965915643fff14b9e41fb727ac700718b",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.0322223901748657,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.520893096923828,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.101793885231018,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.665300250053406,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21007": {
+          "163840": {
+            "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+            "preview_sha256": "1ed5b3233193216631644466f4b08412f0b22d923170fa27413f83cb389aea5b",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.399250864982605,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.3801326751708984,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.944890737533569,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 765,
+                "height_relative_to_spawn_mm": -67.8875744342804,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "74a4f59f784259cf0b9bb9298a9fccce079b555911264dc9ad2b6267b2b0081e",
+            "preview_sha256": "90f05713c974f02f7e8678a99e5edfa786c697914160fe6f019c6787c04e8d3f",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.6461522579193115,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.903122782707214,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.1648237705230713,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -6.323724985122681,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21008": {
+          "163840": {
+            "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+            "preview_sha256": "c2f3dbb8a0416d09c5fa8c2db1dc927f15921791fb83ffc360e2ff1f4a1c47fc",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.2693384885787964,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.155706286430359,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.2677332162857056,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -12.207910418510437,
+                "diagnosis": "below_retention_height"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "33e24a080f6ebe7caeffbc08bf21b49bd04fed66b220873b2309457522f9e9b2",
+            "preview_sha256": "501a8e0becdf853962694068080b44a39c4b78d48f78a08341c866728eeb4672",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.025764107704162598,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.943534731864929,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.039747476577759,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.5867542028427124,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "B3_friction": {
+      "summary": {
+        "matched_first_block_preview_cases": 32,
+        "later_held_30_final_frame_failed": {},
+        "preview_losses_from_earlier_strict_success": {},
+        "preview_gains_from_earlier_invalid_final_frame": {}
+      },
+      "training_seeds": {
+        "21001": {
+          "163840": {
+            "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+            "preview_sha256": "98314e43c3c180b24d24fd22a47be34e3badc0d5864eec5918a81b8b570e6978",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.583895206451416,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.308596253395081,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.423631191253662,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.6037395000457764,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756",
+            "preview_sha256": "a53af75d37cf09cec73afe139ccdd67313dfd43f2c1a41946b55f0e2998b5314",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.910454154014587,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.279332399368286,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.1345913410186768,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.712551832199097,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21002": {
+          "163840": {
+            "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+            "preview_sha256": "a1be9d2b91199d16020fdf32397fff9ccd8e9e64a18815e72f9523c2e0338071",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.665909171104431,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.616469144821167,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.324270248413086,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.8448978662490845,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "608352d5e164573aa897631338757b34938d62c9a9a27a9b249dd0b0d3ab1620",
+            "preview_sha256": "e6c9aefc5248d2c7cf7e3005f87c12e08b88a42f7128c1c78b465f74ad69a7a5",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.951104521751404,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.020663142204285,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.5523731708526611,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.2642890214920044,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21003": {
+          "163840": {
+            "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+            "preview_sha256": "b3247a19784a7fbfec4e9bfa5076c63a7107cdeacca8ee4864b77fd866363d3c",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.340380430221558,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.540994763374329,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.695624113082886,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.4258216619491577,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "a3527b81b0a6ee408136503950d5f28fdb64c11ff80d78760ea73d4db3371318",
+            "preview_sha256": "1dda750073475057c4a6676cb651c3e4d6c4a94554ed30c80ef234601ec524ed",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.460008978843689,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.248069763183594,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.9179792404174805,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.1389912366867065,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21004": {
+          "163840": {
+            "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+            "preview_sha256": "9d9d56e3e0416cc452dc5a14301246a138a29db7d70b24437b9eabfcd75d2024",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.062965512275696,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.6482661962509155,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.460630774497986,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.5915950536727905,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "5ee433eb49b83622fd949c802337b3a418e060fe754b8bd64bc2e11cba3d9024",
+            "preview_sha256": "aa5598988035c5abdc32f84f2482f3048cb3afe122f7f8fe595086f4d7e907de",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.095656633377075,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.4009705781936646,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.415629267692566,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.4118572473526,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21005": {
+          "163840": {
+            "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+            "preview_sha256": "3b81e57419e46e8e88d10e6db4665e64b5253d4c17890d8370caeae2514e01c2",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.261180758476257,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.588916897773743,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.063201904296875,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.9730945825576782,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "52bb7c1de3e43723108d01ce1c7cbc8ae2c8027359c0d851bc04f2b56ea7684f",
+            "preview_sha256": "3709302d0b39865feac1fe979054790d122eab3f28cb68dac0524b2325763482",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.601076245307922,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.2809247970581055,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.245936870574951,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.7740936279296875,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21006": {
+          "163840": {
+            "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+            "preview_sha256": "0c68810e126b9551d4442b39b736019fd5a8cddf60c067f508a42e0adda2552d",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.306912422180176,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.508212208747864,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.6123543977737427,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.6110132932662964,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "90e3baa16d49a8cd9f7a50567c7a3296b9ab9c9b0a7e6c9300e9ab1335c55049",
+            "preview_sha256": "a21d51f4263b99357a9cc3437911878b101f0ca186181e2de04e9978e5a76101",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.440741777420044,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.113810300827026,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.907295107841492,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.59538197517395,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21007": {
+          "163840": {
+            "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+            "preview_sha256": "1d927e6afdf6fee5ce6dbf2a802c052211062c657555d3552105862ef30567c2",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.9324313402175903,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.079235553741455,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.592878580093384,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.2280385494232178,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "74a4f59f784259cf0b9bb9298a9fccce079b555911264dc9ad2b6267b2b0081e",
+            "preview_sha256": "6131136692b2c716a9e96afb02bed11547c4f479db60a3675445150a57615707",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.892962217330933,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.029261112213135,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.692569375038147,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.895046353340149,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21008": {
+          "163840": {
+            "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+            "preview_sha256": "46c73b90d474c15cd7689dac791c5fbbbaa216afd22252b46373ae85e19e9453",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.213482141494751,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.5082528591156006,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.7068426609039307,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.1038333177566528,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "33e24a080f6ebe7caeffbc08bf21b49bd04fed66b220873b2309457522f9e9b2",
+            "preview_sha256": "f1db0667b5fd47fe7b9667f862fb9548ce9de4a984c3e31c6ed2402444f3dd36",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.141584038734436,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.355328321456909,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.807512879371643,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.1250566244125366,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "B4_mass": {
+      "summary": {
+        "matched_first_block_preview_cases": 32,
+        "later_held_30_final_frame_failed": {
+          "below_retention_height": 2,
+          "terminated_after_drop": 5
+        },
+        "preview_losses_from_earlier_strict_success": {
+          "terminated_after_drop": 1
+        },
+        "preview_gains_from_earlier_invalid_final_frame": {
+          "terminated_after_drop": 2,
+          "below_retention_height": 2
+        }
+      },
+      "training_seeds": {
+        "21001": {
+          "163840": {
+            "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+            "preview_sha256": "be1ed1ebfcc8af99658e52120887a713c00592d7bf4b02c32763580201d26888",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.608822822570801,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.782987594604492,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 693,
+                "height_relative_to_spawn_mm": -70.14994323253632,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 694,
+                "height_relative_to_spawn_mm": -70.42257487773895,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756",
+            "preview_sha256": "27bdb654e5efac7784b728bedc6bacc22af3ff723dbefb46ab9ae35b2f75d1a6",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.2638033628463745,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.152206540107727,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.478497266769409,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -14.253675937652588,
+                "diagnosis": "below_retention_height"
+              }
+            }
+          }
+        },
+        "21002": {
+          "163840": {
+            "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+            "preview_sha256": "0e23ecab14753df59cab06b7712181350f8a2ab38e5f337f96ef93adc9800e54",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -8.146733045578003,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.7821341753005981,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 749,
+                "height_relative_to_spawn_mm": -82.72354304790497,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 670,
+                "height_relative_to_spawn_mm": -80.60868084430695,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "608352d5e164573aa897631338757b34938d62c9a9a27a9b249dd0b0d3ab1620",
+            "preview_sha256": "4dc8e5c3d72028bd306bb5746c78f0ae3f75356f8307d7c110bc6b6034f6b766",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.879040479660034,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.053264856338501,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -8.517414331436157,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 788,
+                "height_relative_to_spawn_mm": -66.29312038421631,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          }
+        },
+        "21003": {
+          "163840": {
+            "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+            "preview_sha256": "2a645bfae253f86761fda0610331a154d67fdc962cf27bc07ecdcacbbb616f46",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.838956356048584,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.8702467679977417,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 713,
+                "height_relative_to_spawn_mm": -87.74170279502869,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 679,
+                "height_relative_to_spawn_mm": -56.52052164077759,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "a3527b81b0a6ee408136503950d5f28fdb64c11ff80d78760ea73d4db3371318",
+            "preview_sha256": "b25abefe440d6fd72a9ff41338b80ce2ab5654513b80ebb99b03dfc856eee965",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.825621843338013,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.825577139854431,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.3543238639831543,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 799,
+                "height_relative_to_spawn_mm": -67.92360544204712,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          }
+        },
+        "21004": {
+          "163840": {
+            "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+            "preview_sha256": "418199aa218b19433e9e3cc66644592c0fa91ab28c2c7717d5b79ffc9dc02c28",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.036347985267639,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.899080514907837,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 755,
+                "height_relative_to_spawn_mm": -75.21632313728333,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.9009153842926025,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "5ee433eb49b83622fd949c802337b3a418e060fe754b8bd64bc2e11cba3d9024",
+            "preview_sha256": "008704bd5932bec7da7629f4dac58082355f126718a5fcf3edb3460098107777",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.023507237434387,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.2746195793151855,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 781,
+                "height_relative_to_spawn_mm": -85.68792045116425,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 738,
+                "height_relative_to_spawn_mm": -95.46555578708649,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          }
+        },
+        "21005": {
+          "163840": {
+            "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+            "preview_sha256": "cce3f5cf2eb91b40dac01bc9cbfddb7a6890112e57fdf17bd3397a3ed5b005cd",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -13.199061155319214,
+                "diagnosis": "below_retention_height"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.8346587419509888,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 696,
+                "height_relative_to_spawn_mm": -89.27421271800995,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 667,
+                "height_relative_to_spawn_mm": -84.20544862747192,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "52bb7c1de3e43723108d01ce1c7cbc8ae2c8027359c0d851bc04f2b56ea7684f",
+            "preview_sha256": "0e0ef1ec6f33a7a205b050658219f3a6b9eae4ecd315c176fbf43aec73d98a3d",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 0.2876371145248413,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.3964325189590454,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 798,
+                "height_relative_to_spawn_mm": -55.89926242828369,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 690,
+                "height_relative_to_spawn_mm": -101.48486495018005,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          }
+        },
+        "21006": {
+          "163840": {
+            "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+            "preview_sha256": "de225d881c3db5b2509d9b6434ecdd768e93add6ba0992e5a0a255fb61d1da5b",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -7.7018141746521,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.246662974357605,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 728,
+                "height_relative_to_spawn_mm": -55.22766709327698,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 711,
+                "height_relative_to_spawn_mm": -98.21487963199615,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "90e3baa16d49a8cd9f7a50567c7a3296b9ab9c9b0a7e6c9300e9ab1335c55049",
+            "preview_sha256": "e1e43d3839834cb73e58d468a6d050f777fc135182813d42c718be0623e94d6f",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.626348614692688,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.346445202827454,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.263728857040405,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -9.904906153678894,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21007": {
+          "163840": {
+            "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+            "preview_sha256": "ef5a7a111d14b317aff4fabafc67953aaf47d11fd133f295a0b69bd19624f7c6",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.227604389190674,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.774389624595642,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 724,
+                "height_relative_to_spawn_mm": -96.13208472728729,
+                "diagnosis": "terminated_after_drop"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 730,
+                "height_relative_to_spawn_mm": -83.01487565040588,
+                "diagnosis": "terminated_after_drop"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "74a4f59f784259cf0b9bb9298a9fccce079b555911264dc9ad2b6267b2b0081e",
+            "preview_sha256": "9c4c35b5438d13d9455b6787411816e367a99a8e598ae73ffc071eabd852bae2",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.771128296852112,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.893079400062561,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.738611936569214,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -11.583268642425537,
+                "diagnosis": "below_retention_height"
+              }
+            }
+          }
+        },
+        "21008": {
+          "163840": {
+            "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+            "preview_sha256": "558871e3ddad690a8e53460a19c994b61047af7b3c0b7b2b6ca30dfccfef7c98",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.249164342880249,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.629561185836792,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -14.314517378807068,
+                "diagnosis": "below_retention_height"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -3.096535801887512,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "33e24a080f6ebe7caeffbc08bf21b49bd04fed66b220873b2309457522f9e9b2",
+            "preview_sha256": "d324b42bb5cb2895224c1c09318acc2d5351594fd9c9a211763c048ab11f09bf",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.0799338817596436,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.428993582725525,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.69295072555542,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -7.926315069198608,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        }
+      }
+    },
+    "B5_push": {
+      "summary": {
+        "matched_first_block_preview_cases": 32,
+        "later_held_30_final_frame_failed": {},
+        "preview_losses_from_earlier_strict_success": {},
+        "preview_gains_from_earlier_invalid_final_frame": {
+          "forbidden_contact": 6
+        }
+      },
+      "training_seeds": {
+        "21001": {
+          "163840": {
+            "weight_sha256": "176bfaf99cb78578ab8149f522d67f58329c4a6833f1502bbe9ddb15de899bb4",
+            "preview_sha256": "2396bcdfacb265822c4d834733428352fffb7c20108297493624e769aa8f2c3e",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.19529461860656738,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.414558410644531,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9240657091140747,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -7.134377956390381,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "b09ae3d5ffb89dbcdfca433ebe93f319d89f59cac5fb0f381d408f49e77c1756",
+            "preview_sha256": "9e472d36c1d90c5311dd87e364411dd3d08138ebc3b93178985200555d372159",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.875496029853821,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.3289045095443726,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.3157169818878174,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.438504576683044,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21002": {
+          "163840": {
+            "weight_sha256": "d01301107562c8ecb55e63d31719fed857e3acb9323198a5cf6cafe71a48764d",
+            "preview_sha256": "4074d56baa526d57eb600f6204a7c861c0809dd7f85ea34bdcdac4f6f3be8a76",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.652976989746094,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.295244812965393,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.1316388845443726,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.1189491748809814,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "608352d5e164573aa897631338757b34938d62c9a9a27a9b249dd0b0d3ab1620",
+            "preview_sha256": "3fc548c0d2024ae4c2738e2d4f2a4f81854f46a449039a14626b89e1aa3d9c83",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.81007993221283,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.853531718254089,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.860844135284424,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.6327331066131592,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21003": {
+          "163840": {
+            "weight_sha256": "deb783b87e0181927847f17a333259b2764daa3d66ddfdaadc4dbc18bfc8bdf5",
+            "preview_sha256": "29c5d51c7ae922f6fc483f11c3161cc5f51c23afe2f0b3867a6383f39ba13080",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.516392946243286,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.554042100906372,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.8033127784729004,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -5.378395318984985,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "a3527b81b0a6ee408136503950d5f28fdb64c11ff80d78760ea73d4db3371318",
+            "preview_sha256": "80933112ff4842579c762a495f5052db997458af5db995c725beb633e5d87bec",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.540311336517334,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.30049204826355,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.8466264009475708,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.45191764831543,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21004": {
+          "163840": {
+            "weight_sha256": "9d02edfe5444127eda398187f0e61dc067ac1013ae59157eb269e9520f0c4b74",
+            "preview_sha256": "5d2a17ebe63489bead6b40bb53b967747bb364263b982dc1bfd45e3c3a826706",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9757131338119507,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.308441162109375,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.4039278030395508,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.803551197052002,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "5ee433eb49b83622fd949c802337b3a418e060fe754b8bd64bc2e11cba3d9024",
+            "preview_sha256": "bbf929a01f7fa5bf778e8ec6edbd4addfa5fc5ced5c468be6969a37da8c3b1c2",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.370810627937317,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.142226815223694,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.1951645612716675,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.2760907411575317,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21005": {
+          "163840": {
+            "weight_sha256": "b79a58fcb605e768cbd4097cdf03ce6617ff2f774bd3d289fc8bd0b05381cb9e",
+            "preview_sha256": "473274411fd9a3aa2b52f40c12c7b88737d0980b9bf737bdfb02fca3ef249594",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.8720179796218872,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.9434541463851929,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.628803253173828,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -8.637070655822754,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "52bb7c1de3e43723108d01ce1c7cbc8ae2c8027359c0d851bc04f2b56ea7684f",
+            "preview_sha256": "66a9ba57d4c6ac8e086648f4b778b39da0800ae0e9d4e7f69ad18b0dc3a730c4",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.610283136367798,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.8524270057678223,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -2.1591782569885254,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.5292445421218872,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21006": {
+          "163840": {
+            "weight_sha256": "2d39bd0364bff368a16f36515211572ceeaaf0574b6c2103e5d24d26cebe279a",
+            "preview_sha256": "38358175f3af72ae2de9d2d8badfbbcd6cffe54ce57584009b6bb073533a0469",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.7728338241577148,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.921100378036499,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.609912633895874,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.2666434049606323,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "90e3baa16d49a8cd9f7a50567c7a3296b9ab9c9b0a7e6c9300e9ab1335c55049",
+            "preview_sha256": "173fdf9f126a5e9d48014b5a7d4973a136ebe1f064a606f9ebf99ceccbfff5e3",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.450069904327393,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.332395434379578,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.8788020610809326,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 1.9644945859909058,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21007": {
+          "163840": {
+            "weight_sha256": "092ecd69711b641573c9d8f6a1768a9540f237e7254135977dc5593bfe846cdb",
+            "preview_sha256": "329eebd17ce7fbd149cc9e83dba69ff10ce20154b4abc101c097bdf3f3ad2a6d",
+            "cases": {
+              "71000": {
+                "strict": false,
+                "held_30": false,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.9795129299163818,
+                "diagnosis": "forbidden_contact"
+              },
+              "71001": {
+                "strict": false,
+                "held_30": true,
+                "final_valid": false,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.6511658430099487,
+                "diagnosis": "forbidden_contact"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.1622776985168457,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -4.6964287757873535,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "74a4f59f784259cf0b9bb9298a9fccce079b555911264dc9ad2b6267b2b0081e",
+            "preview_sha256": "84005fca32de26e3fc3fbb45089baa192eed57b5cceee53936c522916938c49a",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.617007613182068,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 5.62053918838501,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.658173441886902,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.942864179611206,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        },
+        "21008": {
+          "163840": {
+            "weight_sha256": "06909bfd09ec9603b101eaddc7e03f7d713ca40365f043fdab6eb0559884be71",
+            "preview_sha256": "84db8bc7d8544a2f314af1c2daa8a26d061d4abfe2c2c2d585cfaf7d2266f565",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.20472705364227295,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -1.1767148971557617,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": -0.7413327693939209,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.403829574584961,
+                "diagnosis": "valid"
+              }
+            }
+          },
+          "655360": {
+            "weight_sha256": "33e24a080f6ebe7caeffbc08bf21b49bd04fed66b220873b2309457522f9e9b2",
+            "preview_sha256": "38035ceb1b672141a844b499182bff2fa765e74f8b62bdc97b34b0e4f85e11f5",
+            "cases": {
+              "71000": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.968166351318359,
+                "diagnosis": "valid"
+              },
+              "71001": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 4.962518811225891,
+                "diagnosis": "valid"
+              },
+              "71002": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 3.8060396909713745,
+                "diagnosis": "valid"
+              },
+              "71003": {
+                "strict": true,
+                "held_30": true,
+                "final_valid": true,
+                "last_active_step": 800,
+                "height_relative_to_spawn_mm": 2.765864133834839,
+                "diagnosis": "valid"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

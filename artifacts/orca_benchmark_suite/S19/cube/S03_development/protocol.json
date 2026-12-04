@@ -1,0 +1,1293 @@
+{
+  "protocol_sha256": "7a9d2541f9f758c02d260bbb2a1425cc935ca77290dee96b39e6b53517f8ef67",
+  "model_sha256": "3bee2436762cb841d78666d54e6ed923f8d45b23641d90ddacffe99e4859097d",
+  "mapped_reference_sha256": "80261cf060a829f1da8d2dc624dd81d9021cc7177d618866d0a39b4607288a39",
+  "steps": [
+    0,
+    81920,
+    163840
+  ],
+  "cases": [
+    61000,
+    61001,
+    61002,
+    61003,
+    61004,
+    61005,
+    61006,
+    61007,
+    61008,
+    61009,
+    61010,
+    61011,
+    61012,
+    61013,
+    61014,
+    61015
+  ],
+  "inputs": {
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+    "historical_reset_example": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S03/development/ppo/r0_s20001/step_000000000/initial_states.npz"
+  },
+  "historical_curves": {
+    "ppo__r0_s20001": {
+      "first": 0.0,
+      "last": 0.0625,
+      "max": 0.0625,
+      "best_step": 163840,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.015625,
+      "counts": [
+        0,
+        0,
+        1
+      ],
+      "auc_above_start": 0.015625,
+      "final_force_n": 33.295066833496094
+    },
+    "ppo__r0_s20002": {
+      "first": 0.0,
+      "last": 0.9375,
+      "max": 0.9375,
+      "best_step": 163840,
+      "first_confirmed_step": null,
+      "first_threshold_step": 163840,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.234375,
+      "counts": [
+        0,
+        0,
+        15
+      ],
+      "auc_above_start": 0.234375,
+      "final_force_n": 31.217472076416016
+    },
+    "guided__r0_s20001": {
+      "first": 0.4375,
+      "last": 1.0,
+      "max": 1.0,
+      "best_step": 81920,
+      "first_confirmed_step": 81920,
+      "first_threshold_step": 81920,
+      "sustained_onset_step": 81920,
+      "confirmation_step": 163840,
+      "n_checkpoints": 3,
+      "auc": 0.859375,
+      "counts": [
+        7,
+        16,
+        16
+      ],
+      "auc_above_start": 0.421875,
+      "final_force_n": 49.3453254699707
+    },
+    "guided__r0_s20002": {
+      "first": 0.75,
+      "last": 0.875,
+      "max": 0.875,
+      "best_step": 163840,
+      "first_confirmed_step": null,
+      "first_threshold_step": 0,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.75,
+      "counts": [
+        12,
+        11,
+        14
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 32.02735137939453
+    },
+    "residual__r0_s20001": {
+      "first": 0.875,
+      "last": 0.8125,
+      "max": 0.875,
+      "best_step": 0,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.796875,
+      "counts": [
+        14,
+        12,
+        13
+      ],
+      "auc_above_start": -0.078125,
+      "final_force_n": 9.804712295532227
+    },
+    "residual__r0_s20002": {
+      "first": 0.875,
+      "last": 0.75,
+      "max": 0.875,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": 0,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.75,
+      "counts": [
+        14,
+        11,
+        12
+      ],
+      "auc_above_start": -0.125,
+      "final_force_n": 9.300851821899414
+    },
+    "ppo__r1_s20001": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.0,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 0.3292880654335022
+    },
+    "ppo__r1_s20002": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.0,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 4.104101181030273
+    },
+    "guided__r1_s20001": {
+      "first": 0.4375,
+      "last": 0.0,
+      "max": 0.4375,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.109375,
+      "counts": [
+        7,
+        0,
+        0
+      ],
+      "auc_above_start": -0.328125,
+      "final_force_n": 92.24742126464844
+    },
+    "guided__r1_s20002": {
+      "first": 0.75,
+      "last": 0.0,
+      "max": 0.75,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": 0,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.28125,
+      "counts": [
+        12,
+        3,
+        0
+      ],
+      "auc_above_start": -0.46875,
+      "final_force_n": 56.81336975097656
+    },
+    "residual__r1_s20001": {
+      "first": 0.875,
+      "last": 0.75,
+      "max": 0.875,
+      "best_step": 0,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.84375,
+      "counts": [
+        14,
+        14,
+        12
+      ],
+      "auc_above_start": -0.03125,
+      "final_force_n": 11.273258209228516
+    },
+    "residual__r1_s20002": {
+      "first": 0.875,
+      "last": 0.875,
+      "max": 0.875,
+      "best_step": 0,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.875,
+      "counts": [
+        14,
+        14,
+        14
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 13.15028190612793
+    },
+    "ppo__r2_s20001": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.0,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 32.845035552978516
+    },
+    "ppo__r2_s20002": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0625,
+      "best_step": 81920,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.03125,
+      "counts": [
+        0,
+        1,
+        0
+      ],
+      "auc_above_start": 0.03125,
+      "final_force_n": 41.00191879272461
+    },
+    "guided__r2_s20001": {
+      "first": 0.4375,
+      "last": 1.0,
+      "max": 1.0,
+      "best_step": 81920,
+      "first_confirmed_step": 81920,
+      "first_threshold_step": 81920,
+      "sustained_onset_step": 81920,
+      "confirmation_step": 163840,
+      "n_checkpoints": 3,
+      "auc": 0.859375,
+      "counts": [
+        7,
+        16,
+        16
+      ],
+      "auc_above_start": 0.421875,
+      "final_force_n": 45.474510192871094
+    },
+    "guided__r2_s20002": {
+      "first": 0.75,
+      "last": 0.9375,
+      "max": 0.9375,
+      "best_step": 163840,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.796875,
+      "counts": [
+        12,
+        12,
+        15
+      ],
+      "auc_above_start": 0.046875,
+      "final_force_n": 25.68399429321289
+    },
+    "residual__r2_s20001": {
+      "first": 0.875,
+      "last": 0.875,
+      "max": 0.875,
+      "best_step": 0,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.84375,
+      "counts": [
+        14,
+        13,
+        14
+      ],
+      "auc_above_start": -0.03125,
+      "final_force_n": 11.312399864196777
+    },
+    "residual__r2_s20002": {
+      "first": 0.875,
+      "last": 0.6875,
+      "max": 0.875,
+      "best_step": 0,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.828125,
+      "counts": [
+        14,
+        14,
+        11
+      ],
+      "auc_above_start": -0.046875,
+      "final_force_n": 11.536920547485352
+    },
+    "ppo__r3_s20001": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.0,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 0.5557531118392944
+    },
+    "ppo__r3_s20002": {
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.0,
+      "counts": [
+        0,
+        0,
+        0
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 0.7442333698272705
+    },
+    "guided__r3_s20001": {
+      "first": 0.4375,
+      "last": 1.0,
+      "max": 1.0,
+      "best_step": 163840,
+      "first_confirmed_step": null,
+      "first_threshold_step": 163840,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.421875,
+      "counts": [
+        7,
+        2,
+        16
+      ],
+      "auc_above_start": -0.015625,
+      "final_force_n": 41.883026123046875
+    },
+    "guided__r3_s20002": {
+      "first": 0.75,
+      "last": 0.875,
+      "max": 0.875,
+      "best_step": 163840,
+      "first_confirmed_step": null,
+      "first_threshold_step": 0,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "n_checkpoints": 3,
+      "auc": 0.75,
+      "counts": [
+        12,
+        11,
+        14
+      ],
+      "auc_above_start": 0.0,
+      "final_force_n": 19.686391830444336
+    },
+    "residual__r3_s20001": {
+      "first": 0.875,
+      "last": 0.9375,
+      "max": 0.9375,
+      "best_step": 163840,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.859375,
+      "counts": [
+        14,
+        13,
+        15
+      ],
+      "auc_above_start": -0.015625,
+      "final_force_n": 12.535593032836914
+    },
+    "residual__r3_s20002": {
+      "first": 0.875,
+      "last": 0.9375,
+      "max": 0.9375,
+      "best_step": 81920,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 81920,
+      "n_checkpoints": 3,
+      "auc": 0.921875,
+      "counts": [
+        14,
+        15,
+        15
+      ],
+      "auc_above_start": 0.046875,
+      "final_force_n": 11.684709548950195
+    }
+  },
+  "runs": [
+    {
+      "name": "ppo__r0_s20001",
+      "round": 0,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20001,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r0_s20002",
+      "round": 0,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20002,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "guided__r0_s20001",
+      "round": 0,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20001,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 3e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "guided__r0_s20002",
+      "round": 0,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20002,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 3e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "residual__r0_s20001",
+      "round": 0,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r0_s20001",
+      "round": 0,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "residual__r0_s20002",
+      "round": 0,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r0_s20002",
+      "round": 0,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 0,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r1_s20001",
+      "round": 1,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20001,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r1_s20002",
+      "round": 1,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20002,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "guided__r1_s20001",
+      "round": 1,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20001,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 3e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "guided__r1_s20002",
+      "round": 1,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20002,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 3e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "residual__r1_s20001",
+      "round": 1,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r1_s20001",
+      "round": 1,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "residual__r1_s20002",
+      "round": 1,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r1_s20002",
+      "round": 1,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 1,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r2_s20001",
+      "round": 2,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20001,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 7.5e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r2_s20002",
+      "round": 2,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20002,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 7.5e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "guided__r2_s20001",
+      "round": 2,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20001,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 7.5e-06,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "guided__r2_s20002",
+      "round": 2,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20002,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 7.5e-06,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "residual__r2_s20001",
+      "round": 2,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 7.5e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r2_s20001",
+      "round": 2,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 7.5e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "residual__r2_s20002",
+      "round": 2,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 7.5e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r2_s20002",
+      "round": 2,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 2,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 7.5e-05,
+        "shaping": 1.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r3_s20001",
+      "round": 3,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20001,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "ppo__r3_s20002",
+      "round": 3,
+      "arm": "pure",
+      "recipe": {
+        "stage": "development",
+        "method": "pure",
+        "seed": 20002,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "guided__r3_s20001",
+      "round": 3,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20001,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 7.5e-06,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "guided__r3_s20002",
+      "round": 3,
+      "arm": "guided",
+      "recipe": {
+        "stage": "development",
+        "method": "guided",
+        "seed": 20002,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.3,
+        "learning_rate": 7.5e-06,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920,
+        "dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/D01_quality_demos/trajectories.npz",
+        "bc_updates": 4000
+      }
+    },
+    {
+      "name": "residual__r3_s20001",
+      "round": 3,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r3_s20001",
+      "round": 3,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20001,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "residual__r3_s20002",
+      "round": 3,
+      "arm": "original",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    },
+    {
+      "name": "recovery_R1__r3_s20002",
+      "round": 3,
+      "arm": "recovery_R1",
+      "recipe": {
+        "stage": "development",
+        "method": "residual",
+        "seed": 20002,
+        "round": 3,
+        "steps": 163840,
+        "evals": 3,
+        "eval_start": 61000,
+        "eval_count": 16,
+        "std": 0.7,
+        "learning_rate": 0.0003,
+        "shaping": 0.0,
+        "task": "cube",
+        "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml",
+        "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_cube_acquisition/E01_flex50_refinement/candidate_reference.npz",
+        "interval": 81920
+      }
+    }
+  ],
+  "force_development_cases": [
+    62000,
+    62001,
+    62002,
+    62003,
+    62004,
+    62005,
+    62006,
+    62007,
+    62008,
+    62009,
+    62010,
+    62011,
+    62012,
+    62013,
+    62014,
+    62015
+  ],
+  "force_development_jobs": [
+    [
+      "f150",
+      {
+        "output": "artifacts/orca_benchmark_suite/S03/force_development/f150",
+        "method": "zero",
+        "group": "zero",
+        "seed": 21001,
+        "std": 0.3,
+        "shaping": 1.0,
+        "stage": "force_development",
+        "eval_start": 62000,
+        "eval_count": 16,
+        "push_force": 0.15
+      }
+    ],
+    [
+      "f300",
+      {
+        "output": "artifacts/orca_benchmark_suite/S03/force_development/f300",
+        "method": "zero",
+        "group": "zero",
+        "seed": 21001,
+        "std": 0.3,
+        "shaping": 1.0,
+        "stage": "force_development",
+        "eval_start": 62000,
+        "eval_count": 16,
+        "push_force": 0.3
+      }
+    ],
+    [
+      "f600",
+      {
+        "output": "artifacts/orca_benchmark_suite/S03/force_development/f600",
+        "method": "zero",
+        "group": "zero",
+        "seed": 21001,
+        "std": 0.3,
+        "shaping": 1.0,
+        "stage": "force_development",
+        "eval_start": 62000,
+        "eval_count": 16,
+        "push_force": 0.6
+      }
+    ],
+    [
+      "f1200",
+      {
+        "output": "artifacts/orca_benchmark_suite/S03/force_development/f1200",
+        "method": "zero",
+        "group": "zero",
+        "seed": 21001,
+        "std": 0.3,
+        "shaping": 1.0,
+        "stage": "force_development",
+        "eval_start": 62000,
+        "eval_count": 16,
+        "push_force": 1.2
+      }
+    ]
+  ]
+}

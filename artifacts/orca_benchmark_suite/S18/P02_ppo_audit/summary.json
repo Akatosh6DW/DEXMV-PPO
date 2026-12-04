@@ -1,0 +1,195 @@
+{
+  "selections": {
+    "geometry": [
+      0.25,
+      0.25
+    ],
+    "nominal": [
+      0.1,
+      0.1
+    ],
+    "recovery_0.00": [
+      0.25,
+      0.4
+    ],
+    "recovery_0.02": [
+      0.25,
+      0.4
+    ],
+    "recovery_0.04": [
+      0.25,
+      0.4
+    ],
+    "recovery_0.08": [
+      0.25,
+      0.4
+    ],
+    "pooled": [
+      0.25,
+      0.4
+    ]
+  },
+  "development": "artifacts/orca_benchmark_suite/S18/P01_ppo_dev",
+  "pre_pulse_resets": 2,
+  "development_sha256": "7dd1077310a60b515b08a9c48a7f47fb5cd48a2c23237c9f183426d3ade7c260",
+  "confirmation": {
+    "results": {
+      "geometry": {
+        "nominal": 31,
+        "recovery_0.00": 25,
+        "recovery_0.02": 25,
+        "recovery_0.04": 26,
+        "recovery_0.08": 26
+      },
+      "nominal": {
+        "nominal": 30,
+        "recovery_0.00": 26,
+        "recovery_0.02": 26,
+        "recovery_0.04": 26,
+        "recovery_0.08": 26
+      },
+      "recovery_0.00": {
+        "nominal": 31,
+        "recovery_0.00": 25,
+        "recovery_0.02": 25,
+        "recovery_0.04": 25,
+        "recovery_0.08": 25
+      },
+      "recovery_0.02": {
+        "nominal": 31,
+        "recovery_0.00": 25,
+        "recovery_0.02": 25,
+        "recovery_0.04": 25,
+        "recovery_0.08": 25
+      },
+      "recovery_0.04": {
+        "nominal": 31,
+        "recovery_0.00": 25,
+        "recovery_0.02": 25,
+        "recovery_0.04": 25,
+        "recovery_0.08": 25
+      },
+      "recovery_0.08": {
+        "nominal": 31,
+        "recovery_0.00": 25,
+        "recovery_0.02": 25,
+        "recovery_0.04": 25,
+        "recovery_0.08": 25
+      },
+      "pooled": {
+        "nominal": 31,
+        "recovery_0.00": 25,
+        "recovery_0.02": 25,
+        "recovery_0.04": 25,
+        "recovery_0.08": 25
+      }
+    },
+    "paired_recovery": {
+      "0.02": {
+        "geometry": {
+          "test": 25,
+          "control": 25,
+          "gained": 1,
+          "lost": 1,
+          "count": 32,
+          "exact_p": 1.0
+        },
+        "nominal": {
+          "test": 25,
+          "control": 26,
+          "gained": 4,
+          "lost": 5,
+          "count": 32,
+          "exact_p": 1.0
+        },
+        "pooled": {
+          "test": 25,
+          "control": 25,
+          "gained": 0,
+          "lost": 0,
+          "count": 32,
+          "exact_p": 1.0
+        }
+      },
+      "0.04": {
+        "geometry": {
+          "test": 25,
+          "control": 26,
+          "gained": 1,
+          "lost": 2,
+          "count": 32,
+          "exact_p": 1.0
+        },
+        "nominal": {
+          "test": 25,
+          "control": 26,
+          "gained": 4,
+          "lost": 5,
+          "count": 32,
+          "exact_p": 1.0
+        },
+        "pooled": {
+          "test": 25,
+          "control": 25,
+          "gained": 0,
+          "lost": 0,
+          "count": 32,
+          "exact_p": 1.0
+        }
+      },
+      "0.08": {
+        "geometry": {
+          "test": 25,
+          "control": 26,
+          "gained": 1,
+          "lost": 2,
+          "count": 32,
+          "exact_p": 1.0
+        },
+        "nominal": {
+          "test": 25,
+          "control": 26,
+          "gained": 4,
+          "lost": 5,
+          "count": 32,
+          "exact_p": 1.0
+        },
+        "pooled": {
+          "test": 25,
+          "control": 25,
+          "gained": 0,
+          "lost": 0,
+          "count": 32,
+          "exact_p": 1.0
+        }
+      }
+    },
+    "primary_bound": 0.04,
+    "rollouts": 480,
+    "numerical_failures": 0,
+    "max_realized_rad": {
+      "0.00": 0.0,
+      "0.02": 0.0009172947611659765,
+      "0.04": 0.001834589522331953,
+      "0.08": 0.0036692980211228132
+    },
+    "primary_nominal": {
+      "geometry": {
+        "test": 31,
+        "control": 31,
+        "gained": 1,
+        "lost": 1,
+        "count": 32,
+        "exact_p": 1.0
+      },
+      "nominal": {
+        "test": 31,
+        "control": 30,
+        "gained": 2,
+        "lost": 1,
+        "count": 32,
+        "exact_p": 1.0
+      }
+    }
+  }
+}

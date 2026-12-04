@@ -1,0 +1,1784 @@
+{
+  "complete": true,
+  "approach_disabled": true,
+  "trials": [
+    {
+      "context": "soft_stiffer",
+      "seed": 620100,
+      "timestep_sec": 0.0005,
+      "tray_half_size_m": [
+        0.018,
+        0.018,
+        0.002
+      ],
+      "elastic_damping": 0.00025,
+      "final": {
+        "time": 1.4500000000000002,
+        "center_relative_to_tray_m": [
+          -0.019891411118259074,
+          0.07183775952715662,
+          -0.13899446893660972
+        ],
+        "ball_center_z_offset_m": -0.16599446893660974,
+        "tray_force_n": 0.0,
+        "strain": 0.004370165817399796,
+        "minimum_volume_ratio": 1.0,
+        "numerical_ok": true,
+        "alive": false
+      },
+      "last_with_support": {
+        "time": 1.35,
+        "center_relative_to_tray_m": [
+          -0.015833292936162674,
+          0.0495006301637164,
+          -0.012474700246009662
+        ],
+        "ball_center_z_offset_m": -0.039474700246009686,
+        "tray_force_n": 0.05866264512751565,
+        "strain": 0.02371079668212117,
+        "minimum_volume_ratio": 0.9893963275293712,
+        "numerical_ok": true,
+        "alive": true
+      },
+      "largest_lateral_offset_m": 0.07183775952715662,
+      "trace": [
+        {
+          "time": 0.05,
+          "center_relative_to_tray_m": [
+            -8.161839537557114e-10,
+            9.171964951426581e-09,
+            0.022371545040568763
+          ],
+          "ball_center_z_offset_m": -0.004628454959431261,
+          "tray_force_n": 0.6397809171427263,
+          "strain": 0.22509160294126762,
+          "minimum_volume_ratio": 0.8788922324071275,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.1,
+          "center_relative_to_tray_m": [
+            -1.0199313463243875e-08,
+            2.0598189785780985e-08,
+            0.026332122013075943
+          ],
+          "ball_center_z_offset_m": -0.0006678779869240814,
+          "tray_force_n": 0.6438902996074927,
+          "strain": 0.22536970816542534,
+          "minimum_volume_ratio": 0.8784907191330796,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.15000000000000002,
+          "center_relative_to_tray_m": [
+            -2.328575525456511e-08,
+            4.020453332753693e-08,
+            0.02313305650040809
+          ],
+          "ball_center_z_offset_m": -0.003866943499591935,
+          "tray_force_n": 0.49535041105818123,
+          "strain": 0.19327208682912667,
+          "minimum_volume_ratio": 0.9025598626009665,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.2,
+          "center_relative_to_tray_m": [
+            -6.479876844822652e-08,
+            1.0250437717379546e-07,
+            0.025404055940393522
+          ],
+          "ball_center_z_offset_m": -0.0015959440596065022,
+          "tray_force_n": 0.5128667822006012,
+          "strain": 0.20372359845462407,
+          "minimum_volume_ratio": 0.8953731164373175,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.25,
+          "center_relative_to_tray_m": [
+            -1.4046061898309592e-07,
+            2.1421121349646244e-07,
+            0.024061246115013257
+          ],
+          "ball_center_z_offset_m": -0.0029387538849867667,
+          "tray_force_n": 0.41792895472887637,
+          "strain": 0.14738014345492623,
+          "minimum_volume_ratio": 0.9310208192407422,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.30000000000000004,
+          "center_relative_to_tray_m": [
+            -3.335502353762898e-07,
+            5.000470537017132e-07,
+            0.024643014835655286
+          ],
+          "ball_center_z_offset_m": -0.002356985164344738,
+          "tray_force_n": 0.4684164420262073,
+          "strain": 0.17800301728549095,
+          "minimum_volume_ratio": 0.9123346714008238,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.35000000000000003,
+          "center_relative_to_tray_m": [
+            -7.318267487566033e-07,
+            1.0919278536497545e-06,
+            0.024743963107341727
+          ],
+          "ball_center_z_offset_m": -0.0022560368926582974,
+          "tray_force_n": 0.34101107510171014,
+          "strain": 0.11126092956537803,
+          "minimum_volume_ratio": 0.9510284831481045,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.4,
+          "center_relative_to_tray_m": [
+            -1.6185904553323027e-06,
+            2.410721680043415e-06,
+            0.024213390504070287
+          ],
+          "ball_center_z_offset_m": -0.002786609495929737,
+          "tray_force_n": 0.4376071951755906,
+          "strain": 0.16034294111284142,
+          "minimum_volume_ratio": 0.9233881849105612,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.45,
+          "center_relative_to_tray_m": [
+            -3.6475950790648692e-06,
+            5.4242912147020594e-06,
+            0.02508615697607247
+          ],
+          "ball_center_z_offset_m": -0.0019138430239275528,
+          "tray_force_n": 0.37930570432077143,
+          "strain": 0.13190110958910672,
+          "minimum_volume_ratio": 0.9399621528249581,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.5,
+          "center_relative_to_tray_m": [
+            -7.84066217571211e-06,
+            1.1649270584584981e-05,
+            0.024082201135424197
+          ],
+          "ball_center_z_offset_m": -0.002917798864575827,
+          "tray_force_n": 0.41397669802253745,
+          "strain": 0.14768593472757308,
+          "minimum_volume_ratio": 0.9308839949299766,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.55,
+          "center_relative_to_tray_m": [
+            -1.7913292065477315e-05,
+            2.658891043183509e-05,
+            0.02513868486573928
+          ],
+          "ball_center_z_offset_m": -0.0018613151342607437,
+          "tray_force_n": 0.39824266793046625,
+          "strain": 0.14043744409351944,
+          "minimum_volume_ratio": 0.9350591705837487,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.6000000000000001,
+          "center_relative_to_tray_m": [
+            -3.8241841815528366e-05,
+            5.676090455096483e-05,
+            0.024152029307105416
+          ],
+          "ball_center_z_offset_m": -0.002847970692894608,
+          "tray_force_n": 0.39602836853312295,
+          "strain": 0.13860434460398352,
+          "minimum_volume_ratio": 0.9360807491213133,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.65,
+          "center_relative_to_tray_m": [
+            -8.707427276592739e-05,
+            0.00012922899513360953,
+            0.02501745330944921
+          ],
+          "ball_center_z_offset_m": -0.0019825466905508127,
+          "tray_force_n": 0.3951668170378432,
+          "strain": 0.13834070901014128,
+          "minimum_volume_ratio": 0.9362369192727372,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.7000000000000001,
+          "center_relative_to_tray_m": [
+            -0.0001868871224091906,
+            0.00027718598712171694,
+            0.02431661667790863
+          ],
+          "ball_center_z_offset_m": -0.0026833833220913927,
+          "tray_force_n": 0.3798025230717307,
+          "strain": 0.13079194992260634,
+          "minimum_volume_ratio": 0.9404712579667721,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.75,
+          "center_relative_to_tray_m": [
+            -0.00042149531019480824,
+            0.000624910315304178,
+            0.024827996207103353
+          ],
+          "ball_center_z_offset_m": -0.0021720037928966707,
+          "tray_force_n": 0.38241397171096336,
+          "strain": 0.13234622228674864,
+          "minimum_volume_ratio": 0.9396102173762167,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8,
+          "center_relative_to_tray_m": [
+            -0.0009141696780887165,
+            0.0013545095999866405,
+            0.024447379934253666
+          ],
+          "ball_center_z_offset_m": -0.0025526200657463582,
+          "tray_force_n": 0.3593013048869337,
+          "strain": 0.1227337095361768,
+          "minimum_volume_ratio": 0.9446388121834036,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8500000000000001,
+          "center_relative_to_tray_m": [
+            -0.0020315316025188435,
+            0.003009807650653222,
+            0.0244429367555693
+          ],
+          "ball_center_z_offset_m": -0.002557063244430724,
+          "tray_force_n": 0.3695058142932401,
+          "strain": 0.12845636967829321,
+          "minimum_volume_ratio": 0.9412879213517943,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9,
+          "center_relative_to_tray_m": [
+            -0.0043394589561322056,
+            0.005906439319374852,
+            0.024786361860662298
+          ],
+          "ball_center_z_offset_m": -0.002213638139337726,
+          "tray_force_n": 0.35860480983297427,
+          "strain": 0.10998251027009043,
+          "minimum_volume_ratio": 0.9508019856176423,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9500000000000001,
+          "center_relative_to_tray_m": [
+            -0.006736380837838327,
+            0.00848291249743715,
+            0.024588765674087854
+          ],
+          "ball_center_z_offset_m": -0.0024112343259121705,
+          "tray_force_n": 0.38400873901594423,
+          "strain": 0.09035300269030255,
+          "minimum_volume_ratio": 0.9589225157916905,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.0,
+          "center_relative_to_tray_m": [
+            -0.008059951508985266,
+            0.010368116028240289,
+            0.02481646367056589
+          ],
+          "ball_center_z_offset_m": -0.0021835363294341326,
+          "tray_force_n": 0.3823675824280095,
+          "strain": 0.09062554006461998,
+          "minimum_volume_ratio": 0.9585292262616805,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.05,
+          "center_relative_to_tray_m": [
+            -0.008664593207360807,
+            0.013009077546246757,
+            0.02461740712509808
+          ],
+          "ball_center_z_offset_m": -0.0023825928749019454,
+          "tray_force_n": 0.3653478640108296,
+          "strain": 0.09215128199312594,
+          "minimum_volume_ratio": 0.9581206258536955,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1,
+          "center_relative_to_tray_m": [
+            -0.00912724188517676,
+            0.016302003411317857,
+            0.024682377296276148
+          ],
+          "ball_center_z_offset_m": -0.002317622703723876,
+          "tray_force_n": 0.364580146811466,
+          "strain": 0.07403616103799426,
+          "minimum_volume_ratio": 0.9671320145651671,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1500000000000001,
+          "center_relative_to_tray_m": [
+            -0.009706319734367405,
+            0.019036287568977135,
+            0.024727404450670898
+          ],
+          "ball_center_z_offset_m": -0.002272595549329126,
+          "tray_force_n": 0.37255076330849834,
+          "strain": 0.06979585204231842,
+          "minimum_volume_ratio": 0.9696296825916745,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.2000000000000002,
+          "center_relative_to_tray_m": [
+            -0.010555062957115974,
+            0.022471278625346876,
+            0.024200587431978504
+          ],
+          "ball_center_z_offset_m": -0.00279941256802152,
+          "tray_force_n": 0.3364288147424281,
+          "strain": 0.06501414423811602,
+          "minimum_volume_ratio": 0.9725148953280048,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.25,
+          "center_relative_to_tray_m": [
+            -0.011887095948883958,
+            0.028492052970004865,
+            0.02219553647074951
+          ],
+          "ball_center_z_offset_m": -0.004804463529250513,
+          "tray_force_n": 0.3206621956982817,
+          "strain": 0.06359082658614346,
+          "minimum_volume_ratio": 0.9733233870797193,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.3,
+          "center_relative_to_tray_m": [
+            -0.0138042958058706,
+            0.038335199958803905,
+            0.014007067108154858
+          ],
+          "ball_center_z_offset_m": -0.012992932891845166,
+          "tray_force_n": 0.2547536229108217,
+          "strain": 0.05842275762171811,
+          "minimum_volume_ratio": 0.9752110163863703,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.35,
+          "center_relative_to_tray_m": [
+            -0.015833292936162674,
+            0.0495006301637164,
+            -0.012474700246009662
+          ],
+          "ball_center_z_offset_m": -0.039474700246009686,
+          "tray_force_n": 0.05866264512751565,
+          "strain": 0.02371079668212117,
+          "minimum_volume_ratio": 0.9893963275293712,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4000000000000001,
+          "center_relative_to_tray_m": [
+            -0.017862352027210864,
+            0.0606691948454365,
+            -0.06347208459130965
+          ],
+          "ball_center_z_offset_m": -0.09047208459130968,
+          "tray_force_n": 0.0,
+          "strain": 0.005354373322291606,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4500000000000002,
+          "center_relative_to_tray_m": [
+            -0.019891411118259074,
+            0.07183775952715662,
+            -0.13899446893660972
+          ],
+          "ball_center_z_offset_m": -0.16599446893660974,
+          "tray_force_n": 0.0,
+          "strain": 0.004370165817399796,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "context": "soft_stiffer",
+      "seed": 620100,
+      "timestep_sec": 0.0005,
+      "tray_half_size_m": [
+        0.018,
+        0.018,
+        0.002
+      ],
+      "elastic_damping": 0.0005,
+      "final": {
+        "time": 1.4000000000000001,
+        "center_relative_to_tray_m": [
+          -0.02059803396735531,
+          0.06297758568072945,
+          -0.07754635665406234
+        ],
+        "ball_center_z_offset_m": -0.10454635665406237,
+        "tray_force_n": 0.0,
+        "strain": 0.003914779306347871,
+        "minimum_volume_ratio": 1.0,
+        "numerical_ok": true,
+        "alive": false
+      },
+      "last_with_support": {
+        "time": 1.3,
+        "center_relative_to_tray_m": [
+          -0.015859391791973737,
+          0.04059261081266443,
+          0.010012645526131791
+        ],
+        "ball_center_z_offset_m": -0.016987354473868232,
+        "tray_force_n": 0.22039943894519518,
+        "strain": 0.05414414134498502,
+        "minimum_volume_ratio": 0.9771356958782023,
+        "numerical_ok": true,
+        "alive": true
+      },
+      "largest_lateral_offset_m": 0.06297758568072945,
+      "trace": [
+        {
+          "time": 0.05,
+          "center_relative_to_tray_m": [
+            -9.483963059331302e-10,
+            9.53396860764455e-09,
+            0.022423706589763726
+          ],
+          "ball_center_z_offset_m": -0.004576293410236298,
+          "tray_force_n": 0.630442217735845,
+          "strain": 0.22517581908798634,
+          "minimum_volume_ratio": 0.8788147331646581,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.1,
+          "center_relative_to_tray_m": [
+            -8.884110530571476e-09,
+            2.112689061889439e-08,
+            0.026229833372384936
+          ],
+          "ball_center_z_offset_m": -0.0007701666276150876,
+          "tray_force_n": 0.6328950185614548,
+          "strain": 0.22529997297988702,
+          "minimum_volume_ratio": 0.8785766605350304,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.15000000000000002,
+          "center_relative_to_tray_m": [
+            -2.064195517292866e-08,
+            4.170718334584045e-08,
+            0.0232807073315921
+          ],
+          "ball_center_z_offset_m": -0.0037192926684079253,
+          "tray_force_n": 0.4851478807128977,
+          "strain": 0.18586801317990664,
+          "minimum_volume_ratio": 0.9073848299650301,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.2,
+          "center_relative_to_tray_m": [
+            -5.748710302233562e-08,
+            1.0596253011141421e-07,
+            0.025299497253068015
+          ],
+          "ball_center_z_offset_m": -0.0017005027469320089,
+          "tray_force_n": 0.4965638638307126,
+          "strain": 0.19599188003707912,
+          "minimum_volume_ratio": 0.9006319585895601,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.25,
+          "center_relative_to_tray_m": [
+            -1.2558220484348848e-07,
+            2.2258946773962007e-07,
+            0.024176280877752754
+          ],
+          "ball_center_z_offset_m": -0.00282371912224727,
+          "tray_force_n": 0.40616781450149997,
+          "strain": 0.1406987601359756,
+          "minimum_volume_ratio": 0.9348666020638545,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.30000000000000004,
+          "center_relative_to_tray_m": [
+            -2.9498033367325593e-07,
+            5.137471651636694e-07,
+            0.024616075856994935
+          ],
+          "ball_center_z_offset_m": -0.0023839241430050895,
+          "tray_force_n": 0.4541818207122238,
+          "strain": 0.16960313217096723,
+          "minimum_volume_ratio": 0.9176918141191437,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.35000000000000003,
+          "center_relative_to_tray_m": [
+            -6.498378964520102e-07,
+            1.1253964341331746e-06,
+            0.024764287598566914
+          ],
+          "ball_center_z_offset_m": -0.00223571240143311,
+          "tray_force_n": 0.33859024858520936,
+          "strain": 0.11028697316560676,
+          "minimum_volume_ratio": 0.9516250081799964,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.4,
+          "center_relative_to_tray_m": [
+            -1.4352096993630603e-06,
+            2.478911562409092e-06,
+            0.02427124850873752
+          ],
+          "ball_center_z_offset_m": -0.0027287514912625044,
+          "tray_force_n": 0.42268249087943205,
+          "strain": 0.1521737197467662,
+          "minimum_volume_ratio": 0.9282336291162787,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.45,
+          "center_relative_to_tray_m": [
+            -3.2271680318191054e-06,
+            5.5638947011049655e-06,
+            0.025017597953643944
+          ],
+          "ball_center_z_offset_m": -0.00198240204635608,
+          "tray_force_n": 0.37376570917308605,
+          "strain": 0.12952551286595915,
+          "minimum_volume_ratio": 0.941235288294685,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.5,
+          "center_relative_to_tray_m": [
+            -6.96842892959626e-06,
+            1.1996910969973296e-05,
+            0.024193582252896473
+          ],
+          "ball_center_z_offset_m": -0.002806417747103551,
+          "tray_force_n": 0.3996564967070094,
+          "strain": 0.14032712007969583,
+          "minimum_volume_ratio": 0.9351091627372596,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.55,
+          "center_relative_to_tray_m": [
+            -1.582130475663579e-05,
+            2.7199051736578883e-05,
+            0.02502593569407502
+          ],
+          "ball_center_z_offset_m": -0.001974064305925005,
+          "tray_force_n": 0.38722390522339867,
+          "strain": 0.1350799746170105,
+          "minimum_volume_ratio": 0.9381018485441731,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.6000000000000001,
+          "center_relative_to_tray_m": [
+            -3.40418192908698e-05,
+            5.845484119519628e-05,
+            0.024274113745742676
+          ],
+          "ball_center_z_offset_m": -0.002725886254257348,
+          "tray_force_n": 0.38309859231769927,
+          "strain": 0.13227124986949157,
+          "minimum_volume_ratio": 0.9396618642230175,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.65,
+          "center_relative_to_tray_m": [
+            -7.688123685226089e-05,
+            0.00013200165217408522,
+            0.024909926442123476
+          ],
+          "ball_center_z_offset_m": -0.0020900735578765484,
+          "tray_force_n": 0.3825528296510535,
+          "strain": 0.13215356672549383,
+          "minimum_volume_ratio": 0.9397301903027365,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.7000000000000001,
+          "center_relative_to_tray_m": [
+            -0.00016630097247710696,
+            0.00028530316767031577,
+            0.024413353321008746
+          ],
+          "ball_center_z_offset_m": -0.002586646678991278,
+          "tray_force_n": 0.3690638434365785,
+          "strain": 0.1256645153691942,
+          "minimum_volume_ratio": 0.9433243424613703,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.75,
+          "center_relative_to_tray_m": [
+            -0.00037250587165081617,
+            0.0006387766302105233,
+            0.024757951965640346
+          ],
+          "ball_center_z_offset_m": -0.0022420480343596783,
+          "tray_force_n": 0.3712176673505055,
+          "strain": 0.12700886606923556,
+          "minimum_volume_ratio": 0.9425945492600075,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8,
+          "center_relative_to_tray_m": [
+            -0.0008123797620265133,
+            0.0013922675224941963,
+            0.024500622702661068
+          ],
+          "ball_center_z_offset_m": -0.002499377297338956,
+          "tray_force_n": 0.35300330126433854,
+          "strain": 0.119793783155837,
+          "minimum_volume_ratio": 0.9462652166983,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8500000000000001,
+          "center_relative_to_tray_m": [
+            -0.0017978251211662882,
+            0.003080529482415849,
+            0.024433555906361648
+          ],
+          "ball_center_z_offset_m": -0.002566444093638376,
+          "tray_force_n": 0.3601571006358355,
+          "strain": 0.12405299409655213,
+          "minimum_volume_ratio": 0.9437310399755936,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9,
+          "center_relative_to_tray_m": [
+            -0.003911510283638023,
+            0.005995726987903495,
+            0.024749302122471173
+          ],
+          "ball_center_z_offset_m": -0.002250697877528851,
+          "tray_force_n": 0.3527119388021478,
+          "strain": 0.11125601337444702,
+          "minimum_volume_ratio": 0.9501246754437055,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9500000000000001,
+          "center_relative_to_tray_m": [
+            -0.006388395621997431,
+            0.00866158093350159,
+            0.024659474728652986
+          ],
+          "ball_center_z_offset_m": -0.002340525271347038,
+          "tray_force_n": 0.37439438256253793,
+          "strain": 0.08189484514433609,
+          "minimum_volume_ratio": 0.9627349796026642,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.0,
+          "center_relative_to_tray_m": [
+            -0.007941969204578958,
+            0.010601939978992024,
+            0.024793982505338152
+          ],
+          "ball_center_z_offset_m": -0.0022060174946618716,
+          "tray_force_n": 0.3733280052430225,
+          "strain": 0.08411778098103029,
+          "minimum_volume_ratio": 0.9621147757779677,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.05,
+          "center_relative_to_tray_m": [
+            -0.008858438229776139,
+            0.013326070538186012,
+            0.024610381331808262
+          ],
+          "ball_center_z_offset_m": -0.002389618668191762,
+          "tray_force_n": 0.3738200983996835,
+          "strain": 0.0896980435488891,
+          "minimum_volume_ratio": 0.9596038562061038,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1,
+          "center_relative_to_tray_m": [
+            -0.009523838016813863,
+            0.01659639822730557,
+            0.024639391137118438
+          ],
+          "ball_center_z_offset_m": -0.0023606088628815858,
+          "tray_force_n": 0.3686568348751155,
+          "strain": 0.07160309348378924,
+          "minimum_volume_ratio": 0.9684346612184047,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1500000000000001,
+          "center_relative_to_tray_m": [
+            -0.010328551565506522,
+            0.01946939420306302,
+            0.024646894806498953
+          ],
+          "ball_center_z_offset_m": -0.0023531051935010705,
+          "tray_force_n": 0.3684193718243478,
+          "strain": 0.06901644225051518,
+          "minimum_volume_ratio": 0.970108218240876,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.2000000000000002,
+          "center_relative_to_tray_m": [
+            -0.011464360836258902,
+            0.023378753920488764,
+            0.023922004696824484
+          ],
+          "ball_center_z_offset_m": -0.0030779953031755403,
+          "tray_force_n": 0.3332822785628332,
+          "strain": 0.06572972886335815,
+          "minimum_volume_ratio": 0.9719273315165571,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.25,
+          "center_relative_to_tray_m": [
+            -0.01331463152926865,
+            0.03027007699568874,
+            0.02103885125209548
+          ],
+          "ball_center_z_offset_m": -0.005961148747904543,
+          "tray_force_n": 0.31332443444055,
+          "strain": 0.06281272578857588,
+          "minimum_volume_ratio": 0.9738261357060466,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.3,
+          "center_relative_to_tray_m": [
+            -0.015859391791973737,
+            0.04059261081266443,
+            0.010012645526131791
+          ],
+          "ball_center_z_offset_m": -0.016987354473868232,
+          "tray_force_n": 0.22039943894519518,
+          "strain": 0.05414414134498502,
+          "minimum_volume_ratio": 0.9771356958782023,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.35,
+          "center_relative_to_tray_m": [
+            -0.01822871287966451,
+            0.05178509824669692,
+            -0.02150435556396535
+          ],
+          "ball_center_z_offset_m": -0.04850435556396537,
+          "tray_force_n": 0.0,
+          "strain": 0.009367946836680296,
+          "minimum_volume_ratio": 0.9995776257650559,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4000000000000001,
+          "center_relative_to_tray_m": [
+            -0.02059803396735531,
+            0.06297758568072945,
+            -0.07754635665406234
+          ],
+          "ball_center_z_offset_m": -0.10454635665406237,
+          "tray_force_n": 0.0,
+          "strain": 0.003914779306347871,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "context": "soft_stiffer",
+      "seed": 620100,
+      "timestep_sec": 0.0005,
+      "tray_half_size_m": [
+        0.018,
+        0.018,
+        0.002
+      ],
+      "elastic_damping": 0.001,
+      "final": {
+        "time": 1.4500000000000002,
+        "center_relative_to_tray_m": [
+          -0.023178520906873057,
+          0.07418167588105579,
+          -0.14199118692493423
+        ],
+        "ball_center_z_offset_m": -0.16899118692493426,
+        "tray_force_n": 0.0,
+        "strain": 0.0022174991737862193,
+        "minimum_volume_ratio": 1.0,
+        "numerical_ok": true,
+        "alive": false
+      },
+      "last_with_support": {
+        "time": 1.3,
+        "center_relative_to_tray_m": [
+          -0.01607602193545589,
+          0.03878923983206454,
+          0.013325681598326033
+        ],
+        "ball_center_z_offset_m": -0.01367431840167399,
+        "tray_force_n": 0.2644548546521161,
+        "strain": 0.05612259962364319,
+        "minimum_volume_ratio": 0.9763238876396423,
+        "numerical_ok": true,
+        "alive": true
+      },
+      "largest_lateral_offset_m": 0.07418167588105579,
+      "trace": [
+        {
+          "time": 0.05,
+          "center_relative_to_tray_m": [
+            -9.232831027494726e-10,
+            1.0554503528104053e-08,
+            0.022518814914212093
+          ],
+          "ball_center_z_offset_m": -0.004481185085787931,
+          "tray_force_n": 0.6065494422825807,
+          "strain": 0.22090052025081064,
+          "minimum_volume_ratio": 0.8819419996429916,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.1,
+          "center_relative_to_tray_m": [
+            -7.1631022363627395e-09,
+            2.2954447162493175e-08,
+            0.026024144229892354
+          ],
+          "ball_center_z_offset_m": -0.0009758557701076698,
+          "tray_force_n": 0.6080199896711038,
+          "strain": 0.2212326524935826,
+          "minimum_volume_ratio": 0.8816000772963806,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.15000000000000002,
+          "center_relative_to_tray_m": [
+            -1.784000375204542e-08,
+            4.6007957311966496e-08,
+            0.023555015157878556
+          ],
+          "ball_center_z_offset_m": -0.003444984842121468,
+          "tray_force_n": 0.46456422385366425,
+          "strain": 0.17178877055663433,
+          "minimum_volume_ratio": 0.9163028649715237,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.2,
+          "center_relative_to_tray_m": [
+            -4.971196709835368e-08,
+            1.1321119697260684e-07,
+            0.02510172575049202
+          ],
+          "ball_center_z_offset_m": -0.001898274249508003,
+          "tray_force_n": 0.47671198069375254,
+          "strain": 0.1829397666413869,
+          "minimum_volume_ratio": 0.9092987403792261,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.25,
+          "center_relative_to_tray_m": [
+            -1.1042138406414104e-07,
+            2.4088981974423884e-07,
+            0.02437170067840555
+          ],
+          "ball_center_z_offset_m": -0.002628299321594474,
+          "tray_force_n": 0.38609782539382664,
+          "strain": 0.12985970923295043,
+          "minimum_volume_ratio": 0.9409534459678566,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.30000000000000004,
+          "center_relative_to_tray_m": [
+            -2.559527484818913e-07,
+            5.471873911339076e-07,
+            0.02455735207345139
+          ],
+          "ball_center_z_offset_m": -0.0024426479265486356,
+          "tray_force_n": 0.4303971295058926,
+          "strain": 0.15616518517050682,
+          "minimum_volume_ratio": 0.9258641853365411,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.35000000000000003,
+          "center_relative_to_tray_m": [
+            -5.690612605441236e-07,
+            1.2058887760776904e-06,
+            0.024795246766583345
+          ],
+          "ball_center_z_offset_m": -0.0022047532334166786,
+          "tray_force_n": 0.33745651126989745,
+          "strain": 0.1143966928977389,
+          "minimum_volume_ratio": 0.9494546078633933,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.4,
+          "center_relative_to_tray_m": [
+            -1.2538907154663326e-06,
+            2.6482276617653677e-06,
+            0.024348773945479463
+          ],
+          "ball_center_z_offset_m": -0.0026512260545205613,
+          "tray_force_n": 0.3992554548859737,
+          "strain": 0.14003174538776342,
+          "minimum_volume_ratio": 0.935274740043281,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.45,
+          "center_relative_to_tray_m": [
+            -2.8113941588359115e-06,
+            5.926556279990669e-06,
+            0.024915332022836967
+          ],
+          "ball_center_z_offset_m": -0.002084667977163057,
+          "tray_force_n": 0.3670215451612131,
+          "strain": 0.1265009485970876,
+          "minimum_volume_ratio": 0.9428876341066078,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.5,
+          "center_relative_to_tray_m": [
+            -6.105461958144653e-06,
+            1.2851435920578635e-05,
+            0.024346291067846526
+          ],
+          "ball_center_z_offset_m": -0.002653708932153498,
+          "tray_force_n": 0.3789207950536286,
+          "strain": 0.13015679182708462,
+          "minimum_volume_ratio": 0.9408376659341193,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.55,
+          "center_relative_to_tray_m": [
+            -1.374151676411528e-05,
+            2.886958552377611e-05,
+            0.024870692849025378
+          ],
+          "ball_center_z_offset_m": -0.0021293071509746464,
+          "tray_force_n": 0.3722440589642654,
+          "strain": 0.12779897388855543,
+          "minimum_volume_ratio": 0.942154931360437,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.6000000000000001,
+          "center_relative_to_tray_m": [
+            -2.9868840863547796e-05,
+            6.268240588446633e-05,
+            0.02443298485862777
+          ],
+          "ball_center_z_offset_m": -0.002567015141372253,
+          "tray_force_n": 0.3658559714496855,
+          "strain": 0.1241092428171735,
+          "minimum_volume_ratio": 0.9441763115615633,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.65,
+          "center_relative_to_tray_m": [
+            -6.673841812557257e-05,
+            0.0001400784959578391,
+            0.024772509360602046
+          ],
+          "ball_center_z_offset_m": -0.0022274906393979776,
+          "tray_force_n": 0.365766163924651,
+          "strain": 0.12411343669864305,
+          "minimum_volume_ratio": 0.944174471521592,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.7000000000000001,
+          "center_relative_to_tray_m": [
+            -0.00014575211311852743,
+            0.00030569234913090104,
+            0.024529651652545614
+          ],
+          "ball_center_z_offset_m": -0.0024703483474544097,
+          "tray_force_n": 0.35574190142093076,
+          "strain": 0.1195194913389418,
+          "minimum_volume_ratio": 0.9466944176915488,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.75,
+          "center_relative_to_tray_m": [
+            -0.00032377623781194853,
+            0.0006787488106901537,
+            0.02467478825597741
+          ],
+          "ball_center_z_offset_m": -0.002325211744022615,
+          "tray_force_n": 0.3574417725152399,
+          "strain": 0.12065165118175969,
+          "minimum_volume_ratio": 0.9460957710591419,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8,
+          "center_relative_to_tray_m": [
+            -0.0007105504240939864,
+            0.0014887675301624992,
+            0.02455403538757145
+          ],
+          "ball_center_z_offset_m": -0.002445964612428575,
+          "tray_force_n": 0.34578089527287115,
+          "strain": 0.11662773444985175,
+          "minimum_volume_ratio": 0.9479809027131665,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8500000000000001,
+          "center_relative_to_tray_m": [
+            -0.001564874685643966,
+            0.00327542557609254,
+            0.02442354300946098
+          ],
+          "ball_center_z_offset_m": -0.0025764569905390444,
+          "tray_force_n": 0.3663931766474956,
+          "strain": 0.11915336508121288,
+          "minimum_volume_ratio": 0.9463547099565224,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9,
+          "center_relative_to_tray_m": [
+            -0.003437364362931364,
+            0.006219619497704075,
+            0.02473910024114906
+          ],
+          "ball_center_z_offset_m": -0.002260899758850965,
+          "tray_force_n": 0.3674235986227205,
+          "strain": 0.11155804304567418,
+          "minimum_volume_ratio": 0.9498755245034279,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9500000000000001,
+          "center_relative_to_tray_m": [
+            -0.0058996984848206785,
+            0.008884441991382823,
+            0.024742530231323112
+          ],
+          "ball_center_z_offset_m": -0.002257469768676912,
+          "tray_force_n": 0.3658731695420011,
+          "strain": 0.07006465269253093,
+          "minimum_volume_ratio": 0.9684929613002906,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.0,
+          "center_relative_to_tray_m": [
+            -0.007581153321984599,
+            0.010649721081228976,
+            0.02478822440995726
+          ],
+          "ball_center_z_offset_m": -0.002211775590042764,
+          "tray_force_n": 0.36452542254286424,
+          "strain": 0.08105654677763574,
+          "minimum_volume_ratio": 0.9639980654548862,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.05,
+          "center_relative_to_tray_m": [
+            -0.008685492737414063,
+            0.01308238856283988,
+            0.024607796597259257
+          ],
+          "ball_center_z_offset_m": -0.002392203402740767,
+          "tray_force_n": 0.3670552150846943,
+          "strain": 0.08694746862658143,
+          "minimum_volume_ratio": 0.960866560667613,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1,
+          "center_relative_to_tray_m": [
+            -0.009500907773799014,
+            0.016236117475918667,
+            0.02470919743324651
+          ],
+          "ball_center_z_offset_m": -0.0022908025667535137,
+          "tray_force_n": 0.3722701104318401,
+          "strain": 0.07590131560771651,
+          "minimum_volume_ratio": 0.9663155017871033,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1500000000000001,
+          "center_relative_to_tray_m": [
+            -0.010349029912762653,
+            0.018976352117668648,
+            0.024625834119482992
+          ],
+          "ball_center_z_offset_m": -0.002374165880517032,
+          "tray_force_n": 0.36194191982285345,
+          "strain": 0.06701469978690011,
+          "minimum_volume_ratio": 0.9710998568189516,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.2000000000000002,
+          "center_relative_to_tray_m": [
+            -0.011502120703371171,
+            0.02250442511062512,
+            0.024066338943225685
+          ],
+          "ball_center_z_offset_m": -0.0029336610567743393,
+          "tray_force_n": 0.33245345274408755,
+          "strain": 0.06479670584712982,
+          "minimum_volume_ratio": 0.9722445003589015,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.25,
+          "center_relative_to_tray_m": [
+            -0.013421160167193746,
+            0.028672460312382346,
+            0.021832065696551606
+          ],
+          "ball_center_z_offset_m": -0.005167934303448418,
+          "tray_force_n": 0.3249696346834098,
+          "strain": 0.06419545119514403,
+          "minimum_volume_ratio": 0.9727873401021397,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.3,
+          "center_relative_to_tray_m": [
+            -0.01607602193545589,
+            0.03878923983206454,
+            0.013325681598326033
+          ],
+          "ball_center_z_offset_m": -0.01367431840167399,
+          "tray_force_n": 0.2644548546521161,
+          "strain": 0.05612259962364319,
+          "minimum_volume_ratio": 0.9763238876396423,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.35,
+          "center_relative_to_tray_m": [
+            -0.018443521592594943,
+            0.05058671851506163,
+            -0.013921607909427147
+          ],
+          "ball_center_z_offset_m": -0.04092160790942717,
+          "tray_force_n": 0.0,
+          "strain": 0.011619954781773356,
+          "minimum_volume_ratio": 0.9958814245810301,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4000000000000001,
+          "center_relative_to_tray_m": [
+            -0.020811021249734038,
+            0.06238419719805872,
+            -0.06569389741718074
+          ],
+          "ball_center_z_offset_m": -0.09269389741718076,
+          "tray_force_n": 0.0,
+          "strain": 0.003083491996022758,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4500000000000002,
+          "center_relative_to_tray_m": [
+            -0.023178520906873057,
+            0.07418167588105579,
+            -0.14199118692493423
+          ],
+          "ball_center_z_offset_m": -0.16899118692493426,
+          "tray_force_n": 0.0,
+          "strain": 0.0022174991737862193,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": false
+        }
+      ]
+    },
+    {
+      "context": "soft_stiffer",
+      "seed": 620100,
+      "timestep_sec": 0.0005,
+      "tray_half_size_m": [
+        0.018,
+        0.018,
+        0.002
+      ],
+      "elastic_damping": 0.002,
+      "final": {
+        "time": 1.4500000000000002,
+        "center_relative_to_tray_m": [
+          -0.024281559557117263,
+          0.07236907045557237,
+          -0.1228912331691906
+        ],
+        "ball_center_z_offset_m": -0.14989123316919062,
+        "tray_force_n": 0.0,
+        "strain": 0.0016953177693943555,
+        "minimum_volume_ratio": 1.0,
+        "numerical_ok": true,
+        "alive": false
+      },
+      "last_with_support": {
+        "time": 1.35,
+        "center_relative_to_tray_m": [
+          -0.019315462380513092,
+          0.04833462565905219,
+          -0.005577708454403252
+        ],
+        "ball_center_z_offset_m": -0.032577708454403276,
+        "tray_force_n": 0.07800106876238003,
+        "strain": 0.02921357505872868,
+        "minimum_volume_ratio": 0.9872785785815071,
+        "numerical_ok": true,
+        "alive": true
+      },
+      "largest_lateral_offset_m": 0.07236907045557237,
+      "trace": [
+        {
+          "time": 0.05,
+          "center_relative_to_tray_m": [
+            -4.684016369216337e-10,
+            1.0691951782271225e-08,
+            0.022704517755475995
+          ],
+          "ball_center_z_offset_m": -0.004295482244524029,
+          "tray_force_n": 0.5683703643454848,
+          "strain": 0.21292416158654281,
+          "minimum_volume_ratio": 0.8881662249861356,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.1,
+          "center_relative_to_tray_m": [
+            -5.135679950751815e-09,
+            2.5811794486518824e-08,
+            0.02568582098371358
+          ],
+          "ball_center_z_offset_m": -0.001314179016286443,
+          "tray_force_n": 0.5684379844768078,
+          "strain": 0.21328860416435635,
+          "minimum_volume_ratio": 0.8875262977096886,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.15000000000000002,
+          "center_relative_to_tray_m": [
+            -1.4891030450381315e-08,
+            5.4255173020933967e-08,
+            0.02395580844747114
+          ],
+          "ball_center_z_offset_m": -0.0030441915525288854,
+          "tray_force_n": 0.4313068186627188,
+          "strain": 0.150728489741223,
+          "minimum_volume_ratio": 0.9290216456029918,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.2,
+          "center_relative_to_tray_m": [
+            -4.1002945552759407e-08,
+            1.2889551795347565e-07,
+            0.024842266959257397
+          ],
+          "ball_center_z_offset_m": -0.0021577330407426265,
+          "tray_force_n": 0.4451566184705491,
+          "strain": 0.16373937187177434,
+          "minimum_volume_ratio": 0.9213093422302977,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.25,
+          "center_relative_to_tray_m": [
+            -9.352952987096153e-08,
+            2.802878112315166e-07,
+            0.024586845930706147
+          ],
+          "ball_center_z_offset_m": -0.002413154069293877,
+          "tray_force_n": 0.36174973871141003,
+          "strain": 0.117799039669777,
+          "minimum_volume_ratio": 0.9475397541779135,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.30000000000000004,
+          "center_relative_to_tray_m": [
+            -2.1386025308989254e-07,
+            6.261530640927493e-07,
+            0.024513449745836413
+          ],
+          "ball_center_z_offset_m": -0.002486550254163611,
+          "tray_force_n": 0.39691773226643473,
+          "strain": 0.13861670406822013,
+          "minimum_volume_ratio": 0.9360777358467601,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.35000000000000003,
+          "center_relative_to_tray_m": [
+            -4.790488160183459e-07,
+            1.3880850043626602e-06,
+            0.02478194386001742
+          ],
+          "ball_center_z_offset_m": -0.002218056139982605,
+          "tray_force_n": 0.34543781207927904,
+          "strain": 0.11806535893217651,
+          "minimum_volume_ratio": 0.9474764648664072,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.4,
+          "center_relative_to_tray_m": [
+            -1.0540000927178328e-06,
+            3.0408078957391838e-06,
+            0.024461595888099152
+          ],
+          "ball_center_z_offset_m": -0.0025384041119008716,
+          "tray_force_n": 0.37098985713970095,
+          "strain": 0.1262932361883764,
+          "minimum_volume_ratio": 0.9429706318154599,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.45,
+          "center_relative_to_tray_m": [
+            -2.3516336933177007e-06,
+            6.767432997392686e-06,
+            0.024775855515552003
+          ],
+          "ball_center_z_offset_m": -0.0022241444844480207,
+          "tray_force_n": 0.35778157563120905,
+          "strain": 0.12176892156404995,
+          "minimum_volume_ratio": 0.9454568653178869,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.5,
+          "center_relative_to_tray_m": [
+            -5.148690246564724e-06,
+            1.4791837202349223e-05,
+            0.02451119122209444
+          ],
+          "ball_center_z_offset_m": -0.0024888087779055823,
+          "tray_force_n": 0.3574759158642843,
+          "strain": 0.12015890289934794,
+          "minimum_volume_ratio": 0.9463162421909097,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.55,
+          "center_relative_to_tray_m": [
+            -1.1481335926391556e-05,
+            3.2892688217364685e-05,
+            0.024715538314214747
+          ],
+          "ball_center_z_offset_m": -0.0022844616857852773,
+          "tray_force_n": 0.35590552179176305,
+          "strain": 0.1198348803303626,
+          "minimum_volume_ratio": 0.9464947632264177,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.6000000000000001,
+          "center_relative_to_tray_m": [
+            -2.5182709798829417e-05,
+            7.215814240462554e-05,
+            0.02457170508781481
+          ],
+          "ball_center_z_offset_m": -0.0024282949121852138,
+          "tray_force_n": 0.35046861657317346,
+          "strain": 0.11700276869243609,
+          "minimum_volume_ratio": 0.9480256874112599,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.65,
+          "center_relative_to_tray_m": [
+            -5.575390809266223e-05,
+            0.00015973539046734708,
+            0.024663350654025973
+          ],
+          "ball_center_z_offset_m": -0.002336649345974051,
+          "tray_force_n": 0.350528720721073,
+          "strain": 0.11714272292991679,
+          "minimum_volume_ratio": 0.9479537563443766,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.7000000000000001,
+          "center_relative_to_tray_m": [
+            -0.00012266973499525102,
+            0.0003512259151177352,
+            0.024609497573184036
+          ],
+          "ball_center_z_offset_m": -0.002390502426815988,
+          "tray_force_n": 0.34595055691472115,
+          "strain": 0.11525570590313516,
+          "minimum_volume_ratio": 0.9490215009611239,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.75,
+          "center_relative_to_tray_m": [
+            -0.0002708643459664317,
+            0.0007752454989240695,
+            0.024622796142336312
+          ],
+          "ball_center_z_offset_m": -0.0023772038576637122,
+          "tray_force_n": 0.3468626253204233,
+          "strain": 0.11596687328110544,
+          "minimum_volume_ratio": 0.9486688617462183,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8,
+          "center_relative_to_tray_m": [
+            -0.000596599966853753,
+            0.0017067166678016096,
+            0.02456933250705856
+          ],
+          "ball_center_z_offset_m": -0.002430667492941463,
+          "tray_force_n": 0.3415645827591941,
+          "strain": 0.1150939126533932,
+          "minimum_volume_ratio": 0.9487638554576903,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.8500000000000001,
+          "center_relative_to_tray_m": [
+            -0.0013104285517506198,
+            0.0037182909923933263,
+            0.024479671285758342
+          ],
+          "ball_center_z_offset_m": -0.002520328714241682,
+          "tray_force_n": 0.3743816068708435,
+          "strain": 0.11592212349676956,
+          "minimum_volume_ratio": 0.9479229422445411,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9,
+          "center_relative_to_tray_m": [
+            -0.0028738848963300173,
+            0.006706086810653246,
+            0.024728688106743946
+          ],
+          "ball_center_z_offset_m": -0.0022713118932560783,
+          "tray_force_n": 0.3709605166933673,
+          "strain": 0.1062539797023383,
+          "minimum_volume_ratio": 0.9524218416474691,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 0.9500000000000001,
+          "center_relative_to_tray_m": [
+            -0.005191045831194244,
+            0.009265847799598152,
+            0.024738573441700107
+          ],
+          "ball_center_z_offset_m": -0.002261426558299917,
+          "tray_force_n": 0.3785612480829045,
+          "strain": 0.07931236340228309,
+          "minimum_volume_ratio": 0.9638368529635457,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.0,
+          "center_relative_to_tray_m": [
+            -0.007048323095612763,
+            0.010914990726628764,
+            0.024915749329666004
+          ],
+          "ball_center_z_offset_m": -0.0020842506703340202,
+          "tray_force_n": 0.36105600452219594,
+          "strain": 0.07698564745574676,
+          "minimum_volume_ratio": 0.9642860780024616,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.05,
+          "center_relative_to_tray_m": [
+            -0.008453851712175178,
+            0.013026232644135681,
+            0.024575623539774605
+          ],
+          "ball_center_z_offset_m": -0.002424376460225419,
+          "tray_force_n": 0.377371191254475,
+          "strain": 0.08323898696893939,
+          "minimum_volume_ratio": 0.9626198613278216,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1,
+          "center_relative_to_tray_m": [
+            -0.009529251322134641,
+            0.01592623822617103,
+            0.02471496238466664
+          ],
+          "ball_center_z_offset_m": -0.002285037615333385,
+          "tray_force_n": 0.3780116613193755,
+          "strain": 0.07883315376943978,
+          "minimum_volume_ratio": 0.9647196996441891,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.1500000000000001,
+          "center_relative_to_tray_m": [
+            -0.010494494296815593,
+            0.018481184551457856,
+            0.0245710211753547
+          ],
+          "ball_center_z_offset_m": -0.0024289788246453226,
+          "tray_force_n": 0.3519692229115512,
+          "strain": 0.06397197869447324,
+          "minimum_volume_ratio": 0.9712988617672298,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.2000000000000002,
+          "center_relative_to_tray_m": [
+            -0.011792723461132734,
+            0.021580638095219075,
+            0.024201132919570878
+          ],
+          "ball_center_z_offset_m": -0.002798867080429146,
+          "tray_force_n": 0.3348937597282183,
+          "strain": 0.06283478797431663,
+          "minimum_volume_ratio": 0.9728927094537597,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.25,
+          "center_relative_to_tray_m": [
+            -0.014067370445227573,
+            0.026868667958279684,
+            0.022488936518467284
+          ],
+          "ball_center_z_offset_m": -0.00451106348153274,
+          "tray_force_n": 0.32598177577166365,
+          "strain": 0.06277474425491791,
+          "minimum_volume_ratio": 0.9729907848435011,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.3,
+          "center_relative_to_tray_m": [
+            -0.01682962953186108,
+            0.03633657866594323,
+            0.016382408680497007
+          ],
+          "ball_center_z_offset_m": -0.010617591319503017,
+          "tray_force_n": 0.2991744343643856,
+          "strain": 0.046846205265857144,
+          "minimum_volume_ratio": 0.978736688422254,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.35,
+          "center_relative_to_tray_m": [
+            -0.019315462380513092,
+            0.04833462565905219,
+            -0.005577708454403252
+          ],
+          "ball_center_z_offset_m": -0.032577708454403276,
+          "tray_force_n": 0.07800106876238003,
+          "strain": 0.02921357505872868,
+          "minimum_volume_ratio": 0.9872785785815071,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4000000000000001,
+          "center_relative_to_tray_m": [
+            -0.021798510968815174,
+            0.060351848057312286,
+            -0.051971970811796775
+          ],
+          "ball_center_z_offset_m": -0.0789719708117968,
+          "tray_force_n": 0.0,
+          "strain": 0.00201743988504155,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": true
+        },
+        {
+          "time": 1.4500000000000002,
+          "center_relative_to_tray_m": [
+            -0.024281559557117263,
+            0.07236907045557237,
+            -0.1228912331691906
+          ],
+          "ball_center_z_offset_m": -0.14989123316919062,
+          "tray_force_n": 0.0,
+          "strain": 0.0016953177693943555,
+          "minimum_volume_ratio": 1.0,
+          "numerical_ok": true,
+          "alive": false
+        }
+      ]
+    }
+  ]
+}

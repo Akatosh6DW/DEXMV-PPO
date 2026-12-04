@@ -1,0 +1,30 @@
+{
+  "protocol": "S02 first eight frozen resets; R1 seed 1001 at 163840",
+  "cases": {
+    "B0_nominal": {
+      "cases": 8,
+      "successes": 5,
+      "score_bytes_sha256": "91a59c7a48deef033a84312150360c48690977b670b59f15be3764e004895fe9"
+    },
+    "B5_push": {
+      "cases": 8,
+      "successes": 5,
+      "score_bytes_sha256": "8ce89e241b628912697c27ed8ddfc49516da58d7611c6c4956dc4266f21eabee"
+    }
+  },
+  "exact_worker_equivalence": true,
+  "implementation": "dedicated pipe workers",
+  "timing_seconds": {
+    "1": 14.671125084001687,
+    "2": 57.53322022400971
+  },
+  "cgroup_memory_peak_bytes": 2014908416,
+  "cgroup_memory_events": {
+    "low": "0",
+    "high": "6816",
+    "max": "0",
+    "oom": "0",
+    "oom_kill": "0",
+    "oom_group_kill": "0"
+  }
+}

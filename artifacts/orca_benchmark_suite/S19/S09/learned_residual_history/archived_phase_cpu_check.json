@@ -1,0 +1,92 @@
+{
+  "seeds": [
+    130016,
+    130017,
+    130018,
+    130019,
+    130020,
+    130021,
+    130022,
+    130023
+  ],
+  "scores": {
+    "before_release": {
+      "130016": 1,
+      "130017": 1,
+      "130018": 1,
+      "130019": 1,
+      "130020": 1,
+      "130021": 0,
+      "130022": 0,
+      "130023": 0
+    },
+    "after_release": {
+      "130016": 1,
+      "130017": 1,
+      "130018": 0,
+      "130019": 1,
+      "130020": 1,
+      "130021": 1,
+      "130022": 0,
+      "130023": 1
+    },
+    "zero_correction": {
+      "130016": 1,
+      "130017": 1,
+      "130018": 0,
+      "130019": 1,
+      "130020": 1,
+      "130021": 1,
+      "130022": 0,
+      "130023": 1
+    },
+    "all_corrections": {
+      "130016": 1,
+      "130017": 1,
+      "130018": 1,
+      "130019": 1,
+      "130020": 1,
+      "130021": 0,
+      "130022": 0,
+      "130023": 0
+    }
+  },
+  "scope": "post-hoc original development subset",
+  "max_initial_qpos_delta": {
+    "zero_correction": 5.960464477539063e-08,
+    "all_corrections": 5.960464477539063e-08
+  },
+  "versus_all": {
+    "before_release": {
+      "cases": 8,
+      "net_difference": 0.0,
+      "gained": 0,
+      "lost": 0,
+      "case_bootstrap_95": [
+        0.0,
+        0.0
+      ]
+    },
+    "after_release": {
+      "cases": 8,
+      "net_difference": 0.125,
+      "gained": 2,
+      "lost": 1,
+      "case_bootstrap_95": [
+        -0.25,
+        0.5
+      ]
+    },
+    "zero_correction": {
+      "cases": 8,
+      "net_difference": 0.125,
+      "gained": 2,
+      "lost": 1,
+      "case_bootstrap_95": [
+        -0.25,
+        0.5
+      ]
+    }
+  },
+  "parent_sha256": "7e3fb8fca1eef230de5f9c268c65fee84ce7749aa31551f07cc6753675f23867"
+}

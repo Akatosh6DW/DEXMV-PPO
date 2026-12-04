@@ -1,0 +1,1191 @@
+{
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "arm": "guided",
+  "online_budgets": [
+    163840,
+    655360
+  ],
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010
+  ],
+  "per_seed": {
+    "21001": {
+      "B0_nominal": {
+        "before": 199,
+        "after": 66,
+        "gained": 0,
+        "lost": 133,
+        "later_failure_type": {
+          "invalid_final_frame": 102,
+          "hold_under_30s": 31
+        },
+        "earlier_failure_type": {}
+      },
+      "B1_position": {
+        "before": 142,
+        "after": 72,
+        "gained": 7,
+        "lost": 77,
+        "later_failure_type": {
+          "invalid_final_frame": 42,
+          "hold_under_30s": 35
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 1,
+          "invalid_final_frame": 5,
+          "forbidden_contact": 1
+        }
+      },
+      "B2_yaw": {
+        "before": 199,
+        "after": 60,
+        "gained": 0,
+        "lost": 139,
+        "later_failure_type": {
+          "invalid_final_frame": 97,
+          "hold_under_30s": 42
+        },
+        "earlier_failure_type": {}
+      },
+      "B3_friction": {
+        "before": 197,
+        "after": 199,
+        "gained": 2,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "hold_under_30s": 2
+        }
+      },
+      "B4_mass": {
+        "before": 11,
+        "after": 1,
+        "gained": 1,
+        "lost": 11,
+        "later_failure_type": {
+          "hold_under_30s": 9,
+          "invalid_final_frame": 2
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "B5_push": {
+        "before": 199,
+        "after": 67,
+        "gained": 0,
+        "lost": 132,
+        "later_failure_type": {
+          "invalid_final_frame": 101,
+          "hold_under_30s": 31
+        },
+        "earlier_failure_type": {}
+      },
+      "X_cuboid": {
+        "before": 3,
+        "after": 0,
+        "gained": 0,
+        "lost": 3,
+        "later_failure_type": {
+          "hold_under_30s": 3
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21002": {
+      "B0_nominal": {
+        "before": 197,
+        "after": 190,
+        "gained": 3,
+        "lost": 10,
+        "later_failure_type": {
+          "invalid_final_frame": 10
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 3
+        }
+      },
+      "B1_position": {
+        "before": 149,
+        "after": 134,
+        "gained": 9,
+        "lost": 24,
+        "later_failure_type": {
+          "hold_under_30s": 7,
+          "invalid_final_frame": 17
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 6,
+          "hold_under_30s": 3
+        }
+      },
+      "B2_yaw": {
+        "before": 199,
+        "after": 180,
+        "gained": 1,
+        "lost": 20,
+        "later_failure_type": {
+          "invalid_final_frame": 11,
+          "hold_under_30s": 9
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 1
+        }
+      },
+      "B3_friction": {
+        "before": 199,
+        "after": 200,
+        "gained": 1,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "hold_under_30s": 1
+        }
+      },
+      "B4_mass": {
+        "before": 17,
+        "after": 0,
+        "gained": 0,
+        "lost": 17,
+        "later_failure_type": {
+          "invalid_final_frame": 6,
+          "hold_under_30s": 11
+        },
+        "earlier_failure_type": {}
+      },
+      "B5_push": {
+        "before": 197,
+        "after": 190,
+        "gained": 3,
+        "lost": 10,
+        "later_failure_type": {
+          "invalid_final_frame": 10
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 3
+        }
+      },
+      "X_cuboid": {
+        "before": 35,
+        "after": 0,
+        "gained": 0,
+        "lost": 35,
+        "later_failure_type": {
+          "hold_under_30s": 35
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21003": {
+      "B0_nominal": {
+        "before": 199,
+        "after": 200,
+        "gained": 1,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "B1_position": {
+        "before": 151,
+        "after": 161,
+        "gained": 12,
+        "lost": 2,
+        "later_failure_type": {
+          "invalid_final_frame": 2
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 3,
+          "invalid_final_frame": 9
+        }
+      },
+      "B2_yaw": {
+        "before": 197,
+        "after": 198,
+        "gained": 2,
+        "lost": 1,
+        "later_failure_type": {
+          "invalid_final_frame": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 2
+        }
+      },
+      "B3_friction": {
+        "before": 200,
+        "after": 200,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "B4_mass": {
+        "before": 14,
+        "after": 9,
+        "gained": 5,
+        "lost": 10,
+        "later_failure_type": {
+          "invalid_final_frame": 9,
+          "hold_under_30s": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 5
+        }
+      },
+      "B5_push": {
+        "before": 199,
+        "after": 200,
+        "gained": 1,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "X_cuboid": {
+        "before": 46,
+        "after": 0,
+        "gained": 0,
+        "lost": 46,
+        "later_failure_type": {
+          "hold_under_30s": 46
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21004": {
+      "B0_nominal": {
+        "before": 88,
+        "after": 10,
+        "gained": 0,
+        "lost": 78,
+        "later_failure_type": {
+          "invalid_final_frame": 73,
+          "hold_under_30s": 5
+        },
+        "earlier_failure_type": {}
+      },
+      "B1_position": {
+        "before": 88,
+        "after": 54,
+        "gained": 7,
+        "lost": 41,
+        "later_failure_type": {
+          "invalid_final_frame": 24,
+          "hold_under_30s": 16,
+          "penetration_over_3mm": 1
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 6,
+          "invalid_final_frame": 1
+        }
+      },
+      "B2_yaw": {
+        "before": 104,
+        "after": 17,
+        "gained": 4,
+        "lost": 91,
+        "later_failure_type": {
+          "invalid_final_frame": 72,
+          "hold_under_30s": 19
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 4
+        }
+      },
+      "B3_friction": {
+        "before": 196,
+        "after": 199,
+        "gained": 4,
+        "lost": 1,
+        "later_failure_type": {
+          "hold_under_30s": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 3,
+          "hold_under_30s": 1
+        }
+      },
+      "B4_mass": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "B5_push": {
+        "before": 84,
+        "after": 10,
+        "gained": 0,
+        "lost": 74,
+        "later_failure_type": {
+          "invalid_final_frame": 69,
+          "hold_under_30s": 5
+        },
+        "earlier_failure_type": {}
+      },
+      "X_cuboid": {
+        "before": 0,
+        "after": 200,
+        "gained": 200,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "hold_under_30s": 200
+        }
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21005": {
+      "B0_nominal": {
+        "before": 142,
+        "after": 128,
+        "gained": 19,
+        "lost": 33,
+        "later_failure_type": {
+          "invalid_final_frame": 33
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 19
+        }
+      },
+      "B1_position": {
+        "before": 107,
+        "after": 99,
+        "gained": 8,
+        "lost": 16,
+        "later_failure_type": {
+          "invalid_final_frame": 13,
+          "hold_under_30s": 3
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 3,
+          "invalid_final_frame": 5
+        }
+      },
+      "B2_yaw": {
+        "before": 155,
+        "after": 142,
+        "gained": 21,
+        "lost": 34,
+        "later_failure_type": {
+          "invalid_final_frame": 30,
+          "hold_under_30s": 4
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 21
+        }
+      },
+      "B3_friction": {
+        "before": 198,
+        "after": 185,
+        "gained": 2,
+        "lost": 15,
+        "later_failure_type": {
+          "hold_under_30s": 8,
+          "invalid_final_frame": 7
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 1,
+          "invalid_final_frame": 1
+        }
+      },
+      "B4_mass": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "B5_push": {
+        "before": 140,
+        "after": 129,
+        "gained": 19,
+        "lost": 30,
+        "later_failure_type": {
+          "invalid_final_frame": 30
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 19
+        }
+      },
+      "X_cuboid": {
+        "before": 48,
+        "after": 0,
+        "gained": 0,
+        "lost": 48,
+        "later_failure_type": {
+          "hold_under_30s": 48
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21006": {
+      "B0_nominal": {
+        "before": 200,
+        "after": 200,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "B1_position": {
+        "before": 147,
+        "after": 172,
+        "gained": 28,
+        "lost": 3,
+        "later_failure_type": {
+          "invalid_final_frame": 3
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 9,
+          "invalid_final_frame": 19
+        }
+      },
+      "B2_yaw": {
+        "before": 198,
+        "after": 200,
+        "gained": 2,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "hold_under_30s": 2
+        }
+      },
+      "B3_friction": {
+        "before": 200,
+        "after": 200,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "B4_mass": {
+        "before": 27,
+        "after": 4,
+        "gained": 1,
+        "lost": 24,
+        "later_failure_type": {
+          "invalid_final_frame": 18,
+          "hold_under_30s": 6
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "B5_push": {
+        "before": 200,
+        "after": 200,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "X_cuboid": {
+        "before": 57,
+        "after": 0,
+        "gained": 0,
+        "lost": 57,
+        "later_failure_type": {
+          "hold_under_30s": 57
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21007": {
+      "B0_nominal": {
+        "before": 132,
+        "after": 114,
+        "gained": 7,
+        "lost": 25,
+        "later_failure_type": {
+          "invalid_final_frame": 24,
+          "hold_under_30s": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 7
+        }
+      },
+      "B1_position": {
+        "before": 94,
+        "after": 91,
+        "gained": 8,
+        "lost": 11,
+        "later_failure_type": {
+          "hold_under_30s": 3,
+          "invalid_final_frame": 6,
+          "penetration_over_3mm": 2
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 3,
+          "invalid_final_frame": 5
+        }
+      },
+      "B2_yaw": {
+        "before": 130,
+        "after": 129,
+        "gained": 24,
+        "lost": 25,
+        "later_failure_type": {
+          "invalid_final_frame": 25
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 24
+        }
+      },
+      "B3_friction": {
+        "before": 197,
+        "after": 200,
+        "gained": 3,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "invalid_final_frame": 3
+        }
+      },
+      "B4_mass": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "B5_push": {
+        "before": 133,
+        "after": 114,
+        "gained": 6,
+        "lost": 25,
+        "later_failure_type": {
+          "invalid_final_frame": 24,
+          "hold_under_30s": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 6
+        }
+      },
+      "X_cuboid": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21008": {
+      "B0_nominal": {
+        "before": 108,
+        "after": 48,
+        "gained": 2,
+        "lost": 62,
+        "later_failure_type": {
+          "invalid_final_frame": 55,
+          "hold_under_30s": 7
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 2
+        }
+      },
+      "B1_position": {
+        "before": 93,
+        "after": 65,
+        "gained": 7,
+        "lost": 35,
+        "later_failure_type": {
+          "invalid_final_frame": 24,
+          "hold_under_30s": 11
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 1,
+          "invalid_final_frame": 6
+        }
+      },
+      "B2_yaw": {
+        "before": 106,
+        "after": 54,
+        "gained": 9,
+        "lost": 61,
+        "later_failure_type": {
+          "invalid_final_frame": 42,
+          "hold_under_30s": 19
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 9
+        }
+      },
+      "B3_friction": {
+        "before": 193,
+        "after": 200,
+        "gained": 7,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "invalid_final_frame": 4,
+          "hold_under_30s": 3
+        }
+      },
+      "B4_mass": {
+        "before": 2,
+        "after": 0,
+        "gained": 0,
+        "lost": 2,
+        "later_failure_type": {
+          "hold_under_30s": 2
+        },
+        "earlier_failure_type": {}
+      },
+      "B5_push": {
+        "before": 110,
+        "after": 48,
+        "gained": 2,
+        "lost": 64,
+        "later_failure_type": {
+          "invalid_final_frame": 57,
+          "hold_under_30s": 7
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 2
+        }
+      },
+      "X_cuboid": {
+        "before": 42,
+        "after": 67,
+        "gained": 67,
+        "lost": 42,
+        "later_failure_type": {
+          "hold_under_30s": 42
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 67
+        }
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21009": {
+      "B0_nominal": {
+        "before": 149,
+        "after": 111,
+        "gained": 1,
+        "lost": 39,
+        "later_failure_type": {
+          "invalid_final_frame": 39
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "B1_position": {
+        "before": 119,
+        "after": 98,
+        "gained": 9,
+        "lost": 30,
+        "later_failure_type": {
+          "invalid_final_frame": 20,
+          "hold_under_30s": 9,
+          "penetration_over_3mm": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 7,
+          "hold_under_30s": 2
+        }
+      },
+      "B2_yaw": {
+        "before": 151,
+        "after": 143,
+        "gained": 22,
+        "lost": 30,
+        "later_failure_type": {
+          "invalid_final_frame": 30
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 22
+        }
+      },
+      "B3_friction": {
+        "before": 199,
+        "after": 198,
+        "gained": 1,
+        "lost": 2,
+        "later_failure_type": {
+          "invalid_final_frame": 2
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "B4_mass": {
+        "before": 4,
+        "after": 0,
+        "gained": 0,
+        "lost": 4,
+        "later_failure_type": {
+          "invalid_final_frame": 3,
+          "hold_under_30s": 1
+        },
+        "earlier_failure_type": {}
+      },
+      "B5_push": {
+        "before": 148,
+        "after": 110,
+        "gained": 2,
+        "lost": 40,
+        "later_failure_type": {
+          "invalid_final_frame": 39,
+          "hold_under_30s": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 2
+        }
+      },
+      "X_cuboid": {
+        "before": 4,
+        "after": 0,
+        "gained": 0,
+        "lost": 4,
+        "later_failure_type": {
+          "hold_under_30s": 4
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    },
+    "21010": {
+      "B0_nominal": {
+        "before": 198,
+        "after": 122,
+        "gained": 1,
+        "lost": 77,
+        "later_failure_type": {
+          "invalid_final_frame": 72,
+          "hold_under_30s": 5
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "B1_position": {
+        "before": 147,
+        "after": 86,
+        "gained": 2,
+        "lost": 63,
+        "later_failure_type": {
+          "invalid_final_frame": 48,
+          "hold_under_30s": 14,
+          "penetration_over_3mm": 1
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1,
+          "forbidden_contact": 1
+        }
+      },
+      "B2_yaw": {
+        "before": 199,
+        "after": 116,
+        "gained": 1,
+        "lost": 84,
+        "later_failure_type": {
+          "invalid_final_frame": 82,
+          "hold_under_30s": 2
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 1
+        }
+      },
+      "B3_friction": {
+        "before": 193,
+        "after": 197,
+        "gained": 6,
+        "lost": 2,
+        "later_failure_type": {
+          "invalid_final_frame": 2
+        },
+        "earlier_failure_type": {
+          "hold_under_30s": 2,
+          "invalid_final_frame": 4
+        }
+      },
+      "B4_mass": {
+        "before": 3,
+        "after": 12,
+        "gained": 9,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {
+          "invalid_final_frame": 8,
+          "hold_under_30s": 1
+        }
+      },
+      "B5_push": {
+        "before": 198,
+        "after": 118,
+        "gained": 1,
+        "lost": 81,
+        "later_failure_type": {
+          "invalid_final_frame": 76,
+          "hold_under_30s": 5
+        },
+        "earlier_failure_type": {
+          "invalid_final_frame": 1
+        }
+      },
+      "X_cuboid": {
+        "before": 21,
+        "after": 0,
+        "gained": 0,
+        "lost": 21,
+        "later_failure_type": {
+          "hold_under_30s": 21
+        },
+        "earlier_failure_type": {}
+      },
+      "X_sphere": {
+        "before": 0,
+        "after": 0,
+        "gained": 0,
+        "lost": 0,
+        "later_failure_type": {},
+        "earlier_failure_type": {}
+      }
+    }
+  },
+  "conditions": {
+    "B0_nominal": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 1612,
+      "after": 1189,
+      "gained": 34,
+      "lost": 457,
+      "net_difference": -0.2115,
+      "crossed_bootstrap_95": [
+        -0.35201249999999995,
+        -0.08900000000000001
+      ],
+      "gained_by_earlier_outcome": {
+        "invalid_final_frame": 34
+      },
+      "lost_by_later_outcome": {
+        "invalid_final_frame": 408,
+        "hold_under_30s": 49
+      }
+    },
+    "B1_position": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 1237,
+      "after": 1032,
+      "gained": 97,
+      "lost": 302,
+      "net_difference": -0.1025,
+      "crossed_bootstrap_95": [
+        -0.1965,
+        -0.010500000000000006
+      ],
+      "gained_by_earlier_outcome": {
+        "hold_under_30s": 31,
+        "invalid_final_frame": 64,
+        "forbidden_contact": 2
+      },
+      "lost_by_later_outcome": {
+        "invalid_final_frame": 199,
+        "hold_under_30s": 98,
+        "penetration_over_3mm": 5
+      }
+    },
+    "B2_yaw": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 1638,
+      "after": 1239,
+      "gained": 86,
+      "lost": 485,
+      "net_difference": -0.1995,
+      "crossed_bootstrap_95": [
+        -0.35602500000000004,
+        -0.06497500000000037
+      ],
+      "gained_by_earlier_outcome": {
+        "hold_under_30s": 4,
+        "invalid_final_frame": 82
+      },
+      "lost_by_later_outcome": {
+        "invalid_final_frame": 390,
+        "hold_under_30s": 95
+      }
+    },
+    "B3_friction": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 1972,
+      "after": 1978,
+      "gained": 26,
+      "lost": 20,
+      "net_difference": 0.003,
+      "crossed_bootstrap_95": [
+        -0.018000000000000002,
+        0.019000000000000003
+      ],
+      "gained_by_earlier_outcome": {
+        "hold_under_30s": 10,
+        "invalid_final_frame": 16
+      },
+      "lost_by_later_outcome": {
+        "hold_under_30s": 9,
+        "invalid_final_frame": 11
+      }
+    },
+    "B4_mass": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 78,
+      "after": 26,
+      "gained": 16,
+      "lost": 68,
+      "net_difference": -0.026,
+      "crossed_bootstrap_95": [
+        -0.0585,
+        0.0015
+      ],
+      "gained_by_earlier_outcome": {
+        "invalid_final_frame": 15,
+        "hold_under_30s": 1
+      },
+      "lost_by_later_outcome": {
+        "hold_under_30s": 30,
+        "invalid_final_frame": 38
+      }
+    },
+    "B5_push": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 1608,
+      "after": 1186,
+      "gained": 34,
+      "lost": 456,
+      "net_difference": -0.211,
+      "crossed_bootstrap_95": [
+        -0.352,
+        -0.08750000000000001
+      ],
+      "gained_by_earlier_outcome": {
+        "invalid_final_frame": 34
+      },
+      "lost_by_later_outcome": {
+        "invalid_final_frame": 406,
+        "hold_under_30s": 50
+      }
+    },
+    "X_cuboid": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 256,
+      "after": 267,
+      "gained": 267,
+      "lost": 256,
+      "net_difference": 0.0055,
+      "crossed_bootstrap_95": [
+        -0.17350000000000002,
+        0.255
+      ],
+      "gained_by_earlier_outcome": {
+        "hold_under_30s": 267
+      },
+      "lost_by_later_outcome": {
+        "hold_under_30s": 256
+      }
+    },
+    "X_sphere": {
+      "training_seeds": [
+        21001,
+        21002,
+        21003,
+        21004,
+        21005,
+        21006,
+        21007,
+        21008,
+        21009,
+        21010
+      ],
+      "exact_common_initial_qpos": true,
+      "paired_cases": 2000,
+      "before": 0,
+      "after": 0,
+      "gained": 0,
+      "lost": 0,
+      "net_difference": 0.0,
+      "crossed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "gained_by_earlier_outcome": {},
+      "lost_by_later_outcome": {}
+    }
+  }
+}

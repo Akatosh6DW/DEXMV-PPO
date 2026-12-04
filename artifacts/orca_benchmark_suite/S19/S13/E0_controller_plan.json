@@ -1,0 +1,31 @@
+{
+  "stage": "E0",
+  "original_recipe_sha256": "35674a3ebbfff75a3630ce86d57e60ceee404004c41ef8ca9420f8fc25bcc930",
+  "archived_disturbance_protocol_sha256": "3295b709833800a4e854189e701f6591d64ccc11fcfa2f652cb1be40b80fc5c3",
+  "source_sha256": "20b5a61e26b741b99aef8bde9ffcfbff55736b73432f82223cc34de9ea6c0b4e",
+  "bindings": {
+    "S07": {
+      "training_seed": 7101,
+      "selected_step": 20480,
+      "checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S07/recovery_R1_exact/step_000020480/params.pkl",
+      "checkpoint_sha256": "8b4cfe01e05a22c6b67665b6a362c36d6a2c506505db8c0054fc9b26cf3a6699",
+      "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S07/map_R1/recovery_reference.npz",
+      "reference_sha256": "9f013fc77c1790812d4b28e39a5460041e908a4b11ba36ff8fbe74939997b8f9",
+      "model_sha256": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+      "fit_sha256": "32e4a7b56ad32d40a831b8a7feacc963d593f48dcb4349d215afc291ba39b900",
+      "metrics_sha256": "4f1a81fbdf721e4270c0a310c088f9b785855525d261be95067a3d4c9a17299d"
+    },
+    "S08": {
+      "training_seed": 8501,
+      "selected_step": 163840,
+      "checkpoint": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S08/repeats/s8501/recovery_R1/step_000163840/params.pkl",
+      "checkpoint_sha256": "122d55a2e001014d423f30152defb1a451239af568cb3a16ea8d65c88212be83",
+      "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S08/map_R1/recovery_reference.npz",
+      "reference_sha256": "47aaeee779caaf031be533539d07abb34e25f566724347f30dcca19f88619b4b",
+      "model_sha256": "e8e2388695c46253c5a5db7f06cd7eb092d8beea2ca4c4485897e54b157a5af6",
+      "fit_sha256": "c79e624fc0b28b96875068adeb53d56ba0a86c08b451bd9c9811b33efe1e0adf",
+      "metrics_sha256": "b6d1b92beb4a4327d331d94a682fec6ce6ce2cfaa2bbc6fce07ad71083f8b09c"
+    }
+  },
+  "selection": "positive development checkpoints: strict success, mean pad hold, latest"
+}

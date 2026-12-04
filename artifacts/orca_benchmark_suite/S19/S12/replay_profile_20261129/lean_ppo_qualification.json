@@ -1,0 +1,50 @@
+{
+  "exact": true,
+  "seeds": [
+    260000,
+    260001
+  ],
+  "trace_fields": [
+    "obs",
+    "action",
+    "time",
+    "qpos",
+    "qvel",
+    "ctrl",
+    "mocap",
+    "mocap_quat",
+    "vertices",
+    "loads",
+    "forbidden_force_n",
+    "max_principal_strain",
+    "min_volume_ratio",
+    "penetration_m",
+    "support_force_n",
+    "peak_force_n",
+    "hold_sec",
+    "success15",
+    "reward",
+    "alive",
+    "video_base",
+    "requested_residual",
+    "desired_ctrl",
+    "offset"
+  ],
+  "source_trace_sha256": "6f88bd6069e8c3ec5e1b6bba688daf699696256ca68c9f8e7b2e475a07765b95",
+  "source_policy_sha256": "5020bf9b16ca096203936a8d297d8b5cd957f9218f050b624ebfe45485b7685b",
+  "source_config_sha256": "ce4523ccb37baa0c94cfbb9b7c3fbbc39a7ada80ea84efd732c54683c0057130",
+  "runtime_sources": {
+    "/tmp/dexmv-s03-control-memory/s12_lean_closed_loop.py": "b000e7bfaef684e42c110dbeb72c07b7ce5952923b2a3e8649111e9ed7f37ce8",
+    "/tmp/dexmv-s03-control-memory/s12_actor_parity.py": "c597ccaf3b77734f44ab2b5f92dbec4e934166c2c7cd10bed3a7e383790db6a0",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s12_env.py": "9da08d3064ff750bcfa0ddc200d8465c28dd440e55be4c33d75ed7d5dce44e81",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s10_env.py": "e7da3bd70c22ecef048c82365e370f3374e2535437df09ab87c5611b68386691",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py": "adc8f4d36c961c5225809c45eee9ac0f7032594ab9db6d28d0009c6512de0e36",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/run_s12_job.py": "fd55859ed4b191f0273da88320c44037f427d64fb9de30765d8d03eddcdd8b0e",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s12_physics_worker.py": "21aea9bc26100528e10590c273530a316905354f663d01295b2abeeaafa43192",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s12_soft.py": "da0ab06d676f74a33814285e537489783dba1ab5a89b376d6fd2505fc543562d",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s19_native_checkpoint.py": "67d698ad4871e73b8c283fa0778dd0273821808857b4dbf3385ff44fe1248cd4"
+  },
+  "method": "ppo",
+  "archived_steps": 40960,
+  "qualifier_sha256": "e9aec80baa93b35f6d46457419e1852f61950a61c3585ae600f0e9f6f512e607"
+}

@@ -1,0 +1,4 @@
+2026-11-23T01:21:46+08:00 host GPU JAX and native F01 physics check
+/home/ll/miniconda3/envs/aero_rl/lib/python3.11/site-packages/jax/_src/abstract_arrays.py:135: RuntimeWarning: overflow encountered in cast
+  return literals.TypedNdArray(np.asarray(x, dtype), weak_type=False)
+PHYSICS_GPU_OK [CudaDevice(id=0)] (1, 800) 0.0

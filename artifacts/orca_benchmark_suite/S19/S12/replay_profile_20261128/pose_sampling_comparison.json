@@ -1,0 +1,40 @@
+{
+  "source_before": "c3d52e13798fcbb2065c65254577df4f46572a3bcf20d36e7703ee78009c4b29",
+  "source_trial": "3e58a48d55be83aec1cc3c99720f84bd7f5f0208f093d7e80962f688e95bbad8",
+  "fixtures": [
+    {
+      "trajectory": "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/recovery_R1_s25211/step_000030720/trajectory_260000.npz",
+      "sha256": "faae4c3e2b874817e0915a323df98a812f563de95074c79dd7815354ee23bc3a",
+      "start_steps": [
+        20,
+        107,
+        160,
+        400
+      ],
+      "control_steps_per_phase": 12
+    },
+    {
+      "trajectory": "artifacts/orca_benchmark_suite/S19/S12/heldout/nominal/residual_s25211/step_000040960/batches/seed_260008/trajectory_260008.npz",
+      "sha256": "e75c634bbee4c39190665cf9ced8c52715dcf90590c3f265b9243dab302ed0cd",
+      "start_steps": [
+        20,
+        107,
+        160,
+        400
+      ],
+      "control_steps_per_phase": 12
+    }
+  ],
+  "measurements_sec": {
+    "original": [
+      7.48825462613604,
+      7.515213628968922
+    ],
+    "candidate": [
+      7.291240317048505,
+      7.315950362069998
+    ]
+  },
+  "strict_field_and_integration_state_equivalence": true,
+  "peak_rss_kib": 141280
+}

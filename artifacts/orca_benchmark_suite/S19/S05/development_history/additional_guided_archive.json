@@ -1,0 +1,46 @@
+{
+  "T10_pad_guided_long": {
+    "archive_config_sha256": "83c98bea17c87d689b193987b055ee8e542f922111c8921ecdc71a5e8167e36b",
+    "recipe": {
+      "seed": 5101,
+      "steps": 163840,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 40960,
+      "bc_updates": 4000
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        40960,
+        81920,
+        122880,
+        163840
+      ],
+      "counts": [
+        1,
+        1,
+        4,
+        4,
+        4
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.25,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 81920,
+        "first_confirmed_step": 81920,
+        "n_checkpoints": 5,
+        "auc": 0.71875
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P20_impratio_narrow/impratio_2.2/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P20_impratio_narrow/impratio_2.2/reference.npz",
+    "source_dataset": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/D01_pad_demonstrations/trajectories.npz"
+  }
+}

@@ -1,0 +1,409 @@
+{
+  "expected": 10,
+  "complete": 10,
+  "curves": {
+    "rigid/early_smoke": {
+      "steps": [
+        0,
+        1280
+      ],
+      "success": [
+        1.0,
+        1.0
+      ],
+      "curve": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 1280,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 1280,
+        "n_checkpoints": 2,
+        "auc": 1.0
+      },
+      "cases": [
+        1000,
+        1001
+      ]
+    },
+    "soft/early_smoke": {
+      "steps": [
+        0,
+        1280
+      ],
+      "success": [
+        1.0,
+        1.0
+      ],
+      "curve": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 1280,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 1280,
+        "n_checkpoints": 2,
+        "auc": 1.0
+      },
+      "cases": [
+        1200,
+        1201
+      ]
+    },
+    "soft/hold_only": {
+      "steps": [
+        0,
+        2560,
+        5120
+      ],
+      "success": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "curve": {
+        "first": 0.75,
+        "last": 0.75,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 2560,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 2560,
+        "n_checkpoints": 3,
+        "auc": 0.75
+      },
+      "cases": [
+        1300,
+        1301,
+        1302,
+        1303
+      ]
+    },
+    "soft/phase_bc": {
+      "steps": [
+        0,
+        5120,
+        10240
+      ],
+      "success": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "curve": {
+        "first": 0.5,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 10240,
+        "first_confirmed_step": 5120,
+        "first_threshold_step": 5120,
+        "sustained_onset_step": 5120,
+        "confirmation_step": 10240,
+        "first_step_sustained_to_end": 5120,
+        "confirmation_step_sustained_to_end": 10240,
+        "n_checkpoints": 3,
+        "auc": 0.75
+      },
+      "cases": [
+        1200,
+        1201,
+        1202,
+        1203
+      ]
+    },
+    "rigid/recovery_early_smoke": {
+      "steps": [
+        0,
+        1280
+      ],
+      "success": [
+        1.0,
+        1.0
+      ],
+      "curve": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 1280,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 1280,
+        "n_checkpoints": 2,
+        "auc": 1.0
+      },
+      "cases": [
+        1000,
+        1001
+      ]
+    },
+    "soft/recovery_early_smoke": {
+      "steps": [
+        0,
+        1280
+      ],
+      "success": [
+        1.0,
+        1.0
+      ],
+      "curve": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 1280,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 1280,
+        "n_checkpoints": 2,
+        "auc": 1.0
+      },
+      "cases": [
+        1200,
+        1201
+      ]
+    },
+    "soft/recovery_hold_only": {
+      "steps": [
+        0,
+        2560,
+        5120
+      ],
+      "success": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "curve": {
+        "first": 0.75,
+        "last": 0.75,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 2560,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 2560,
+        "n_checkpoints": 3,
+        "auc": 0.75
+      },
+      "cases": [
+        1300,
+        1301,
+        1302,
+        1303
+      ]
+    },
+    "soft/recovery_phase_bc": {
+      "steps": [
+        0,
+        5120,
+        10240
+      ],
+      "success": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "curve": {
+        "first": 1.0,
+        "last": 0.5,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": 0,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.625
+      },
+      "cases": [
+        1200,
+        1201,
+        1202,
+        1203
+      ]
+    },
+    "soft/phase_bc_retry": {
+      "steps": [
+        0,
+        2560
+      ],
+      "success": [
+        0.5,
+        0.5
+      ],
+      "curve": {
+        "first": 0.5,
+        "last": 0.5,
+        "max": 0.5,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": null,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 2,
+        "auc": 0.5
+      },
+      "cases": [
+        1200,
+        1201,
+        1202,
+        1203
+      ]
+    },
+    "soft/recovery_phase_bc_retry": {
+      "steps": [
+        0,
+        2560
+      ],
+      "success": [
+        1.0,
+        1.0
+      ],
+      "curve": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 2560,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 2560,
+        "n_checkpoints": 2,
+        "auc": 1.0
+      },
+      "cases": [
+        1200,
+        1201,
+        1202,
+        1203
+      ]
+    }
+  },
+  "matched_pairs": [
+    {
+      "recovery": "rigid/recovery_early_smoke",
+      "original_success": [
+        1.0,
+        1.0
+      ],
+      "recovery_success": [
+        1.0,
+        1.0
+      ],
+      "steps": [
+        0,
+        1280
+      ],
+      "auc_delta": 0.0,
+      "auc_above_start_delta": 0.0,
+      "recovery_confirmation": 1280,
+      "original_confirmation": 1280
+    },
+    {
+      "recovery": "soft/recovery_early_smoke",
+      "original_success": [
+        1.0,
+        1.0
+      ],
+      "recovery_success": [
+        1.0,
+        1.0
+      ],
+      "steps": [
+        0,
+        1280
+      ],
+      "auc_delta": 0.0,
+      "auc_above_start_delta": 0.0,
+      "recovery_confirmation": 1280,
+      "original_confirmation": 1280
+    },
+    {
+      "recovery": "soft/recovery_hold_only",
+      "original_success": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "recovery_success": [
+        0.75,
+        0.75,
+        0.75
+      ],
+      "steps": [
+        0,
+        2560,
+        5120
+      ],
+      "auc_delta": 0.0,
+      "auc_above_start_delta": 0.0,
+      "recovery_confirmation": 2560,
+      "original_confirmation": 2560
+    },
+    {
+      "recovery": "soft/recovery_phase_bc",
+      "original_success": [
+        0.5,
+        0.75,
+        1.0
+      ],
+      "recovery_success": [
+        1.0,
+        0.5,
+        0.5
+      ],
+      "steps": [
+        0,
+        5120,
+        10240
+      ],
+      "auc_delta": -0.125,
+      "auc_above_start_delta": -0.625,
+      "recovery_confirmation": null,
+      "original_confirmation": 10240
+    },
+    {
+      "recovery": "soft/recovery_phase_bc_retry",
+      "original_success": [
+        0.5,
+        0.5
+      ],
+      "recovery_success": [
+        1.0,
+        1.0
+      ],
+      "steps": [
+        0,
+        2560
+      ],
+      "auc_delta": 0.5,
+      "auc_above_start_delta": 0.0,
+      "recovery_confirmation": 2560,
+      "original_confirmation": null
+    }
+  ]
+}

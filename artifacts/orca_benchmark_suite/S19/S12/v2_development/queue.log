@@ -1,0 +1,66 @@
+S12 V2 development archive 7 experiments 66 episodes
+START V2_D01_raise3mm original
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s12_development.py", line 244, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s12_development.py", line 240, in main
+    workflow(args.minimum_memory_kib)
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s12_development.py", line 221, in workflow
+    result = run(job, arm, minimum)
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s12_development.py", line 153, in run
+    dataset_sha256=digest(dataset) if dataset else None, implementation_sha256=digest(__file__))
+                                                                               ^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s12.py", line 31, in digest
+    return sha256(path.read_bytes()).hexdigest()
+                  ^^^^^^^^^^^^^^^
+AttributeError: 'str' object has no attribute 'read_bytes'
+S12 V2 development archive 7 experiments 66 episodes
+START V2_D01_raise3mm original
+S12 development waiting for memory 2075696 KiB
+S12 V2 development archive 7 experiments 66 episodes
+START V2_D01_raise3mm original
+S12 development waiting for memory 2895284 KiB
+V2_D01_raise3mm original completed [4]
+START V2_D01_raise3mm recovery
+S12 development waiting for memory 2702164 KiB
+V2_D01_raise3mm recovery completed [7]
+START V2_D02_batch_audit original
+V2_D02_batch_audit original completed [2]
+START V2_D02_batch_audit recovery
+V2_D02_batch_audit recovery completed [2]
+START V2_D03_raise6mm original
+V2_D03_raise6mm original insufficient_teacher_episodes [3]
+START V2_D03_raise6mm recovery
+S12 development waiting for memory 3414444 KiB
+S12 V2 development archive 7 experiments 66 episodes
+START V2_D01_raise3mm original
+V2_D01_raise3mm original completed [4]
+START V2_D01_raise3mm recovery
+V2_D01_raise3mm recovery completed [7]
+START V2_D02_batch_audit original
+V2_D02_batch_audit original completed [2]
+START V2_D02_batch_audit recovery
+V2_D02_batch_audit recovery completed [2]
+START V2_D03_raise6mm original
+V2_D03_raise6mm original insufficient_teacher_episodes [3]
+START V2_D03_raise6mm recovery
+S12 development waiting for memory 1836228 KiB
+V2_D03_raise6mm recovery completed [8]
+START V2_T01_residual_5120 original
+S12 development waiting for memory 2616320 KiB
+V2_T01_residual_5120 original completed [4, 4, 4]
+START V2_T01_residual_5120 recovery
+S12 development waiting for memory 3701576 KiB
+V2_T01_residual_5120 recovery completed [3, 3, 3]
+START V2_T03_ppo_5120 original
+S12 development waiting for memory 3124880 KiB
+V2_T03_ppo_5120 original completed [0, 0, 0]
+START V2_T04_ppo_std03_5120 original
+S12 development waiting for memory 3820068 KiB
+V2_T04_ppo_std03_5120 original completed [0, 0, 0]
+START V2_T02_guided_5120 original
+V2_T02_guided_5120 original completed [4, 4, 4]
+START V2_T02_guided_5120 recovery
+S12 development waiting for memory 4659796 KiB
+V2_T02_guided_5120 recovery completed [4, 4, 4]

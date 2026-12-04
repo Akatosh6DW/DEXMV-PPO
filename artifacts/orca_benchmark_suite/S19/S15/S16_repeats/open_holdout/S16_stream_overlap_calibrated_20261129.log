@@ -1,0 +1,30 @@
+Running as unit: dexmv-s19-s16-stream-overlap.service; invocation ID: 8b6c86d00433484f826499e640fbfc24
+available=4646412 required=4615828 pressure=0.0
+available=4651836 required=4615828 pressure=0.0
+available=4653456 required=4615760 pressure=0.0
+S16 memory imports complete: 204868 KiB anonymous RSS
+S16 memory environment loaded: 505908 KiB anonymous RSS
+S16 memory after environment cleanup: 379768 KiB anonymous RSS
+S16 memory reset complete: 476612 KiB anonymous RSS
+S16 memory after reset cleanup: 404880 KiB anonymous RSS
+S16 memory transition compiled: 491896 KiB anonymous RSS
+Traceback (most recent call last):
+  File "/tmp/dexmv-s03-control-memory/s16_compact_probe.py", line 170, in <module>
+    main(args.base, args.stream)
+  File "/tmp/dexmv-s03-control-memory/s16_compact_probe.py", line 139, in main
+    raise ValueError(f'Different compact trajectory score for reset {seeds[index]}: {difference}')
+ValueError: Different compact trajectory score for reset 162000: {'penetration_m': (0.0009831286733970046, 0.0009831435745581985), 'peak_force_n': (6.516114711761475, 6.516083240509033), 'residual_rms_rad': (0.0006506851641461253, 0.0006506806239485741), 'final_height_margin_mm': (11.941532135009766, 11.941919326782227), 'min_released_height_margin_mm': (10.463217735290527, 10.463604927062988)}
+memory.peak 540246016
+memory.swap.current 0
+memory.events low 0
+high 0
+max 0
+oom 0
+oom_kill 0
+oom_group_kill 0
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 23.280s
+CPU time consumed: 18.890s
+Memory peak: 512.0K
+Memory swap peak: 0B

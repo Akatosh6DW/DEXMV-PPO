@@ -1,0 +1,467 @@
+{
+  "steps": [
+    0,
+    4096,
+    8192
+  ],
+  "cap": 0.04,
+  "cases_per_context": 16,
+  "curves": {
+    "original/801": {
+      "successes": {
+        "soft_nominal": [
+          13,
+          13,
+          13
+        ],
+        "soft_stiffer": [
+          0,
+          0,
+          0
+        ],
+        "soft_low_friction": [
+          0,
+          0,
+          0
+        ],
+        "rigid_heldout": [
+          14,
+          15,
+          14
+        ],
+        "soft_three_pulses": [
+          11,
+          11,
+          11
+        ]
+      },
+      "convergence": {
+        "soft_nominal": {
+          "first": 0.8125,
+          "last": 0.8125,
+          "max": 0.8125,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.8125
+        },
+        "soft_stiffer": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "soft_low_friction": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "rigid_heldout": {
+          "first": 0.875,
+          "last": 0.875,
+          "max": 0.9375,
+          "best_step": 4096,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.90625
+        },
+        "soft_three_pulses": {
+          "first": 0.6875,
+          "last": 0.6875,
+          "max": 0.6875,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.6875
+        }
+      }
+    },
+    "original/802": {
+      "successes": {
+        "soft_nominal": [
+          12,
+          13,
+          13
+        ],
+        "soft_stiffer": [
+          0,
+          0,
+          0
+        ],
+        "soft_low_friction": [
+          0,
+          0,
+          0
+        ],
+        "rigid_heldout": [
+          14,
+          14,
+          14
+        ],
+        "soft_three_pulses": [
+          11,
+          11,
+          11
+        ]
+      },
+      "convergence": {
+        "soft_nominal": {
+          "first": 0.75,
+          "last": 0.8125,
+          "max": 0.8125,
+          "best_step": 4096,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.796875
+        },
+        "soft_stiffer": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "soft_low_friction": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "rigid_heldout": {
+          "first": 0.875,
+          "last": 0.875,
+          "max": 0.875,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.875
+        },
+        "soft_three_pulses": {
+          "first": 0.6875,
+          "last": 0.6875,
+          "max": 0.6875,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.6875
+        }
+      }
+    },
+    "original/803": {
+      "successes": {
+        "soft_nominal": [
+          13,
+          13,
+          13
+        ],
+        "soft_stiffer": [
+          0,
+          0,
+          0
+        ],
+        "soft_low_friction": [
+          0,
+          0,
+          0
+        ],
+        "rigid_heldout": [
+          14,
+          15,
+          15
+        ],
+        "soft_three_pulses": [
+          11,
+          11,
+          11
+        ]
+      },
+      "convergence": {
+        "soft_nominal": {
+          "first": 0.8125,
+          "last": 0.8125,
+          "max": 0.8125,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.8125
+        },
+        "soft_stiffer": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "soft_low_friction": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "rigid_heldout": {
+          "first": 0.875,
+          "last": 0.9375,
+          "max": 0.9375,
+          "best_step": 4096,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.921875
+        },
+        "soft_three_pulses": {
+          "first": 0.6875,
+          "last": 0.6875,
+          "max": 0.6875,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.6875
+        }
+      }
+    },
+    "recovery_R1/801": {
+      "successes": {
+        "soft_nominal": [
+          10,
+          10,
+          10
+        ],
+        "soft_stiffer": [
+          0,
+          0,
+          0
+        ],
+        "soft_low_friction": [
+          0,
+          0,
+          0
+        ],
+        "rigid_heldout": [
+          16,
+          16,
+          16
+        ],
+        "soft_three_pulses": [
+          12,
+          12,
+          12
+        ]
+      },
+      "convergence": {
+        "soft_nominal": {
+          "first": 0.625,
+          "last": 0.625,
+          "max": 0.625,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.625
+        },
+        "soft_stiffer": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "soft_low_friction": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "rigid_heldout": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 1.0
+        },
+        "soft_three_pulses": {
+          "first": 0.75,
+          "last": 0.75,
+          "max": 0.75,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.75
+        }
+      }
+    },
+    "recovery_R1/802": {
+      "successes": {
+        "soft_nominal": [
+          10,
+          10,
+          10
+        ],
+        "soft_stiffer": [
+          0,
+          0,
+          0
+        ],
+        "soft_low_friction": [
+          0,
+          0,
+          0
+        ],
+        "rigid_heldout": [
+          16,
+          14,
+          14
+        ],
+        "soft_three_pulses": [
+          12,
+          12,
+          12
+        ]
+      },
+      "convergence": {
+        "soft_nominal": {
+          "first": 0.625,
+          "last": 0.625,
+          "max": 0.625,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.625
+        },
+        "soft_stiffer": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "soft_low_friction": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "rigid_heldout": {
+          "first": 1.0,
+          "last": 0.875,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.90625
+        },
+        "soft_three_pulses": {
+          "first": 0.75,
+          "last": 0.75,
+          "max": 0.75,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.75
+        }
+      }
+    },
+    "recovery_R1/803": {
+      "successes": {
+        "soft_nominal": [
+          10,
+          10,
+          10
+        ],
+        "soft_stiffer": [
+          0,
+          0,
+          0
+        ],
+        "soft_low_friction": [
+          0,
+          0,
+          0
+        ],
+        "rigid_heldout": [
+          16,
+          16,
+          16
+        ],
+        "soft_three_pulses": [
+          12,
+          12,
+          12
+        ]
+      },
+      "convergence": {
+        "soft_nominal": {
+          "first": 0.625,
+          "last": 0.625,
+          "max": 0.625,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.625
+        },
+        "soft_stiffer": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "soft_low_friction": {
+          "first": 0.0,
+          "last": 0.0,
+          "max": 0.0,
+          "best_step": 0,
+          "first_confirmed_step": null,
+          "n_checkpoints": 3,
+          "auc": 0.0
+        },
+        "rigid_heldout": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 1.0
+        },
+        "soft_three_pulses": {
+          "first": 0.75,
+          "last": 0.75,
+          "max": 0.75,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "n_checkpoints": 3,
+          "auc": 0.75
+        }
+      }
+    }
+  }
+}

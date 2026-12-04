@@ -1,0 +1,127 @@
+{
+  "expected": 1,
+  "verified": 1,
+  "results": {
+    "recovery": {
+      "geo_direct": {
+        "unit": "training_rollouts",
+        "x": [
+          0,
+          72,
+          144,
+          216,
+          288
+        ],
+        "outcomes": {
+          "nominal_delivery": {
+            "first": 0.875,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 72,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 72,
+            "n_checkpoints": 5,
+            "auc": 0.90625,
+            "counts": [
+              7,
+              8,
+              7,
+              7,
+              7
+            ]
+          },
+          "single_sustained": {
+            "first": 0.875,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 72,
+            "first_confirmed_step": 0,
+            "first_threshold_step": 0,
+            "sustained_onset_step": 0,
+            "confirmation_step": 72,
+            "n_checkpoints": 5,
+            "auc": 0.90625,
+            "counts": [
+              7,
+              8,
+              7,
+              7,
+              7
+            ]
+          }
+        }
+      }
+    },
+    "original": {
+      "geo_direct": {
+        "unit": "training_rollouts",
+        "x": [
+          0,
+          72,
+          144,
+          216,
+          288
+        ],
+        "outcomes": {
+          "nominal_delivery": {
+            "first": 0.0,
+            "last": 0.875,
+            "max": 1.0,
+            "best_step": 144,
+            "first_confirmed_step": 144,
+            "first_threshold_step": 144,
+            "sustained_onset_step": 144,
+            "confirmation_step": 216,
+            "n_checkpoints": 5,
+            "auc": 0.546875,
+            "counts": [
+              0,
+              0,
+              8,
+              6,
+              7
+            ]
+          },
+          "single_sustained": {
+            "first": 0.0,
+            "last": 0.875,
+            "max": 0.875,
+            "best_step": 288,
+            "first_confirmed_step": null,
+            "first_threshold_step": 288,
+            "sustained_onset_step": null,
+            "confirmation_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.421875,
+            "counts": [
+              0,
+              0,
+              5,
+              5,
+              7
+            ]
+          }
+        }
+      }
+    }
+  },
+  "paired": {
+    "geo_direct": {
+      "nominal_delivery": {
+        "auc_delta": 0.359375,
+        "above_start_auc_delta": -0.515625,
+        "original_confirmation": 216,
+        "recovery_confirmation": 72
+      },
+      "single_sustained": {
+        "auc_delta": 0.484375,
+        "above_start_auc_delta": -0.390625,
+        "original_confirmation": null,
+        "recovery_confirmation": 72
+      }
+    }
+  },
+  "incomplete": {}
+}

@@ -1,0 +1,190 @@
+{
+  "condition": "stiff20kpa",
+  "seeds": [
+    263000,
+    263001,
+    263002,
+    263003,
+    263004,
+    263005,
+    263006,
+    263007,
+    263008,
+    263009,
+    263010,
+    263011,
+    263012,
+    263013,
+    263014,
+    263015
+  ],
+  "registered_total": 16,
+  "model_sha256": "701c34631a2b39639cbf05d35436dbfe463c2bbc8911278045bb318dc0f4c822",
+  "archived_config_sha256": "7ef662fcc085067ed2fba11593e66381fe3e535b72747a5dbf450dc7cd72cba3",
+  "arms": {
+    "reference_original": {
+      "strict": {
+        "263000": 0,
+        "263001": 0,
+        "263002": 1,
+        "263003": 0,
+        "263004": 1,
+        "263005": 1,
+        "263006": 0,
+        "263007": 0,
+        "263008": 0,
+        "263009": 1,
+        "263010": 0,
+        "263011": 0,
+        "263012": 0,
+        "263013": 0,
+        "263014": 0,
+        "263015": 0
+      },
+      "physical": 16,
+      "mean_hold_sec": 8.493750169873238,
+      "peak_strain": 0.1489885300397873,
+      "failed_episode_quality": {
+        "failed": 12,
+        "physical_hold": 12,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263001,
+          263003,
+          263006,
+          263007,
+          263008,
+          263010,
+          263011,
+          263012,
+          263013,
+          263014,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/stiff20kpa/reference_original/step_000000000/batches/seed_263000",
+          "episodes_sha256": "ffaba76539fb94425b98d9ca284a6e49447578e3a7e416e9c6c44b8192a8f246"
+        },
+        {
+          "path": "heldout/stiff20kpa/reference_original/step_000000000/batches/seed_263008",
+          "episodes_sha256": "107282bde19a68e4bbf586da862cdf766323b07070a8f9eac2002f78ea560de2"
+        }
+      ]
+    },
+    "reference_R1": {
+      "strict": {
+        "263000": 0,
+        "263001": 1,
+        "263002": 1,
+        "263003": 0,
+        "263004": 1,
+        "263005": 1,
+        "263006": 1,
+        "263007": 0,
+        "263008": 1,
+        "263009": 0,
+        "263010": 1,
+        "263011": 0,
+        "263012": 1,
+        "263013": 0,
+        "263014": 1,
+        "263015": 0
+      },
+      "physical": 16,
+      "mean_hold_sec": 12.143750235438347,
+      "peak_strain": 0.09204540401697159,
+      "failed_episode_quality": {
+        "failed": 7,
+        "physical_hold": 7,
+        "ended_before_support_retracted": [],
+        "forbidden_limit_exceeded": [
+          263000,
+          263003,
+          263007,
+          263009,
+          263011,
+          263013,
+          263015
+        ],
+        "strain_limit_exceeded": [],
+        "depth_limit_exceeded": [],
+        "force_limit_exceeded": []
+      },
+      "batch_sources": [
+        {
+          "path": "heldout/stiff20kpa/reference_R1/step_000000000/batches/seed_263000",
+          "episodes_sha256": "88f475b6e2ad362e1fba357adcdd4b6e19599c98fd6549514884e6300f77bb6c"
+        },
+        {
+          "path": "heldout/stiff20kpa/reference_R1/step_000000000/batches/seed_263008",
+          "episodes_sha256": "db9f4f29ee0584accddeeaa452cb1960eb516b29954cc701e99f9ab58e510cb6"
+        }
+      ]
+    }
+  },
+  "paired": {
+    "cases": 16,
+    "net_difference": 0.3125,
+    "gained": 6,
+    "lost": 1,
+    "case_bootstrap_95": [
+      0.0,
+      0.625
+    ]
+  },
+  "gained_case_contact": [
+    {
+      "seed": 263001,
+      "original_forbidden_peak_n": 0.1091550663113594,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 263006,
+      "original_forbidden_peak_n": 0.10515133291482925,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 263008,
+      "original_forbidden_peak_n": 0.10877881199121475,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 263010,
+      "original_forbidden_peak_n": 0.10398378223180771,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 263012,
+      "original_forbidden_peak_n": 0.10891025513410568,
+      "recovery_forbidden_peak_n": 0.0
+    },
+    {
+      "seed": 263014,
+      "original_forbidden_peak_n": 0.08017456531524658,
+      "recovery_forbidden_peak_n": 0.0
+    }
+  ],
+  "lost_case_contact": [
+    {
+      "seed": 263009,
+      "original_forbidden_peak_n": 0.0,
+      "recovery_forbidden_peak_n": 0.07143152505159378
+    }
+  ],
+  "offline_mapping": {
+    "fit_sha256": "58a1c10d11b9524c555fffd9b0805f211adb4b8421eb385ddd04613d56506b46",
+    "candidates": [
+      5
+    ],
+    "control_steps": {
+      "train": 61600,
+      "valid": 43680
+    }
+  }
+}

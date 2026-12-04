@@ -1,0 +1,84 @@
+{
+  "scope": "first S15 repeat at the cumulative 0 online steps; saved development replays",
+  "seed": 16011,
+  "eval_seeds": [
+    161000,
+    161001,
+    161002,
+    161003,
+    161004,
+    161005,
+    161006,
+    161007
+  ],
+  "exact_common_initial_states": true,
+  "confirmed_common_model": true,
+  "results": {
+    "recovery": {
+      "nominal": {
+        "success30": 8,
+        "forbidden": 0
+      },
+      "push960": {
+        "pre_event_valid": 8,
+        "clean_sustained_post_event_success": 8,
+        "success30": 7,
+        "forbidden": 0
+      }
+    },
+    "residual": {
+      "nominal": {
+        "success30": 8,
+        "forbidden": 0
+      },
+      "push960": {
+        "pre_event_valid": 8,
+        "clean_sustained_post_event_success": 7,
+        "success30": 7,
+        "forbidden": 0
+      }
+    },
+    "guided": {
+      "nominal": {
+        "success30": 8,
+        "forbidden": 0
+      },
+      "push960": {
+        "pre_event_valid": 8,
+        "clean_sustained_post_event_success": 7,
+        "success30": 4,
+        "forbidden": 0
+      }
+    },
+    "ppo": {
+      "nominal": {
+        "success30": 0,
+        "forbidden": 8
+      },
+      "push960": {
+        "pre_event_valid": 0,
+        "clean_sustained_post_event_success": 0,
+        "success30": 0,
+        "forbidden": 8
+      }
+    }
+  },
+  "source_sha256": {
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base/run_config.json": "13509286b61303b963286dd02290808e803f1dac6aab75381720737a09a167ae",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base/step_000000000/episodes.json": "3fed9e30792229924356dc115bdc65821bb01a940e6b5edd07b8cc24f1187c0f",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base/step_000000000/push960_episodes.json": "f0111df2e0b838bd5a5f3fc959f55485f9797c4e244bf98146b95aa0d5a7677c",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base/run_config.json": "1e657e7be30c3cebba0f468bce951ef5ce2af6c2662b5db86c5f6ab986286137",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base/step_000000000/episodes.json": "f628dc4ac6e01c6deb628b6aeb07e1bc01b326f7cbccfee1b8532f58fd8548cd",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base/step_000000000/push960_episodes.json": "d10755919e6a04bfc6d2b25d0e245f9ac4c7dbdfe2d25918ce005982f4348342",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base/run_config.json": "440b4c612dc27b516d934cf3b5d1e216935d8894d05ec48618d001358dca6fee",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base/step_000000000/episodes.json": "82e78553578eb38abe92e1008832c83930e7ba53b47cd7142d01a318484691e4",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base/step_000000000/push960_episodes.json": "87ed6c7b0311eecdda4c95d61f97a7b860288ee02709e88bddbcf3f545fb59c8",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/base/run_config.json": "f26ce8718edb71a02065b3af2e31f664840889cc7778080354edcc14c59eae43",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/base/step_000000000/initial_states.npz": "9ce38984a8169ce212787671145079f56a3f8bc519c81ddfe13903fea22d2ab1",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/base/step_000000000/episodes.json": "d57ac3ae9453362d9fbc710e08b0df6b9e048b2e281aef206658b57b9e2703c7",
+    "artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/base/step_000000000/push960_episodes.json": "80a9cae344dbc51dca16fbcad5ea0c52f6716e465b3f445179f5786a5a8acd71"
+  }
+}

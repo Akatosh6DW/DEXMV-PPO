@@ -1,0 +1,919 @@
+{
+  "protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009,
+    21010
+  ],
+  "cases_per_seed": 200,
+  "online_budgets": [
+    163840,
+    655360
+  ],
+  "scores": {
+    "B0_nominal/163840": {
+      "recovery_R1": 1889,
+      "original": 1702,
+      "guided": 1612,
+      "pure": 565
+    },
+    "B0_nominal/655360": {
+      "recovery_R1": 2000,
+      "original": 1983,
+      "guided": 1189,
+      "pure": 772
+    }
+  },
+  "thresholds": {
+    "recovery_R1": {
+      "0.75": {
+        "short": 10,
+        "long": 10,
+        "both": 10
+      },
+      "0.95": {
+        "short": 6,
+        "long": 10,
+        "both": 6
+      },
+      "0.99": {
+        "short": 0,
+        "long": 10,
+        "both": 0
+      }
+    },
+    "original": {
+      "0.75": {
+        "short": 9,
+        "long": 10,
+        "both": 9
+      },
+      "0.95": {
+        "short": 1,
+        "long": 10,
+        "both": 1
+      },
+      "0.99": {
+        "short": 0,
+        "long": 7,
+        "both": 0
+      }
+    },
+    "guided": {
+      "0.75": {
+        "short": 5,
+        "long": 3,
+        "both": 3
+      },
+      "0.95": {
+        "short": 5,
+        "long": 3,
+        "both": 3
+      },
+      "0.99": {
+        "short": 4,
+        "long": 2,
+        "both": 2
+      }
+    },
+    "pure": {
+      "0.75": {
+        "short": 0,
+        "long": 3,
+        "both": 0
+      },
+      "0.95": {
+        "short": 0,
+        "long": 3,
+        "both": 0
+      },
+      "0.99": {
+        "short": 0,
+        "long": 3,
+        "both": 0
+      }
+    }
+  },
+  "crossed_comparisons": {
+    "B0_nominal/163840": {
+      "original": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 196,
+              "comparator": 173
+            },
+            "21002": {
+              "recovery": 174,
+              "comparator": 172
+            },
+            "21003": {
+              "recovery": 184,
+              "comparator": 171
+            },
+            "21004": {
+              "recovery": 191,
+              "comparator": 170
+            },
+            "21005": {
+              "recovery": 192,
+              "comparator": 149
+            },
+            "21006": {
+              "recovery": 183,
+              "comparator": 176
+            },
+            "21007": {
+              "recovery": 195,
+              "comparator": 160
+            },
+            "21008": {
+              "recovery": 196,
+              "comparator": 192
+            },
+            "21009": {
+              "recovery": 183,
+              "comparator": 162
+            },
+            "21010": {
+              "recovery": 195,
+              "comparator": 177
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.0935,
+          "crossed_bootstrap_95": [
+            0.0494875,
+            0.14350000000000002
+          ],
+          "seed_test_p": 0.001953125
+        }
+      },
+      "guided": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 196,
+              "comparator": 199
+            },
+            "21002": {
+              "recovery": 174,
+              "comparator": 197
+            },
+            "21003": {
+              "recovery": 184,
+              "comparator": 199
+            },
+            "21004": {
+              "recovery": 191,
+              "comparator": 88
+            },
+            "21005": {
+              "recovery": 192,
+              "comparator": 142
+            },
+            "21006": {
+              "recovery": 183,
+              "comparator": 200
+            },
+            "21007": {
+              "recovery": 195,
+              "comparator": 132
+            },
+            "21008": {
+              "recovery": 196,
+              "comparator": 108
+            },
+            "21009": {
+              "recovery": 183,
+              "comparator": 149
+            },
+            "21010": {
+              "recovery": 195,
+              "comparator": 198
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.1385,
+          "crossed_bootstrap_95": [
+            0.0034875000000000006,
+            0.281
+          ],
+          "seed_test_p": 0.099609375
+        }
+      },
+      "pure": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 196,
+              "comparator": 134
+            },
+            "21002": {
+              "recovery": 174,
+              "comparator": 36
+            },
+            "21003": {
+              "recovery": 184,
+              "comparator": 0
+            },
+            "21004": {
+              "recovery": 191,
+              "comparator": 75
+            },
+            "21005": {
+              "recovery": 192,
+              "comparator": 0
+            },
+            "21006": {
+              "recovery": 183,
+              "comparator": 0
+            },
+            "21007": {
+              "recovery": 195,
+              "comparator": 70
+            },
+            "21008": {
+              "recovery": 196,
+              "comparator": 54
+            },
+            "21009": {
+              "recovery": 183,
+              "comparator": 57
+            },
+            "21010": {
+              "recovery": 195,
+              "comparator": 139
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.662,
+          "crossed_bootstrap_95": [
+            0.519,
+            0.8020125
+          ],
+          "seed_test_p": 0.001953125
+        }
+      }
+    },
+    "B0_nominal/655360": {
+      "original": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21002": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21003": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21004": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21005": {
+              "recovery": 200,
+              "comparator": 197
+            },
+            "21006": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21007": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21008": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21009": {
+              "recovery": 200,
+              "comparator": 195
+            },
+            "21010": {
+              "recovery": 200,
+              "comparator": 191
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.0085,
+          "crossed_bootstrap_95": [
+            0.0,
+            0.022
+          ],
+          "seed_test_p": 0.25
+        }
+      },
+      "guided": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 200,
+              "comparator": 66
+            },
+            "21002": {
+              "recovery": 200,
+              "comparator": 190
+            },
+            "21003": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21004": {
+              "recovery": 200,
+              "comparator": 10
+            },
+            "21005": {
+              "recovery": 200,
+              "comparator": 128
+            },
+            "21006": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21007": {
+              "recovery": 200,
+              "comparator": 114
+            },
+            "21008": {
+              "recovery": 200,
+              "comparator": 48
+            },
+            "21009": {
+              "recovery": 200,
+              "comparator": 111
+            },
+            "21010": {
+              "recovery": 200,
+              "comparator": 122
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.4055,
+          "crossed_bootstrap_95": [
+            0.21098750000000002,
+            0.6045
+          ],
+          "seed_test_p": 0.0078125
+        }
+      },
+      "pure": {
+        "evaluation": {
+          "training_seeds": [
+            21001,
+            21002,
+            21003,
+            21004,
+            21005,
+            21006,
+            21007,
+            21008,
+            21009,
+            21010
+          ],
+          "successes_by_seed": {
+            "21001": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21002": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21003": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21004": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21005": {
+              "recovery": 200,
+              "comparator": 18
+            },
+            "21006": {
+              "recovery": 200,
+              "comparator": 115
+            },
+            "21007": {
+              "recovery": 200,
+              "comparator": 200
+            },
+            "21008": {
+              "recovery": 200,
+              "comparator": 0
+            },
+            "21009": {
+              "recovery": 200,
+              "comparator": 39
+            },
+            "21010": {
+              "recovery": 200,
+              "comparator": 0
+            }
+          },
+          "exact_common_initial_qpos": true,
+          "cases_per_training_seed": 200,
+          "difference": 0.614,
+          "crossed_bootstrap_95": [
+            0.32900000000000007,
+            0.8734999999999999
+          ],
+          "seed_test_p": 0.015625
+        }
+      }
+    }
+  },
+  "budget_gain_contrasts": {
+    "163840/655360": {
+      "original": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "by_seed": {
+          "21001": {
+            "recovery_initial": 196,
+            "comparator_initial": 173,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.115
+          },
+          "21002": {
+            "recovery_initial": 174,
+            "comparator_initial": 172,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.01
+          },
+          "21003": {
+            "recovery_initial": 184,
+            "comparator_initial": 171,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.065
+          },
+          "21004": {
+            "recovery_initial": 191,
+            "comparator_initial": 170,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.105
+          },
+          "21005": {
+            "recovery_initial": 192,
+            "comparator_initial": 149,
+            "recovery_final": 200,
+            "comparator_final": 197,
+            "gain_difference": -0.2
+          },
+          "21006": {
+            "recovery_initial": 183,
+            "comparator_initial": 176,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.035
+          },
+          "21007": {
+            "recovery_initial": 195,
+            "comparator_initial": 160,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.175
+          },
+          "21008": {
+            "recovery_initial": 196,
+            "comparator_initial": 192,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.02
+          },
+          "21009": {
+            "recovery_initial": 183,
+            "comparator_initial": 162,
+            "recovery_final": 200,
+            "comparator_final": 195,
+            "gain_difference": -0.08
+          },
+          "21010": {
+            "recovery_initial": 195,
+            "comparator_initial": 177,
+            "recovery_final": 200,
+            "comparator_final": 191,
+            "gain_difference": -0.045
+          }
+        },
+        "cases_per_training_seed": 200,
+        "difference": -0.085,
+        "crossed_bootstrap_95": [
+          -0.1355,
+          -0.03950000000000001
+        ]
+      },
+      "guided": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "by_seed": {
+          "21001": {
+            "recovery_initial": 196,
+            "comparator_initial": 199,
+            "recovery_final": 200,
+            "comparator_final": 66,
+            "gain_difference": 0.685
+          },
+          "21002": {
+            "recovery_initial": 174,
+            "comparator_initial": 197,
+            "recovery_final": 200,
+            "comparator_final": 190,
+            "gain_difference": 0.165
+          },
+          "21003": {
+            "recovery_initial": 184,
+            "comparator_initial": 199,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": 0.075
+          },
+          "21004": {
+            "recovery_initial": 191,
+            "comparator_initial": 88,
+            "recovery_final": 200,
+            "comparator_final": 10,
+            "gain_difference": 0.435
+          },
+          "21005": {
+            "recovery_initial": 192,
+            "comparator_initial": 142,
+            "recovery_final": 200,
+            "comparator_final": 128,
+            "gain_difference": 0.11
+          },
+          "21006": {
+            "recovery_initial": 183,
+            "comparator_initial": 200,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": 0.085
+          },
+          "21007": {
+            "recovery_initial": 195,
+            "comparator_initial": 132,
+            "recovery_final": 200,
+            "comparator_final": 114,
+            "gain_difference": 0.115
+          },
+          "21008": {
+            "recovery_initial": 196,
+            "comparator_initial": 108,
+            "recovery_final": 200,
+            "comparator_final": 48,
+            "gain_difference": 0.32
+          },
+          "21009": {
+            "recovery_initial": 183,
+            "comparator_initial": 149,
+            "recovery_final": 200,
+            "comparator_final": 111,
+            "gain_difference": 0.275
+          },
+          "21010": {
+            "recovery_initial": 195,
+            "comparator_initial": 198,
+            "recovery_final": 200,
+            "comparator_final": 122,
+            "gain_difference": 0.405
+          }
+        },
+        "cases_per_training_seed": 200,
+        "difference": 0.267,
+        "crossed_bootstrap_95": [
+          0.154475,
+          0.3965124999999999
+        ]
+      },
+      "pure": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "by_seed": {
+          "21001": {
+            "recovery_initial": 196,
+            "comparator_initial": 134,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.31
+          },
+          "21002": {
+            "recovery_initial": 174,
+            "comparator_initial": 36,
+            "recovery_final": 200,
+            "comparator_final": 0,
+            "gain_difference": 0.31
+          },
+          "21003": {
+            "recovery_initial": 184,
+            "comparator_initial": 0,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.92
+          },
+          "21004": {
+            "recovery_initial": 191,
+            "comparator_initial": 75,
+            "recovery_final": 200,
+            "comparator_final": 0,
+            "gain_difference": 0.42
+          },
+          "21005": {
+            "recovery_initial": 192,
+            "comparator_initial": 0,
+            "recovery_final": 200,
+            "comparator_final": 18,
+            "gain_difference": -0.05
+          },
+          "21006": {
+            "recovery_initial": 183,
+            "comparator_initial": 0,
+            "recovery_final": 200,
+            "comparator_final": 115,
+            "gain_difference": -0.49
+          },
+          "21007": {
+            "recovery_initial": 195,
+            "comparator_initial": 70,
+            "recovery_final": 200,
+            "comparator_final": 200,
+            "gain_difference": -0.625
+          },
+          "21008": {
+            "recovery_initial": 196,
+            "comparator_initial": 54,
+            "recovery_final": 200,
+            "comparator_final": 0,
+            "gain_difference": 0.29
+          },
+          "21009": {
+            "recovery_initial": 183,
+            "comparator_initial": 57,
+            "recovery_final": 200,
+            "comparator_final": 39,
+            "gain_difference": 0.175
+          },
+          "21010": {
+            "recovery_initial": 195,
+            "comparator_initial": 139,
+            "recovery_final": 200,
+            "comparator_final": 0,
+            "gain_difference": 0.72
+          }
+        },
+        "cases_per_training_seed": 200,
+        "difference": -0.048,
+        "crossed_bootstrap_95": [
+          -0.36052500000000004,
+          0.25251249999999986
+        ]
+      }
+    }
+  },
+  "individual_method_gains": {
+    "163840/655360": {
+      "pure": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "paired_cases": 2000,
+        "before": 565,
+        "after": 772,
+        "gained": 552,
+        "lost": 345,
+        "net_difference": 0.1035,
+        "crossed_bootstrap_95": [
+          -0.2010125,
+          0.4195249999999997
+        ],
+        "gained_by_earlier_outcome": {
+          "hold_under_30s": 552
+        },
+        "lost_by_later_outcome": {
+          "penetration_over_3mm": 232,
+          "hold_under_30s": 113
+        }
+      },
+      "guided": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "paired_cases": 2000,
+        "before": 1612,
+        "after": 1189,
+        "gained": 34,
+        "lost": 457,
+        "net_difference": -0.2115,
+        "crossed_bootstrap_95": [
+          -0.35201249999999995,
+          -0.08900000000000001
+        ],
+        "gained_by_earlier_outcome": {
+          "invalid_final_frame": 34
+        },
+        "lost_by_later_outcome": {
+          "invalid_final_frame": 408,
+          "hold_under_30s": 49
+        }
+      },
+      "original": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "paired_cases": 2000,
+        "before": 1702,
+        "after": 1983,
+        "gained": 287,
+        "lost": 6,
+        "net_difference": 0.1405,
+        "crossed_bootstrap_95": [
+          0.09500000000000001,
+          0.1885
+        ],
+        "gained_by_earlier_outcome": {
+          "invalid_final_frame": 269,
+          "hold_under_30s": 16,
+          "forbidden_contact": 2
+        },
+        "lost_by_later_outcome": {
+          "invalid_final_frame": 6
+        }
+      },
+      "recovery_R1": {
+        "training_seeds": [
+          21001,
+          21002,
+          21003,
+          21004,
+          21005,
+          21006,
+          21007,
+          21008,
+          21009,
+          21010
+        ],
+        "exact_common_initial_qpos": true,
+        "paired_cases": 2000,
+        "before": 1889,
+        "after": 2000,
+        "gained": 111,
+        "lost": 0,
+        "net_difference": 0.0555,
+        "crossed_bootstrap_95": [
+          0.026000000000000002,
+          0.0915
+        ],
+        "gained_by_earlier_outcome": {
+          "invalid_final_frame": 111
+        },
+        "lost_by_later_outcome": {}
+      }
+    }
+  }
+}

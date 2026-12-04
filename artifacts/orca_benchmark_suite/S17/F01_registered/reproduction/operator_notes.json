@@ -1,0 +1,21 @@
+{
+  "experiment": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/F01_registered",
+  "registered_protocol_sha256": "efc7a771b9d3b9d8e3567a949537db63d11723e4cadb8dda96edd4f70ad6700f",
+  "registered_online_steps": 4792320,
+  "command": "python_cpu scripts/run_s17_formal.py --series --parallel 2",
+  "parallel_evaluation": "python_cpu scripts/evaluate_s17_formal_parallel.py --material soft --shards 3 --workers 8",
+  "postprocessing": [
+    "scripts/analyze_s17_formal.py",
+    "scripts/render_s17_formal.py",
+    "scripts/report_s17_formal.py"
+  ],
+  "live_unified_exec_sessions": {},
+  "logs": [
+    "series.log",
+    "parallel_eval.log",
+    "analysis.log",
+    "render.log"
+  ],
+  "checked_at": "2026-11-21T17:03:15.392988+00:00",
+  "last_verified_milestone": "72 training phases and all 30,976 held-out episodes audited. The 26 replay videos, figure and formal report are verified."
+}

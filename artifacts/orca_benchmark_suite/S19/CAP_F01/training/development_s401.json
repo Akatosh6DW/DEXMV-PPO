@@ -1,0 +1,1163 @@
+{
+  "training_seed": 401,
+  "development_seeds": [
+    18400,
+    18401,
+    18402,
+    18403,
+    18404,
+    18405,
+    18406,
+    18407,
+    18408,
+    18409,
+    18410,
+    18411,
+    18412,
+    18413,
+    18414,
+    18415
+  ],
+  "paired_preview_seeds": [
+    18400,
+    18401
+  ],
+  "comparison_scope": "development_cases_CPU_R1_vs_archived_GPU",
+  "curves": {
+    "archived_residual_gpu": {
+      "config_sha256": "50aac6caefed579b9002f72b40797978efc21cf4b955bd793da5f800be58dce9",
+      "complete_budget": true,
+      "first_all_release_steps": 573440,
+      "points": [
+        {
+          "online_steps": 0,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 22.413393020629883,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "4686db2247c129fc5ba2aa8536ce6ba76324d3e09f0d6b434603d2d5b5424dfb",
+          "checkpoint_sha256": "2914d844e735540567b9383da7d9136c27f47b164a8fccc74205ed1772b9933e"
+        },
+        {
+          "online_steps": 81920,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 80.35676574707031,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "d8f25f980e9b5bc3fe6782b9eca4504c8ea97e2222f83e249889c840c060f121",
+          "checkpoint_sha256": "f6280d562fc59940a07dde05a211845f72d2410b8f39d7ec949ba7d07928c1b4"
+        },
+        {
+          "online_steps": 163840,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 80.17304229736328,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "caa2b43d303ab2de1005feb2d6b1d4813888606dddb245271092560042372410",
+          "checkpoint_sha256": "bbb7d79018f85c134c53ca1a45abda2edc6f49871e0bfc3cefe8fe09c125d904"
+        },
+        {
+          "online_steps": 245760,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 97.45777893066406,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "9a93a4b7c1b7728522b1eb39713bbead2038e44c8b369acb8ebfc04c8776be55",
+          "checkpoint_sha256": "9beb21f3ec1846b270ecb39aed4f7e9c0a891015ceb9b92512999a8c02f96ba7"
+        },
+        {
+          "online_steps": 327680,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 134.42384338378906,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "d0f015ea2baa296edba8fbeb3e4dfab776aaee8e62bfae3910a61e952084d07e",
+          "checkpoint_sha256": "86f79c9e3ae5f772773bc27266d424cd17c2303dd902c7c04e0264a02ba8ad41"
+        },
+        {
+          "online_steps": 409600,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 284.61553955078125,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "1b054608413aa7ae9695b47f6332a13f30ddfcae5549e01b29d2377a9eefc6e6",
+          "checkpoint_sha256": "cab21953f1cdcf4b8755e13f05283381c4bf7df7736bae7aae26e6b6fecf6eaa"
+        },
+        {
+          "online_steps": 491520,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 385.40118408203125,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "7a4aa72028e0eaa0fa6d388b9f676a0c4533236ade16d8f63c9f1905fed50a6d",
+          "checkpoint_sha256": "e64c277d4a46e049521026041ed0361be1fdb1962306ed3c9dc9c1c1be183a94"
+        },
+        {
+          "online_steps": 573440,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 493.77203369140625,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              9.785382270812988,
+              9.669715881347656,
+              9.719451904296875,
+              9.532498359680176,
+              9.795201301574707,
+              9.598077774047852,
+              9.667173385620117,
+              9.839612007141113,
+              9.743184089660645,
+              9.740890502929688,
+              9.955206871032715,
+              9.629314422607422,
+              9.576128005981445,
+              9.715587615966797,
+              9.793675422668457,
+              9.68096923828125
+            ]
+          },
+          "trajectory_sha256": "574ac201dde6a6f55b925b8fec3e6c255f13cab54c0cb1ebc1b0881bb60dfee2",
+          "checkpoint_sha256": "ff5c1ab73891ccce906a3b7628f95152d26ac1b75f6918a43809d3894f244768"
+        },
+        {
+          "online_steps": 655360,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 496.79498291015625,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              10.141568183898926,
+              10.095049858093262,
+              10.213647842407227,
+              10.250925064086914,
+              10.236435890197754,
+              10.272616386413574,
+              10.585912704467773,
+              10.389976501464844,
+              10.214489936828613,
+              10.345396995544434,
+              10.391458511352539,
+              10.21325397491455,
+              10.226004600524902,
+              10.458911895751953,
+              10.35498046875,
+              10.311150550842285
+            ]
+          },
+          "trajectory_sha256": "48436a9faf2ed49b0420d9d085defbdc1d67b5667b46d253de31e48481bef0e1",
+          "checkpoint_sha256": "13589af1b8924bdb6c5c86f70cd3728720bcebd4c4c9d23d5d9f884d807498d3"
+        }
+      ]
+    },
+    "archived_guided_gpu": {
+      "config_sha256": "c9a5b048a440f23780c9724449bdc5ae3a54d85b43dc2c1a6a426eb7611337b0",
+      "complete_budget": true,
+      "first_all_release_steps": 163840,
+      "points": [
+        {
+          "online_steps": 0,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 30.677871704101562,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "e824ce386c364b5d59c7f76a83752dff53069ad1879ce85fbed2e902ea1e1ff2",
+          "checkpoint_sha256": "d6943f8b3943b62e3362139d44e89b4e0e1f644e5a62dac51ab357da42c8d957"
+        },
+        {
+          "online_steps": 81920,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 33.97942352294922,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "98d83190b833751186d992cc042c47b32d025f5c43675b142da46d5b84d1c713",
+          "checkpoint_sha256": "50c4f5917c8cd151bba1f0c30eaad39feb983faec28801e96748556db74535cf"
+        },
+        {
+          "online_steps": 163840,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 1,
+          "mean_max_degrees": 524.7083740234375,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 16,
+            "reached_clearance_with_pair": 3,
+            "entered_valid_hold": 1,
+            "peak_post_release_lift_mm": [
+              105.28659057617188,
+              96.01388549804688,
+              145.5301055908203,
+              100.36505126953125,
+              123.64518737792969,
+              60.83890151977539,
+              107.56218719482422,
+              95.08207702636719,
+              99.59929656982422,
+              76.87026977539062,
+              99.4317855834961,
+              24.514259338378906,
+              158.8118438720703,
+              81.43578338623047,
+              72.39544677734375,
+              57.335166931152344
+            ]
+          },
+          "trajectory_sha256": "2da24f6fa04e2f1eb2a73911f22479aa48dd1fe94bee98b1cfd09605ca9fb866",
+          "checkpoint_sha256": "30b8f26bdc781e1458abcee3684fe1a5184c4711d504ef8c0f0a741937965dcd"
+        },
+        {
+          "online_steps": 245760,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 492.99151611328125,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              8.999611854553223,
+              8.861668586730957,
+              8.826709747314453,
+              8.883381843566895,
+              8.93134880065918,
+              8.967402458190918,
+              8.88855266571045,
+              8.827431678771973,
+              8.952181816101074,
+              8.857253074645996,
+              8.917272567749023,
+              8.892428398132324,
+              9.303584098815918,
+              9.221948623657227,
+              8.858299255371094,
+              9.30579948425293
+            ]
+          },
+          "trajectory_sha256": "5fed8a9016182bf8dac08f683fc89a4745d0cbca8897be4dff9729893a796520",
+          "checkpoint_sha256": "44d118a94f111410e46b975a59b6eb0358a9334b3af572c6d0c205cc88ed3fdb"
+        },
+        {
+          "online_steps": 327680,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 493.6519775390625,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              9.296090126037598,
+              9.380081176757812,
+              9.247237205505371,
+              9.065093994140625,
+              9.303434371948242,
+              9.308916091918945,
+              9.305436134338379,
+              9.22646427154541,
+              9.350830078125,
+              9.35530948638916,
+              9.295568466186523,
+              8.812786102294922,
+              9.306228637695312,
+              8.809969902038574,
+              9.360255241394043,
+              9.094606399536133
+            ]
+          },
+          "trajectory_sha256": "6f0539cfd6ee74f18c0f606cf5721df5536b09c2f390cc9fb6b2d67daf01ecc4",
+          "checkpoint_sha256": "64d654ee709f0090ac028bbdbb2338ea0da876e4e3eb0e3570311c0d376f1e67"
+        },
+        {
+          "online_steps": 409600,
+          "released": 1,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 483.40582275390625,
+          "trace_details": {
+            "cases": 16,
+            "released": 1,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              9.156432151794434,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "95db7dffc5317c30a09befc48dd0c30c6337044cce14bfe859010d014faf5dd0",
+          "checkpoint_sha256": "20a150361e9cc70ca79596e0e446d5d6fcf7f1b1955346c44cef09282ebb8606"
+        },
+        {
+          "online_steps": 491520,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 492.087646484375,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              9.111995697021484,
+              8.935029983520508,
+              8.984684944152832,
+              8.9566068649292,
+              8.972174644470215,
+              9.045631408691406,
+              8.910064697265625,
+              9.055475234985352,
+              9.495586395263672,
+              8.96391487121582,
+              9.030411720275879,
+              9.006582260131836,
+              9.050732612609863,
+              8.94577693939209,
+              9.50245475769043,
+              8.940604209899902
+            ]
+          },
+          "trajectory_sha256": "6198ba752c69697b9c95b0e3ac068633205a3e249f0bcb95379eb651c5679931",
+          "checkpoint_sha256": "e721d2f38ba82e85c3b1fcd932d21c9d3227824c2826ec7307d134da6bd8bd6e"
+        },
+        {
+          "online_steps": 573440,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 494.02545166015625,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              9.200366020202637,
+              9.340790748596191,
+              9.234620094299316,
+              9.445451736450195,
+              9.232047080993652,
+              9.694618225097656,
+              9.324809074401855,
+              9.421285629272461,
+              9.220820426940918,
+              9.492389678955078,
+              9.42096996307373,
+              9.422460556030273,
+              9.314420700073242,
+              9.281240463256836,
+              9.53839111328125,
+              9.317863464355469
+            ]
+          },
+          "trajectory_sha256": "7349aabda184ddbe0e7858ae1fc13c2bdb62bafc29c85b58a7627465cb81f7c8",
+          "checkpoint_sha256": "ebfd8c3779e9f869d8812ba00cce110664ea40792266a486513a4d7b914df233"
+        },
+        {
+          "online_steps": 655360,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 501.347412109375,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              9.61870288848877,
+              9.448616027832031,
+              9.57687759399414,
+              9.786707878112793,
+              9.754024505615234,
+              9.836499214172363,
+              9.826725006103516,
+              9.497515678405762,
+              9.639256477355957,
+              9.554722785949707,
+              9.524736404418945,
+              9.494475364685059,
+              9.658271789550781,
+              9.618402481079102,
+              9.836161613464355,
+              9.634779930114746
+            ]
+          },
+          "trajectory_sha256": "bfd3837cd1dc4d0736bdfd5bd498da1711ef68696c09cd3f667ee14116a6b8d2",
+          "checkpoint_sha256": "47dffcca0368c6afa34c48199a0fc60f6dacf521ba28600c51a5023d1f4d1aa4"
+        }
+      ]
+    },
+    "archived_pure_gpu": {
+      "config_sha256": "a5703fe61aed721e282e684270bd0fb717023a110a9a400f3f955a8e257b34a0",
+      "complete_budget": true,
+      "first_all_release_steps": 245760,
+      "points": [
+        {
+          "online_steps": 0,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 1.9895673990249634,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "a77466ebe4532ce9ca715567230e0d192e0fee5f6736c160fc9c9497464da6a9",
+          "checkpoint_sha256": "18a0e5662d07995c7ec3a118474bb86e32e15e3a13a34aff22f8a1cb595c8651"
+        },
+        {
+          "online_steps": 81920,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 55.615814208984375,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "5589a03eef54b2671bdcd60e195bd58c90e277b1a31e54edbcdf29d4808dd371",
+          "checkpoint_sha256": "752ec15f38dfa9b84be4e0f6c421daa9351c6bf8ed4cba1e36b496eaa6d100d0"
+        },
+        {
+          "online_steps": 163840,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 357.8017578125,
+          "trace_details": {
+            "cases": 16,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "77b08f859566e10cea4a7d550bb7c27cf61fcb9b4f9d7a01dfe77a151cd95a77",
+          "checkpoint_sha256": "3b2a00f2d8e46ce8e2961fce625c43d5f0a5be8b3bcc390083a16e8f60a501b3"
+        },
+        {
+          "online_steps": 245760,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 589.7186279296875,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 16,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              41.17871856689453,
+              41.14638137817383,
+              43.7316780090332,
+              39.63313293457031,
+              40.34961700439453,
+              40.021915435791016,
+              41.678504943847656,
+              40.01705551147461,
+              40.26927185058594,
+              39.495819091796875,
+              40.873321533203125,
+              39.656761169433594,
+              39.68236541748047,
+              39.9611701965332,
+              40.12141799926758,
+              42.3220329284668
+            ]
+          },
+          "trajectory_sha256": "7b90c580565888dc5b2c9a0ecd32d80b9cc4999c864e183b4e7e1bdcf8762293",
+          "checkpoint_sha256": "539b4d296b974c3bf7c493956fe7ce20d0c9160de7e968caa98ccc5024ab64ac"
+        },
+        {
+          "online_steps": 327680,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 519.6788330078125,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              15.867002487182617,
+              15.482569694519043,
+              15.067037582397461,
+              15.751750946044922,
+              15.073044776916504,
+              15.760978698730469,
+              14.34323787689209,
+              16.62908935546875,
+              14.464754104614258,
+              15.71724796295166,
+              14.532660484313965,
+              14.383797645568848,
+              16.380220413208008,
+              14.905790328979492,
+              16.142393112182617,
+              15.265816688537598
+            ]
+          },
+          "trajectory_sha256": "a9347f3d4953762df8a543973bbe18083c2f7cd38bac949c5f7cb9fd8a77a9ec",
+          "checkpoint_sha256": "9f14e538776af7b0ec42b83b282d5cf26fc9a0c981db276b9af7542994679e12"
+        },
+        {
+          "online_steps": 409600,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 565.8291015625,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 16,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              43.74931716918945,
+              47.41232681274414,
+              61.571041107177734,
+              44.3303337097168,
+              59.41444396972656,
+              54.93862533569336,
+              56.66828536987305,
+              57.43863296508789,
+              45.74766540527344,
+              42.53196716308594,
+              63.3604736328125,
+              45.65095520019531,
+              45.74433898925781,
+              42.42966079711914,
+              50.914878845214844,
+              47.57300567626953
+            ]
+          },
+          "trajectory_sha256": "47c77bea19d81a339e37d56c2cb2963d923bd57fbd5a1b4e9140f9356c50b396",
+          "checkpoint_sha256": "cfa9f9032831d02fe9bcbcb3d23eeae80f263b6dcde202c4eb76f6d64b1297e7"
+        },
+        {
+          "online_steps": 491520,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 575.438232421875,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 16,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              45.81943130493164,
+              46.34197235107422,
+              45.37986373901367,
+              44.17533493041992,
+              44.18943405151367,
+              42.630821228027344,
+              44.96578598022461,
+              58.58335494995117,
+              44.983985900878906,
+              44.098785400390625,
+              47.593101501464844,
+              58.50790786743164,
+              43.036006927490234,
+              44.4976692199707,
+              42.16155242919922,
+              58.890869140625
+            ]
+          },
+          "trajectory_sha256": "c87e173f968f082635e9170682f4805f5e256d0604ccfceca2bea57bd833a021",
+          "checkpoint_sha256": "a16b6bfa8849ec800d1f069b7c9d73bd38ab994a1de738d83501a24afc92b106"
+        },
+        {
+          "online_steps": 573440,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 574.1975708007812,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 12,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              52.31777572631836,
+              42.052913665771484,
+              57.76316833496094,
+              56.36721420288086,
+              54.2048454284668,
+              9.227228164672852,
+              13.868171691894531,
+              52.63141632080078,
+              51.751800537109375,
+              51.315513610839844,
+              55.908512115478516,
+              14.17198371887207,
+              56.392276763916016,
+              10.073989868164062,
+              51.88494873046875,
+              54.720252990722656
+            ]
+          },
+          "trajectory_sha256": "c144719c81a0b653c77594491678a1b89fb94c04c07e6c13aa71225ddfa08b31",
+          "checkpoint_sha256": "645109f76a47deac088c38e5e4e2660d93e4ef764da7ba5d6747e750ef0f8e69"
+        },
+        {
+          "online_steps": 655360,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 740.168701171875,
+          "trace_details": {
+            "cases": 16,
+            "released": 16,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              10.560992240905762,
+              12.047369956970215,
+              10.124763488769531,
+              10.071893692016602,
+              10.453311920166016,
+              12.6868896484375,
+              10.016186714172363,
+              10.671960830688477,
+              9.12841510772705,
+              9.79521369934082,
+              11.142494201660156,
+              11.198846817016602,
+              9.802589416503906,
+              10.875018119812012,
+              10.451861381530762,
+              8.434609413146973
+            ]
+          },
+          "trajectory_sha256": "f284204357d5f6286147575e31832d0c8379317f27b4f4e4ae40f5cc204d4b5a",
+          "checkpoint_sha256": "1e622a2ec089e3eb54e152ab932b7925d1300581221207281df94b237a7c5863"
+        }
+      ]
+    },
+    "recovery_R1_cpu": {
+      "config_sha256": "1cbbd95e5c2326f98d3b8332f9f535a72c3b169704ebc54451df11bc1d38d1d2",
+      "complete_budget": true,
+      "first_all_release_steps": 409600,
+      "points": [
+        {
+          "online_steps": 0,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 256.3423767089844,
+          "trace_details": {
+            "cases": 2,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "53a51e867d0f2d2e96adb5abf6b13cce805a45bacac94dec37e393af1fea37b2",
+          "checkpoint_sha256": "d6dee1f8180809e1e56edf47b844e2f6a0412ec8617a0110eeddc2b462a43809",
+          "episodes_sha256": "7852161ee7df06192d9313a038b0633e7f716d5aa38c1fe83cda14a574a39861"
+        },
+        {
+          "online_steps": 81920,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 117.3414535522461,
+          "trace_details": {
+            "cases": 2,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "669e6d5cd6cb79090d459eddc38b79b5e6fb62ac619ad7624bea1bf939cc2232",
+          "checkpoint_sha256": "d8fe09b0682d14f26abb7e80f09cc93a381bee0f28fb53eec5f8ea6b6830c198",
+          "episodes_sha256": "7852161ee7df06192d9313a038b0633e7f716d5aa38c1fe83cda14a574a39861"
+        },
+        {
+          "online_steps": 163840,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 391.0390625,
+          "trace_details": {
+            "cases": 2,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "90b145bf7358ef96d5be310221349802158e4bced10a4029316973e9f554bab4",
+          "checkpoint_sha256": "130f6d285cdcbef6d47ce1ec3787d09c08dda5fda9a12e917885cdb9e6aa7110",
+          "episodes_sha256": "7852161ee7df06192d9313a038b0633e7f716d5aa38c1fe83cda14a574a39861"
+        },
+        {
+          "online_steps": 245760,
+          "released": 0,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 317.718017578125,
+          "trace_details": {
+            "cases": 2,
+            "released": 0,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              null
+            ]
+          },
+          "trajectory_sha256": "7a56662673c2a3cb8f19def7ebc1074c3fc977e4e411f9c0c1bfe737fc7eae8c",
+          "checkpoint_sha256": "6d9790778ab857edd8cdda03517e7e00fe85d7e467ef9e9824e802125d8d2307",
+          "episodes_sha256": "7852161ee7df06192d9313a038b0633e7f716d5aa38c1fe83cda14a574a39861"
+        },
+        {
+          "online_steps": 327680,
+          "released": 5,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 474.49322509765625,
+          "trace_details": {
+            "cases": 2,
+            "released": 1,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              null,
+              8.881932258605957
+            ]
+          },
+          "trajectory_sha256": "018343bf4be566ff89c4b92787a5bf49e7220dfc216be01f68643e219491b539",
+          "checkpoint_sha256": "99b4715146aa37ce8f234a46625ccb009df7ba7a27c3d6de09029f799ef6c039",
+          "episodes_sha256": "7ed5356449244c0b173315f5fbd589d94a0e40c2d4c91fe30597f5e3101a64f1"
+        },
+        {
+          "online_steps": 409600,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 493.31732177734375,
+          "trace_details": {
+            "cases": 2,
+            "released": 2,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              9.17625904083252,
+              8.926091194152832
+            ]
+          },
+          "trajectory_sha256": "15295229d49f82ffe0f52dc6ce33ccc450b9ab251eefa38011adeb4c382f396e",
+          "checkpoint_sha256": "1b3b29792553f7762dffe2fda40b61f9d4b94ad6d12ea5153f81fc342f9d5812",
+          "episodes_sha256": "3820bf86f32723a546c1be3ecb22147a4ec38889ffa8075c711922e5191528f7"
+        },
+        {
+          "online_steps": 491520,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 494.64654541015625,
+          "trace_details": {
+            "cases": 2,
+            "released": 2,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              8.88532543182373,
+              8.839974403381348
+            ]
+          },
+          "trajectory_sha256": "024c6b60d6a5a268fd3bfa7ba74099d3cc6fe32c49631bca8e35178329e84735",
+          "checkpoint_sha256": "5effbce9bc59ccc18c7fa6fd8234a2494ed029700f19121917904ef107d38923",
+          "episodes_sha256": "3820bf86f32723a546c1be3ecb22147a4ec38889ffa8075c711922e5191528f7"
+        },
+        {
+          "online_steps": 573440,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 0,
+          "mean_max_degrees": 494.13238525390625,
+          "trace_details": {
+            "cases": 2,
+            "released": 2,
+            "reached_clearance": 0,
+            "reached_clearance_with_pair": 0,
+            "entered_valid_hold": 0,
+            "peak_post_release_lift_mm": [
+              8.908540725708008,
+              8.896690368652344
+            ]
+          },
+          "trajectory_sha256": "88a9de2d0efead4c6da3930c18056cfa0d39bab09cbc2112e62ead549ea82458",
+          "checkpoint_sha256": "dbae4516330658ea5e0de02f76391e703b5f234a7660b4a3981df04d143212e3",
+          "episodes_sha256": "3820bf86f32723a546c1be3ecb22147a4ec38889ffa8075c711922e5191528f7"
+        },
+        {
+          "online_steps": 655360,
+          "released": 16,
+          "complete_success": 0,
+          "any_valid_hold": 7,
+          "mean_max_degrees": 502.52166748046875,
+          "trace_details": {
+            "cases": 2,
+            "released": 2,
+            "reached_clearance": 2,
+            "reached_clearance_with_pair": 2,
+            "entered_valid_hold": 1,
+            "peak_post_release_lift_mm": [
+              37.20247268676758,
+              32.11134719848633
+            ]
+          },
+          "trajectory_sha256": "4e801f102f7c20e2afe9b02c040d9b70e7f166599d24466cf06056534c6b8433",
+          "checkpoint_sha256": "d05116afab5b73707a1c866c39f722bcdbd971c1c010f7e708b6565047fe68e5",
+          "episodes_sha256": "7207cff1af15492937cf58b88846159d88081bd8ffbfd0b20d0765ab1f067644"
+        }
+      ]
+    }
+  }
+}

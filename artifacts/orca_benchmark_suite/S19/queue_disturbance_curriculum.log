@@ -1,0 +1,228 @@
+2026-11-22T22:15:23+08:00 waiting for current S19 physics batches
+2026-11-23T00:31:51+08:00 waiting for current S19 physics batches
+2026-11-23T03:24:58+08:00 waiting for S16 training memory
+2026-11-23T04:15:29+08:00 START S16_R1_same_budget
+recovery Curriculum S16_C02_near_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Curriculum S16_C07_transfer_open_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C04_open_control_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+2026-11-23T05:24:02+08:00 DONE S16_R1_same_budget
+2026-11-23T05:24:02+08:00 waiting for S16 training memory
+2026-11-23T06:39:33+08:00 START S16_control_ppo
+ppo Curriculum S16_C02_near_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Curriculum S16_C07_transfer_open_s170101 61440 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C04_open_control_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+2026-11-23T07:48:31+08:00 DONE S16_control_ppo
+2026-11-23T07:48:31+08:00 waiting for S16 training memory
+2026-11-27T01:12:01+08:00 waiting for S16 training memory
+2026-11-27T03:34:42+08:00 START S16_R1_same_budget
+recovery Curriculum S16_C02_near_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Curriculum S16_C07_transfer_open_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C04_open_control_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+2026-11-27T03:34:42+08:00 DONE S16_R1_same_budget
+2026-11-27T03:34:42+08:00 waiting for S16 training memory
+2026-11-27T03:34:42+08:00 START S16_control_ppo
+ppo Curriculum S16_C02_near_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Curriculum S16_C07_transfer_open_s170101 61440 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C04_open_control_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+2026-11-27T03:34:42+08:00 DONE S16_control_ppo
+2026-11-27T03:34:42+08:00 waiting for S16 training memory
+2026-11-27T03:34:42+08:00 START S16_control_residual
+residual Curriculum S16_C02_near_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Curriculum S16_C07_transfer_open_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Open-start control S16_C04_open_control_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+2026-11-27T05:03:01+08:00 DONE S16_control_residual
+2026-11-27T05:03:01+08:00 waiting for current S19 physics batches
+2026-11-27T05:03:01+08:00 START S15_train_recovery_r1
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:01+08:00 FAILED S15_train_recovery_r1
+2026-11-27T05:03:01+08:00 START S15_train_nominal_r1
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_nominal_r1
+2026-11-27T05:03:02+08:00 START S15_train_residual_r1
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_residual_r1
+2026-11-27T05:03:02+08:00 START S15_train_guided_r1
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_guided_r1
+2026-11-27T05:03:02+08:00 START S15_train_ppo_r1
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_ppo_r1
+2026-11-27T05:03:02+08:00 START S15_train_recovery_r2
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_recovery_r2
+2026-11-27T05:03:02+08:00 START S15_train_nominal_r2
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_nominal_r2
+2026-11-27T05:03:02+08:00 START S15_train_residual_r2
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_residual_r2
+2026-11-27T05:03:02+08:00 START S15_train_guided_r2
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_guided_r2
+2026-11-27T05:03:02+08:00 START S15_train_ppo_r2
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_ppo_r2
+2026-11-27T05:03:02+08:00 START S15_train_recovery_r3
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_recovery_r3
+2026-11-27T05:03:02+08:00 START S15_train_nominal_r3
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_nominal_r3
+2026-11-27T05:03:02+08:00 START S15_train_residual_r3
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_residual_r3
+2026-11-27T05:03:02+08:00 START S15_train_guided_r3
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_guided_r3
+2026-11-27T05:03:02+08:00 START S15_train_ppo_r3
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 70, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s19_s15_matrix.py", line 63, in main
+    protocol = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:02+08:00 FAILED S15_train_ppo_r3
+2026-11-27T05:03:02+08:00 START S15_freeze_all
+Traceback (most recent call last):
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/evaluate_s19_s15.py", line 206, in <module>
+    main()
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/evaluate_s19_s15.py", line 161, in main
+    archive, history_lock = locked_evaluation()
+                            ^^^^^^^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/evaluate_s15_registered.py", line 46, in locked_evaluation
+    manifest = load_frozen()
+               ^^^^^^^^^^^^^
+  File "/home/ll/SRTP/DEXMV-PPO/scripts/run_s15_registered.py", line 93, in load_frozen
+    raise ValueError("Frozen input/source changed: "+name)
+ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
+2026-11-27T05:03:06+08:00 FAILED S15_freeze_all

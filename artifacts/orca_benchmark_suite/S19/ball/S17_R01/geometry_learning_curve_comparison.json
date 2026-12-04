@@ -1,0 +1,267 @@
+{
+  "complete": true,
+  "case_ids": [
+    176000,
+    176001,
+    176002,
+    176003,
+    176004,
+    176005,
+    176006,
+    176007,
+    176008,
+    176009,
+    176010,
+    176011,
+    176012,
+    176013,
+    176014,
+    176015,
+    176016,
+    176017,
+    176018,
+    176019,
+    176020,
+    176021,
+    176022,
+    176023,
+    176024,
+    176025,
+    176026,
+    176027,
+    176028,
+    176029,
+    176030,
+    176031,
+    176032,
+    176033,
+    176034,
+    176035,
+    176036,
+    176037,
+    176038,
+    176039,
+    176040,
+    176041,
+    176042,
+    176043,
+    176044,
+    176045,
+    176046,
+    176047,
+    176048,
+    176049,
+    176050,
+    176051,
+    176052,
+    176053,
+    176054,
+    176055,
+    176056,
+    176057,
+    176058,
+    176059,
+    176060,
+    176061,
+    176062,
+    176063
+  ],
+  "checkpoints": {
+    "0": {
+      "original": {
+        "direct": 0,
+        "course": 0,
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "recovery": {
+        "direct": 59,
+        "course": 59,
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      },
+      "recovery_minus_original_curriculum_effect": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 0,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.0
+        ]
+      }
+    },
+    "72": {
+      "original": {
+        "direct": 15,
+        "course": 14,
+        "cases": 64,
+        "net_difference": -0.015625,
+        "gained": 0,
+        "lost": 1,
+        "case_bootstrap_95": [
+          -0.046875,
+          0.0
+        ]
+      },
+      "recovery": {
+        "direct": 60,
+        "course": 62,
+        "cases": 64,
+        "net_difference": 0.03125,
+        "gained": 2,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.078125
+        ]
+      },
+      "recovery_minus_original_curriculum_effect": {
+        "cases": 64,
+        "net_difference": 0.046875,
+        "gained": 3,
+        "lost": 0,
+        "case_bootstrap_95": [
+          0.0,
+          0.109375
+        ]
+      }
+    },
+    "144": {
+      "original": {
+        "direct": 63,
+        "course": 61,
+        "cases": 64,
+        "net_difference": -0.03125,
+        "gained": 0,
+        "lost": 2,
+        "case_bootstrap_95": [
+          -0.078125,
+          0.0
+        ]
+      },
+      "recovery": {
+        "direct": 60,
+        "course": 62,
+        "cases": 64,
+        "net_difference": 0.03125,
+        "gained": 3,
+        "lost": 1,
+        "case_bootstrap_95": [
+          -0.03125,
+          0.09375
+        ]
+      },
+      "recovery_minus_original_curriculum_effect": {
+        "cases": 64,
+        "net_difference": 0.0625,
+        "gained": 5,
+        "lost": 1,
+        "case_bootstrap_95": [
+          0.0,
+          0.140625
+        ]
+      }
+    },
+    "216": {
+      "original": {
+        "direct": 58,
+        "course": 59,
+        "cases": 64,
+        "net_difference": 0.015625,
+        "gained": 5,
+        "lost": 4,
+        "case_bootstrap_95": [
+          -0.078125,
+          0.109375
+        ]
+      },
+      "recovery": {
+        "direct": 56,
+        "course": 60,
+        "cases": 64,
+        "net_difference": 0.0625,
+        "gained": 6,
+        "lost": 2,
+        "case_bootstrap_95": [
+          -0.015625,
+          0.15625
+        ]
+      },
+      "recovery_minus_original_curriculum_effect": {
+        "cases": 64,
+        "net_difference": 0.046875,
+        "gained": 8,
+        "lost": 5,
+        "case_bootstrap_95": [
+          -0.0625,
+          0.15625
+        ]
+      }
+    },
+    "288": {
+      "original": {
+        "direct": 60,
+        "course": 60,
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 2,
+        "lost": 2,
+        "case_bootstrap_95": [
+          -0.0625,
+          0.0625
+        ]
+      },
+      "recovery": {
+        "direct": 59,
+        "course": 59,
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 2,
+        "lost": 2,
+        "case_bootstrap_95": [
+          -0.0625,
+          0.0625
+        ]
+      },
+      "recovery_minus_original_curriculum_effect": {
+        "cases": 64,
+        "net_difference": 0.0,
+        "gained": 4,
+        "lost": 4,
+        "case_bootstrap_95": [
+          -0.078125,
+          0.09375
+        ]
+      }
+    }
+  },
+  "training_comparison": {
+    "original": {
+      "course_minus_direct_auc": -0.0078125,
+      "confirmation_rollouts": {
+        "direct": 216,
+        "course": 216
+      }
+    },
+    "recovery": {
+      "course_minus_direct_auc": 0.03125,
+      "confirmation_rollouts": {
+        "direct": 72,
+        "course": 72
+      }
+    }
+  }
+}

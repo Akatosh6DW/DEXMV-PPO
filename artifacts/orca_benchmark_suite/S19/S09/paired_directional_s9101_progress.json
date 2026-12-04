@@ -1,0 +1,3858 @@
+{
+  "task": "S09",
+  "criterion": "success30",
+  "archived_protocol_sha256": "90efff4b203bd8c461a30e13f44bebfc89e7b3fafd787ddf0684706883fd26de",
+  "steps": [
+    0,
+    40960,
+    81920,
+    122880,
+    163840
+  ],
+  "threshold": 0.75,
+  "arms": {
+    "recovery_s9101": {
+      "training_seed": 9101,
+      "model_sha256": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": null,
+      "mapped_reference_sha256": "b4bdb70cc40037b9e54fb3f2d08e955bd2b72acbd8578aff25b36533afc6ff87",
+      "training_backend": "cpu",
+      "evaluation_backend": "cpu"
+    },
+    "residual_s9101": {
+      "training_seed": 9101,
+      "model_sha256": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": null,
+      "mapped_reference_sha256": null,
+      "training_backend": "gpu",
+      "evaluation_backend": "cpu"
+    },
+    "ppo_s9101": {
+      "training_seed": 9101,
+      "model_sha256": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": null,
+      "mapped_reference_sha256": null,
+      "training_backend": "gpu",
+      "evaluation_backend": "cpu"
+    },
+    "guided_s9101": {
+      "training_seed": 9101,
+      "model_sha256": "511437a672dc5dbd19f78742a0dc4db7614c5803336c5ce7de9f0b2b18aa114a",
+      "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+      "selection_sha256": null,
+      "mapped_reference_sha256": null,
+      "training_backend": "gpu",
+      "evaluation_backend": "cpu"
+    }
+  },
+  "strata": {
+    "web": {
+      "cases": 32,
+      "curves": {
+        "recovery_s9101": {
+          "points": {
+            "0": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4561c4cb4242de137102d51283330daad9e71bddc3c8e77f05a933172ea7b771",
+              "checkpoint_sha256": "de16274a9fc86dad8335c1b116a2556603b19ac8e29953f330dae24734fa980c",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "40960": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "7fb27fc8d1066e984b34b1c3e5a747d3d78e5a243c08923831197d9ce8fe027b",
+              "checkpoint_sha256": "7fc1b570575d1e274d866f42784d9a10488eb4358947eb958e00cc8194621526",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.005813003983348608,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "81920": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "e273eee03a6f2b20b4018519239c0b448fa7108c8cf9610cf883ea93edff6770",
+              "checkpoint_sha256": "b76540efea6855d7650472f4de27e2fe3d6e3cf3fa72c37450efac9b9dea3c5f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.011012340895831585,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "122880": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "fbf98be33e8a75b46387a40fcb0f445d7cd6f6fe272444fb632db4e9f10dcd91",
+              "checkpoint_sha256": "322f161553d5f41b6a9dc5afdf3bad170b0ad0e8122ca87eef3eff97f47c790b",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.013795610517263412,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "163840": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4efa6a57939192de2fce6d5c7b3b907b8b05e9707e823b91e7c6468ecf47f855",
+              "checkpoint_sha256": "417bd39582ae3f4fd12059c36d4ba1594356172528760637e698bac57b89415e",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.01795238070189953,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 1.0,
+            "last": 1.0,
+            "max": 1.0,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 1.0,
+            "threshold_confirmed_at": 40960
+          }
+        },
+        "residual_s9101": {
+          "points": {
+            "0": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "ce3ce5e08d7c5f8158d8b92fb179c9ecfb99580e8e3da109f243c2cec5b08a3b",
+              "checkpoint_sha256": "c9032763e139f0b00119d4ef8d96b2c31072dcdb97976526554b57a325c36c47",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "40960": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "e0a8a36dcdb0f36583ca2235d4c2cfe46be834d0e70bf82db1c5cca5d23247e2",
+              "checkpoint_sha256": "98e2594e8c00b3cd15e6b83fcdbc3570c533dde53e36e80a9b65bb4ea0f91703",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.006107258144766092,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "81920": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "7275f71e13c279581c3536fc7de5d4297327e0f5cb7e3978d6e53b908c4fe51f",
+              "checkpoint_sha256": "cace7e7ae1a2e68abb67971ede4b69ce38dbab2aa8988cfed1921de5d071c17f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.010610571131110191,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "122880": {
+              "success30": 31,
+              "cases": 32,
+              "mean_hold_sec": 35.94218750298023,
+              "forbidden_count": 0,
+              "evaluation_sha256": "e01e75f65c622287839efcfc2c2529eeab7caf6666b0eb64a2cc407ce8845081",
+              "checkpoint_sha256": "b3a2711b724fcb15477680578550909630aac9a6d944cc755f61dc8ee48516d3",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 1,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.012438137084245682,
+                "failed_duration_sec": [
+                  11.4,
+                  11.4
+                ],
+                "succeeded15": 31
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 31,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "163840": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "2a8fe94bba4a3a8408399aa7f34c5726fa8e215984e2a731b1248a0dfed6954d",
+              "checkpoint_sha256": "62fdf3ec6c9b439c11c837c4df2e680003fb2c4e8c46048e16e116050e4e043f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.017825104296207428,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 1.0,
+            "last": 1.0,
+            "max": 1.0,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 0.9921875,
+            "threshold_confirmed_at": 40960
+          }
+        },
+        "ppo_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "e7fada29ec2cb0fb511b5eb726cc8a6877b4dbf50672c1be98a89be0873e8991",
+              "checkpoint_sha256": "680a48ab68018dfd76d1357a97aa8ba47a2760a0ea67b979eaa13ec987055842",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.1500000000000004
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "7f34769ffa6fb441bdcb9f91b19f81543f0bd8e900ee09e716941c925011cc6f",
+              "checkpoint_sha256": "125d6665e79fe92220c140443895b14846171a567377ff5cf17d742443cee149",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.1500000000000004
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "9185fa5f544ab00831aff05968e9e6700d9ea7a4795ed2b4e4b357ad244c172f",
+              "checkpoint_sha256": "f8226d530f2d65990939cccf873398e1422aefe56dea5eb024b3b6f1afe34d3f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.1500000000000004
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "ab7520fdc1d35083bd8d187baa7a3ac0cbf6bb414ac4cfc8a27e1622bf80a8c4",
+              "checkpoint_sha256": "9538832796dfb82c9a9ff811d7963119d05d86ddba08dd2ceb4f6686ef6aed2b",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  5.25
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "163840": {
+              "success30": 1,
+              "cases": 32,
+              "mean_hold_sec": 9.70156270917505,
+              "forbidden_count": 0,
+              "evaluation_sha256": "2ee3dcfc2b65d59645fbc09b90044276f2a4edb7b311d5481ec49c2ee6bea69c",
+              "checkpoint_sha256": "776f3adbf105b55becf661e57b4774706e635142cd412712076a35d8568866c4",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 21,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  8.05,
+                  40.0
+                ],
+                "succeeded15": 4
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 1,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.03125,
+            "max": 0.03125,
+            "best_step": 163840,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.00390625,
+            "threshold_confirmed_at": null
+          }
+        },
+        "guided_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 1.4375000481959432,
+              "forbidden_count": 0,
+              "evaluation_sha256": "fd08d07b042e0a64d4dbc2bfe1a176d5f64065e6cbfeaa5120e38034dff7ec14",
+              "checkpoint_sha256": "7bddc1ece2175390e84e0dbda30bfa663e0415b8183041e93f3b6b1e30291773",
+              "failure_diagnostics": {
+                "zero_hold": 3,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.2,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 3
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 1.6390625545755029,
+              "forbidden_count": 1,
+              "evaluation_sha256": "30e5d09fed91af785f38c03c00e0874a4f75d77c821b39fd1ce9b3a5bf66e9f4",
+              "checkpoint_sha256": "5a4ed0e4e43309390e03e82dcc898baecfbc5bb95c66b1fdbc696454e5915c1a",
+              "failure_diagnostics": {
+                "zero_hold": 20,
+                "invalid_final": 32,
+                "forbidden": 1,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 20
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "fa212f0e20695992afdeb2ea7a5855fa88362eb7437889f6fb139b1c62dd8bbf",
+              "checkpoint_sha256": "961da450579cf462ac919d047f55e9bf9a327b47a172a436c9a9885c9205513f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.75,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 3,
+              "cases": 32,
+              "mean_hold_sec": 6.071874991059303,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8b7e1d138e5e92cf3dcec8f7bec32312131222a8c7661632ff68b9eb7a11d738",
+              "checkpoint_sha256": "3ae04a2fab725b9a8bc04e66603ec0eaa5a694b6b88685c74d47c8dd47befedb",
+              "failure_diagnostics": {
+                "zero_hold": 25,
+                "invalid_final": 26,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.75,
+                  40.0
+                ],
+                "succeeded15": 3
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 3,
+                  "zero_hold": 25
+                }
+              }
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c7412f0645937eb06eeb8a34e6bcb8bce9eec85b3ac524f985be5af4f02b0171",
+              "checkpoint_sha256": "01e184252828ceb247677faeca4cfcca7702e7feb219fa3abcfd7b3e9c3f241a",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.6000000000000001,
+                  4.2
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.0,
+            "max": 0.09375,
+            "best_step": 122880,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0234375,
+            "threshold_confirmed_at": null
+          }
+        }
+      },
+      "mapped_vs_controls": {
+        "residual_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.03125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.09375
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "ppo_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.96875,
+            "gained": 31,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.90625,
+              1.0
+            ]
+          }
+        },
+        "guided_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.90625,
+            "gained": 29,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.78125,
+              1.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "learning_curve_contrasts": {
+        "residual_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.0078125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0234375
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0078125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0234375
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "ppo_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.99609375,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.98828125,
+              1.0
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.00390625,
+            "gained": 0,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.01171875,
+              0.0
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": -0.03125,
+            "gained": 0,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.09375,
+              0.0
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "guided_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.9765625,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9453125,
+              1.0
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.0234375,
+            "gained": 0,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.0546875,
+              0.0
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        }
+      }
+    },
+    "x": {
+      "cases": 32,
+      "curves": {
+        "recovery_s9101": {
+          "points": {
+            "0": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "357c5c5093b41ad44a89ed970dd6e216f568c2d47a84a9fbe8679fb7b80ecc7d",
+              "checkpoint_sha256": "de16274a9fc86dad8335c1b116a2556603b19ac8e29953f330dae24734fa980c",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "40960": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "5f877092a0710f8bf986f5ff3a2b4b62f22f7487770b20f57051a8ebf914c8cb",
+              "checkpoint_sha256": "7fc1b570575d1e274d866f42784d9a10488eb4358947eb958e00cc8194621526",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.005871098954230547,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "81920": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "41dc2a22bd14323756edc8c738a29d10a12024fd6dc4349b1ecce74a15a809a5",
+              "checkpoint_sha256": "b76540efea6855d7650472f4de27e2fe3d6e3cf3fa72c37450efac9b9dea3c5f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.011021734215319157,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "122880": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4c9f5ebb0dced9b817bf4123fa479df59418892e9ed131607e29ab91921659b2",
+              "checkpoint_sha256": "322f161553d5f41b6a9dc5afdf3bad170b0ad0e8122ca87eef3eff97f47c790b",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.013865308836102486,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "163840": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "eae5e598f9a9d6c28d1a860d2b20f5191bc8b5491e850be006d9370c1969ebf7",
+              "checkpoint_sha256": "417bd39582ae3f4fd12059c36d4ba1594356172528760637e698bac57b89415e",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.018019279465079308,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 1.0,
+            "last": 1.0,
+            "max": 1.0,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 1.0,
+            "threshold_confirmed_at": 40960
+          }
+        },
+        "residual_s9101": {
+          "points": {
+            "0": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "31e365c56aa862a3b6dc1cfa6819a53c065c448d88b70a69e15d0a073354a44e",
+              "checkpoint_sha256": "c9032763e139f0b00119d4ef8d96b2c31072dcdb97976526554b57a325c36c47",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "40960": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c1f3e505069fc6bdf07a0b3ec7281379de096d5c8808e37c0efc9619feaa47fe",
+              "checkpoint_sha256": "98e2594e8c00b3cd15e6b83fcdbc3570c533dde53e36e80a9b65bb4ea0f91703",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.006149161607027054,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "81920": {
+              "success30": 32,
+              "cases": 32,
+              "mean_hold_sec": 37.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c51b88825aacc4dc8e947f5224efeab6956632a492f92d75ace0e299b970935b",
+              "checkpoint_sha256": "cace7e7ae1a2e68abb67971ede4b69ce38dbab2aa8988cfed1921de5d071c17f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 0,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.010782180353999138,
+                "failed_duration_sec": null,
+                "succeeded15": 32
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 32,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "122880": {
+              "success30": 31,
+              "cases": 32,
+              "mean_hold_sec": 36.03125,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4f2beb547edf954aa7eb6970467e027e6e37666868d1249ca543ab751f933acd",
+              "checkpoint_sha256": "b3a2711b724fcb15477680578550909630aac9a6d944cc755f61dc8ee48516d3",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 1,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.012539555318653584,
+                "failed_duration_sec": [
+                  15.5,
+                  15.5
+                ],
+                "succeeded15": 31
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 31,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "163840": {
+              "success30": 31,
+              "cases": 32,
+              "mean_hold_sec": 35.91718750447035,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c8d0d63b026b210ba1de4462ba6ed3aa2346fb01369a1debe180672597508306",
+              "checkpoint_sha256": "62fdf3ec6c9b439c11c837c4df2e680003fb2c4e8c46048e16e116050e4e043f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 1,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.01795940101146698,
+                "failed_duration_sec": [
+                  5.550000000000001,
+                  5.550000000000001
+                ],
+                "succeeded15": 31
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 31,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 1.0,
+            "last": 0.96875,
+            "max": 1.0,
+            "best_step": 0,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 0.98828125,
+            "threshold_confirmed_at": 40960
+          }
+        },
+        "ppo_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "af49af81659684ccef815e15b9dca94c1571317212363393722adef992be701b",
+              "checkpoint_sha256": "680a48ab68018dfd76d1357a97aa8ba47a2760a0ea67b979eaa13ec987055842",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.1500000000000004
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8bf4b1a158c6aaf4c23449beaf4b8a4c45f32a657c0d5824746dd8412b5f9ed0",
+              "checkpoint_sha256": "125d6665e79fe92220c140443895b14846171a567377ff5cf17d742443cee149",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.1500000000000004
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "e8ac1d8621cdc62979a67ce9238359a63328de1d288c7ea93f3c784df984ea6c",
+              "checkpoint_sha256": "f8226d530f2d65990939cccf873398e1422aefe56dea5eb024b3b6f1afe34d3f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.95
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "665a2337edb7ffa94054658d86922bc510d9731047110c64b6aa30a5b26d56de",
+              "checkpoint_sha256": "9538832796dfb82c9a9ff811d7963119d05d86ddba08dd2ceb4f6686ef6aed2b",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1,
+                  7.25
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "163840": {
+              "success30": 10,
+              "cases": 32,
+              "mean_hold_sec": 18.42968778219074,
+              "forbidden_count": 0,
+              "evaluation_sha256": "5efcff2dba5129ac4b7a87a203b636e6690f25d50215efab736c47530927b1d6",
+              "checkpoint_sha256": "776f3adbf105b55becf661e57b4774706e635142cd412712076a35d8568866c4",
+              "failure_diagnostics": {
+                "zero_hold": 1,
+                "invalid_final": 17,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.2,
+                  40.0
+                ],
+                "succeeded15": 12
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 10,
+                  "zero_hold": 1
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.3125,
+            "max": 0.3125,
+            "best_step": 163840,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0390625,
+            "threshold_confirmed_at": null
+          }
+        },
+        "guided_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.5390625639120117,
+              "forbidden_count": 0,
+              "evaluation_sha256": "a214ff34c479d1a4e7bf13f403f73855c30366e887967dd94da4ccec6a27968f",
+              "checkpoint_sha256": "7bddc1ece2175390e84e0dbda30bfa663e0415b8183041e93f3b6b1e30291773",
+              "failure_diagnostics": {
+                "zero_hold": 7,
+                "invalid_final": 31,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 7
+                }
+              }
+            },
+            "40960": {
+              "success30": 1,
+              "cases": 32,
+              "mean_hold_sec": 1.6828125005122274,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c4c153b0e236095609781872c30e5a76da18c095bfd04a23da9b364b1f057395",
+              "checkpoint_sha256": "5a4ed0e4e43309390e03e82dcc898baecfbc5bb95c66b1fdbc696454e5915c1a",
+              "failure_diagnostics": {
+                "zero_hold": 16,
+                "invalid_final": 31,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  2.6500000000000004,
+                  40.0
+                ],
+                "succeeded15": 1
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 1,
+                  "zero_hold": 16
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "74394358d5f2e81b0b4514e04ddd5849b32c80b67ef90f2279f25f9498f41a4f",
+              "checkpoint_sha256": "961da450579cf462ac919d047f55e9bf9a327b47a172a436c9a9885c9205513f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.8500000000000001,
+                  10.8
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 2,
+              "cases": 32,
+              "mean_hold_sec": 10.882812750525773,
+              "forbidden_count": 0,
+              "evaluation_sha256": "0173dcef05cf58efcc2db014356a0f8d7e60e9078aa4d4502d760992568242aa",
+              "checkpoint_sha256": "3ae04a2fab725b9a8bc04e66603ec0eaa5a694b6b88685c74d47c8dd47befedb",
+              "failure_diagnostics": {
+                "zero_hold": 20,
+                "invalid_final": 22,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 2
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 2,
+                  "zero_hold": 20
+                }
+              }
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "1284301bdb16c4bf8fd3b1ecc7363c95d5c0fd48b044ed0760ee17fb3940e9f2",
+              "checkpoint_sha256": "01e184252828ceb247677faeca4cfcca7702e7feb219fa3abcfd7b3e9c3f241a",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.8,
+                  3.45
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.0,
+            "max": 0.0625,
+            "best_step": 122880,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0234375,
+            "threshold_confirmed_at": null
+          }
+        }
+      },
+      "mapped_vs_controls": {
+        "residual_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.03125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.09375
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.03125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.09375
+            ]
+          }
+        },
+        "ppo_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.6875,
+            "gained": 22,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.53125,
+              0.84375
+            ]
+          }
+        },
+        "guided_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.96875,
+            "gained": 31,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.90625,
+              1.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.9375,
+            "gained": 30,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.84375,
+              1.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 1.0,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              1.0,
+              1.0
+            ]
+          }
+        }
+      },
+      "learning_curve_contrasts": {
+        "residual_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.01171875,
+            "gained": 2,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.03125
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": 0.01171875,
+            "gained": 2,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.03125
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.03125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.09375
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "ppo_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.9609375,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.94140625,
+              0.98046875
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.0390625,
+            "gained": 0,
+            "lost": 10,
+            "case_bootstrap_95": [
+              -0.05859375,
+              -0.01953125
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": -0.3125,
+            "gained": 0,
+            "lost": 10,
+            "case_bootstrap_95": [
+              -0.46875,
+              -0.15625
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "guided_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.9765625,
+            "gained": 32,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.9453125,
+              1.0
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.0234375,
+            "gained": 0,
+            "lost": 3,
+            "case_bootstrap_95": [
+              -0.0546875,
+              0.0
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        }
+      }
+    },
+    "y": {
+      "cases": 32,
+      "curves": {
+        "recovery_s9101": {
+          "points": {
+            "0": {
+              "success30": 19,
+              "cases": 32,
+              "mean_hold_sec": 27.74218760523945,
+              "forbidden_count": 0,
+              "evaluation_sha256": "390b044972031b0ff6aaa57a866f3de3cf169bd3cfcd72829f6ff17f4bee5a8f",
+              "checkpoint_sha256": "de16274a9fc86dad8335c1b116a2556603b19ac8e29953f330dae24734fa980c",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 13,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.3000000000000003,
+                  35.85
+                ],
+                "succeeded15": 19
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 19,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "40960": {
+              "success30": 10,
+              "cases": 32,
+              "mean_hold_sec": 18.048437662422657,
+              "forbidden_count": 0,
+              "evaluation_sha256": "f12c9284f66c9e88fb3ccc57e6da6a53319e9f46bf6f59809e62731c04468dcc",
+              "checkpoint_sha256": "7fc1b570575d1e274d866f42784d9a10488eb4358947eb958e00cc8194621526",
+              "failure_diagnostics": {
+                "zero_hold": 6,
+                "invalid_final": 22,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.005468748975545168,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 10
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 10,
+                  "zero_hold": 6
+                }
+              }
+            },
+            "81920": {
+              "success30": 11,
+              "cases": 32,
+              "mean_hold_sec": 18.654687620699406,
+              "forbidden_count": 0,
+              "evaluation_sha256": "2a103804f9ac1b456d91c6f07cc3902a804f41826c92ae18c77655165136e439",
+              "checkpoint_sha256": "b76540efea6855d7650472f4de27e2fe3d6e3cf3fa72c37450efac9b9dea3c5f",
+              "failure_diagnostics": {
+                "zero_hold": 2,
+                "invalid_final": 21,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.011998552829027176,
+                "failed_duration_sec": [
+                  3.25,
+                  30.400000000000002
+                ],
+                "succeeded15": 11
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 11,
+                  "zero_hold": 2
+                }
+              }
+            },
+            "122880": {
+              "success30": 17,
+              "cases": 32,
+              "mean_hold_sec": 23.423437575809658,
+              "forbidden_count": 0,
+              "evaluation_sha256": "430997fb24bb3091016b69d5c5846012c1967cae4e1bb048563a567485305d7d",
+              "checkpoint_sha256": "322f161553d5f41b6a9dc5afdf3bad170b0ad0e8122ca87eef3eff97f47c790b",
+              "failure_diagnostics": {
+                "zero_hold": 2,
+                "invalid_final": 15,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.015587622299790382,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  25.450000000000003
+                ],
+                "succeeded15": 17
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 17,
+                  "zero_hold": 2
+                }
+              }
+            },
+            "163840": {
+              "success30": 15,
+              "cases": 32,
+              "mean_hold_sec": 20.50312502682209,
+              "forbidden_count": 0,
+              "evaluation_sha256": "1ad84718376d0c34f2658381dd7ad92b00bc638402af3f2c3e3b4ce878369b8d",
+              "checkpoint_sha256": "417bd39582ae3f4fd12059c36d4ba1594356172528760637e698bac57b89415e",
+              "failure_diagnostics": {
+                "zero_hold": 5,
+                "invalid_final": 17,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.019842367619276047,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  22.700000000000003
+                ],
+                "succeeded15": 15
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 15,
+                  "zero_hold": 5
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.59375,
+            "last": 0.46875,
+            "max": 0.59375,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.4296875,
+            "threshold_confirmed_at": null
+          }
+        },
+        "residual_s9101": {
+          "points": {
+            "0": {
+              "success30": 26,
+              "cases": 32,
+              "mean_hold_sec": 33.21406252682209,
+              "forbidden_count": 0,
+              "evaluation_sha256": "4a2c49264a7f517dd019072ae9a73c8329cdd1965e0fa138ea7e220ce4577a63",
+              "checkpoint_sha256": "c9032763e139f0b00119d4ef8d96b2c31072dcdb97976526554b57a325c36c47",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 6,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  11.0,
+                  28.8
+                ],
+                "succeeded15": 26
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 26,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "40960": {
+              "success30": 30,
+              "cases": 32,
+              "mean_hold_sec": 35.09218751266599,
+              "forbidden_count": 0,
+              "evaluation_sha256": "ed85598a8ff0034253d98e77b0b9388b91d9805337d5d6d755f97fa464fc6443",
+              "checkpoint_sha256": "98e2594e8c00b3cd15e6b83fcdbc3570c533dde53e36e80a9b65bb4ea0f91703",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 2,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.006717383861541748,
+                "failed_duration_sec": [
+                  4.55,
+                  14.75
+                ],
+                "succeeded15": 30
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 30,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "81920": {
+              "success30": 27,
+              "cases": 32,
+              "mean_hold_sec": 32.785937525331974,
+              "forbidden_count": 0,
+              "evaluation_sha256": "a0a6ddd6d9cda60d476e23d364f54079746153aafa1c78028217a9924ba35f39",
+              "checkpoint_sha256": "cace7e7ae1a2e68abb67971ede4b69ce38dbab2aa8988cfed1921de5d071c17f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 5,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.013169920071959496,
+                "failed_duration_sec": [
+                  6.4,
+                  24.25
+                ],
+                "succeeded15": 27
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 27,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "122880": {
+              "success30": 27,
+              "cases": 32,
+              "mean_hold_sec": 32.668750032782555,
+              "forbidden_count": 0,
+              "evaluation_sha256": "89fc14be9f9757447211a4cae8a9fdc604d832f42522ea33e9a9074a5d566480",
+              "checkpoint_sha256": "b3a2711b724fcb15477680578550909630aac9a6d944cc755f61dc8ee48516d3",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 5,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.01292791310697794,
+                "failed_duration_sec": [
+                  7.3500000000000005,
+                  14.4
+                ],
+                "succeeded15": 27
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 27,
+                  "zero_hold": 0
+                }
+              }
+            },
+            "163840": {
+              "success30": 28,
+              "cases": 32,
+              "mean_hold_sec": 33.28906252980232,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8a8a6031d93879649d1040428efd55ebdb234db5908dba94c25a31be9b7cddc7",
+              "checkpoint_sha256": "62fdf3ec6c9b439c11c837c4df2e680003fb2c4e8c46048e16e116050e4e043f",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 4,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.019722606986761093,
+                "failed_duration_sec": [
+                  7.5,
+                  15.05
+                ],
+                "succeeded15": 28
+              },
+              "selected_reference_counts": {
+                "1": {
+                  "cases": 32,
+                  "success30": 28,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.8125,
+            "last": 0.875,
+            "max": 0.9375,
+            "best_step": 40960,
+            "first_confirmed_step": 0,
+            "n_checkpoints": 5,
+            "auc": 0.8671875,
+            "threshold_confirmed_at": 40960
+          }
+        },
+        "ppo_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "02dbdfdf8ea2c373cd1e33f58069dbfa558e0bbf3edafececbc9b34118e142b6",
+              "checkpoint_sha256": "680a48ab68018dfd76d1357a97aa8ba47a2760a0ea67b979eaa13ec987055842",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.25
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "1747202f53589928d7a7ce066e056cd4320ec925cf398d60bc7497563a1eef8f",
+              "checkpoint_sha256": "125d6665e79fe92220c140443895b14846171a567377ff5cf17d742443cee149",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.25
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8ffc0e4822075fe233fec128ee68cbb9d766ca298211e2e6a9667eadcd17a612",
+              "checkpoint_sha256": "f8226d530f2d65990939cccf873398e1422aefe56dea5eb024b3b6f1afe34d3f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.5500000000000003
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "369affee889b7305d8d951be5472aab95ef1bff1a22718aaaa775d6cfbe40a07",
+              "checkpoint_sha256": "9538832796dfb82c9a9ff811d7963119d05d86ddba08dd2ceb4f6686ef6aed2b",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1,
+                  6.4
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "163840": {
+              "success30": 12,
+              "cases": 32,
+              "mean_hold_sec": 22.503125320421532,
+              "forbidden_count": 0,
+              "evaluation_sha256": "31b53dc52c42fcc4837ad15dc900071f3e0c9d7736f015f23281f91da29927c2",
+              "checkpoint_sha256": "776f3adbf105b55becf661e57b4774706e635142cd412712076a35d8568866c4",
+              "failure_diagnostics": {
+                "zero_hold": 0,
+                "invalid_final": 8,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  4.1000000000000005,
+                  40.0
+                ],
+                "succeeded15": 23
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 12,
+                  "zero_hold": 0
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.375,
+            "max": 0.375,
+            "best_step": 163840,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.046875,
+            "threshold_confirmed_at": null
+          }
+        },
+        "guided_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.3468750277534127,
+              "forbidden_count": 0,
+              "evaluation_sha256": "935280b30f09f9686b6a57d303e2f1c8a13b2dd12b8a96e8e26cebcf755a3096",
+              "checkpoint_sha256": "7bddc1ece2175390e84e0dbda30bfa663e0415b8183041e93f3b6b1e30291773",
+              "failure_diagnostics": {
+                "zero_hold": 14,
+                "invalid_final": 30,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 14
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "5c323f183d3f2bc13debbf4aa8680f812934ee039f578c558d554413a36e4ae9",
+              "checkpoint_sha256": "5a4ed0e4e43309390e03e82dcc898baecfbc5bb95c66b1fdbc696454e5915c1a",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.5500000000000003,
+                  5.7
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "b6bfdbb9a30716f337b8ae155f91bcb3380d78979e111952f13c72b4245d4bae",
+              "checkpoint_sha256": "961da450579cf462ac919d047f55e9bf9a327b47a172a436c9a9885c9205513f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  4.6000000000000005
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 2,
+              "cases": 32,
+              "mean_hold_sec": 13.565625190734863,
+              "forbidden_count": 0,
+              "evaluation_sha256": "99bf0566496443d969af4a4d873edaeafcbc98a57a5c6e0aa6e2faf3a870fdbc",
+              "checkpoint_sha256": "3ae04a2fab725b9a8bc04e66603ec0eaa5a694b6b88685c74d47c8dd47befedb",
+              "failure_diagnostics": {
+                "zero_hold": 15,
+                "invalid_final": 20,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 2
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 2,
+                  "zero_hold": 15
+                }
+              }
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "b229b5e9dd211b9dc2ec5957fad65087e55d8c65bbae59cbf40ea36dd055d066",
+              "checkpoint_sha256": "01e184252828ceb247677faeca4cfcca7702e7feb219fa3abcfd7b3e9c3f241a",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.8500000000000001,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.0,
+            "max": 0.0625,
+            "best_step": 122880,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.015625,
+            "threshold_confirmed_at": null
+          }
+        }
+      },
+      "mapped_vs_controls": {
+        "residual_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": -0.21875,
+            "gained": 0,
+            "lost": 7,
+            "case_bootstrap_95": [
+              -0.375,
+              -0.09375
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": -0.625,
+            "gained": 0,
+            "lost": 20,
+            "case_bootstrap_95": [
+              -0.78125,
+              -0.4375
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": -0.5,
+            "gained": 2,
+            "lost": 18,
+            "case_bootstrap_95": [
+              -0.71875,
+              -0.28125
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": -0.3125,
+            "gained": 2,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.5,
+              -0.09375
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": -0.40625,
+            "gained": 1,
+            "lost": 14,
+            "case_bootstrap_95": [
+              -0.59375,
+              -0.21875
+            ]
+          }
+        },
+        "ppo_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 0.59375,
+            "gained": 19,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.40625,
+              0.75
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.3125,
+            "gained": 10,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.15625,
+              0.46875
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.34375,
+            "gained": 11,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.1875,
+              0.5
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.53125,
+            "gained": 17,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.34375,
+              0.6875
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.09375,
+            "gained": 7,
+            "lost": 4,
+            "case_bootstrap_95": [
+              -0.09375,
+              0.28125
+            ]
+          }
+        },
+        "guided_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 0.59375,
+            "gained": 19,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.40625,
+              0.75
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.3125,
+            "gained": 10,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.15625,
+              0.46875
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.34375,
+            "gained": 11,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.1875,
+              0.5
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.46875,
+            "gained": 17,
+            "lost": 2,
+            "case_bootstrap_95": [
+              0.25,
+              0.6875
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.46875,
+            "gained": 15,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.3125,
+              0.65625
+            ]
+          }
+        }
+      },
+      "learning_curve_contrasts": {
+        "residual_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": -0.4375,
+            "gained": 1,
+            "lost": 31,
+            "case_bootstrap_95": [
+              -0.51171875,
+              -0.36328125
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.21875,
+            "gained": 8,
+            "lost": 24,
+            "case_bootstrap_95": [
+              -0.359375,
+              -0.0703125
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": -0.1875,
+            "gained": 6,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.4375,
+              0.0625
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "ppo_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.3828125,
+            "gained": 30,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.3125,
+              0.453125
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.2109375,
+            "gained": 11,
+            "lost": 19,
+            "case_bootstrap_95": [
+              -0.359375,
+              -0.0625
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": -0.5,
+            "gained": 3,
+            "lost": 16,
+            "case_bootstrap_95": [
+              -0.78125,
+              -0.21875
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "guided_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.4140625,
+            "gained": 29,
+            "lost": 1,
+            "case_bootstrap_95": [
+              0.33203125,
+              0.4921875
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": -0.1796875,
+            "gained": 12,
+            "lost": 19,
+            "case_bootstrap_95": [
+              -0.33984375,
+              -0.0234375
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": -0.125,
+            "gained": 8,
+            "lost": 12,
+            "case_bootstrap_95": [
+              -0.40625,
+              0.15625
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        }
+      }
+    },
+    "z": {
+      "cases": 32,
+      "curves": {
+        "recovery_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.3437500428408384,
+              "forbidden_count": 0,
+              "evaluation_sha256": "00dbe7ce5fc2943d495c73aee96cf8637537c3761de2aedd4225afecab734b24",
+              "checkpoint_sha256": "de16274a9fc86dad8335c1b116a2556603b19ac8e29953f330dae24734fa980c",
+              "failure_diagnostics": {
+                "zero_hold": 20,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  1.6,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 20
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.4671875432832167,
+              "forbidden_count": 0,
+              "evaluation_sha256": "fcb58e82947605ed482e96155abe5122cb24ff96f34332f04dba0a40cc4ff637",
+              "checkpoint_sha256": "7fc1b570575d1e274d866f42784d9a10488eb4358947eb958e00cc8194621526",
+              "failure_diagnostics": {
+                "zero_hold": 20,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.00905593577772379,
+                "failed_duration_sec": [
+                  1.6,
+                  18.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 20
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.107812508242205,
+              "forbidden_count": 0,
+              "evaluation_sha256": "06008f534b965d629527438fc9d8c76fdc9960cf374d3a08a8b918fb1bb4fcfd",
+              "checkpoint_sha256": "b76540efea6855d7650472f4de27e2fe3d6e3cf3fa72c37450efac9b9dea3c5f",
+              "failure_diagnostics": {
+                "zero_hold": 18,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.014575020410120487,
+                "failed_duration_sec": [
+                  1.6,
+                  24.35
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 18
+                }
+              }
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.9250000320607796,
+              "forbidden_count": 0,
+              "evaluation_sha256": "c2a7177dcea78cceb96ad70309737dddd4ed53d8cf0167705d8e8c5c65c6db30",
+              "checkpoint_sha256": "322f161553d5f41b6a9dc5afdf3bad170b0ad0e8122ca87eef3eff97f47c790b",
+              "failure_diagnostics": {
+                "zero_hold": 23,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.011062600649893284,
+                "failed_duration_sec": [
+                  1.6,
+                  14.5
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 23
+                }
+              }
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.395312540465966,
+              "forbidden_count": 0,
+              "evaluation_sha256": "8d2df7c92c19d93bae556cc85d292b5ac33f2d9ff01c9a0d03bd5b44ec6aaff1",
+              "checkpoint_sha256": "417bd39582ae3f4fd12059c36d4ba1594356172528760637e698bac57b89415e",
+              "failure_diagnostics": {
+                "zero_hold": 17,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.014726456254720688,
+                "failed_duration_sec": [
+                  1.7000000000000002,
+                  28.35
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 17
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.0,
+            "max": 0.0,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0,
+            "threshold_confirmed_at": null
+          }
+        },
+        "residual_s9101": {
+          "points": {
+            "0": {
+              "success30": 1,
+              "cases": 32,
+              "mean_hold_sec": 12.326562721282244,
+              "forbidden_count": 0,
+              "evaluation_sha256": "52017fcb05aa8b9f4dd25b17024f0b9454d158dfd09b4c49bd92899a97587b2a",
+              "checkpoint_sha256": "c9032763e139f0b00119d4ef8d96b2c31072dcdb97976526554b57a325c36c47",
+              "failure_diagnostics": {
+                "zero_hold": 2,
+                "invalid_final": 31,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 1
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 1,
+                  "zero_hold": 2
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 9.13281268812716,
+              "forbidden_count": 0,
+              "evaluation_sha256": "1480e438dafdd7c57a2c85ba105da7fdf1ed209cb2cc3b18cfb88754552b1903",
+              "checkpoint_sha256": "98e2594e8c00b3cd15e6b83fcdbc3570c533dde53e36e80a9b65bb4ea0f91703",
+              "failure_diagnostics": {
+                "zero_hold": 2,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.00671590119600296,
+                "failed_duration_sec": [
+                  3.7,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 2
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 8.014062613248825,
+              "forbidden_count": 0,
+              "evaluation_sha256": "f9f016b9d8d322378d5843d3d0c584f5f0680d1f049286807bf4956da9be36a5",
+              "checkpoint_sha256": "cace7e7ae1a2e68abb67971ede4b69ce38dbab2aa8988cfed1921de5d071c17f",
+              "failure_diagnostics": {
+                "zero_hold": 4,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.011084441095590591,
+                "failed_duration_sec": [
+                  2.0,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 4
+                }
+              }
+            },
+            "122880": {
+              "success30": 1,
+              "cases": 32,
+              "mean_hold_sec": 8.131250090897083,
+              "forbidden_count": 0,
+              "evaluation_sha256": "ea774ba30f3db7b6cff78a4a09dc6d762102fa95f4d7ee08e9b82e07cbd71436",
+              "checkpoint_sha256": "b3a2711b724fcb15477680578550909630aac9a6d944cc755f61dc8ee48516d3",
+              "failure_diagnostics": {
+                "zero_hold": 7,
+                "invalid_final": 31,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0122986426576972,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 1
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 1,
+                  "zero_hold": 7
+                }
+              }
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 7.04062519967556,
+              "forbidden_count": 0,
+              "evaluation_sha256": "b6e22a7b453d66bf28ba5d3ee1669b9b6213cb9719cc34ba918a493bb22e53b0",
+              "checkpoint_sha256": "62fdf3ec6c9b439c11c837c4df2e680003fb2c4e8c46048e16e116050e4e043f",
+              "failure_diagnostics": {
+                "zero_hold": 6,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.015162477269768715,
+                "failed_duration_sec": [
+                  2.0,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "2": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 6
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.03125,
+            "last": 0.0,
+            "max": 0.03125,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.01171875,
+            "threshold_confirmed_at": null
+          }
+        },
+        "ppo_s9101": {
+          "points": {
+            "0": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "9cc8fe588d1d2ad26e996307972170a4c45a2b3cc04200a593ea7a430ad40cec",
+              "checkpoint_sha256": "680a48ab68018dfd76d1357a97aa8ba47a2760a0ea67b979eaa13ec987055842",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.2
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "e4198d5b1df99e86ea42cedd4501dd76b09be9ef89f9d27c8c8b6a92ae37691f",
+              "checkpoint_sha256": "125d6665e79fe92220c140443895b14846171a567377ff5cf17d742443cee149",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.2
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "b9fc15fe6c2bafa2053c5f1934f882671a730459ebc927edda75793898edf6f8",
+              "checkpoint_sha256": "f8226d530f2d65990939cccf873398e1422aefe56dea5eb024b3b6f1afe34d3f",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  3.6500000000000004
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0,
+              "forbidden_count": 0,
+              "evaluation_sha256": "df477923500098019de57268f9888d14baa9cb81eea3fe6db2cb96de55b8cf08",
+              "checkpoint_sha256": "9538832796dfb82c9a9ff811d7963119d05d86ddba08dd2ceb4f6686ef6aed2b",
+              "failure_diagnostics": {
+                "zero_hold": 32,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  5.65
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 32
+                }
+              }
+            },
+            "163840": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.5906250149710104,
+              "forbidden_count": 0,
+              "evaluation_sha256": "2f877eef7117e6383931382384ab55798d25ad9d4c3d4190d29c15fbe6e6e9b8",
+              "checkpoint_sha256": "776f3adbf105b55becf661e57b4774706e635142cd412712076a35d8568866c4",
+              "failure_diagnostics": {
+                "zero_hold": 22,
+                "invalid_final": 31,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  1.6,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 22
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.0,
+            "last": 0.0,
+            "max": 0.0,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0,
+            "threshold_confirmed_at": null
+          }
+        },
+        "guided_s9101": {
+          "points": {
+            "0": {
+              "success30": 5,
+              "cases": 32,
+              "mean_hold_sec": 7.326562608359382,
+              "forbidden_count": 0,
+              "evaluation_sha256": "f624869fb2e6d810d15b19599d46ad0026ce1bc640be5248ac92eccc6a0abfac",
+              "checkpoint_sha256": "7bddc1ece2175390e84e0dbda30bfa663e0415b8183041e93f3b6b1e30291773",
+              "failure_diagnostics": {
+                "zero_hold": 2,
+                "invalid_final": 25,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 6
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 5,
+                  "zero_hold": 2
+                }
+              }
+            },
+            "40960": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.6078125258209184,
+              "forbidden_count": 0,
+              "evaluation_sha256": "aaac57347c784a7757b86b28a47555fe000b1676991613e10bd4cc794cf62af0",
+              "checkpoint_sha256": "5a4ed0e4e43309390e03e82dcc898baecfbc5bb95c66b1fdbc696454e5915c1a",
+              "failure_diagnostics": {
+                "zero_hold": 23,
+                "invalid_final": 30,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  2.2,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 23
+                }
+              }
+            },
+            "81920": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 0.0015625000232830644,
+              "forbidden_count": 0,
+              "evaluation_sha256": "22c209a7332aac1770183feedf3d00eb49b04e0d266742409117bddcd623f51e",
+              "checkpoint_sha256": "961da450579cf462ac919d047f55e9bf9a327b47a172a436c9a9885c9205513f",
+              "failure_diagnostics": {
+                "zero_hold": 31,
+                "invalid_final": 32,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.6000000000000001,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 31
+                }
+              }
+            },
+            "122880": {
+              "success30": 0,
+              "cases": 32,
+              "mean_hold_sec": 2.9750000312924385,
+              "forbidden_count": 0,
+              "evaluation_sha256": "d3d608fcc7c5942c64d55bf9cc009a676146ddd6c9a52b81e0a2de20c4415438",
+              "checkpoint_sha256": "3ae04a2fab725b9a8bc04e66603ec0eaa5a694b6b88685c74d47c8dd47befedb",
+              "failure_diagnostics": {
+                "zero_hold": 27,
+                "invalid_final": 28,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  0.45,
+                  40.0
+                ],
+                "succeeded15": 0
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 0,
+                  "zero_hold": 27
+                }
+              }
+            },
+            "163840": {
+              "success30": 5,
+              "cases": 32,
+              "mean_hold_sec": 11.442187696695328,
+              "forbidden_count": 0,
+              "evaluation_sha256": "3120dd259010a57cff96ed999549416abbf24075c0d8208c792bc8004503c4ec",
+              "checkpoint_sha256": "01e184252828ceb247677faeca4cfcca7702e7feb219fa3abcfd7b3e9c3f241a",
+              "failure_diagnostics": {
+                "zero_hold": 20,
+                "invalid_final": 22,
+                "forbidden": 0,
+                "max_residual_rms_rad": 0.0,
+                "failed_duration_sec": [
+                  3.1500000000000004,
+                  40.0
+                ],
+                "succeeded15": 5
+              },
+              "selected_reference_counts": {
+                "0": {
+                  "cases": 32,
+                  "success30": 5,
+                  "zero_hold": 20
+                }
+              }
+            }
+          },
+          "curve": {
+            "first": 0.15625,
+            "last": 0.15625,
+            "max": 0.15625,
+            "best_step": 0,
+            "first_confirmed_step": null,
+            "n_checkpoints": 5,
+            "auc": 0.0390625,
+            "threshold_confirmed_at": null
+          }
+        }
+      },
+      "mapped_vs_controls": {
+        "residual_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": -0.03125,
+            "gained": 0,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.09375,
+              0.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": -0.03125,
+            "gained": 0,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.09375,
+              0.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "ppo_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          }
+        },
+        "guided_s9101": {
+          "0": {
+            "cases": 32,
+            "net_difference": -0.15625,
+            "gained": 0,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.28125,
+              -0.03125
+            ]
+          },
+          "40960": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "81920": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "122880": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "163840": {
+            "cases": 32,
+            "net_difference": -0.15625,
+            "gained": 0,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.28125,
+              -0.03125
+            ]
+          }
+        }
+      },
+      "learning_curve_contrasts": {
+        "residual_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": -0.01171875,
+            "gained": 0,
+            "lost": 1,
+            "case_bootstrap_95": [
+              -0.03515625,
+              0.0
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": 0.01953125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.05859375
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.03125,
+            "gained": 1,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.09375
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "ppo_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 0,
+            "lost": 0,
+            "case_bootstrap_95": [
+              0.0,
+              0.0
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        },
+        "guided_s9101": {
+          "auc": {
+            "cases": 32,
+            "net_difference": -0.0390625,
+            "gained": 0,
+            "lost": 10,
+            "case_bootstrap_95": [
+              -0.05859375,
+              -0.01953125
+            ]
+          },
+          "auc_above_initial": {
+            "cases": 32,
+            "net_difference": 0.1171875,
+            "gained": 5,
+            "lost": 5,
+            "case_bootstrap_95": [
+              0.01171875,
+              0.23828125
+            ]
+          },
+          "terminal_gain_above_initial": {
+            "cases": 32,
+            "net_difference": 0.0,
+            "gained": 5,
+            "lost": 5,
+            "case_bootstrap_95": [
+              -0.1875,
+              0.1875
+            ]
+          },
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ]
+        }
+      }
+    }
+  },
+  "fixed_direction_summary": {
+    "strata": [
+      "web",
+      "x",
+      "y",
+      "z"
+    ],
+    "cases_per_stratum": 32,
+    "weighting": "equal_weight_per_direction",
+    "steps": [
+      0,
+      40960,
+      81920,
+      122880,
+      163840
+    ],
+    "curves": {
+      "recovery_s9101": {
+        "first": 0.6484375,
+        "last": 0.6171875,
+        "max": 0.6484375,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.607421875,
+        "threshold_confirmed_at": null,
+        "successes": [
+          83,
+          74,
+          75,
+          81,
+          79
+        ],
+        "counts_by_direction": {
+          "web": [
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "x": [
+            32,
+            32,
+            32,
+            32,
+            32
+          ],
+          "y": [
+            19,
+            10,
+            11,
+            17,
+            15
+          ],
+          "z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "residual_s9101": {
+        "first": 0.7109375,
+        "last": 0.7109375,
+        "max": 0.734375,
+        "best_step": 40960,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.71484375,
+        "threshold_confirmed_at": null,
+        "successes": [
+          91,
+          94,
+          91,
+          90,
+          91
+        ],
+        "counts_by_direction": {
+          "web": [
+            32,
+            32,
+            32,
+            31,
+            32
+          ],
+          "x": [
+            32,
+            32,
+            32,
+            31,
+            31
+          ],
+          "y": [
+            26,
+            30,
+            27,
+            27,
+            28
+          ],
+          "z": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        }
+      },
+      "ppo_s9101": {
+        "first": 0.0,
+        "last": 0.1796875,
+        "max": 0.1796875,
+        "best_step": 163840,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.0224609375,
+        "threshold_confirmed_at": null,
+        "successes": [
+          0,
+          0,
+          0,
+          0,
+          23
+        ],
+        "counts_by_direction": {
+          "web": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ],
+          "x": [
+            0,
+            0,
+            0,
+            0,
+            10
+          ],
+          "y": [
+            0,
+            0,
+            0,
+            0,
+            12
+          ],
+          "z": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "guided_s9101": {
+        "first": 0.0390625,
+        "last": 0.0390625,
+        "max": 0.0546875,
+        "best_step": 122880,
+        "first_confirmed_step": null,
+        "n_checkpoints": 5,
+        "auc": 0.025390625,
+        "threshold_confirmed_at": null,
+        "successes": [
+          5,
+          1,
+          0,
+          7,
+          5
+        ],
+        "counts_by_direction": {
+          "web": [
+            0,
+            0,
+            0,
+            3,
+            0
+          ],
+          "x": [
+            0,
+            1,
+            0,
+            2,
+            0
+          ],
+          "y": [
+            0,
+            0,
+            0,
+            2,
+            0
+          ],
+          "z": [
+            5,
+            0,
+            0,
+            0,
+            5
+          ]
+        }
+      }
+    },
+    "mapped_vs_controls": {
+      "residual_s9101": {
+        "initial": {
+          "net_difference": -0.0625,
+          "by_direction": {
+            "web": 0.0,
+            "x": 0.0,
+            "y": -0.21875,
+            "z": -0.03125
+          },
+          "stratified_case_bootstrap_95": [
+            -0.1015625,
+            -0.0234375
+          ]
+        },
+        "terminal": {
+          "net_difference": -0.09375,
+          "by_direction": {
+            "web": 0.0,
+            "x": 0.03125,
+            "y": -0.40625,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            -0.140625,
+            -0.046875
+          ],
+          "gained": 2,
+          "lost": 14
+        },
+        "auc": {
+          "net_difference": -0.107421875,
+          "by_direction": {
+            "web": 0.0078125,
+            "x": 0.01171875,
+            "y": -0.4375,
+            "z": -0.01171875
+          },
+          "stratified_case_bootstrap_95": [
+            -0.126953125,
+            -0.0869140625
+          ]
+        },
+        "auc_above_initial": {
+          "net_difference": -0.044921875,
+          "by_direction": {
+            "web": 0.0078125,
+            "x": 0.01171875,
+            "y": -0.21875,
+            "z": 0.01953125
+          },
+          "stratified_case_bootstrap_95": [
+            -0.08203125,
+            -0.0048828125
+          ]
+        },
+        "terminal_gain_above_initial": {
+          "net_difference": -0.03125,
+          "by_direction": {
+            "web": 0.0,
+            "x": 0.03125,
+            "y": -0.1875,
+            "z": 0.03125
+          },
+          "stratified_case_bootstrap_95": [
+            -0.09375,
+            0.0390625
+          ]
+        }
+      },
+      "ppo_s9101": {
+        "initial": {
+          "net_difference": 0.6484375,
+          "by_direction": {
+            "web": 1.0,
+            "x": 1.0,
+            "y": 0.59375,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            0.6015625,
+            0.6875
+          ]
+        },
+        "terminal": {
+          "net_difference": 0.4375,
+          "by_direction": {
+            "web": 0.96875,
+            "x": 0.6875,
+            "y": 0.09375,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            0.3671875,
+            0.5078125
+          ],
+          "gained": 60,
+          "lost": 4
+        },
+        "auc": {
+          "net_difference": 0.5849609375,
+          "by_direction": {
+            "web": 0.99609375,
+            "x": 0.9609375,
+            "y": 0.3828125,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            0.5673828125,
+            0.603515625
+          ]
+        },
+        "auc_above_initial": {
+          "net_difference": -0.0634765625,
+          "by_direction": {
+            "web": -0.00390625,
+            "x": -0.0390625,
+            "y": -0.2109375,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            -0.1005859375,
+            -0.0263671875
+          ]
+        },
+        "terminal_gain_above_initial": {
+          "net_difference": -0.2109375,
+          "by_direction": {
+            "web": -0.03125,
+            "x": -0.3125,
+            "y": -0.5,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            -0.2890625,
+            -0.1328125
+          ]
+        }
+      },
+      "guided_s9101": {
+        "initial": {
+          "net_difference": 0.609375,
+          "by_direction": {
+            "web": 1.0,
+            "x": 1.0,
+            "y": 0.59375,
+            "z": -0.15625
+          },
+          "stratified_case_bootstrap_95": [
+            0.5546875,
+            0.65625
+          ]
+        },
+        "terminal": {
+          "net_difference": 0.578125,
+          "by_direction": {
+            "web": 1.0,
+            "x": 1.0,
+            "y": 0.46875,
+            "z": -0.15625
+          },
+          "stratified_case_bootstrap_95": [
+            0.5234375,
+            0.6328125
+          ],
+          "gained": 79,
+          "lost": 5
+        },
+        "auc": {
+          "net_difference": 0.58203125,
+          "by_direction": {
+            "web": 0.9765625,
+            "x": 0.9765625,
+            "y": 0.4140625,
+            "z": -0.0390625
+          },
+          "stratified_case_bootstrap_95": [
+            0.5595703125,
+            0.603515625
+          ]
+        },
+        "auc_above_initial": {
+          "net_difference": -0.02734375,
+          "by_direction": {
+            "web": -0.0234375,
+            "x": -0.0234375,
+            "y": -0.1796875,
+            "z": 0.1171875
+          },
+          "stratified_case_bootstrap_95": [
+            -0.076171875,
+            0.022485351562499645
+          ]
+        },
+        "terminal_gain_above_initial": {
+          "net_difference": -0.03125,
+          "by_direction": {
+            "web": 0.0,
+            "x": 0.0,
+            "y": -0.125,
+            "z": 0.0
+          },
+          "stratified_case_bootstrap_95": [
+            -0.1171875,
+            0.0546875
+          ]
+        }
+      }
+    },
+    "same_training_backend": {
+      "residual_s9101": false,
+      "ppo_s9101": false,
+      "guided_s9101": false
+    }
+  },
+  "verified_panels": 80,
+  "expected_panels": 80,
+  "complete": true
+}

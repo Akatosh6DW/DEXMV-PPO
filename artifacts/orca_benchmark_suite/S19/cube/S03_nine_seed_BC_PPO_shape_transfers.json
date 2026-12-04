@@ -1,0 +1,373 @@
+{
+  "evaluation_protocol_sha256": "9ed3f89df88f23e536e6e25a71a4cb16f7263347f57d899e2903bbcdae73f73c",
+  "arm": "guided",
+  "training_seeds": [
+    21001,
+    21002,
+    21003,
+    21004,
+    21005,
+    21006,
+    21007,
+    21008,
+    21009
+  ],
+  "cases_per_panel": 200,
+  "budgets": [
+    163840,
+    655360
+  ],
+  "exact_common_initial_qpos": true,
+  "results": {
+    "X_cuboid": {
+      "budget_totals": {
+        "163840": {
+          "acquired": 1409,
+          "held_30": 280,
+          "strict": 235,
+          "max_hold_sec": 37.050000000000004
+        },
+        "655360": {
+          "acquired": 533,
+          "held_30": 316,
+          "strict": 267,
+          "max_hold_sec": 37.050000000000004
+        }
+      },
+      "budget_transition": {
+        "never_acquired": {
+          "never_acquired": 157,
+          "acquired_under_30s": 33,
+          "held_30s_failed_strict": 1,
+          "strict_success": 200
+        },
+        "acquired_under_30s": {
+          "never_acquired": 865,
+          "acquired_under_30s": 149,
+          "held_30s_failed_strict": 48,
+          "strict_success": 67
+        },
+        "held_30s_failed_strict": {
+          "never_acquired": 45,
+          "acquired_under_30s": 0,
+          "held_30s_failed_strict": 0,
+          "strict_success": 0
+        },
+        "strict_success": {
+          "never_acquired": 200,
+          "acquired_under_30s": 35,
+          "held_30s_failed_strict": 0,
+          "strict_success": 0
+        }
+      },
+      "individuals": {
+        "21001": {
+          "163840": {
+            "acquired": 170,
+            "held_30": 39,
+            "strict": 3,
+            "weight_sha256": "15facf43216aad749fa8f2975c983a3da6d2483a2b911cfb3783d538c0f98fb5"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "043a5af46d89d66256d9a62072adc7a63c605934df0c08ba40390a0404aa2a96"
+          }
+        },
+        "21002": {
+          "163840": {
+            "acquired": 165,
+            "held_30": 42,
+            "strict": 35,
+            "weight_sha256": "8dc164eefebdcb901d47230e9f797700d4c12dbebf26ed04d17a798aa1a3382d"
+          },
+          "655360": {
+            "acquired": 80,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "5446865cfc254aa46050f925dfa670ed19d97617b7e8eaa9079d3a85cbb866be"
+          }
+        },
+        "21003": {
+          "163840": {
+            "acquired": 200,
+            "held_30": 46,
+            "strict": 46,
+            "weight_sha256": "0c35291ff86408821c1d3c5e7004b349f867d6e8641247da55d808b8b8876b29"
+          },
+          "655360": {
+            "acquired": 25,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "5613a10b3be194409a16ed090e6d62b7bc61a91f521f6b0495cef789f7c14b92"
+          }
+        },
+        "21004": {
+          "163840": {
+            "acquired": 5,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "758f48b4ada600bb7335760ad8aa09ee07341a8b95212561d89a7cc23603fd70"
+          },
+          "655360": {
+            "acquired": 200,
+            "held_30": 200,
+            "strict": 200,
+            "weight_sha256": "bb6ffd52a25f2b6a3523944b5cdc97be76206a8c050e99da7018262d0db28f91"
+          }
+        },
+        "21005": {
+          "163840": {
+            "acquired": 200,
+            "held_30": 48,
+            "strict": 48,
+            "weight_sha256": "c0a8d85e4c934d2373eb55ef3814533d275160dd12ef96e85785df255e7b536f"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "f04c323d5b06d4b1f71bcc569570863cff6eb4e9d55cc6e98a34ff2c02d36e68"
+          }
+        },
+        "21006": {
+          "163840": {
+            "acquired": 200,
+            "held_30": 57,
+            "strict": 57,
+            "weight_sha256": "8a119301ecc9f082759d4e2b5b1944173eb4bd0eea41bab5877712d1d17b69b7"
+          },
+          "655360": {
+            "acquired": 7,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "459480f2b12065b6f65e4acdb186744dc3e0a4c9bf5473a42d46c94f43076f21"
+          }
+        },
+        "21007": {
+          "163840": {
+            "acquired": 113,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "70db9a774560790d60d21145eaa833911c4dab83c0d7491d1e3fef321c85a363"
+          },
+          "655360": {
+            "acquired": 15,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "f10810b7c728753548c0d692b43edc3a032e850f434a0d74ce1c7ee191c4a48b"
+          }
+        },
+        "21008": {
+          "163840": {
+            "acquired": 179,
+            "held_30": 44,
+            "strict": 42,
+            "weight_sha256": "7e94ef5d2f627d00cb000c71810b7ed3ad5983771f94e51a61c2bee3aca5926c"
+          },
+          "655360": {
+            "acquired": 126,
+            "held_30": 116,
+            "strict": 67,
+            "weight_sha256": "8cee4a35069d71ef5f1896c208956b56378d82a43049ebb01c845acf678af952"
+          }
+        },
+        "21009": {
+          "163840": {
+            "acquired": 177,
+            "held_30": 4,
+            "strict": 4,
+            "weight_sha256": "a8c4f4855396d7f17bc1ba94b93ab777a1ced940a32729e1b5de3e4a18d5f0a3"
+          },
+          "655360": {
+            "acquired": 80,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "d03de39709534d3bc95a5d72eed8477e19c8845b098aa26a0b5824babd07ffe5"
+          }
+        }
+      },
+      "crossed_bootstrap_95": [
+        -0.17890277777777777,
+        0.29444444444444445
+      ],
+      "gain": 0.017777777777777778
+    },
+    "X_sphere": {
+      "budget_totals": {
+        "163840": {
+          "acquired": 267,
+          "held_30": 0,
+          "strict": 0,
+          "max_hold_sec": 4.800000000000001
+        },
+        "655360": {
+          "acquired": 0,
+          "held_30": 0,
+          "strict": 0,
+          "max_hold_sec": 0
+        }
+      },
+      "budget_transition": {
+        "never_acquired": {
+          "never_acquired": 1533,
+          "acquired_under_30s": 0,
+          "held_30s_failed_strict": 0,
+          "strict_success": 0
+        },
+        "acquired_under_30s": {
+          "never_acquired": 267,
+          "acquired_under_30s": 0,
+          "held_30s_failed_strict": 0,
+          "strict_success": 0
+        },
+        "held_30s_failed_strict": {
+          "never_acquired": 0,
+          "acquired_under_30s": 0,
+          "held_30s_failed_strict": 0,
+          "strict_success": 0
+        },
+        "strict_success": {
+          "never_acquired": 0,
+          "acquired_under_30s": 0,
+          "held_30s_failed_strict": 0,
+          "strict_success": 0
+        }
+      },
+      "individuals": {
+        "21001": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "15facf43216aad749fa8f2975c983a3da6d2483a2b911cfb3783d538c0f98fb5"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "043a5af46d89d66256d9a62072adc7a63c605934df0c08ba40390a0404aa2a96"
+          }
+        },
+        "21002": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "8dc164eefebdcb901d47230e9f797700d4c12dbebf26ed04d17a798aa1a3382d"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "5446865cfc254aa46050f925dfa670ed19d97617b7e8eaa9079d3a85cbb866be"
+          }
+        },
+        "21003": {
+          "163840": {
+            "acquired": 67,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "0c35291ff86408821c1d3c5e7004b349f867d6e8641247da55d808b8b8876b29"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "5613a10b3be194409a16ed090e6d62b7bc61a91f521f6b0495cef789f7c14b92"
+          }
+        },
+        "21004": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "758f48b4ada600bb7335760ad8aa09ee07341a8b95212561d89a7cc23603fd70"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "bb6ffd52a25f2b6a3523944b5cdc97be76206a8c050e99da7018262d0db28f91"
+          }
+        },
+        "21005": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "c0a8d85e4c934d2373eb55ef3814533d275160dd12ef96e85785df255e7b536f"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "f04c323d5b06d4b1f71bcc569570863cff6eb4e9d55cc6e98a34ff2c02d36e68"
+          }
+        },
+        "21006": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "8a119301ecc9f082759d4e2b5b1944173eb4bd0eea41bab5877712d1d17b69b7"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "459480f2b12065b6f65e4acdb186744dc3e0a4c9bf5473a42d46c94f43076f21"
+          }
+        },
+        "21007": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "70db9a774560790d60d21145eaa833911c4dab83c0d7491d1e3fef321c85a363"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "f10810b7c728753548c0d692b43edc3a032e850f434a0d74ce1c7ee191c4a48b"
+          }
+        },
+        "21008": {
+          "163840": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "7e94ef5d2f627d00cb000c71810b7ed3ad5983771f94e51a61c2bee3aca5926c"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "8cee4a35069d71ef5f1896c208956b56378d82a43049ebb01c845acf678af952"
+          }
+        },
+        "21009": {
+          "163840": {
+            "acquired": 200,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "a8c4f4855396d7f17bc1ba94b93ab777a1ced940a32729e1b5de3e4a18d5f0a3"
+          },
+          "655360": {
+            "acquired": 0,
+            "held_30": 0,
+            "strict": 0,
+            "weight_sha256": "d03de39709534d3bc95a5d72eed8477e19c8845b098aa26a0b5824babd07ffe5"
+          }
+        }
+      },
+      "crossed_bootstrap_95": [
+        0.0,
+        0.0
+      ],
+      "gain": 0.0
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "training_seed": 25211,
+  "condition": "stiff20kpa",
+  "first_step": 0,
+  "last_step": 51200,
+  "provisional": false,
+  "observed_cases": 16,
+  "expected_cases": 16,
+  "same_exact_initial_offsets": true,
+  "strict_count": [
+    13,
+    14
+  ],
+  "physical_count": [
+    16,
+    16
+  ],
+  "gained": [
+    263003
+  ],
+  "lost": [],
+  "score_prefix_sha256": "5fef5fe8630a63e4efb0c8244b2e5a03b4c854a900f83dd0e5b769de19a97960",
+  "first_preview_trace_hashes": {},
+  "source_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/replay_profile_20261203/stiff20kpa_guided_end_combination_preview/native_exact_preview.json": "6e6a64ac0c4b9d19932263f44fcd9716f507244d0527983660f357ab72592699",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000051200/episodes.json": "70e320e716622462b146d337b80b1fde5b8186e72665c2f8810481ac428a134f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/heldout/stiff20kpa/guided_s25211/step_000000000/episodes.json": "be0874be8ced43e07c095590e8dddaa9e2eb9e49ef361b6c20068b44782cc257",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/training/guided_s25211/step_000000000/params.pkl": "8a19192aa6db069a4df535a048fe02447352c603d3f2028485f85bd8892ad40e",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S12/training/guided_s25211/step_000051200/params.pkl": "1366dbdb8a186094635476495ea28d274fee9ab3716c4fb3b1d2c7d6a0a97e84"
+  }
+}

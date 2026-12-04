@@ -1,0 +1,186 @@
+{
+  "seeds": [
+    19020,
+    19021
+  ],
+  "dynamics_report_sha256": "f68149b032a8aaf5c79cc2798b3bc35d15aac209e5a010ca13ebf8dc8fbdd721",
+  "model_source_sha256": "028a998366fc3e2b653db2741270e3f1e477a07fb697701ce134d7aba1c9b408",
+  "release_angle_degrees": 490.12727709233553,
+  "cases": {
+    "nominal": {
+      "binary_model_sha256": "e6b4e31241c18b673233441dc02bf80605a362903dfff0680de9f841bd2381c2",
+      "paired": {
+        "original": {
+          "checkpoint_sha256": "fd37a57c31db3c0e4ee963226664c2bdbd97adc3a053f1443e7b13f8e6d83045",
+          "trace_sha256": "633ddd3caad6a411a099c9ebca1df73ac1027278a58a96ee53f84e63d44103c4",
+          "peak_degrees_by_seed": [
+            41.397674560546875,
+            41.174774169921875
+          ],
+          "degrees_short_of_release": [
+            448.7296142578125,
+            448.9525146484375
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        },
+        "recovery": {
+          "checkpoint_sha256": "cb5c2b220d660cd8b85c2a5ce26211fb3e6b2165fa555057f8191413442a8a9a",
+          "trace_sha256": "e3503ba9351b86b643642fbe358b4062d6e5a90c6b4d74445c761d876f4c0e9f",
+          "peak_degrees_by_seed": [
+            105.00935363769531,
+            105.4339599609375
+          ],
+          "degrees_short_of_release": [
+            385.117919921875,
+            384.6933288574219
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        }
+      }
+    },
+    "friction07": {
+      "binary_model_sha256": "63b5be5cf106862e28f9c8b010bedc5950fbbdafb6fda9139afd2b41e8fe03b0",
+      "paired": {
+        "original": {
+          "checkpoint_sha256": "fd37a57c31db3c0e4ee963226664c2bdbd97adc3a053f1443e7b13f8e6d83045",
+          "trace_sha256": "fc2105ae615039d49c464f2613dc7fb93837e3bd0c96f60378ecbf78cdb66aef",
+          "peak_degrees_by_seed": [
+            38.47786331176758,
+            38.0999755859375
+          ],
+          "degrees_short_of_release": [
+            451.6494140625,
+            452.0273132324219
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        },
+        "recovery": {
+          "checkpoint_sha256": "cb5c2b220d660cd8b85c2a5ce26211fb3e6b2165fa555057f8191413442a8a9a",
+          "trace_sha256": "caceeaf74c28ee07a147fc520a6387ab311a7c6b3c65fd9f62c73e0949e42c35",
+          "peak_degrees_by_seed": [
+            278.74261474609375,
+            277.746337890625
+          ],
+          "degrees_short_of_release": [
+            211.38467407226562,
+            212.38095092773438
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        }
+      }
+    },
+    "friction13": {
+      "binary_model_sha256": "f07ef7662ad96fab6da50d4fd8d0e77f644972c5221cf25f81548230f8b8ba02",
+      "paired": {
+        "original": {
+          "checkpoint_sha256": "fd37a57c31db3c0e4ee963226664c2bdbd97adc3a053f1443e7b13f8e6d83045",
+          "trace_sha256": "cb1e32c0161cfda5d46a19430eebdac076175adab8abfd9a224b8ba9758af127",
+          "peak_degrees_by_seed": [
+            42.355247497558594,
+            42.39972686767578
+          ],
+          "degrees_short_of_release": [
+            447.77203369140625,
+            447.7275695800781
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        },
+        "recovery": {
+          "checkpoint_sha256": "cb5c2b220d660cd8b85c2a5ce26211fb3e6b2165fa555057f8191413442a8a9a",
+          "trace_sha256": "6d756ed5bf94e668f1333dff28eb1ec4b5aaf94d8d1b12eb3f40839bad11df84",
+          "peak_degrees_by_seed": [
+            89.5016098022461,
+            89.62397766113281
+          ],
+          "degrees_short_of_release": [
+            400.62567138671875,
+            400.5032958984375
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        }
+      }
+    },
+    "mass05": {
+      "binary_model_sha256": "008bae9106e98067c6732c855a347fd49d22a2746aa918cbc77d52303e4beaef",
+      "paired": {
+        "original": {
+          "checkpoint_sha256": "fd37a57c31db3c0e4ee963226664c2bdbd97adc3a053f1443e7b13f8e6d83045",
+          "trace_sha256": "86d98e6e587b8633afe27f928487dfcb22f96e2f7f5e5f69c9a5e4b4d1328da6",
+          "peak_degrees_by_seed": [
+            43.93337631225586,
+            43.99771499633789
+          ],
+          "degrees_short_of_release": [
+            446.19390869140625,
+            446.12957763671875
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        },
+        "recovery": {
+          "checkpoint_sha256": "cb5c2b220d660cd8b85c2a5ce26211fb3e6b2165fa555057f8191413442a8a9a",
+          "trace_sha256": "fc6a74aa54227df45a70813bb47d0180fd17f940afb065327fa188003b31bc9b",
+          "peak_degrees_by_seed": [
+            110.47930908203125,
+            111.9190673828125
+          ],
+          "degrees_short_of_release": [
+            379.6479797363281,
+            378.2082214355469
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        }
+      }
+    },
+    "mass15": {
+      "binary_model_sha256": "e4c39e80bd29cbb0e5752ddd752335693dc581423cb27a38b76d51c93488248b",
+      "paired": {
+        "original": {
+          "checkpoint_sha256": "fd37a57c31db3c0e4ee963226664c2bdbd97adc3a053f1443e7b13f8e6d83045",
+          "trace_sha256": "294c3e1ab67adf8daba50c0512d052de2a6997d037e5c25f0f987629d7cdb683",
+          "peak_degrees_by_seed": [
+            40.9166145324707,
+            41.00018310546875
+          ],
+          "degrees_short_of_release": [
+            449.2106628417969,
+            449.1271057128906
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        },
+        "recovery": {
+          "checkpoint_sha256": "cb5c2b220d660cd8b85c2a5ce26211fb3e6b2165fa555057f8191413442a8a9a",
+          "trace_sha256": "a0852c6046b06d80e95568a20187a3c1e70fce3190e2566819cf234f2d11e33f",
+          "peak_degrees_by_seed": [
+            134.38055419921875,
+            134.7115478515625
+          ],
+          "degrees_short_of_release": [
+            355.7467346191406,
+            355.4157409667969
+          ],
+          "failures": {
+            "never_released_during_live_episode": 2
+          }
+        }
+      }
+    }
+  }
+}

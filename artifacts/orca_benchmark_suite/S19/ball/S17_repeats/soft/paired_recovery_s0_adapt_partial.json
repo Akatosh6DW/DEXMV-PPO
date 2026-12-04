@@ -1,0 +1,683 @@
+{
+  "complete": false,
+  "committed_panels": 3,
+  "expected_panels": 15,
+  "material": "soft",
+  "stage": "adapt",
+  "baseline": "residual_s0_adapt",
+  "seed": 17021,
+  "cases": 64,
+  "archived_control": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S17/F01_registered/soft/residual_s0_adapt",
+  "conditions": {
+    "nominal": {
+      "metric": "delivery",
+      "steps": {
+        "0": {
+          "archived": 61.0,
+          "mapped": 55.0,
+          "cases": 64,
+          "net_difference": -0.09375,
+          "gained": 2,
+          "lost": 8,
+          "case_bootstrap_95": [
+            -0.1875,
+            0.0
+          ]
+        }
+      },
+      "secondary": {
+        "sustained": {
+          "steps": {
+            "0": {
+              "archived": 0.0,
+              "mapped": 0.0,
+              "cases": 64,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "curves": null
+        },
+        "strict_hold": {
+          "steps": {
+            "0": {
+              "archived": 64.0,
+              "mapped": 63.0,
+              "cases": 64,
+              "net_difference": -0.015625,
+              "gained": 0,
+              "lost": 1,
+              "case_bootstrap_95": [
+                -0.046875,
+                0.0
+              ]
+            }
+          },
+          "curves": null
+        },
+        "full_quality": {
+          "steps": {
+            "0": {
+              "archived": 61.0,
+              "mapped": 55.0,
+              "cases": 64,
+              "net_difference": -0.09375,
+              "gained": 2,
+              "lost": 8,
+              "case_bootstrap_95": [
+                -0.1875,
+                0.0
+              ]
+            }
+          },
+          "curves": null
+        },
+        "numerical_ok": {
+          "steps": {
+            "0": {
+              "archived": 64.0,
+              "mapped": 64.0,
+              "cases": 64,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "curves": null
+        }
+      },
+      "mapped_trials": {
+        "0": {
+          "delivery": 55,
+          "sustained": 0,
+          "strict_hold": 63,
+          "full_quality": 55,
+          "numerical_ok": 64,
+          "peak_strain": {
+            "mean": 0.27761968305005963,
+            "p95": 0.3513968300818788,
+            "max": 0.9955921987788667
+          }
+        }
+      },
+      "archived_comparators": {
+        "pure": {
+          "metric": "delivery",
+          "steps": {
+            "0": {
+              "archived": 0.0,
+              "mapped": 55.0,
+              "cases": 64,
+              "net_difference": 0.859375,
+              "gained": 55,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.765625,
+                0.9375
+              ]
+            }
+          },
+          "secondary": {
+            "sustained": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 0.0,
+                  "cases": 64,
+                  "net_difference": 0.0,
+                  "gained": 0,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "strict_hold": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 63.0,
+                  "cases": 64,
+                  "net_difference": 0.984375,
+                  "gained": 63,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.953125,
+                    1.0
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "full_quality": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 55.0,
+                  "cases": 64,
+                  "net_difference": -0.140625,
+                  "gained": 0,
+                  "lost": 9,
+                  "case_bootstrap_95": [
+                    -0.234375,
+                    -0.0625
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "numerical_ok": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 64.0,
+                  "cases": 64,
+                  "net_difference": 0.0,
+                  "gained": 0,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "curves": null
+            }
+          },
+          "run": "pure_s0_adapt"
+        },
+        "bc": {
+          "metric": "delivery",
+          "steps": {
+            "0": {
+              "archived": 0.0,
+              "mapped": 55.0,
+              "cases": 64,
+              "net_difference": 0.859375,
+              "gained": 55,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.765625,
+                0.9375
+              ]
+            }
+          },
+          "secondary": {
+            "sustained": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 0.0,
+                  "cases": 64,
+                  "net_difference": 0.0,
+                  "gained": 0,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "strict_hold": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 63.0,
+                  "cases": 64,
+                  "net_difference": 0.984375,
+                  "gained": 63,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.953125,
+                    1.0
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "full_quality": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 55.0,
+                  "cases": 64,
+                  "net_difference": -0.140625,
+                  "gained": 0,
+                  "lost": 9,
+                  "case_bootstrap_95": [
+                    -0.234375,
+                    -0.0625
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "numerical_ok": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 64.0,
+                  "cases": 64,
+                  "net_difference": 0.0,
+                  "gained": 0,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "curves": null
+            }
+          },
+          "run": "bc_s0_adapt"
+        }
+      },
+      "paired_peak_strain": {
+        "0": {
+          "archived": {
+            "mean": 0.2573958177988831,
+            "p95": 0.29733160859504587,
+            "max": 0.3488071325496981
+          },
+          "mapped": {
+            "mean": 0.27761968305005963,
+            "p95": 0.3513968300818788,
+            "max": 0.9955921987788667
+          }
+        }
+      }
+    },
+    "single": {
+      "metric": "sustained",
+      "steps": {
+        "0": {
+          "archived": 53.0,
+          "mapped": 49.0,
+          "cases": 64,
+          "net_difference": -0.0625,
+          "gained": 4,
+          "lost": 8,
+          "case_bootstrap_95": [
+            -0.171875,
+            0.046875
+          ]
+        }
+      },
+      "secondary": {
+        "delivery": {
+          "steps": {
+            "0": {
+              "archived": 29.0,
+              "mapped": 30.0,
+              "cases": 64,
+              "net_difference": 0.015625,
+              "gained": 4,
+              "lost": 3,
+              "case_bootstrap_95": [
+                -0.0625,
+                0.09375
+              ]
+            }
+          },
+          "curves": null
+        },
+        "strict_hold": {
+          "steps": {
+            "0": {
+              "archived": 30.0,
+              "mapped": 37.0,
+              "cases": 64,
+              "net_difference": 0.109375,
+              "gained": 8,
+              "lost": 1,
+              "case_bootstrap_95": [
+                0.03125,
+                0.203125
+              ]
+            }
+          },
+          "curves": null
+        },
+        "full_quality": {
+          "steps": {
+            "0": {
+              "archived": 53.0,
+              "mapped": 50.0,
+              "cases": 64,
+              "net_difference": -0.046875,
+              "gained": 5,
+              "lost": 8,
+              "case_bootstrap_95": [
+                -0.15625,
+                0.0625
+              ]
+            }
+          },
+          "curves": null
+        },
+        "numerical_ok": {
+          "steps": {
+            "0": {
+              "archived": 64.0,
+              "mapped": 64.0,
+              "cases": 64,
+              "net_difference": 0.0,
+              "gained": 0,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.0,
+                0.0
+              ]
+            }
+          },
+          "curves": null
+        }
+      },
+      "mapped_trials": {
+        "0": {
+          "delivery": 30,
+          "sustained": 49,
+          "strict_hold": 37,
+          "full_quality": 50,
+          "numerical_ok": 64,
+          "peak_strain": {
+            "mean": 0.2923118440996708,
+            "p95": 0.4620732408030658,
+            "max": 0.9955921987788667
+          }
+        }
+      },
+      "archived_comparators": {
+        "pure": {
+          "metric": "sustained",
+          "steps": {
+            "0": {
+              "archived": 0.0,
+              "mapped": 49.0,
+              "cases": 64,
+              "net_difference": 0.765625,
+              "gained": 49,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.65625,
+                0.859375
+              ]
+            }
+          },
+          "secondary": {
+            "delivery": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 30.0,
+                  "cases": 64,
+                  "net_difference": 0.46875,
+                  "gained": 30,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.34375,
+                    0.59375
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "strict_hold": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 37.0,
+                  "cases": 64,
+                  "net_difference": 0.578125,
+                  "gained": 37,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.453125,
+                    0.703125
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "full_quality": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 50.0,
+                  "cases": 64,
+                  "net_difference": -0.21875,
+                  "gained": 0,
+                  "lost": 14,
+                  "case_bootstrap_95": [
+                    -0.328125,
+                    -0.125
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "numerical_ok": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 64.0,
+                  "cases": 64,
+                  "net_difference": 0.0,
+                  "gained": 0,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "curves": null
+            }
+          },
+          "run": "pure_s0_adapt"
+        },
+        "bc": {
+          "metric": "sustained",
+          "steps": {
+            "0": {
+              "archived": 0.0,
+              "mapped": 49.0,
+              "cases": 64,
+              "net_difference": 0.765625,
+              "gained": 49,
+              "lost": 0,
+              "case_bootstrap_95": [
+                0.65625,
+                0.859375
+              ]
+            }
+          },
+          "secondary": {
+            "delivery": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 30.0,
+                  "cases": 64,
+                  "net_difference": 0.46875,
+                  "gained": 30,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.34375,
+                    0.59375
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "strict_hold": {
+              "steps": {
+                "0": {
+                  "archived": 0.0,
+                  "mapped": 37.0,
+                  "cases": 64,
+                  "net_difference": 0.578125,
+                  "gained": 37,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.453125,
+                    0.703125
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "full_quality": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 50.0,
+                  "cases": 64,
+                  "net_difference": -0.21875,
+                  "gained": 0,
+                  "lost": 14,
+                  "case_bootstrap_95": [
+                    -0.328125,
+                    -0.125
+                  ]
+                }
+              },
+              "curves": null
+            },
+            "numerical_ok": {
+              "steps": {
+                "0": {
+                  "archived": 64.0,
+                  "mapped": 64.0,
+                  "cases": 64,
+                  "net_difference": 0.0,
+                  "gained": 0,
+                  "lost": 0,
+                  "case_bootstrap_95": [
+                    0.0,
+                    0.0
+                  ]
+                }
+              },
+              "curves": null
+            }
+          },
+          "run": "bc_s0_adapt"
+        }
+      },
+      "paired_peak_strain": {
+        "0": {
+          "archived": {
+            "mean": 0.2866422948107536,
+            "p95": 0.44815376283644554,
+            "max": 0.7144270862807088
+          },
+          "mapped": {
+            "mean": 0.2923118440996708,
+            "p95": 0.4620732408030658,
+            "max": 0.9955921987788667
+          }
+        }
+      }
+    },
+    "compound": {
+      "metric": "sustained",
+      "steps": {},
+      "secondary": {
+        "delivery": {
+          "steps": {},
+          "curves": null
+        },
+        "strict_hold": {
+          "steps": {},
+          "curves": null
+        },
+        "full_quality": {
+          "steps": {},
+          "curves": null
+        },
+        "numerical_ok": {
+          "steps": {},
+          "curves": null
+        }
+      },
+      "mapped_trials": {
+        "0": {
+          "delivery": 55,
+          "sustained": 55,
+          "strict_hold": 63,
+          "full_quality": 55,
+          "numerical_ok": 64,
+          "peak_strain": {
+            "mean": 0.27761968305005963,
+            "p95": 0.3513968300818788,
+            "max": 0.9955921987788667
+          }
+        }
+      },
+      "archived_comparators": {
+        "pure": {
+          "metric": "sustained",
+          "steps": {},
+          "secondary": {
+            "delivery": {
+              "steps": {},
+              "curves": null
+            },
+            "strict_hold": {
+              "steps": {},
+              "curves": null
+            },
+            "full_quality": {
+              "steps": {},
+              "curves": null
+            },
+            "numerical_ok": {
+              "steps": {},
+              "curves": null
+            }
+          },
+          "run": "pure_s0_adapt"
+        },
+        "bc": {
+          "metric": "sustained",
+          "steps": {},
+          "secondary": {
+            "delivery": {
+              "steps": {},
+              "curves": null
+            },
+            "strict_hold": {
+              "steps": {},
+              "curves": null
+            },
+            "full_quality": {
+              "steps": {},
+              "curves": null
+            },
+            "numerical_ok": {
+              "steps": {},
+              "curves": null
+            }
+          },
+          "run": "bc_s0_adapt"
+        }
+      }
+    }
+  }
+}

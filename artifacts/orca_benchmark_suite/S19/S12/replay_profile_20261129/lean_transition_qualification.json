@@ -1,0 +1,50 @@
+{
+  "exact": true,
+  "seeds": [
+    260016,
+    260017
+  ],
+  "trace_fields": [
+    "obs",
+    "action",
+    "time",
+    "qpos",
+    "qvel",
+    "ctrl",
+    "mocap",
+    "mocap_quat",
+    "vertices",
+    "loads",
+    "forbidden_force_n",
+    "max_principal_strain",
+    "min_volume_ratio",
+    "penetration_m",
+    "support_force_n",
+    "peak_force_n",
+    "hold_sec",
+    "success15",
+    "reward",
+    "alive",
+    "video_base",
+    "requested_residual",
+    "desired_ctrl",
+    "offset"
+  ],
+  "source_trace_sha256": "437f0afd7a162307913e3fb98d59217cf1857f07470a5b35156ca374a206ce03",
+  "source_policy_sha256": "1366dbdb8a186094635476495ea28d274fee9ab3716c4fb3b1d2c7d6a0a97e84",
+  "source_config_sha256": "26164ab1ed16f6399dda4c4ea51d118bde84f382c224f80863328d5646145b97",
+  "runtime_sources": {
+    "/tmp/dexmv-s03-control-memory/s12_lean_closed_loop.py": "b000e7bfaef684e42c110dbeb72c07b7ce5952923b2a3e8649111e9ed7f37ce8",
+    "/tmp/dexmv-s03-control-memory/s12_actor_parity.py": "c597ccaf3b77734f44ab2b5f92dbec4e934166c2c7cd10bed3a7e383790db6a0",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s12_env.py": "9da08d3064ff750bcfa0ddc200d8465c28dd440e55be4c33d75ed7d5dce44e81",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/orca_s10_env.py": "e7da3bd70c22ecef048c82365e370f3374e2535437df09ab87c5611b68386691",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/orca_native_physics.py": "adc8f4d36c961c5225809c45eee9ac0f7032594ab9db6d28d0009c6512de0e36",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/run_s12_job.py": "fd55859ed4b191f0273da88320c44037f427d64fb9de30765d8d03eddcdd8b0e",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s12_physics_worker.py": "21aea9bc26100528e10590c273530a316905354f663d01295b2abeeaafa43192",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s12_soft.py": "da0ab06d676f74a33814285e537489783dba1ab5a89b376d6fd2505fc543562d",
+    "/home/ll/SRTP/DEXMV-PPO/scripts/s19_native_checkpoint.py": "67d698ad4871e73b8c283fa0778dd0273821808857b4dbf3385ff44fe1248cd4"
+  },
+  "transition_journal_sha256": "af9a129bc8ae5623904ab6d3d3c1537b65791280b89dbc157e0b62070d43cbd3",
+  "starting_snapshot_sha256": "e3e510f7491f2090e9d7b734c11ee4a94b37c3c9510e397475f01f923639d714",
+  "restored_after_transitions": 130
+}

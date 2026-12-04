@@ -1,0 +1,808 @@
+{
+  "protocol": {
+    "contexts": [
+      "soft_low_friction"
+    ],
+    "seeds": [
+      620120,
+      620121,
+      620122,
+      620123,
+      620124,
+      620125,
+      620126,
+      620127
+    ],
+    "timesteps": [
+      0.0005
+    ],
+    "cap": 0.04,
+    "candidates": {
+      "historical": {
+        "soft_low_friction": 5
+      },
+      "recovery_R1": {
+        "soft_low_friction": 5
+      }
+    },
+    "reference_locks": {
+      "historical": "9e531c60eb0005108f2c99281732e10b576cd85f6c666ec752642a62ef063df1",
+      "recovery_R1": "cb50fe80ec1e53b08fddb0dd1eb51281062fe3f39e2e19317b2f9e2823e0c095"
+    },
+    "policy_sha256": {
+      "historical": "c27b86981a56067d698a15bcdcf41189049022b1eb1308c555fdb5b09628ee33",
+      "recovery_R1": "557ed50a987edabc9538ceabe268fec0610fd61c9c40dbe1596ad5d990dd6f4c"
+    }
+  },
+  "results": {
+    "soft_low_friction/0.0005/historical/620120": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.0473913343657173,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.6888778861147499,
+              -0.406752084225851,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.17904364336784706,
+          0.14429701480624535
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.0022356665632559114,
+        "residual_rms_rad": 0.0008543392271870861,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.710462720744374,
+        "depth_m": 0.000939483888318539,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620121": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.047655947636308094,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7868240257113581,
+              0.14459582484764966,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.12861357552173514,
+          0.1111680130416911
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.002193231780322158,
+        "residual_rms_rad": 0.0007868733214038787,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.7094795799094947,
+        "depth_m": 0.0009407652794208854,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620122": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04768622331294203,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7940608086635812,
+              -0.09730073044196286,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.14416858509278851,
+          0.11616801000672738
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.0022044718057141477,
+        "residual_rms_rad": 0.0008461209732531678,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.6868022708313567,
+        "depth_m": 0.000927230058330215,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620123": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04818624432846785,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7784852009778396,
+              -0.18428454047611487,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.1271026044993625,
+          0.09286984150982558
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.002209019066257367,
+        "residual_rms_rad": 0.0007881081521872603,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.5593870512592218,
+        "depth_m": 0.0008586684486034347,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620124": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04600233088313577,
+        "minimum_volume_ratio": 0.8242110258135739,
+        "peak_strain": 0.281986621081595,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7870274132350958,
+              -0.14348467101566545,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.281986621081595,
+          0.18108652233579847,
+          0.12448064065881814
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.002143475415830487,
+        "residual_rms_rad": 0.0008267806174383728,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.7304596021283593,
+        "depth_m": 0.0009587698964888727,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620125": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.0476317608032909,
+        "minimum_volume_ratio": 0.8189140407724428,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.561976524788537,
+              0.5693701656976761,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.13324281840181584,
+          0.12531603092104548
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.0021894892525844423,
+        "residual_rms_rad": 0.0007853818212335269,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.7056657208805864,
+        "depth_m": 0.0009342576014787557,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620126": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.045551040824395095,
+        "minimum_volume_ratio": 0.7705074901645831,
+        "peak_strain": 0.34393691704293206,
+        "first_excessive_strain_sec": 3.45,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": false,
+        "delivery": false,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              0.6866120342289923,
+              -0.41056535953721823,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": false,
+        "phase_strain": [
+          0.34393691704293206,
+          0.15793052906465788,
+          0.1580743484306626
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.0021453779414108975,
+        "residual_rms_rad": 0.0007826898355874011,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.9938236053157442,
+        "depth_m": 0.0016459708646185556,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/historical/620127": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04814663246841355,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7997086246175478,
+              0.021589713113194388,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.198353779677246,
+          0.1429352869998347
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.0022019704786968575,
+        "residual_rms_rad": 0.0008540627007145367,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.25542400595745196,
+        "depth_m": 0.0007847162797616812,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620120": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04855751924845264,
+        "minimum_volume_ratio": 0.8400384387003568,
+        "peak_strain": 0.2677469525941232,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.6888778861147499,
+              -0.406752084225851,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2677469525941232,
+          0.18788408181763316,
+          0.14662030703876017
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008688418103449003,
+        "residual_rms_rad": 0.0030080985476916735,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.7604109564708513,
+        "depth_m": 0.0009631269892249371,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7999999999999945
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620121": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.0486823442021358,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7868240257113581,
+              0.14459582484764966,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.15162855124755414,
+          0.11293824004067221
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.00865744474530028,
+        "residual_rms_rad": 0.0028232651052232946,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.732160366199333,
+        "depth_m": 0.0009523006036123447,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7999999999999945
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620122": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04867796380042999,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7940608086635812,
+              -0.09730073044196286,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.14916568191561674,
+          0.11167963948135773
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008613518287432509,
+        "residual_rms_rad": 0.0029698033945005854,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.707248191733794,
+        "depth_m": 0.0009388032716004958,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7999999999999945
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620123": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04906636584482704,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7784852009778396,
+              -0.18428454047611487,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.13411090879372112,
+          0.09304607164179024
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008456692285438772,
+        "residual_rms_rad": 0.0027557807318871314,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.5642349518155436,
+        "depth_m": 0.0008653198687259018,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7999999999999945
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620124": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04814774336583438,
+        "minimum_volume_ratio": 0.8193970883846264,
+        "peak_strain": 0.29368038636113636,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7870274132350958,
+              -0.14348467101566545,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.29368038636113636,
+          0.1548005443347521,
+          0.12410567359173053
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008572970017070025,
+        "residual_rms_rad": 0.0029384466063534257,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.7387263198595493,
+        "depth_m": 0.0009596780371052228,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620125": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.048636747461006435,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.561976524788537,
+              0.5693701656976761,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.130729331841841,
+          0.12025142670941069
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008647840404971463,
+        "residual_rms_rad": 0.002821764209457986,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.7829662221175266,
+        "depth_m": 0.0009755010167508873,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7999999999999945
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620126": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04677573030420312,
+        "minimum_volume_ratio": 0.7319945917467519,
+        "peak_strain": 0.3859475107248771,
+        "first_excessive_strain_sec": 3.45,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": false,
+        "delivery": false,
+        "events": [
+          {
+            "start_sec": 6.800000000000001,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              0.6866120342289923,
+              -0.41056535953721823,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": false,
+        "phase_strain": [
+          0.3859475107248771,
+          0.19147032293025468,
+          0.183894131809075
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008411501012313138,
+        "residual_rms_rad": 0.002796854276547969,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.8315773030158357,
+        "depth_m": 0.0009996077970933397,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7499999999999947
+      }
+    },
+    "soft_low_friction/0.0005/recovery_R1/620127": {
+      "prefix": {
+        "ticks": 114,
+        "alive": true,
+        "numerical_ok": true,
+        "center_z_offset_m": 0.04882671016367801,
+        "minimum_volume_ratio": 0.8497397794454328,
+        "peak_strain": 0.2537056904487788,
+        "first_excessive_strain_sec": null,
+        "first_small_volume_sec": null
+      },
+      "full": {
+        "strict_hold": true,
+        "full_quality": true,
+        "delivery": true,
+        "events": [
+          {
+            "start_sec": 6.45,
+            "duration_sec": 0.1,
+            "force_world_n": [
+              -0.7997086246175478,
+              0.021589713113194388,
+              0.0
+            ],
+            "ready": true,
+            "applied": true,
+            "recovery_sec": 0.0,
+            "sustained": true
+          }
+        ],
+        "sustained": true,
+        "phase_strain": [
+          0.2537056904487788,
+          0.1556968247996955,
+          0.11477548500503976
+        ],
+        "through_tick": 181,
+        "numerical_ok": true,
+        "max_residual_rad": 0.008683409918095242,
+        "residual_rms_rad": 0.0029939768840784343,
+        "clipped_ticks": 0,
+        "forbidden_n": 0.0,
+        "peak_force_n": 0.6614862747571736,
+        "depth_m": 0.0009153756611020684,
+        "requested_cap": 0.04,
+        "latest_hold_sec": 3.7999999999999945
+      }
+    }
+  },
+  "complete": true
+}

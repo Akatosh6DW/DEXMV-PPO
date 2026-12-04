@@ -1,0 +1,213 @@
+{
+  "seed": 25212,
+  "development_seeds": [
+    251010,
+    251011,
+    251012,
+    251013,
+    251014,
+    251015,
+    251016,
+    251017
+  ],
+  "guidance": {
+    "mask_feedback": {
+      "251010": {
+        "success": 0,
+        "trace_sha256": "3a9708e770c56f104204b0947688924bcd89bead9dc6e639b3bd750c226d3832",
+        "hold": 1.0500000715255737
+      },
+      "251011": {
+        "success": 0,
+        "trace_sha256": "fe0683c57ab84d280266721560f3d36fd9502eeedb3c0c63e2039cd25813d7ee",
+        "hold": 2.950000047683716
+      },
+      "251012": {
+        "success": 1,
+        "trace_sha256": "b42b2f85c512372fb7e7adef8e4ce2e7363a8d8707628d310aa93e603f712fe6",
+        "hold": 16.600000381469727
+      },
+      "251013": {
+        "success": 0,
+        "trace_sha256": "ea8d5514665c031a3fe305375b4ceb478b7354c8ad8b166bb063de887ce0b500",
+        "hold": 2.950000047683716
+      },
+      "251014": {
+        "success": 1,
+        "trace_sha256": "39b524ca4ed7ba2776f30e0b911d50a3273c3790f482cc67d794d9706ab2305b",
+        "hold": 16.649999618530273
+      },
+      "251015": {
+        "success": 1,
+        "trace_sha256": "78d5a88c93312891fcf63c34b487ed565941ed4f6558a1bb7b9e9cdddbfc05c9",
+        "hold": 16.600000381469727
+      },
+      "251016": {
+        "success": 1,
+        "trace_sha256": "06be395a8cbba36f891ca63b6af6c8f3138885fb40f0ed59516a6908afe3bf54",
+        "hold": 16.600000381469727
+      },
+      "251017": {
+        "success": 0,
+        "trace_sha256": "54471933fb0ea89d93c7b5b7d972ef448828a6f968e5a9bf9105b69a51e04a58",
+        "hold": 0.0
+      }
+    },
+    "restore_bc_backbone": {
+      "251010": {
+        "success": 1,
+        "trace_sha256": "fef9619d91d0f01c7cafaf3e6aba48be7dccc2b89368d9b11f4999149e3377d6",
+        "hold": 16.700000762939453
+      },
+      "251011": {
+        "success": 1,
+        "trace_sha256": "761bd42133d946d445837dd334c39d25d2f928bf02ae8936c2c29b30a282d0bb",
+        "hold": 16.649999618530273
+      },
+      "251012": {
+        "success": 1,
+        "trace_sha256": "70b7af12777e974b0959a0100fc95804b27c146257dbc10c3f87943b6b6ac7f3",
+        "hold": 16.600000381469727
+      },
+      "251013": {
+        "success": 1,
+        "trace_sha256": "af5de69bfdb5abbe68b08c3b4370c654f6a7ab7b631f4f60e61e6fb2e7241be8",
+        "hold": 16.649999618530273
+      },
+      "251014": {
+        "success": 1,
+        "trace_sha256": "7e8233127b11d41ff7e015e2ff7405e744f201cd8551fac150b07871279e74b7",
+        "hold": 16.700000762939453
+      },
+      "251015": {
+        "success": 1,
+        "trace_sha256": "bdb0cbeb2833a13e6d97beb07ca28ec06a0c3f567b1905cde4e2f6bed2b0bda9",
+        "hold": 16.649999618530273
+      },
+      "251016": {
+        "success": 1,
+        "trace_sha256": "6e1d1ef643f9a98a77db23f71099f36aa0f0d3328ed1d7ada83624446b34d5d8",
+        "hold": 16.649999618530273
+      },
+      "251017": {
+        "success": 1,
+        "trace_sha256": "c921e024e7f1929fb5d5ace6f11485171950e08da6cd2779075975c3b95b4bbe",
+        "hold": 16.700000762939453
+      }
+    }
+  },
+  "timestep": {
+    "source_trace": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S12/study_v2/training/guided_s25212/step_000010240/trajectory_251010.npz",
+    "source_sha256": "ee06f6356acbaece8d9762d3ee33c62fd4944176ccff5c72a1c5c970b94bc11d",
+    "runs": [
+      {
+        "config": {
+          "mesh_version": "conforming_prism_v2",
+          "young": 10000.0,
+          "poisson": 0.3,
+          "damping": 0.002,
+          "mass": 0.035,
+          "radius": 0.026,
+          "half_length": 0.026,
+          "contact_radius": 0.0005,
+          "sectors": 12,
+          "layers": 3,
+          "dof": "full",
+          "timestep": 0.0002,
+          "control_dt": 0.05,
+          "approach_sec": 2.0,
+          "release_sec": 5.0,
+          "lift_start": 6.0,
+          "lift_sec": 2.0,
+          "lift_m": 0.05,
+          "episode_sec": 24.0,
+          "hold_sec": 15.0,
+          "max_strain": 0.3,
+          "max_penetration": 0.003,
+          "max_force": 30.0,
+          "hand_offset_z": 0.003
+        },
+        "completed_control_steps": 77,
+        "requested_control_steps": 77,
+        "error": null,
+        "duration_sec": 3.849999999999609,
+        "min_volume_ratio": -0.06626864290454965,
+        "max_strain": 0.9998735738020575,
+        "qpos_max_difference_from_source": 5.458121732360155e-08,
+        "note": "Identical target sequence, no policy re-evaluation; not a complete grasp success test"
+      },
+      {
+        "config": {
+          "mesh_version": "conforming_prism_v2",
+          "young": 10000.0,
+          "poisson": 0.3,
+          "damping": 0.002,
+          "mass": 0.035,
+          "radius": 0.026,
+          "half_length": 0.026,
+          "contact_radius": 0.0005,
+          "sectors": 12,
+          "layers": 3,
+          "dof": "full",
+          "timestep": 0.0001,
+          "control_dt": 0.05,
+          "approach_sec": 2.0,
+          "release_sec": 5.0,
+          "lift_start": 6.0,
+          "lift_sec": 2.0,
+          "lift_m": 0.05,
+          "episode_sec": 24.0,
+          "hold_sec": 15.0,
+          "max_strain": 0.3,
+          "max_penetration": 0.003,
+          "max_force": 30.0,
+          "hand_offset_z": 0.003
+        },
+        "completed_control_steps": 77,
+        "requested_control_steps": 77,
+        "error": null,
+        "duration_sec": 3.8500000000037002,
+        "min_volume_ratio": -0.06744887209268173,
+        "max_strain": 0.9998051745385754,
+        "qpos_max_difference_from_source": 0.0012427272378073458,
+        "note": "Identical target sequence, no policy re-evaluation; not a complete grasp success test"
+      },
+      {
+        "config": {
+          "mesh_version": "conforming_prism_v2",
+          "young": 10000.0,
+          "poisson": 0.3,
+          "damping": 0.002,
+          "mass": 0.035,
+          "radius": 0.026,
+          "half_length": 0.026,
+          "contact_radius": 0.0005,
+          "sectors": 12,
+          "layers": 3,
+          "dof": "full",
+          "timestep": 5e-05,
+          "control_dt": 0.05,
+          "approach_sec": 2.0,
+          "release_sec": 5.0,
+          "lift_start": 6.0,
+          "lift_sec": 2.0,
+          "lift_m": 0.05,
+          "episode_sec": 24.0,
+          "hold_sec": 15.0,
+          "max_strain": 0.3,
+          "max_penetration": 0.003,
+          "max_force": 30.0,
+          "hand_offset_z": 0.003
+        },
+        "completed_control_steps": 77,
+        "requested_control_steps": 77,
+        "error": null,
+        "duration_sec": 3.8499999999976966,
+        "min_volume_ratio": -0.09718354083993289,
+        "max_strain": 0.999906274467338,
+        "qpos_max_difference_from_source": 0.003554837360585924,
+        "note": "Identical target sequence, no policy re-evaluation; not a complete grasp success test"
+      }
+    ]
+  }
+}

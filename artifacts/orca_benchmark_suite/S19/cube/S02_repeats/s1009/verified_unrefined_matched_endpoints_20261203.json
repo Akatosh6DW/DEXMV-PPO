@@ -1,0 +1,571 @@
+{
+  "training_seed": 1009,
+  "steps": 163840,
+  "test_cases_per_condition": 200,
+  "same_initial_states": true,
+  "panel_count": 6,
+  "expected": 6,
+  "conditions": {
+    "B0_nominal": {
+      "arms": {
+        "unrefined": {
+          "strict": 42,
+          "acquired": 200,
+          "held_30s": 73,
+          "valid_final": 42,
+          "failure_stages": {
+            "hold_under_30s": 127,
+            "invalid_final_frame": 31,
+            "success": 42
+          }
+        },
+        "linear": {
+          "strict": 83,
+          "acquired": 200,
+          "held_30s": 136,
+          "valid_final": 87,
+          "failure_stages": {
+            "forbidden_contact": 4,
+            "hold_under_30s": 64,
+            "invalid_final_frame": 49,
+            "success": 83
+          }
+        },
+        "guided": {
+          "strict": 167,
+          "acquired": 200,
+          "held_30s": 200,
+          "valid_final": 167,
+          "failure_stages": {
+            "invalid_final_frame": 33,
+            "success": 167
+          }
+        },
+        "pure": {
+          "strict": 0,
+          "acquired": 200,
+          "held_30s": 0,
+          "valid_final": 0,
+          "failure_stages": {
+            "hold_under_30s": 200
+          }
+        },
+        "original": {
+          "strict": 147,
+          "acquired": 200,
+          "held_30s": 194,
+          "valid_final": 148,
+          "failure_stages": {
+            "forbidden_contact": 1,
+            "hold_under_30s": 6,
+            "invalid_final_frame": 46,
+            "success": 147
+          }
+        },
+        "recovery_R1": {
+          "strict": 149,
+          "acquired": 200,
+          "held_30s": 194,
+          "valid_final": 150,
+          "failure_stages": {
+            "forbidden_contact": 1,
+            "hold_under_30s": 6,
+            "invalid_final_frame": 44,
+            "success": 149
+          }
+        }
+      },
+      "R1_minus_unrefined_pct": 53.5,
+      "paired_95pct_within_seed": [
+        45.0,
+        61.5
+      ],
+      "R1_improvements": 117,
+      "R1_regressions": 10
+    },
+    "B1_position": {
+      "arms": {
+        "unrefined": {
+          "strict": 20,
+          "acquired": 200,
+          "held_30s": 32,
+          "valid_final": 20,
+          "failure_stages": {
+            "hold_under_30s": 168,
+            "invalid_final_frame": 12,
+            "success": 20
+          }
+        },
+        "linear": {
+          "strict": 79,
+          "acquired": 200,
+          "held_30s": 111,
+          "valid_final": 80,
+          "failure_stages": {
+            "hold_under_30s": 89,
+            "invalid_final_frame": 32,
+            "success": 79
+          }
+        },
+        "guided": {
+          "strict": 120,
+          "acquired": 200,
+          "held_30s": 161,
+          "valid_final": 120,
+          "failure_stages": {
+            "hold_under_30s": 39,
+            "invalid_final_frame": 41,
+            "success": 120
+          }
+        },
+        "pure": {
+          "strict": 0,
+          "acquired": 200,
+          "held_30s": 0,
+          "valid_final": 2,
+          "failure_stages": {
+            "hold_under_30s": 200
+          }
+        },
+        "original": {
+          "strict": 78,
+          "acquired": 200,
+          "held_30s": 115,
+          "valid_final": 78,
+          "failure_stages": {
+            "hold_under_30s": 85,
+            "invalid_final_frame": 37,
+            "success": 78
+          }
+        },
+        "recovery_R1": {
+          "strict": 88,
+          "acquired": 200,
+          "held_30s": 132,
+          "valid_final": 91,
+          "failure_stages": {
+            "forbidden_contact": 3,
+            "hold_under_30s": 68,
+            "invalid_final_frame": 41,
+            "success": 88
+          }
+        }
+      },
+      "R1_minus_unrefined_pct": 34.0,
+      "paired_95pct_within_seed": [
+        27.0,
+        41.0
+      ],
+      "R1_improvements": 71,
+      "R1_regressions": 3,
+      "nominal_adjusted_R1_minus_unrefined_pct": -19.5,
+      "nominal_adjusted_95pct_within_seed": [
+        -29.0,
+        -9.5
+      ]
+    },
+    "B2_yaw": {
+      "arms": {
+        "unrefined": {
+          "strict": 35,
+          "acquired": 200,
+          "held_30s": 78,
+          "valid_final": 35,
+          "failure_stages": {
+            "hold_under_30s": 122,
+            "invalid_final_frame": 43,
+            "success": 35
+          }
+        },
+        "linear": {
+          "strict": 92,
+          "acquired": 200,
+          "held_30s": 141,
+          "valid_final": 95,
+          "failure_stages": {
+            "forbidden_contact": 3,
+            "hold_under_30s": 59,
+            "invalid_final_frame": 46,
+            "success": 92
+          }
+        },
+        "guided": {
+          "strict": 176,
+          "acquired": 200,
+          "held_30s": 200,
+          "valid_final": 176,
+          "failure_stages": {
+            "invalid_final_frame": 24,
+            "success": 176
+          }
+        },
+        "pure": {
+          "strict": 0,
+          "acquired": 200,
+          "held_30s": 0,
+          "valid_final": 0,
+          "failure_stages": {
+            "hold_under_30s": 200
+          }
+        },
+        "original": {
+          "strict": 125,
+          "acquired": 200,
+          "held_30s": 179,
+          "valid_final": 127,
+          "failure_stages": {
+            "forbidden_contact": 2,
+            "hold_under_30s": 21,
+            "invalid_final_frame": 52,
+            "success": 125
+          }
+        },
+        "recovery_R1": {
+          "strict": 143,
+          "acquired": 200,
+          "held_30s": 181,
+          "valid_final": 143,
+          "failure_stages": {
+            "hold_under_30s": 19,
+            "invalid_final_frame": 38,
+            "success": 143
+          }
+        }
+      },
+      "R1_minus_unrefined_pct": 54.0,
+      "paired_95pct_within_seed": [
+        47.0,
+        61.0
+      ],
+      "R1_improvements": 109,
+      "R1_regressions": 1,
+      "nominal_adjusted_R1_minus_unrefined_pct": 0.5,
+      "nominal_adjusted_95pct_within_seed": [
+        -9.5,
+        11.0
+      ]
+    },
+    "B3_friction": {
+      "arms": {
+        "unrefined": {
+          "strict": 110,
+          "acquired": 199,
+          "held_30s": 140,
+          "valid_final": 110,
+          "failure_stages": {
+            "hold_under_30s": 60,
+            "invalid_final_frame": 30,
+            "success": 110
+          }
+        },
+        "linear": {
+          "strict": 200,
+          "acquired": 200,
+          "held_30s": 200,
+          "valid_final": 200,
+          "failure_stages": {
+            "success": 200
+          }
+        },
+        "guided": {
+          "strict": 200,
+          "acquired": 200,
+          "held_30s": 200,
+          "valid_final": 200,
+          "failure_stages": {
+            "success": 200
+          }
+        },
+        "pure": {
+          "strict": 0,
+          "acquired": 189,
+          "held_30s": 0,
+          "valid_final": 0,
+          "failure_stages": {
+            "hold_under_30s": 200
+          }
+        },
+        "original": {
+          "strict": 198,
+          "acquired": 200,
+          "held_30s": 198,
+          "valid_final": 198,
+          "failure_stages": {
+            "hold_under_30s": 2,
+            "success": 198
+          }
+        },
+        "recovery_R1": {
+          "strict": 196,
+          "acquired": 196,
+          "held_30s": 196,
+          "valid_final": 196,
+          "failure_stages": {
+            "hold_under_30s": 4,
+            "success": 196
+          }
+        }
+      },
+      "R1_minus_unrefined_pct": 43.0,
+      "paired_95pct_within_seed": [
+        36.0,
+        50.0
+      ],
+      "R1_improvements": 86,
+      "R1_regressions": 0,
+      "nominal_adjusted_R1_minus_unrefined_pct": -10.5,
+      "nominal_adjusted_95pct_within_seed": [
+        -20.5,
+        -1.0
+      ]
+    },
+    "B4_mass": {
+      "arms": {
+        "unrefined": {
+          "strict": 21,
+          "acquired": 200,
+          "held_30s": 38,
+          "valid_final": 21,
+          "failure_stages": {
+            "hold_under_30s": 162,
+            "invalid_final_frame": 17,
+            "success": 21
+          }
+        },
+        "linear": {
+          "strict": 32,
+          "acquired": 200,
+          "held_30s": 65,
+          "valid_final": 34,
+          "failure_stages": {
+            "hold_under_30s": 135,
+            "invalid_final_frame": 33,
+            "success": 32
+          }
+        },
+        "guided": {
+          "strict": 11,
+          "acquired": 200,
+          "held_30s": 56,
+          "valid_final": 11,
+          "failure_stages": {
+            "hold_under_30s": 144,
+            "invalid_final_frame": 45,
+            "success": 11
+          }
+        },
+        "pure": {
+          "strict": 0,
+          "acquired": 200,
+          "held_30s": 0,
+          "valid_final": 0,
+          "failure_stages": {
+            "hold_under_30s": 200
+          }
+        },
+        "original": {
+          "strict": 46,
+          "acquired": 200,
+          "held_30s": 97,
+          "valid_final": 46,
+          "failure_stages": {
+            "hold_under_30s": 103,
+            "invalid_final_frame": 51,
+            "success": 46
+          }
+        },
+        "recovery_R1": {
+          "strict": 34,
+          "acquired": 200,
+          "held_30s": 88,
+          "valid_final": 34,
+          "failure_stages": {
+            "hold_under_30s": 112,
+            "invalid_final_frame": 54,
+            "success": 34
+          }
+        }
+      },
+      "R1_minus_unrefined_pct": 6.5,
+      "paired_95pct_within_seed": [
+        0.0,
+        13.0
+      ],
+      "R1_improvements": 30,
+      "R1_regressions": 17,
+      "nominal_adjusted_R1_minus_unrefined_pct": -47.0,
+      "nominal_adjusted_95pct_within_seed": [
+        -56.5,
+        -37.0
+      ]
+    },
+    "B5_push": {
+      "arms": {
+        "unrefined": {
+          "strict": 39,
+          "acquired": 200,
+          "held_30s": 74,
+          "valid_final": 39,
+          "failure_stages": {
+            "hold_under_30s": 126,
+            "invalid_final_frame": 35,
+            "success": 39
+          }
+        },
+        "linear": {
+          "strict": 84,
+          "acquired": 200,
+          "held_30s": 138,
+          "valid_final": 88,
+          "failure_stages": {
+            "forbidden_contact": 4,
+            "hold_under_30s": 62,
+            "invalid_final_frame": 50,
+            "success": 84
+          }
+        },
+        "guided": {
+          "strict": 168,
+          "acquired": 200,
+          "held_30s": 200,
+          "valid_final": 168,
+          "failure_stages": {
+            "invalid_final_frame": 32,
+            "success": 168
+          }
+        },
+        "pure": {
+          "strict": 0,
+          "acquired": 200,
+          "held_30s": 0,
+          "valid_final": 0,
+          "failure_stages": {
+            "hold_under_30s": 200
+          }
+        },
+        "original": {
+          "strict": 149,
+          "acquired": 200,
+          "held_30s": 196,
+          "valid_final": 152,
+          "failure_stages": {
+            "forbidden_contact": 3,
+            "hold_under_30s": 4,
+            "invalid_final_frame": 44,
+            "success": 149
+          }
+        },
+        "recovery_R1": {
+          "strict": 148,
+          "acquired": 200,
+          "held_30s": 196,
+          "valid_final": 149,
+          "failure_stages": {
+            "forbidden_contact": 1,
+            "hold_under_30s": 4,
+            "invalid_final_frame": 47,
+            "success": 148
+          }
+        }
+      },
+      "R1_minus_unrefined_pct": 54.50000000000001,
+      "paired_95pct_within_seed": [
+        46.0,
+        62.5
+      ],
+      "R1_improvements": 120,
+      "R1_regressions": 11,
+      "nominal_adjusted_R1_minus_unrefined_pct": 1.0,
+      "nominal_adjusted_95pct_within_seed": [
+        -1.5,
+        3.5
+      ]
+    }
+  },
+  "source_sha256": {
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/protocol.json": "59b4e606476e13928c363bcb37f2f974bac466db1e9bfaa943ab056ef9fd8aa2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/unrefined/step_000163840/params.pkl": "37588c4bb88d5fea67a71823cd8f792467c93f1e4caf25cff3332964c9ef2ce4",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/protocol.json": "02a0157fff1c8d0e97424a38aeee2707c8d3eaa96b5585c32a6704dee4059a46",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/linear/step_000163840/params.pkl": "0293732741bda1ad3fd083eeca2a0438b33e1e2f1fe4b2cda9b96e027782f456",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/protocol.json": "090a356a6089357ada8553ba28460d78c69ce827e389283dc9967c6b1d4c87f5",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/guided/step_000163840/params.pkl": "2631345a110278d4e5991d3b14daf589820d2910bd030504e7579007a0750e04",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/protocol.json": "d77d63797eb8a3c76b91c0e4ef9902909b3c2f10226d70bb9dd95ac078410856",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/pure/step_000163840/params.pkl": "06b9bec685d6f16a13aef70a875f9bb58178b4b5b80c703d78840b78a2dbcdd5",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/protocol.json": "26d9fa5a02d0a9b79663cce80efaafb983eabe424572972617c6e22f8b0721fc",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/original/step_000163840/params.pkl": "b5246034675212fd15bd41ec9d1a94ed709035f80a1c844bb0fb8125a258adb0",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/protocol.json": "330602a953ae58dda3177a07668b2b7f4b6d223afc58da59558179726bc19414",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/recovery_R1/step_000163840/params.pkl": "987d32d29d242f16f6e12bdd482fc18299eee4bd0ef5f0f0074986200c183564",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B0_nominal_step_000163840.json": "ca14c15f2a5d2013ae1fef8389da356b2d19a3d12bdf6ce03b6a3ad30a692053",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B0_nominal_step_000163840.json": "15baf573e007b1c13208f89573e29cc53a3908a84e62940cf4a7319bf846bb7a",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B0_nominal_step_000163840.json": "bbcb095cd2c0b51df1b5bab18fd9cf9db44bde15a4fa002987c6f7100bb5450c",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B0_nominal_step_000163840.json": "cd0b8e176183c8e022ba358a8a507728ad7ce6f8ef8578e15a548fad79aa23cd",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B0_nominal_step_000163840.json": "6dff21ce1e6b701a7d0c7016644bbacedf1fb523953db0045ff03049995a368d",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B0_nominal_step_000163840.json": "aa3f75a5aa57c19602f95537189baa1f31bb7b71b142366a6ec566becf79185c",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B0_nominal_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B1_position_step_000163840.json": "f0df3b002c489691423db1249047387c3988ec386d1a33c6a258ca3cc00b16f8",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B1_position_step_000163840_initial.npz": "55d9dac8537a908e642442f2a44457da11637b0c429cf66ea3c61b943c79b005",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B1_position_step_000163840.json": "e0c5d9777d8d803f0a3111b9e32c56f2bdf95a49d3ae5b06d4481a18cb6efe48",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B1_position_step_000163840_initial.npz": "55d9dac8537a908e642442f2a44457da11637b0c429cf66ea3c61b943c79b005",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B1_position_step_000163840.json": "fd099dd0c664a9603ac9c0e82a158efb2fd24b9ad77626a2782958966872eb12",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B1_position_step_000163840_initial.npz": "55d9dac8537a908e642442f2a44457da11637b0c429cf66ea3c61b943c79b005",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B1_position_step_000163840.json": "75dde6f88d2984d6339a6a68d6f7334e1df98668ece25c1ec1801e526ef589eb",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B1_position_step_000163840_initial.npz": "55d9dac8537a908e642442f2a44457da11637b0c429cf66ea3c61b943c79b005",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B1_position_step_000163840.json": "b05cf22f7cef880d5d9f75dddd1439490f1a5247b84d6c19234a461521cd9d41",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B1_position_step_000163840_initial.npz": "55d9dac8537a908e642442f2a44457da11637b0c429cf66ea3c61b943c79b005",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B1_position_step_000163840.json": "53ea681f63d652eeaf689cef30d40cd6b9730608dfeacf27e7b43e081fdff2f3",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B1_position_step_000163840_initial.npz": "55d9dac8537a908e642442f2a44457da11637b0c429cf66ea3c61b943c79b005",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B2_yaw_step_000163840.json": "b2933ca9c8da305868e7c3dee12021f07dda2c1ac5200254375ef6fb530421d0",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B2_yaw_step_000163840_initial.npz": "ae6e0c1017b54a50394498196b69e6d4f31c683e0370a5425a08a718f6e358e2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B2_yaw_step_000163840.json": "ed41928a98cd7244861d117fa07b0a461e2e2602b3662d786bfe6882addeea9a",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B2_yaw_step_000163840_initial.npz": "ae6e0c1017b54a50394498196b69e6d4f31c683e0370a5425a08a718f6e358e2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B2_yaw_step_000163840.json": "33aa2956aa9bcaac53e00281da6fb55c3fdc35afbdbd438b398e4d75631bcde1",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B2_yaw_step_000163840_initial.npz": "ae6e0c1017b54a50394498196b69e6d4f31c683e0370a5425a08a718f6e358e2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B2_yaw_step_000163840.json": "87308c52005b3d1736b0b0df22397175acd3d2455f54b8d6dce25d0b2d8b631b",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B2_yaw_step_000163840_initial.npz": "ae6e0c1017b54a50394498196b69e6d4f31c683e0370a5425a08a718f6e358e2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B2_yaw_step_000163840.json": "08b117b3b13e1702bd964e89a55c8f82843ac88a4db0be42e76cb04ee4a17b4d",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B2_yaw_step_000163840_initial.npz": "ae6e0c1017b54a50394498196b69e6d4f31c683e0370a5425a08a718f6e358e2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B2_yaw_step_000163840.json": "ec49c0da441060c67f107951b808c97bfeb7969aeb07b701356ad34a05b3b7a1",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B2_yaw_step_000163840_initial.npz": "ae6e0c1017b54a50394498196b69e6d4f31c683e0370a5425a08a718f6e358e2",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B3_friction_step_000163840.json": "85f7f2bf59c329fde15eefa5b5cf2a96a1696cadd966f4c2e17aec365beca4d7",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B3_friction_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B3_friction_step_000163840.json": "05948a4f70d9a9d23824a17bc4399bd86b182abe90f307714347bfb6ec397392",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B3_friction_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B3_friction_step_000163840.json": "d83c4b1a44db6f150e13a3d77978c6e7278f61d3ff32fa3543955d09d9d9e5fd",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B3_friction_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B3_friction_step_000163840.json": "e89a8f3dd62da10884cd237536597b7dc71942e02afa5ecb203ae28a7d2c9c46",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B3_friction_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B3_friction_step_000163840.json": "ebc2bf16896cf2059a8767b901adc40ccc7646dc7fe6e8a7f4df3458109bf82d",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B3_friction_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B3_friction_step_000163840.json": "c636c286dc8b6cb40922038b54d944183d9ca25defed4280d41e5e2791c3ece9",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B3_friction_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B4_mass_step_000163840.json": "57616577c88f46f3c4a4875ece8a78cabb65628e8ad51222d72d0e7a3b85ef41",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B4_mass_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B4_mass_step_000163840.json": "6bebbf889a3b85c3d0827e9e1a39f5a982750bcc0df27c02f9ce98cf8b225e39",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B4_mass_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B4_mass_step_000163840.json": "19a024c987a6491c764fa42e4b58774b0c74c43e32ab27ad9b7b1892110da5e6",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B4_mass_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B4_mass_step_000163840.json": "c1cf962c784362056b18f969617e5423704c6ef067a6b2efe838f219ef8096a8",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B4_mass_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B4_mass_step_000163840.json": "4f492603e14a121493787ab1c4654114af5269108379ce71c537e5ddab15c1bc",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B4_mass_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B4_mass_step_000163840.json": "77e05b02d3051ff7772a724188625efa5f564fc565a96f3845a37f4b410cee35",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B4_mass_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B5_push_step_000163840.json": "ea87014a97c10ae48db7cbc4803367bfa97fa78b9f7cd1de9647a6a7e9348af3",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_unrefined/B5_push_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B5_push_step_000163840.json": "89ccc72b10198ee751561865bf99d012fdbeb618d2f08df7ff707baed8de188e",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_linear/B5_push_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B5_push_step_000163840.json": "21659a73a5a8f632699f072b9aa57d58c61af38b5d90b61ad36052b563d1894d",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_guided/B5_push_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B5_push_step_000163840.json": "39b77e8a42ef3c97c603d937ec84d1a370ac48897aaaebf20a9a1234adddba95",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_pure/B5_push_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B5_push_step_000163840.json": "5ed64d3b92b795e612fde27f5ed9f829b1d34f02489bad1f18dc1e7a31e2b302",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_original/B5_push_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B5_push_step_000163840.json": "6de1883b4376462183e958ceb8ff08efc31d8cfcdde4a18579dd73be82acc2df",
+    "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/cube/S02_repeats/s1009/heldout_recovery_R1/B5_push_step_000163840_initial.npz": "8cc5e9c1aba5a23c4286b32abb346ae39d918425379979884828d777284a808f"
+  }
+}

@@ -1,0 +1,100 @@
+START bounded CAP training and evaluation probe 2026-11-22T23:37:27+08:00
+{"step": 0, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 256.3423767089844, "mean_final_degrees": 245.44955444335938, "mean_best_hold_s": 0.0, "peak_force_n": 26.80819320678711, "max_penetration_mm": 1.1487735509872437, "forbidden_fraction": 0.0, "mean_return": 56.38935089111328, "terminal_failure_rate": 0.0, "elapsed_sec": 2.662300174997654}
+{"step": 8192, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 128.58349609375, "mean_final_degrees": 116.99140930175781, "mean_best_hold_s": 0.0, "peak_force_n": 38.724334716796875, "max_penetration_mm": 1.2867385149002075, "forbidden_fraction": 0.0, "mean_return": 33.89930725097656, "terminal_failure_rate": 0.0, "elapsed_sec": 23.41373793700768}
+{"run": "smoke_R1_s401", "scenario": "mass05", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 127.2293701171875, "mean_final_degrees": 118.51898956298828, "mean_best_hold_s": 0.0, "peak_force_n": 41.73844909667969, "max_penetration_mm": 1.4005731344223022, "forbidden_fraction": 0.0, "mean_return": 34.262596130371094, "terminal_failure_rate": 0.0}}
+WAIT serial CAP production queue 2026-11-22T23:37:59+08:00
+CAP TRAIN 401 recovery_R1
+WAIT CAP memory 3825652 < 5500000 KiB
+{"step": 0, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 256.3423767089844, "mean_final_degrees": 245.44955444335938, "mean_best_hold_s": 0.0, "peak_force_n": 26.80819320678711, "max_penetration_mm": 1.1487735509872437, "forbidden_fraction": 0.0, "mean_return": 56.38935089111328, "terminal_failure_rate": 0.0, "elapsed_sec": 17.067053189000035}
+{"step": 81920, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 117.3414535522461, "mean_final_degrees": 97.61302185058594, "mean_best_hold_s": 0.0, "peak_force_n": 54.940330505371094, "max_penetration_mm": 1.5050615072250366, "forbidden_fraction": 0.0, "mean_return": 29.956512451171875, "terminal_failure_rate": 0.0, "elapsed_sec": 276.1051645569996}
+{"step": 163840, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 391.0390625, "mean_final_degrees": 375.59698486328125, "mean_best_hold_s": 0.0, "peak_force_n": 26.52947235107422, "max_penetration_mm": 1.5157620906829834, "forbidden_fraction": 0.0, "mean_return": 81.12565612792969, "terminal_failure_rate": 0.0, "elapsed_sec": 487.1944686710003}
+{"step": 245760, "success": 0.0, "release_rate": 0.0, "mean_max_degrees": 317.718017578125, "mean_final_degrees": 298.0758056640625, "mean_best_hold_s": 0.0, "peak_force_n": 37.39109802246094, "max_penetration_mm": 1.6732810735702515, "forbidden_fraction": 0.0, "mean_return": 70.07247924804688, "terminal_failure_rate": 0.0, "elapsed_sec": 709.9479721669995}
+{"step": 327680, "success": 0.0, "release_rate": 0.3125, "mean_max_degrees": 474.49322509765625, "mean_final_degrees": 458.8701171875, "mean_best_hold_s": 0.0, "peak_force_n": 32.07323455810547, "max_penetration_mm": 1.6890336275100708, "forbidden_fraction": 0.0, "mean_return": 123.66111755371094, "terminal_failure_rate": 0.0, "elapsed_sec": 948.5539879429998}
+{"step": 409600, "success": 0.0, "release_rate": 1.0, "mean_max_degrees": 493.31732177734375, "mean_final_degrees": 491.8885498046875, "mean_best_hold_s": 0.0, "peak_force_n": 46.650875091552734, "max_penetration_mm": 1.7505401372909546, "forbidden_fraction": 0.0, "mean_return": 187.8232421875, "terminal_failure_rate": 0.0, "elapsed_sec": 1197.1928992040002}
+{"step": 491520, "success": 0.0, "release_rate": 1.0, "mean_max_degrees": 494.64654541015625, "mean_final_degrees": 493.106201171875, "mean_best_hold_s": 0.0, "peak_force_n": 38.72556686401367, "max_penetration_mm": 1.7699415683746338, "forbidden_fraction": 0.0, "mean_return": 190.52386474609375, "terminal_failure_rate": 0.0, "elapsed_sec": 1612.8823555359995}
+{"step": 573440, "success": 0.0, "release_rate": 1.0, "mean_max_degrees": 494.13238525390625, "mean_final_degrees": 492.52264404296875, "mean_best_hold_s": 0.0, "peak_force_n": 29.502059936523438, "max_penetration_mm": 1.8003332614898682, "forbidden_fraction": 0.0, "mean_return": 190.59271240234375, "terminal_failure_rate": 0.0, "elapsed_sec": 2153.9607822280004}
+{"step": 655360, "success": 0.0, "release_rate": 1.0, "mean_max_degrees": 502.52166748046875, "mean_final_degrees": 457.75439453125, "mean_best_hold_s": 0.05937500298023224, "peak_force_n": 47.41896057128906, "max_penetration_mm": 1.869908094406128, "forbidden_fraction": 0.05072648450732231, "mean_return": 128.7708282470703, "terminal_failure_rate": 1.0, "elapsed_sec": 2730.92463029}
+WAIT CAP memory 3132852 < 5500000 KiB
+WAIT CAP memory 3072952 < 5500000 KiB
+WAIT CAP memory 3207948 < 5500000 KiB
+WAIT CAP memory 1110080 < 5500000 KiB
+WAIT CAP memory 3128680 < 5500000 KiB
+WAIT CAP memory 2258812 < 5500000 KiB
+WAIT CAP memory 3445508 < 5500000 KiB
+WAIT CAP memory 2000808 < 5500000 KiB
+WAIT CAP memory 2836544 < 5500000 KiB
+WAIT CAP memory 1800656 < 5500000 KiB
+WAIT CAP memory 3268688 < 5500000 KiB
+WAIT CAP memory 1945460 < 5500000 KiB
+WAIT CAP memory 4096496 < 5500000 KiB
+WAIT CAP memory 1583540 < 5500000 KiB
+WAIT CAP memory 3958732 < 5500000 KiB
+WAIT CAP memory 1927036 < 5500000 KiB
+WAIT CAP memory 2162320 < 5500000 KiB
+WAIT CAP memory 2470676 < 5500000 KiB
+WAIT CAP memory 3486988 < 5500000 KiB
+WAIT CAP memory 2670868 < 5500000 KiB
+WAIT CAP memory 2706964 < 5500000 KiB
+WAIT CAP memory 3213948 < 5500000 KiB
+WAIT CAP memory 2139872 < 5500000 KiB
+WAIT CAP memory 2696144 < 5500000 KiB
+WAIT CAP memory 3202284 < 5500000 KiB
+WAIT CAP memory 4424804 < 5500000 KiB
+WAIT CAP memory 4066444 < 5500000 KiB
+WAIT CAP memory 3584784 < 5500000 KiB
+WAIT CAP memory 4041428 < 5500000 KiB
+WAIT CAP memory 4084432 < 5500000 KiB
+WAIT CAP memory 4006356 < 5500000 KiB
+WAIT CAP memory 3865396 < 5500000 KiB
+WAIT CAP memory 4265788 < 5500000 KiB
+WAIT CAP memory 2413888 < 5500000 KiB
+WAIT CAP memory 2640144 < 5500000 KiB
+WAIT CAP memory 4655664 < 5500000 KiB
+WAIT CAP memory 4222168 < 5500000 KiB
+WAIT CAP memory 3489444 < 5500000 KiB
+WAIT CAP memory 4680620 < 5500000 KiB
+WAIT CAP memory 2021576 < 5500000 KiB
+WAIT CAP memory 5212544 < 5500000 KiB
+WAIT CAP memory 3962832 < 5500000 KiB
+WAIT CAP memory 2823560 < 5500000 KiB
+WAIT CAP memory 3753400 < 5500000 KiB
+WAIT CAP memory 3606332 < 5500000 KiB
+WAIT CAP memory 3483028 < 5500000 KiB
+WAIT CAP memory 3860656 < 5500000 KiB
+WAIT CAP memory 4001672 < 5500000 KiB
+WAIT CAP memory 3778680 < 5500000 KiB
+WAIT CAP memory 3841372 < 5500000 KiB
+WAIT CAP memory 3899188 < 5500000 KiB
+WAIT CAP memory 4014376 < 5500000 KiB
+WAIT CAP memory 3258200 < 5500000 KiB
+WAIT CAP memory 5209016 < 5500000 KiB
+WAIT CAP memory 2968736 < 5500000 KiB
+WAIT CAP memory 3276784 < 5500000 KiB
+WAIT CAP memory 4379916 < 5500000 KiB
+WAIT CAP memory 4164064 < 5500000 KiB
+WAIT CAP memory 4414392 < 5500000 KiB
+WAIT CAP memory 3837432 < 5500000 KiB
+WAIT CAP memory 3967000 < 5500000 KiB
+WAIT CAP memory 4426820 < 5500000 KiB
+WAIT CAP memory 4993212 < 5500000 KiB
+{"run": "recovery_R1_s401", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 256.3423767089844, "mean_final_degrees": 245.44956970214844, "mean_best_hold_s": 0.0, "peak_force_n": 26.80819320678711, "max_penetration_mm": 1.1487735509872437, "forbidden_fraction": 0.0, "mean_return": 56.38934326171875, "terminal_failure_rate": 0.0}}
+WAIT CAP memory 4288536 < 5500000 KiB
+WAIT CAP memory 3832496 < 5500000 KiB
+WAIT CAP memory 1059324 < 5500000 KiB
+WAIT CAP memory 3885124 < 5500000 KiB
+WAIT CAP memory 3336092 < 5500000 KiB
+WAIT CAP memory 3705604 < 5500000 KiB
+{"run": "recovery_R1_s401", "scenario": "nominal", "baseline": null, "metrics": {"success": 0.0, "release_rate": 0.0, "mean_max_degrees": 117.24664306640625, "mean_final_degrees": 97.60364532470703, "mean_best_hold_s": 0.0, "peak_force_n": 54.937957763671875, "max_penetration_mm": 1.5156985521316528, "forbidden_fraction": 0.0, "mean_return": 29.959102630615234, "terminal_failure_rate": 0.0}}
+WAIT CAP memory 2413148 < 5500000 KiB
+WAIT CAP memory 3001912 < 5500000 KiB
+WAIT CAP memory 2959960 < 5500000 KiB
+WAIT CAP memory 4188096 < 5500000 KiB
+WAIT CAP memory 4176776 < 5500000 KiB
+WAIT CAP memory 2325852 < 5500000 KiB
+WAIT CAP memory 3898412 < 5500000 KiB
+WAIT CAP memory 3766808 < 5500000 KiB
+WAIT CAP memory 4141320 < 5500000 KiB
+WAIT CAP memory 4298680 < 5500000 KiB
+WAIT CAP memory 2438640 < 5500000 KiB
+WAIT CAP memory 4176256 < 5500000 KiB
+WAIT CAP memory 2048040 < 5500000 KiB
