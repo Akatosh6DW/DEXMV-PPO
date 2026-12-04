@@ -10,6 +10,7 @@ streams the verified parts through zstd into a tar reader with the safe 'data' f
 import argparse
 import hashlib
 import json
+import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -19,6 +20,16 @@ import threading
 import urllib.request
 
 ROOT = Path(__file__).resolve().parents[1]
+# The original workspace stored some symlinks as absolute paths into its artifact tree.
+ORIGINAL_BASE = '/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/'
+
+
+def relocate_links(member, path):
+    """Rewrite absolute links into the original artifact tree as relative links, then apply 'data'."""
+    if member.issym() and member.linkname.startswith(ORIGINAL_BASE):
+        target = member.linkname[len(ORIGINAL_BASE):]
+        member = member.replace(linkname=os.path.relpath(target, os.path.dirname(member.name)), deep=False)
+    return tarfile.data_filter(member, path)
 
 
 def fetch(url, target):
@@ -58,10 +69,14 @@ def restore(manifest, group, work):
         finally:
             zstd.stdin.close()
 
-    writer = threading.Thread(target=feed)
+    writer = threading.Thread(target=feed, daemon=True)
     writer.start()
-    with tarfile.open(fileobj=zstd.stdout, mode='r|') as archive:
-        archive.extractall(target, filter='data')
+    try:
+        with tarfile.open(fileobj=zstd.stdout, mode='r|') as archive:
+            archive.extractall(target, filter=relocate_links)
+    except BaseException:
+        zstd.kill()
+        raise
     writer.join()
     if failure or zstd.wait() != 0:
         raise RuntimeError(f'{group} failed: {failure}')
