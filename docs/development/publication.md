@@ -53,3 +53,27 @@
 BC+PPO与残差各实际续训640步，actor/critic均更新且有限；全新环境另做10000次BC监督更新并完成单初态评估。BC+PPO短续训后的该初态成功，残差该初态仍失败，不能把安装验证写成性能提升。数值与限制见[validation.json](validation.json)。完整性能表来自此前冻结实验，此次发布验证不重新声称复现全部成功率。
 
 主仓库main要求一次代码所有者PR审查、`release-and-cpu`成功与讨论解决；Aero-Hand/main、dexmv-sim/master要求一次PR审查。三个默认分支均禁止强推和删除；所有者保留管理员紧急通道。邀请仍待共同开发者本人接受。
+
+# 2026-12-04 S13–S19 交接快照
+
+分支 `handoff/s19-snapshot-2026-12-04`，Release `s19-snapshot-2026-12-04`。接手先读 [AGENTS.md](../../AGENTS.md) 和 [S19 交接](../experiments/S19/交接_当前状态与下一步.md)。
+
+## 相对 2026-10-28 发布新增的内容
+
+| 内容 | 位置 |
+| --- | --- |
+| S13–S19 实验文档（协议、执行记录、台账、交接、任务认领）、2026-11-21 进度与对话总结 | Git：`docs/experiments/S13`–`S19`、`docs/` |
+| 新增的约 400 个脚本（S13–S19 训练、评估、核验、队列），以及对旧 S05–S12 脚本的修改 | Git：`scripts/` |
+| 文档链接到的结果文件（汇总 JSON、CSV、PDF、图、日志，共 1,238 个），以及续跑所需的队列和复现脚本 | Git：`artifacts/orca_benchmark_suite/` 中被强制加入的部分 |
+| Aero-Hand：S19 离线回放输入、PyTorch 按需加载、Orca 场景预览 | 子模块 Aero-Hand，同名分支 |
+| S13–S19 全部产物：权重、逐例回放、模型、源码快照、日志 | Release 附件 `s19-core`、`s13-s18-core` |
+| S13–S19 逐帧轨迹与学习样本（npz） | Release 附件 `s19-npz`、`s13-s18-npz` |
+
+分块清单和 SHA-256 记录在 [release/s19-snapshot-2026-12-04.json](../../release/s19-snapshot-2026-12-04.json)，用 `scripts/restore_s19_snapshot.py` 恢复。
+
+## 没有上传的内容
+
+- `artifacts/orca30/jax_cache`：JAX 编译缓存，换机器后会重新生成。
+- `DexMV-Learn/tpi.egg-info`：安装时生成的文件；DexMV-Learn 是只读上游。
+- `deliverables/`、`outputs/`：上次发布之后没有新增内容。
+- 本地队列在快照之后继续产生的结果，下次同步时再发布。
