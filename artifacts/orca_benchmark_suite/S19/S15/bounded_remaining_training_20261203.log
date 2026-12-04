@@ -677,3 +677,58 @@ Memory swap peak: 0B
 3 guided base available=6658980 required=3670016 pressure=0.05
 3 guided base available=6651912 required=3670016 pressure=0.0
 Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: 746b4519a4004391beb4dd252847c5c9
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 19min 15.117s
+CPU time consumed: 19min 35.300s
+Memory peak: 1.2G
+Memory swap peak: 0B
+3 guided base available=7357240 required=3670016 pressure=0.09
+3 guided base Unbudgeted service dexmv-s19-ball-matrix.service
+3 guided base available=7159140 required=3670016 pressure=0.0
+Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: b091ee43416e4fd6b4acbd7168b4916c
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 1min 20.013s
+CPU time consumed: 1min 29.419s
+Memory peak: 1.1G
+Memory swap peak: 0B
+3 guided base available=12577436 required=3670016 pressure=0.12
+3 guided base available=12660624 required=3670016 pressure=0.01
+Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: fb30325b8f174fe09aea41cd9f145cdf
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 16min 1.455s
+CPU time consumed: 16min 18.972s
+Memory peak: 1012.0K
+Memory swap peak: 0B
+S15 r3/guided/base complete
+3 guided adapt available=11976580 required=3818052 pressure=0.0
+Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: 5d25758b8c8c4021b8d97e5879d9b63c
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 34min 19.612s
+CPU time consumed: 34min 44.461s
+Memory peak: 256.0K
+Memory swap peak: 0B
+S15 r3/guided/adapt complete
+3 ppo base available=11908132 required=3815088 pressure=0.0
+Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: ea5cfbacfe564a6f9222b0303ada190c
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 1h 14min 35.400s
+CPU time consumed: 1h 15min 13.510s
+Memory peak: 512.0K
+Memory swap peak: 0B
+S15 r3/ppo/base complete
+3 ppo adapt available=12441288 required=3670016 pressure=0.0
+Running as unit: dexmv-s19-s15-early-repeat.service; invocation ID: c845564d85734a34a9ad71def51bf7a6
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 23min 38.136s
+CPU time consumed: 24min 148ms
+Memory peak: 1.2G
+Memory swap peak: 0B
+3 ppo adapt available=7438980 required=3670016 pressure=0.21
+3 ppo adapt available=7468324 required=3670016 pressure=0.08
+The main S15/S16 service has taken over the remaining registered stages

@@ -72,3 +72,15 @@ Running as unit: dexmv-s19-cube-matrix.service; invocation ID: b902932b767047b49
 2026-12-03T22:18:47+08:00 WAIT dexmv-s19-cube-matrix.service waiting for the active isolated queue dexmv-s02-repeat-queue.service
 2026-12-03T22:44:47+08:00 SKIP dexmv-s19-cube-matrix.service: all registered replays and paired reports verified
 2026-12-03T22:44:47+08:00 WAIT dexmv-s19-ball-matrix.service available=5536100 KiB required=6729728 KiB swap_free=4153500 KiB swap_required=655360 KiB full_avg10=0.0 active=dexmv-s19-s02-repeat-isolated.service,dexmv-s19-s12-batch-probe.service,dexmv-s19-s15-early-repeat.service,dexmv-s19-s16-compact-nominal.service
+2026-12-04T13:21:41+08:00 START dexmv-s19-ball-matrix.service available=7387624 KiB required=6729728 KiB swap_free=148900 KiB swap_required=0 KiB full_avg10=0.01 active= mode=zero_swap
+Running as unit: dexmv-s19-ball-matrix.service; invocation ID: f4a8d391fde54c74a13c23e7c592961a
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=1
+Service runtime: 55.613s
+CPU time consumed: 1min 14.014s
+Memory peak: 512.0K
+Memory swap peak: 0B
+2026-12-04T13:22:37+08:00 EXIT dexmv-s19-ball-matrix.service code=1
+2026-12-04T13:22:37+08:00 WAIT dexmv-s19-disturbance-curriculum.service available=7142824 KiB required=7340032 KiB swap_free=380496 KiB swap_required=786432 KiB full_avg10=0.0 active=
+2026-12-04T15:53:59+08:00 START dexmv-s19-disturbance-curriculum.service available=7462328 KiB required=7340032 KiB swap_free=2144728 KiB swap_required=786432 KiB full_avg10=0.08 active= mode=configured
+Running as unit: dexmv-s19-disturbance-curriculum.service; invocation ID: ba2337eb688a46848612f906876375e7

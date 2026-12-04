@@ -211,3 +211,121 @@ Memory swap peak: 0B
 ('curriculum', 2, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/curriculum/p2/nominal/step_000020480/episodes.json
 ('curriculum', 2, 'push960', 10240) available=5295920 required=3365036 pressure=0.0 worker_limit=704 MiB
 Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: d5277e3dd4894dc4805d30c883d4bbc7
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 3min 43.742s
+CPU time consumed: 3min 40.573s
+Memory peak: 768.0K
+Memory swap peak: 0B
+('curriculum', 2, 'push960', 10240) available=7357496 required=2916352 pressure=0.09 worker_limit=672 MiB
+('curriculum', 2, 'push960', 10240) giving the waiting S15 training the next allocation
+('curriculum', 2, 'push960', 10240) Unbudgeted service dexmv-s19-ball-matrix.service worker_limit=672 MiB
+('curriculum', 2, 'push960', 10240) giving the waiting S15 training the next allocation
+('curriculum', 2, 'push960', 10240) available=6536228 required=3999836 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 887391d337a04738ae0065ba48d35e9a
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 1min 8.444s
+CPU time consumed: 1min 5.030s
+Memory peak: 768.0K
+Memory swap peak: 0B
+('curriculum', 2, 'push960', 10240) available=12573016 required=2916352 pressure=0.14 worker_limit=672 MiB
+('curriculum', 2, 'push960', 10240) giving the waiting S15 training the next allocation
+('curriculum', 2, 'push960', 10240) available=12470256 required=4449480 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 855a034e4f8543f985c5ac87cf7a6d1a
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 7min 54.073s
+CPU time consumed: 7min 49.219s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('curriculum', 2, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/curriculum/p2/push960/step_000010240/episodes.json
+('curriculum', 2, 'push960', 20480) available=11183640 required=3351228 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 211f265a8ea2498cb5a03acfc47b6443
+Finished with result: exit-code
+Main processes terminated with: code=exited/status=75
+Service runtime: 9.552s
+CPU time consumed: 2.705s
+Memory peak: 288.0K
+Memory swap peak: 0B
+('curriculum', 2, 'push960', 20480) available=11255316 required=3351220 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 1bbd34a38c89490eb7b50cdb038074c3
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 9min 39.097s
+CPU time consumed: 9min 36.650s
+Memory peak: 508.0K
+Memory swap peak: 0B
+('curriculum', 2, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/curriculum/p2/push960/step_000020480/episodes.json
+('open', 2, 'nominal', 10240) available=11481924 required=3627988 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 5bd8fbcf5ce141549d6de54219e50045
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 12min 50.616s
+CPU time consumed: 12min 48.310s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 2, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/open/p2/nominal/step_000010240/episodes.json
+('open', 2, 'nominal', 20480) available=11250396 required=3421696 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 201013be4489472cb61d67bb24d1f538
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 12min 43.208s
+CPU time consumed: 12min 41.063s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 2, 'nominal', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/open/p2/nominal/step_000020480/episodes.json
+('open', 2, 'push960', 10240) available=11159956 required=3418212 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 1ea28338049049c48844a8227ad83bc9
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 12min 50.434s
+CPU time consumed: 12min 48.139s
+Memory peak: 508.0K
+Memory swap peak: 0B
+('open', 2, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/open/p2/push960/step_000010240/episodes.json
+('open', 2, 'push960', 20480) available=11192304 required=3485728 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 18a501c9c90c49e4be9c5771b157955f
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 12min 37.033s
+CPU time consumed: 12min 34.877s
+Memory peak: 288.0K
+Memory swap peak: 0B
+('open', 2, 'push960', 20480) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/open/p2/push960/step_000020480/episodes.json
+('curriculum', 3, 'nominal', 10240) available=11191212 required=3460056 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: aeabe217487f46a89c4d431dddf744ed
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 37.085s
+CPU time consumed: 13min 34.917s
+Memory peak: 768.0K
+Memory swap peak: 0B
+('curriculum', 3, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/curriculum/p3/nominal/step_000010240/episodes.json
+('curriculum', 3, 'push960', 10240) available=11187948 required=3457720 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 24bb5d7278764777a9a2c72550e3b764
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 34.895s
+CPU time consumed: 13min 32.596s
+Memory peak: 544.0K
+Memory swap peak: 0B
+('curriculum', 3, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/curriculum/p3/push960/step_000010240/episodes.json
+('open', 3, 'nominal', 10240) available=11192168 required=3456540 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: 2edcdd42fa4140d48925ef29b0fbd445
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 12.879s
+CPU time consumed: 13min 10.571s
+Memory peak: 512.0K
+Memory swap peak: 0B
+('open', 3, 'nominal', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/open/p3/nominal/step_000010240/episodes.json
+('open', 3, 'push960', 10240) available=11166204 required=3455844 pressure=0.0 worker_limit=704 MiB
+Running as unit: dexmv-s19-s16-compact-nominal.service; invocation ID: c8e2922c43cb4f7699417a7664e6572f
+Finished with result: success
+Main processes terminated with: code=exited/status=0
+Service runtime: 13min 16.919s
+CPU time consumed: 13min 14.677s
+Memory peak: 256.0K
+Memory swap peak: 0B
+('open', 3, 'push960', 10240) completed /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/historical/open/p3/push960/step_000010240/episodes.json

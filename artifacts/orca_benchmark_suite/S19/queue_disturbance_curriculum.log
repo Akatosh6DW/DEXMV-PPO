@@ -226,3 +226,95 @@ Traceback (most recent call last):
     raise ValueError("Frozen input/source changed: "+name)
 ValueError: Frozen input/source changed: scripts/orca_guidance_recheck.py
 2026-11-27T05:03:06+08:00 FAILED S15_freeze_all
+2026-12-04T15:53:59+08:00 START S16_R1_same_budget
+recovery Curriculum S16_C02_near_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Curriculum S16_C07_transfer_open_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C04_open_control_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+recovery Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+2026-12-04T15:53:59+08:00 DONE S16_R1_same_budget
+2026-12-04T15:53:59+08:00 START S16_control_ppo
+ppo Curriculum S16_C02_near_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Curriculum S16_C07_transfer_open_s170101 61440 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C04_open_control_s170101 20480 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+ppo Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 0.0, 'last': 0.0, 'max': 0.0, 'best_step': 0}
+2026-12-04T15:53:59+08:00 DONE S16_control_ppo
+2026-12-04T15:53:59+08:00 START S16_control_residual
+residual Curriculum S16_C02_near_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Curriculum S16_C05_gradual_approach_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Curriculum S16_C07_transfer_open_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Open-start control S16_C04_open_control_s170101 20480 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Open-start control S16_C06_open_control_phase2_s170101 40960 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+residual Open-start control S16_C08_open_control_phase3_s170101 61440 {'first': 1.0, 'last': 1.0, 'max': 1.0, 'best_step': 0}
+2026-12-04T15:53:59+08:00 DONE S16_control_residual
+2026-12-04T15:53:59+08:00 waiting for current S19 physics batches
+2026-12-04T15:53:59+08:00 START S15_train_recovery_r1
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_recovery_r1
+2026-12-04T15:53:59+08:00 START S15_train_nominal_r1
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/recovery/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_nominal_r1
+2026-12-04T15:53:59+08:00 START S15_train_residual_r1
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/residual/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_residual_r1
+2026-12-04T15:53:59+08:00 START S15_train_guided_r1
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/guided/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_guided_r1
+2026-12-04T15:53:59+08:00 START S15_train_ppo_r1
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r1/ppo/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_ppo_r1
+2026-12-04T15:53:59+08:00 START S15_train_recovery_r2
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/recovery/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/recovery/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_recovery_r2
+2026-12-04T15:53:59+08:00 START S15_train_nominal_r2
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/recovery/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/recovery/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_nominal_r2
+2026-12-04T15:53:59+08:00 START S15_train_residual_r2
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/residual/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/residual/adapt
+2026-12-04T15:53:59+08:00 DONE S15_train_residual_r2
+2026-12-04T15:53:59+08:00 START S15_train_guided_r2
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/guided/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/guided/adapt
+2026-12-04T15:54:00+08:00 DONE S15_train_guided_r2
+2026-12-04T15:54:00+08:00 START S15_train_ppo_r2
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/ppo/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r2/ppo/adapt
+2026-12-04T15:54:00+08:00 DONE S15_train_ppo_r2
+2026-12-04T15:54:00+08:00 START S15_train_recovery_r3
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/adapt
+2026-12-04T15:54:00+08:00 DONE S15_train_recovery_r3
+2026-12-04T15:54:00+08:00 START S15_train_nominal_r3
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/recovery/adapt
+2026-12-04T15:54:00+08:00 DONE S15_train_nominal_r3
+2026-12-04T15:54:00+08:00 START S15_train_residual_r3
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/residual/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/residual/adapt
+2026-12-04T15:54:00+08:00 DONE S15_train_residual_r3
+2026-12-04T15:54:00+08:00 START S15_train_guided_r3
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/guided/base
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/guided/adapt
+2026-12-04T15:54:00+08:00 DONE S15_train_guided_r3
+2026-12-04T15:54:00+08:00 START S15_train_ppo_r3
+EXISTING /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/ppo/base
+START /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/ppo/adapt
+COMPLETE /home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S19/S15/repeats/r3/ppo/adapt
+2026-12-04T16:03:21+08:00 DONE S15_train_ppo_r3
+2026-12-04T16:03:21+08:00 START S15_freeze_all
+Frozen all S15 arms and both stages 15
+2026-12-04T16:03:24+08:00 DONE S15_freeze_all
+2026-12-04T16:03:24+08:00 waiting for S15/S16 available memory and swap
+2026-12-04T16:04:24+08:00 waiting for S15/S16 available memory and swap
+2026-12-04T16:05:24+08:00 START S15_test_recovery_r1

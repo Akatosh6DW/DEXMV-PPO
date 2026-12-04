@@ -2981,6 +2981,18 @@
           },
           "episodes_sha256": "567fb92a8f0af9072763e627f5934878ac4d73a11884daf71ccc7c9cf2351e0d"
         },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 95.48472213745117
+          },
+          "episodes_sha256": "53c284d79f0c5c6c5693c3a60ae8b88412938c2d450cc0f8d116c86a61bd1106"
+        },
         "recovery/approach-wide": {
           "cases": 64,
           "success": 64,
@@ -3031,6 +3043,16 @@
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -3183,6 +3205,16 @@
             0.0
           ]
         },
+        "historical/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "recovery/approach-wide": {
           "cases": 64,
           "net_difference": 0.0,
@@ -3315,6 +3347,18 @@
           },
           "episodes_sha256": "e4872e19ec2fcd9ebe78053b01d2139459239576bd7dafb8ca9fbdb64a2226d7"
         },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 53,
+            "final_valid": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 80.45936965942383
+          },
+          "episodes_sha256": "07c818bb5ca2a1d813bc7f739f9e6cd97c7cb72be18f73309ab72c50a4c04c26"
+        },
         "recovery/approach-wide": {
           "cases": 64,
           "success": 64,
@@ -3365,6 +3409,16 @@
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -3508,6 +3562,16 @@
           ]
         },
         "ppo/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "historical/open": {
           "cases": 64,
           "net_difference": 0.0,
           "gained": 0,
@@ -4155,6 +4219,22 @@
           },
           "episodes_sha256": "69e3f43d6ba874a3b240a41ef78405f05b259e0fc7b058e1215e86bdb3904750"
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 33.01908874511719,
+            "completed_push_window": 50
+          },
+          "episodes_sha256": "6c1609a92467c66b7331ad7dc2691194960ba2c97aaddea8ffbebeb02848fa7e"
+        },
         "recovery/open": {
           "cases": 64,
           "success": 64,
@@ -4202,6 +4282,22 @@
             "completed_push_window": 64
           },
           "episodes_sha256": "473f41e581a026469cadf31fd0a06e6590188f0e7203e5a1b7747449dd2ab25f"
+        },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 95.45121002197266,
+            "completed_push_window": 63
+          },
+          "episodes_sha256": "cbe60dc8faf6a53fad02c392ece0d15572172c51ddfb063df78d636a4ce95e4b"
         },
         "recovery/approach-wide": {
           "cases": 64,
@@ -4269,6 +4365,16 @@
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -4381,6 +4487,16 @@
             0.0
           ]
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "recovery/open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -4402,6 +4518,16 @@
           ]
         },
         "ppo/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "historical/open": {
           "cases": 64,
           "net_difference": 0.0,
           "gained": 0,
@@ -4453,6 +4579,16 @@
         }
       },
       "continuous_hold_pairwise": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -4589,6 +4725,22 @@
           },
           "episodes_sha256": "7bdc145f163df0d68d20fbb844c34fe994230f9c728807469053966e16194907"
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 12.687122821807861,
+            "completed_push_window": 45
+          },
+          "episodes_sha256": "4cabda53fff1cce874fdd27e99c18fa24e4c19d9f491ea7504053337a0b46881"
+        },
         "recovery/open": {
           "cases": 64,
           "success": 64,
@@ -4636,6 +4788,22 @@
             "completed_push_window": 64
           },
           "episodes_sha256": "ec15579ac6e88ec2c9364cdcf234a3763844cab27c190e9cb35728c38ce4cd18"
+        },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 53,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 76.36067962646484,
+            "completed_push_window": 64
+          },
+          "episodes_sha256": "fc75d7cee3c7f5c7c1a1ead8733eb819a9bb51fbc064658a089e6dacd74935c1"
         },
         "recovery/approach-wide": {
           "cases": 64,
@@ -4703,6 +4871,16 @@
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -4815,6 +4993,16 @@
             0.0
           ]
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "recovery/open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -4836,6 +5024,16 @@
           ]
         },
         "ppo/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "historical/open": {
           "cases": 64,
           "net_difference": 0.0,
           "gained": 0,
@@ -4887,6 +5085,16 @@
         }
       },
       "continuous_hold_pairwise": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -5079,9 +5287,34 @@
           "source_series": "open",
           "source_phase": 2,
           "source_step": 20480
+        },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 53,
+            "final_valid": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 80.45936965942383
+          },
+          "episodes_sha256": "07c818bb5ca2a1d813bc7f739f9e6cd97c7cb72be18f73309ab72c50a4c04c26",
+          "source_series": "open",
+          "source_phase": 2,
+          "source_step": 20480
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -5223,6 +5456,16 @@
             0.0,
             0.0
           ]
+        },
+        "historical/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
         }
       }
     },
@@ -5268,6 +5511,18 @@
           },
           "episodes_sha256": "43ba2870677ded927675dca085fa56e4b1f53113cd6bbf6c48d05a541e39ceb6"
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 85.22459030151367
+          },
+          "episodes_sha256": "61ae23301bfbd5b5060030f3a56c6dac8c78ad2c8fb8daf15f0cc3ce13edd2b6"
+        },
         "recovery/open": {
           "cases": 64,
           "success": 64,
@@ -5303,9 +5558,31 @@
             "median_peak_force_n": 66.97322082519531
           },
           "episodes_sha256": "a7b8b55b7e7da7fe68d8449da39783b01f3cfc4504cb0ca85cf225ae574420d4"
+        },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 69.30497360229492
+          },
+          "episodes_sha256": "a0596d7a1ba16e05709b8ba09dcf206b4012b33beda2c2450a397d2f78ca12ae"
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -5408,6 +5685,16 @@
             0.0
           ]
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "recovery/open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -5429,6 +5716,16 @@
           ]
         },
         "ppo/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "historical/open": {
           "cases": 64,
           "net_difference": 0.0,
           "gained": 0,
@@ -5771,6 +6068,25 @@
           "source_phase": 2,
           "source_step": 20480
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 12.687122821807861,
+            "completed_push_window": 45
+          },
+          "episodes_sha256": "4cabda53fff1cce874fdd27e99c18fa24e4c19d9f491ea7504053337a0b46881",
+          "source_series": "curriculum",
+          "source_phase": 2,
+          "source_step": 20480
+        },
         "recovery/open": {
           "cases": 64,
           "success": 64,
@@ -5827,9 +6143,38 @@
           "source_series": "open",
           "source_phase": 2,
           "source_step": 20480
+        },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 53,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 76.36067962646484,
+            "completed_push_window": 64
+          },
+          "episodes_sha256": "fc75d7cee3c7f5c7c1a1ead8733eb819a9bb51fbc064658a089e6dacd74935c1",
+          "source_series": "open",
+          "source_phase": 2,
+          "source_step": 20480
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -5932,6 +6277,16 @@
             0.0
           ]
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "recovery/open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -5961,9 +6316,29 @@
             0.0,
             0.0
           ]
+        },
+        "historical/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
         }
       },
       "continuous_hold_pairwise": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -6090,6 +6465,22 @@
           },
           "episodes_sha256": "bb126d10240caeb46e047a79ec85cc72b078c7efa0d8c2b014ff40de26cba757"
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 86.08926010131836,
+            "completed_push_window": 64
+          },
+          "episodes_sha256": "2d3e5b9ab8090e74ca7049b60d519ffc608d1d3932ebd2fe9d51df1142559a70"
+        },
         "recovery/open": {
           "cases": 64,
           "success": 64,
@@ -6137,9 +6528,35 @@
             "completed_push_window": 64
           },
           "episodes_sha256": "aade6660620359e46c9228b5bad03b2d04496eb04ff9aeb3664d8f40ee6e7708"
+        },
+        "historical/open": {
+          "cases": 64,
+          "success": 0,
+          "diagnostics": {
+            "success30": 0,
+            "forbidden": 64,
+            "final_valid": 0,
+            "pre_event_valid": 0,
+            "post_event_success": 0,
+            "clean_sustained_post_event_success": 0,
+            "ever_valid_pad_pair": 0,
+            "median_peak_force_n": 69.3008804321289,
+            "completed_push_window": 64
+          },
+          "episodes_sha256": "69bad83531f4fc8f8319d45c8bce46a2ae37a7920e3f340b5635366e3443a46a"
         }
       },
       "paired": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -6242,6 +6659,16 @@
             0.0
           ]
         },
+        "historical/curriculum": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "recovery/open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -6271,9 +6698,29 @@
             0.0,
             0.0
           ]
+        },
+        "historical/open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
         }
       },
       "continuous_hold_pairwise": {
+        "historical/curriculum_minus_open": {
+          "cases": 64,
+          "net_difference": 0.0,
+          "gained": 0,
+          "lost": 0,
+          "case_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
         "ppo/curriculum_minus_open": {
           "cases": 64,
           "net_difference": 0.0,
@@ -6729,9 +7176,9 @@
       }
     }
   ],
-  "verified_panels": 155,
-  "physical_panels": 110,
-  "reused_boundary_panels": 45,
+  "verified_panels": 168,
+  "physical_panels": 120,
+  "reused_boundary_panels": 48,
   "boundary_policy_matches": [
     {
       "arm": "recovery",
@@ -6951,8 +7398,136 @@
     }
   ],
   "expected_panels": 168,
-  "complete": false,
+  "complete": true,
   "curves": {
+    "historical/curriculum/nominal": {
+      "steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "first_step_sustained_to_end": null,
+      "confirmation_step_sustained_to_end": null,
+      "n_checkpoints": 7,
+      "auc": 0.0
+    },
+    "historical/curriculum/push960": {
+      "steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "first_step_sustained_to_end": null,
+      "confirmation_step_sustained_to_end": null,
+      "n_checkpoints": 7,
+      "auc": 0.0
+    },
+    "historical/open/nominal": {
+      "steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "first_step_sustained_to_end": null,
+      "confirmation_step_sustained_to_end": null,
+      "n_checkpoints": 7,
+      "auc": 0.0
+    },
+    "historical/open/push960": {
+      "steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "first_step_sustained_to_end": null,
+      "confirmation_step_sustained_to_end": null,
+      "n_checkpoints": 7,
+      "auc": 0.0
+    },
     "historical/approach-wide/nominal": {
       "steps": [
         0,
@@ -7563,6 +8138,70 @@
     }
   },
   "continuous_hold_curves": {
+    "historical/curriculum/push960": {
+      "steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "first_step_sustained_to_end": null,
+      "confirmation_step_sustained_to_end": null,
+      "n_checkpoints": 7,
+      "auc": 0.0
+    },
+    "historical/open/push960": {
+      "steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
+      ],
+      "rates": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "first": 0.0,
+      "last": 0.0,
+      "max": 0.0,
+      "best_step": 0,
+      "first_confirmed_step": null,
+      "first_threshold_step": null,
+      "sustained_onset_step": null,
+      "confirmation_step": null,
+      "first_step_sustained_to_end": null,
+      "confirmation_step_sustained_to_end": null,
+      "n_checkpoints": 7,
+      "auc": 0.0
+    },
     "historical/approach-wide/push960": {
       "steps": [
         0,
@@ -7873,7 +8512,11 @@
       "steps": [
         0,
         10240,
-        20480
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
       ],
       "threshold": 0.75,
       "interval_scope": "paired held-out starts within one training seed",
@@ -7882,6 +8525,10 @@
         "rates": [
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "first": 0.0,
@@ -7894,7 +8541,7 @@
         "confirmation_step": null,
         "first_step_sustained_to_end": null,
         "confirmation_step_sustained_to_end": null,
-        "n_checkpoints": 3,
+        "n_checkpoints": 7,
         "auc": 0.0
       },
       "right": {
@@ -7902,6 +8549,10 @@
         "rates": [
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "first": 0.0,
@@ -7914,7 +8565,7 @@
         "confirmation_step": null,
         "first_step_sustained_to_end": null,
         "confirmation_step_sustained_to_end": null,
-        "n_checkpoints": 3,
+        "n_checkpoints": 7,
         "auc": 0.0
       },
       "auc": {
@@ -7942,7 +8593,11 @@
       "steps": [
         0,
         10240,
-        20480
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
       ],
       "threshold": 0.75,
       "interval_scope": "paired held-out starts within one training seed",
@@ -7951,6 +8606,10 @@
         "rates": [
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "first": 0.0,
@@ -7963,7 +8622,7 @@
         "confirmation_step": null,
         "first_step_sustained_to_end": null,
         "confirmation_step_sustained_to_end": null,
-        "n_checkpoints": 3,
+        "n_checkpoints": 7,
         "auc": 0.0
       },
       "right": {
@@ -7971,6 +8630,10 @@
         "rates": [
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "first": 0.0,
@@ -7983,7 +8646,7 @@
         "confirmation_step": null,
         "first_step_sustained_to_end": null,
         "confirmation_step_sustained_to_end": null,
-        "n_checkpoints": 3,
+        "n_checkpoints": 7,
         "auc": 0.0
       },
       "auc": {
@@ -9135,7 +9798,11 @@
       "steps": [
         0,
         10240,
-        20480
+        20480,
+        30720,
+        40960,
+        51200,
+        61440
       ],
       "threshold": 0.75,
       "interval_scope": "paired held-out starts within one training seed",
@@ -9144,6 +9811,10 @@
         "rates": [
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "first": 0.0,
@@ -9156,7 +9827,7 @@
         "confirmation_step": null,
         "first_step_sustained_to_end": null,
         "confirmation_step_sustained_to_end": null,
-        "n_checkpoints": 3,
+        "n_checkpoints": 7,
         "auc": 0.0
       },
       "right": {
@@ -9164,6 +9835,10 @@
         "rates": [
           0.0,
           0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
           0.0
         ],
         "first": 0.0,
@@ -9176,7 +9851,7 @@
         "confirmation_step": null,
         "first_step_sustained_to_end": null,
         "confirmation_step_sustained_to_end": null,
-        "n_checkpoints": 3,
+        "n_checkpoints": 7,
         "auc": 0.0
       },
       "auc": {
