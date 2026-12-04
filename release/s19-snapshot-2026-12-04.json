@@ -1,0 +1,192 @@
+{
+ "tag": "s19-snapshot-2026-12-04",
+ "repository": "Akatosh6DW/DEXMV-PPO",
+ "groups": {
+  "s19-core": {
+   "description": "S19 weights, per-episode replays, summaries, logs, models and source snapshots (no npz)",
+   "tar_root": "artifacts/orca_benchmark_suite",
+   "file_count": 319932,
+   "raw_bytes": 5881585522,
+   "compression": "zstd --long=27",
+   "parts": [
+    {
+     "name": "s19-snapshot-2026-12-04.s19-core.tar.zst.part000",
+     "bytes": 419430400,
+     "sha256": "27b732695944929961184abe9a2b9a7234e756a57bdc7c2f2c61e61e4e68832a"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-core.tar.zst.part001",
+     "bytes": 419430400,
+     "sha256": "ef3d66510d9490ed184550a1fb6ed82ac08e3d4fd2402ac0342db584b1c961b4"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-core.tar.zst.part002",
+     "bytes": 369138523,
+     "sha256": "d824f7dd4ff55fbbe5390016130f90295fbd90ce4cf7e128ef9ec7a955231f91"
+    }
+   ]
+  },
+  "s13-s18-core": {
+   "description": "S13-S18 weights, replays, summaries, logs, models and source snapshots (no npz)",
+   "tar_root": "artifacts/orca_benchmark_suite",
+   "file_count": 21095,
+   "raw_bytes": 1373081803,
+   "compression": "zstd --long=27",
+   "parts": [
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-core.tar.zst.part000",
+     "bytes": 295425862,
+     "sha256": "ea6d4b79db41f92284273c8d549350d8facbf8b4cc276a3178eff13564c552f1"
+    }
+   ]
+  },
+  "s19-npz": {
+   "description": "S19 per-step trajectories and learning samples (npz)",
+   "tar_root": "artifacts/orca_benchmark_suite",
+   "file_count": 17192,
+   "raw_bytes": 5379923882,
+   "compression": "zstd --long=27",
+   "parts": [
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part000",
+     "bytes": 419430400,
+     "sha256": "083e195e65625de13ffb1aaa88b3ed4cc923ef3bcf4ac0f883fdb49dd0efd85b"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part001",
+     "bytes": 419430400,
+     "sha256": "9e983f1da3a10272d21d2a55faadccdbd7f5d082bd8856c0f75400bf207209e2"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part002",
+     "bytes": 419430400,
+     "sha256": "ccb54036966e3dbaaf1b2c3572edba9ff7d6d4cbafb4c2813ea0482680631a7a"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part003",
+     "bytes": 419430400,
+     "sha256": "e5e21704b1ce59333b8293dbc4a666532aece68b32345a386fab1f8b2499946f"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part004",
+     "bytes": 419430400,
+     "sha256": "0e6fab662be51de30177093affe3952ea879437b27c6ee42afe5dbe444701148"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part005",
+     "bytes": 419430400,
+     "sha256": "ef1d1e1e19b2939ff4273b6c8616c72b4a318fc5514c7df43d5c0692845ce847"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part006",
+     "bytes": 419430400,
+     "sha256": "c7fff97aef49c71d6215375fde3cccfef86083503fad2cd3e6a3e4fec722f113"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part007",
+     "bytes": 419430400,
+     "sha256": "a2b9050dcc0d835e9b0e652c079cfc9acf33c4aa9c4d8687c458452edc8b63b7"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part008",
+     "bytes": 419430400,
+     "sha256": "701efe6c8ba2f17d5ca2b293d263d40b087ac3556221913c076c22108e89c2a9"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part009",
+     "bytes": 419430400,
+     "sha256": "35822e5fad0ec5efcb495fb5977464fee1359b026ae19bc2c70d932946618654"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s19-npz.tar.zst.part010",
+     "bytes": 320317475,
+     "sha256": "330dd4a0aadb3491082c4ded2c4a0fb2ec4085442566ab3ebb077988bfaa8eff"
+    }
+   ]
+  },
+  "s13-s18-npz": {
+   "description": "S13-S18 per-step trajectories and learning samples (npz)",
+   "tar_root": "artifacts/orca_benchmark_suite",
+   "file_count": 4365,
+   "raw_bytes": 7551226217,
+   "compression": "zstd --long=27",
+   "parts": [
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part000",
+     "bytes": 419430400,
+     "sha256": "3b3296cbba1d9af0586c3f51153b5ba9408061684308efb6f00adbc406ef379a"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part001",
+     "bytes": 419430400,
+     "sha256": "55270011d058a2640148db8a2f3aa1720288c88ea9908695ea032f6b94082af8"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part002",
+     "bytes": 419430400,
+     "sha256": "978fd837b3fe641f7dca7c182ad6153b6b86f93c6527f85156dc014fb3e5f6df"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part003",
+     "bytes": 419430400,
+     "sha256": "11a2b193a6678a5506ee8e7f264a6bae3dd75761c1bebaaf1a5474467e853c5d"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part004",
+     "bytes": 419430400,
+     "sha256": "b6973d7f7c90e761a83c2bb101232966fe7b41413ab29e45b6169a18b4cc5994"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part005",
+     "bytes": 419430400,
+     "sha256": "3366d60292c3c7c50cf2b115a51de835d0cc17b4cdcf9ae1c0da92038ab03b1e"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part006",
+     "bytes": 419430400,
+     "sha256": "1d324c11bb8d6c470ad36ed9b9ec8ecc5d9d000f9d6d6b6db06123a46b78d420"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part007",
+     "bytes": 419430400,
+     "sha256": "501feb172547bb55c260002afc79114ed664f78c04ebea1b7010a9c76aef0256"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part008",
+     "bytes": 419430400,
+     "sha256": "029a84086e1751fa329955b994e7e4516fccc8afbaf4a0171208bb8ac50b5c15"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part009",
+     "bytes": 419430400,
+     "sha256": "5873217458c49426c9e4e39abe0a877dd219b9a363e5bb8b4ecfcc4db29232af"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part010",
+     "bytes": 419430400,
+     "sha256": "7c3d84069c7c70e62d272bd59733d8dd3913f58544014e6186c124a9cc4cc979"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part011",
+     "bytes": 419430400,
+     "sha256": "07c36c3b5d6d2016bbbc5889bc3ccebf1c1cf7deaca2e21253f9ebdc22edaf46"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part012",
+     "bytes": 419430400,
+     "sha256": "57e762f9482eed1012d84b0c0a4cc31adf172616996ad97ced479165062b54f0"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part013",
+     "bytes": 419430400,
+     "sha256": "64e0943ae0fd97c5510b3328363f958aacfae4b8d435ea360c4a394c82679671"
+    },
+    {
+     "name": "s19-snapshot-2026-12-04.s13-s18-npz.tar.zst.part014",
+     "bytes": 270507328,
+     "sha256": "709118e8d191ffab6070ca11bbf0297173b71df5c46fa2f103c89fc8451a7139"
+    }
+   ]
+  }
+ }
+}
