@@ -87,5 +87,19 @@
     "panels": 24,
     "episodes": 200
   },
-  "open_queue": "Native open holdout queue exited 0 with no missing panels. Optional Warp import messages were routed to stderr for machine-readable plans."
+  "open_queue": "Native open holdout queue exited 0 with no missing panels. Optional Warp import messages were routed to stderr for machine-readable plans.",
+  "random_push_legacy_recipe": {
+    "S16_A01_random_push_s16021": {
+      "friction_scale": 1.0,
+      "original_metadata_sha256": "ff5d9c8fefa5a6ed75ac21c85e5f5ac53fee18b4a93421c87b0c4f7194ab4393",
+      "source_sha256": "b9127bf0ac791b587e3a52b68db621bee4d3ce372e8ee567732f71f37c744328",
+      "scale_explicit": false
+    },
+    "S16_A06_low_friction_random_s16021": {
+      "friction_scale": 0.6,
+      "original_metadata_sha256": "689e3fd40d70c2a89453ee3aa26fbb234f331ee63f082707786f2d7cdf7fbff3",
+      "source_sha256": "3d7e453a66efb5d9ef45becb1fa24b84b3e3216b26114592c5b4a56337113a69",
+      "scale_explicit": true
+    }
+  }
 }
