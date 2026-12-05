@@ -18,7 +18,7 @@ MODEL = ROOT / "artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml"
 SOURCE = ROOT / "artifacts/orca_collision_refit/O01_hic53_source_object/source_correspondence.npz"
 
 
-def main():
+def main(*, motion_packet=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--starts", type=int, default=16)
@@ -50,9 +50,16 @@ def main():
     chosen = np.r_[0, np.arange(10, 17)] if args.free_wrist else np.arange(10, 17)
     nq = len(chosen)
     initial = np.r_[-.25, np.zeros(16)]
-    with np.load(SOURCE, allow_pickle=False) as archive:
-        local = archive["human_joints_object_local"][:96, [4, 8]].copy()
-        source_time = archive["time"][:96].copy()
+    source = SOURCE if motion_packet is None else motion_packet
+    with np.load(source, allow_pickle=False) as archive:
+        if motion_packet is None:
+            local = archive["human_joints_object_local"][:96, [4, 8]].copy()
+            source_time = archive["time"][:96].copy()
+        else:
+            local = archive["source_local_tips"].copy()
+            source_time = archive["source_time"].copy()
+            if local.shape != (96, 2, 3) or source_time.shape != (96,):
+                raise ValueError("The retained input does not contain the 96-frame S05 motion")
     # Human joint centers are not skin surfaces. Preserve the in-face locations,
     # but map each center's surface distance to the robot's physical pad radius.
     signs = np.sign(local[-1, :, 2])
@@ -150,8 +157,8 @@ def main():
         np.savez_compressed(args.output / f"probe_{seed}.npz", **trace)
         print("ROLLOUT", json.dumps(report), flush=True)
     (args.output / "report.json").write_text(json.dumps(dict(
-        arguments=vars(args) | {"output": str(args.output)}, model=str(MODEL), source=str(SOURCE),
-        source_sha256=digest(SOURCE), model_sha256=digest(MODEL),
+        arguments=vars(args) | {"output": str(args.output)}, model=str(MODEL), source=str(source),
+        source_sha256=digest(source), model_sha256=digest(MODEL),
         physical_geometry_unchanged=True, task_spawn_recalibrated=True,
         pad_geoms=[model.geom(int(g)).name for g in pads], candidates=candidates,
         best=best, probes=reports), indent=2) + "\n")

@@ -1,0 +1,474 @@
+{
+  "P09_long_refinement": {
+    "binding": {
+      "task": "S05",
+      "case": "P09_long_refinement",
+      "protocol_sha256": "b635cf56354dafc3897e2c8dd90d373fcc2f6c8ef3931c29ccde191bb961ef0b",
+      "model_sha256": "d27273fa3f0f04fbe14987128628d041b6d8742adc26dd9137d8a9e5d1a09936",
+      "source_sha256": "bd6d3968a2b4f5f5029972e89577fa42ef7320a3f3c2c37d64e481fa42045de5",
+      "mapped_sha256": "3d449005c5e618c4e80f038317f2cf4cfca355771e82f1190d659b654f9ec5db",
+      "fit_sha256": "a1328bb2b5713405dbe519e3780d92888041a53bb3e7a063a70a49c9601d13b0",
+      "calibration_sha256": "59ecf05aa7a406679f218e269d9a3084fd3a82fc3cb14ca59ca35a3be7af4ebf"
+    },
+    "mujoco_version": "3.5.0",
+    "observations": {
+      "original": {
+        "episodes": [
+          {
+            "seed": 5020,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014486576006154262,
+            "max_abs_qvel": 1.4094939732715979,
+            "best_hold_sec": 10.4,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.957119875192246,
+            "pad_hold_sec": 10.4,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5021,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014494973871684563,
+            "max_abs_qvel": 1.4094939732716827,
+            "best_hold_sec": 10.200000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 14.10638896050938,
+            "pad_hold_sec": 10.200000000000001,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5022,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014491124979761245,
+            "max_abs_qvel": 1.409493973271719,
+            "best_hold_sec": 10.15,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 14.040067654364966,
+            "pad_hold_sec": 10.200000000000001,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5023,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014467973875540111,
+            "max_abs_qvel": 1.4094939732717469,
+            "best_hold_sec": 9.700000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 14.03666503478401,
+            "pad_hold_sec": 9.700000000000001,
+            "pad_pair_samples": 306,
+            "nonpad_samples": 65
+          },
+          {
+            "seed": 5024,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014466476589688505,
+            "max_abs_qvel": 1.4094939732716987,
+            "best_hold_sec": 10.05,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 14.009611796897616,
+            "pad_hold_sec": 10.100000000000001,
+            "pad_pair_samples": 347,
+            "nonpad_samples": 24
+          },
+          {
+            "seed": 5025,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014489784340774945,
+            "max_abs_qvel": 1.4094939732717156,
+            "best_hold_sec": 9.65,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 14.139568072460355,
+            "pad_hold_sec": 9.700000000000001,
+            "pad_pair_samples": 325,
+            "nonpad_samples": 46
+          },
+          {
+            "seed": 5026,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.001448417408063161,
+            "max_abs_qvel": 1.409493973271556,
+            "best_hold_sec": 10.200000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.968237063137206,
+            "pad_hold_sec": 10.200000000000001,
+            "pad_pair_samples": 364,
+            "nonpad_samples": 7
+          },
+          {
+            "seed": 5027,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014493616319089,
+            "max_abs_qvel": 1.4094939732717264,
+            "best_hold_sec": 10.450000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 14.029286589121938,
+            "pad_hold_sec": 10.5,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          }
+        ],
+        "controls": {}
+      },
+      "recovery": {
+        "episodes": [
+          {
+            "seed": 5020,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014059079202731369,
+            "max_abs_qvel": 1.4094939732715979,
+            "best_hold_sec": 11.15,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 12.940074441954735,
+            "pad_hold_sec": 11.200000000000001,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5021,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014106504352778765,
+            "max_abs_qvel": 1.4094939732716827,
+            "best_hold_sec": 10.850000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.210820476814595,
+            "pad_hold_sec": 10.9,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5022,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014063905485709243,
+            "max_abs_qvel": 1.7551989407695203,
+            "best_hold_sec": 11.100000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.165760913467565,
+            "pad_hold_sec": 11.100000000000001,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5023,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014058070034217596,
+            "max_abs_qvel": 1.4094939732717469,
+            "best_hold_sec": 10.200000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.050695176486572,
+            "pad_hold_sec": 10.200000000000001,
+            "pad_pair_samples": 295,
+            "nonpad_samples": 76
+          },
+          {
+            "seed": 5024,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014025253781063656,
+            "max_abs_qvel": 1.4094939732716987,
+            "best_hold_sec": 10.600000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.055761969427152,
+            "pad_hold_sec": 10.600000000000001,
+            "pad_pair_samples": 345,
+            "nonpad_samples": 26
+          },
+          {
+            "seed": 5025,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014040279168559874,
+            "max_abs_qvel": 1.4954072048552292,
+            "best_hold_sec": 10.600000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.076691249210064,
+            "pad_hold_sec": 10.600000000000001,
+            "pad_pair_samples": 340,
+            "nonpad_samples": 31
+          },
+          {
+            "seed": 5026,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014019045644941396,
+            "max_abs_qvel": 1.409493973271556,
+            "best_hold_sec": 10.15,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.060761868619824,
+            "pad_hold_sec": 10.200000000000001,
+            "pad_pair_samples": 301,
+            "nonpad_samples": 70
+          },
+          {
+            "seed": 5027,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0014095762339419657,
+            "max_abs_qvel": 1.4094939732717264,
+            "best_hold_sec": 11.200000000000001,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 13.156249137011827,
+            "pad_hold_sec": 11.200000000000001,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          }
+        ],
+        "controls": {}
+      }
+    },
+    "mean_hold_original": 10.125,
+    "mean_hold_recovery": 10.750000000000002,
+    "archived_hold_replay_max_delta_sec": 0.0
+  },
+  "P12_refinement_bound40": {
+    "binding": {
+      "task": "S05",
+      "case": "P12_refinement_bound40",
+      "protocol_sha256": "b635cf56354dafc3897e2c8dd90d373fcc2f6c8ef3931c29ccde191bb961ef0b",
+      "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+      "source_sha256": "d2cce958c5b2ce20c1fb6c9a293b32594003a0f0062e552b395fc92c37a65ede",
+      "mapped_sha256": "6d14cd985a841f7d8ec72ca663d75ba157c917c2ad9fa2961c691d33865cc8da",
+      "fit_sha256": "d1a6a985104e1987bddc802f53a522cb28761d29ed8b1a92dbde8a8026dac89d",
+      "calibration_sha256": "4a7fa82e8e4da9c18661b2689744ac297a4c63bf3ac451ef06879f4f48dede59"
+    },
+    "mujoco_version": "3.5.0",
+    "observations": {
+      "original": {
+        "episodes": [
+          {
+            "seed": 5020,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0022384808433047005,
+            "max_abs_qvel": 4.472573416565462,
+            "best_hold_sec": 29.650000000000002,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 32.429929174287466,
+            "pad_hold_sec": 29.700000000000003,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5021,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0022386090016909763,
+            "max_abs_qvel": 1.758643038660316,
+            "best_hold_sec": 29.6,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 32.42921507160723,
+            "pad_hold_sec": 29.6,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5022,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0022388172924522583,
+            "max_abs_qvel": 5.227372023937357,
+            "best_hold_sec": 28.25,
+            "duration_sec": 39.050000000000004,
+            "success30": false,
+            "max_force_n": 32.6011567419007,
+            "pad_hold_sec": 27.900000000000002,
+            "pad_pair_samples": 356,
+            "nonpad_samples": 4
+          },
+          {
+            "seed": 5023,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0022388191168059386,
+            "max_abs_qvel": 1.49459075190958,
+            "best_hold_sec": 30.0,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 32.42861216121283,
+            "pad_hold_sec": 30.0,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5024,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.002238133221194109,
+            "max_abs_qvel": 2.889961474723008,
+            "best_hold_sec": 29.3,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 32.42192237478186,
+            "pad_hold_sec": 29.3,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5025,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.002240507241916957,
+            "max_abs_qvel": 1.4744814865470914,
+            "best_hold_sec": 30.25,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 32.44831913191436,
+            "pad_hold_sec": 30.3,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5026,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0022400709657545816,
+            "max_abs_qvel": 4.477129883724138,
+            "best_hold_sec": 30.0,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 32.446010335029044,
+            "pad_hold_sec": 30.0,
+            "pad_pair_samples": 371,
+            "nonpad_samples": 0
+          },
+          {
+            "seed": 5027,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.002238356482461839,
+            "max_abs_qvel": 40.020902655122335,
+            "best_hold_sec": 28.700000000000003,
+            "duration_sec": 39.5,
+            "success30": false,
+            "max_force_n": 32.418451760453834,
+            "pad_hold_sec": 28.5,
+            "pad_pair_samples": 363,
+            "nonpad_samples": 2
+          }
+        ],
+        "controls": {}
+      },
+      "recovery": {
+        "episodes": [
+          {
+            "seed": 5020,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0024562143989733647,
+            "max_abs_qvel": 4.476399887987063,
+            "best_hold_sec": 30.900000000000002,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 35.60144233275751,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 0,
+            "nonpad_samples": 371
+          },
+          {
+            "seed": 5021,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0024543021837474194,
+            "max_abs_qvel": 38.13094640175686,
+            "best_hold_sec": 30.700000000000003,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 35.57528379429071,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 2,
+            "nonpad_samples": 368
+          },
+          {
+            "seed": 5022,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.002453107417340868,
+            "max_abs_qvel": 31.655004126070516,
+            "best_hold_sec": 28.200000000000003,
+            "duration_sec": 37.65,
+            "success30": false,
+            "max_force_n": 35.49989774978847,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 1,
+            "nonpad_samples": 345
+          },
+          {
+            "seed": 5023,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0024493904618061004,
+            "max_abs_qvel": 1.5399223526414652,
+            "best_hold_sec": 31.700000000000003,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 35.603888287558625,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 0,
+            "nonpad_samples": 371
+          },
+          {
+            "seed": 5024,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0024543188498443317,
+            "max_abs_qvel": 2.906520527867455,
+            "best_hold_sec": 30.85,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 35.587271283939536,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 1,
+            "nonpad_samples": 370
+          },
+          {
+            "seed": 5025,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.00244457204165042,
+            "max_abs_qvel": 1.4931309698365784,
+            "best_hold_sec": 32.35,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 35.415140285746865,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 0,
+            "nonpad_samples": 371
+          },
+          {
+            "seed": 5026,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.002453721376985408,
+            "max_abs_qvel": 4.492323605757756,
+            "best_hold_sec": 31.6,
+            "duration_sec": 40.0,
+            "success30": false,
+            "max_force_n": 35.62174908530402,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 0,
+            "nonpad_samples": 371
+          },
+          {
+            "seed": 5027,
+            "reset_penetration_m": 0.0,
+            "max_penetration_m": 0.0024544801435792,
+            "max_abs_qvel": 43.628504500840044,
+            "best_hold_sec": 28.900000000000002,
+            "duration_sec": 38.300000000000004,
+            "success30": false,
+            "max_force_n": 35.53212815438757,
+            "pad_hold_sec": 0.0,
+            "pad_pair_samples": 1,
+            "nonpad_samples": 352
+          }
+        ],
+        "controls": {}
+      }
+    },
+    "mean_hold_original": 29.4125,
+    "mean_hold_recovery": 0.0,
+    "archived_hold_replay_max_delta_sec": 0.0
+  }
+}
