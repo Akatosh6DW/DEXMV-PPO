@@ -1,0 +1,71 @@
+{
+  "scope": "Zero-update development probes, original and R1; original per-episode values reproduce the released S19 data.",
+  "probes": {
+    "C01_cuboid_zero": {
+      "original": {
+        "cases": 4,
+        "success30": 2,
+        "forbidden_count": 2,
+        "reference_sha256": "a0aef5ab80560558b5b10347995ca236188e82be7c43191886d4f2c5fe8dcb2c",
+        "episodes_sha256": "3a669d3589cb92e3fecc7146e9113f3c1be616c218bbe59916431f89dd960162",
+        "initial_states_sha256": "fcb4217e2fcd07ee713284cc095376a2df74d42231bf6bd29aa723b65ec267dc",
+        "max_abs_reset_delta": 0.0,
+        "checkpoint_sha256": null
+      },
+      "recovery_R1": {
+        "cases": 4,
+        "success30": 1,
+        "forbidden_count": 2,
+        "reference_sha256": "80261cf060a829f1da8d2dc624dd81d9021cc7177d618866d0a39b4607288a39",
+        "episodes_sha256": "425885b4011da4ed5caf20f2f5e7258efa283854b6ff9b172f5437a59e11e6d9",
+        "initial_states_sha256": "fcb4217e2fcd07ee713284cc095376a2df74d42231bf6bd29aa723b65ec267dc",
+        "max_abs_reset_delta": 0.0,
+        "checkpoint_sha256": null
+      }
+    },
+    "Y02_cylinder_zero_native": {
+      "original": {
+        "cases": 8,
+        "success30": 2,
+        "forbidden_count": 0,
+        "reference_sha256": "a0aef5ab80560558b5b10347995ca236188e82be7c43191886d4f2c5fe8dcb2c",
+        "episodes_sha256": "08dc0920d45b664587450d8721e90635a4108866ff7ec34c96f0d24956f4a73e",
+        "initial_states_sha256": "cb841fc8c672a8efa4912183e4f46d3b4101d37610cca48bd165966801fc33e2",
+        "max_abs_reset_delta": 0.0,
+        "checkpoint_sha256": null
+      },
+      "recovery_R1": {
+        "cases": 8,
+        "success30": 2,
+        "forbidden_count": 1,
+        "reference_sha256": "ea33f9ca3e3b573f9ecc73fd8b6510a892a8baf80f9091e51b7ff3ade372f18c",
+        "episodes_sha256": "a611ca20ce6798838e3e0f5992ad1a546c873b71cc67a6d86c9b101370292970",
+        "initial_states_sha256": "cb841fc8c672a8efa4912183e4f46d3b4101d37610cca48bd165966801fc33e2",
+        "max_abs_reset_delta": 0.0,
+        "checkpoint_sha256": null
+      }
+    },
+    "Y03_cylinder_transfer": {
+      "original": {
+        "cases": 8,
+        "success30": 0,
+        "forbidden_count": 0,
+        "reference_sha256": "a0aef5ab80560558b5b10347995ca236188e82be7c43191886d4f2c5fe8dcb2c",
+        "episodes_sha256": "4b664a540dfd43f37f64cdffd4edd2112d2fd73400decce8882206f9a5d03fdd",
+        "initial_states_sha256": "cb841fc8c672a8efa4912183e4f46d3b4101d37610cca48bd165966801fc33e2",
+        "max_abs_reset_delta": 0.0,
+        "checkpoint_sha256": "f9950363abb2ce232e14e54a1e216c416339cd539226838b5c2d3e3dd454f7ce"
+      },
+      "recovery_R1": {
+        "cases": 8,
+        "success30": 1,
+        "forbidden_count": 1,
+        "reference_sha256": "ea33f9ca3e3b573f9ecc73fd8b6510a892a8baf80f9091e51b7ff3ade372f18c",
+        "episodes_sha256": "50f15089bd33c443be9986c46ea8fe9b21ada24f908d4f07fd3a54ce05263dfe",
+        "initial_states_sha256": "cb841fc8c672a8efa4912183e4f46d3b4101d37610cca48bd165966801fc33e2",
+        "max_abs_reset_delta": 0.0,
+        "checkpoint_sha256": "a63224e888171878bdb9abf08845936a4311e4b71fa63a6e2aa84bfd77c6cc29"
+      }
+    }
+  }
+}
