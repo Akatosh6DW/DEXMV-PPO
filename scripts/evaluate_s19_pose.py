@@ -74,7 +74,7 @@ def replay_prefix(path, protocol, limit):
     return episodes, fingerprints, reset_delta
 
 
-def evaluate(args, run, policy, stratum, seed_start, count):
+def evaluate(args, run, policy, stratum, seed_start, count, *, published_s10_resets=False):
     config = json.loads((run/'run_config.json').read_text())
     seeds = list(range(seed_start, seed_start+count))
     if set(seeds).intersection(range(config['eval_start'], config['eval_start']+config['eval_count'])):
@@ -89,6 +89,10 @@ def evaluate(args, run, policy, stratum, seed_start, count):
             if reset['seeds'].tolist() != seeds:
                 raise ValueError('Independent resets use different seeds than the archive')
             anchor = reset['qpos']
+    case_ids = None
+    if published_s10_resets:
+        from s19_s10_release_history import CASE_FILE_SHA, fingerprints
+        case_ids = fingerprints(seeds)
     evaluator, module, mapped_sha = build_environment(args.task, run, config, stratum, args.reference_only)
     summarize = module.summarize
     if args.full_path_audit:
@@ -107,6 +111,8 @@ def evaluate(args, run, policy, stratum, seed_start, count):
                         checkpoint=str(checkpoint.resolve()), training_backend=config['backend'],
                         evaluation_backend=jax.default_backend(),
                         archived_protocol_sha256=digest(ROOT/args.task/'protocol.json'))
+        if case_ids is not None:
+            protocol['s10_cpu_case_file_sha256'] = CASE_FILE_SHA
         if args.reference_only:
             protocol['reference_only'] = True
         if args.full_path_audit:
@@ -117,10 +123,14 @@ def evaluate(args, run, policy, stratum, seed_start, count):
             saved = json.loads(path.read_text())
             if saved['protocol'] != protocol or [r['seed'] for r in saved['episodes']] != seeds:
                 raise ValueError(f'Existing evaluation does not match protocol: {path}')
+            if case_ids is not None and saved['initial_qpos_sha256'] != case_ids:
+                raise ValueError(f'Committed CPU cases differ from S10 release: {path}')
             partial.unlink(missing_ok=True)
             continue
         params = pickle.loads(checkpoint.read_bytes())
         episodes, initial_rows, max_reset_delta = replay_prefix(partial, protocol, count)
+        if case_ids is not None and initial_rows != case_ids[:len(episodes)]:
+            raise ValueError(f'Partial CPU cases differ from S10 release: {partial}')
         for index in range(len(episodes), count, batch):
             ids = seeds[index:index+batch]
             initial, trace = jax.device_get(evaluator(params, module.jp.asarray(ids, module.jp.int32)))
@@ -134,7 +144,10 @@ def evaluate(args, run, policy, stratum, seed_start, count):
             if summary['released_rope_force_n'] != 0.:
                 raise ValueError('The object received support after release')
             episodes.extend(rows)
-            initial_rows.extend(sha256(x.tobytes()).hexdigest() for x in initial)
+            batch_ids = [sha256(x.tobytes()).hexdigest() for x in initial]
+            if case_ids is not None and batch_ids != case_ids[index:index+batch]:
+                raise ValueError(f'New S10 CPU resets differ from the published cases at {index}')
+            initial_rows.extend(batch_ids)
             save(partial, dict(protocol=protocol, evaluator_sha256=digest(Path(__file__)),
                                initial_qpos_sha256=initial_rows, episodes=episodes,
                                max_archived_qpos_delta=max_reset_delta))
@@ -157,8 +170,12 @@ def main():
     parser.add_argument('--output', type=Path, required=True)
     parser.add_argument('--reference-only', action='store_true')
     parser.add_argument('--full-path-audit', action='store_true')
-    parser.add_argument('--verify-archived-resets', action='store_true')
+    resets = parser.add_mutually_exclusive_group()
+    resets.add_argument('--verify-archived-resets', action='store_true')
+    resets.add_argument('--published-s10-resets', action='store_true', help='Require byte-identical published S10 CPU cases')
     args = parser.parse_args()
+    if args.published_s10_resets and args.task != 'S10':
+        parser.error('Published CPU case verification applies to S10')
     if len({run.name for run in args.run}) != len(args.run):
         parser.error('Give each paired run a distinct name')
     protocol = json.loads((ROOT/args.task/'protocol.json').read_text())
@@ -177,7 +194,7 @@ def main():
                 parser.error(f'Missing checkpoint before starting the paired replay: {checkpoint}')
     for run in args.run:
         for stratum in selected:
-            evaluate(args, run, run.name, stratum, *strata[stratum])
+            evaluate(args, run, run.name, stratum, *strata[stratum], published_s10_resets=args.published_s10_resets)
     for stratum in selected:
         anchor = None
         for run in args.run:

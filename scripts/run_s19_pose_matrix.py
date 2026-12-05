@@ -221,7 +221,9 @@ def report_progress(task, root, strata, seeds, dev_seeds, output):
         for stratum in heldout['strata'].values():
             for name, curve in stratum['curves'].items():
                 for step, point in curve['points'].items():
-                    if ('max_archived_qpos_delta' not in point
+                    checked_reset = ('max_archived_qpos_delta' in point
+                                     or (task == 'S10' and 's10_cpu_case_file_sha256' in point))
+                    if (not checked_reset
                             or point['checkpoint_sha256'] != receipts.get(name, {}).get(step)
                             or (task == 'S10' and 'full_path_success30' not in point)):
                         raise ValueError(f'Independent panel lacks matching training or reset evidence: {name}/{step}')
@@ -246,8 +248,9 @@ def average_curves(seed_curves, metric, curve_key):
                                                for seed, curve in seed_curves.items()})
 
 
-def evaluate_seed(task, root, strata, seed, arms, *, minimum_memory=None):
-    common = ['--task', task, '--strata', *strata, '--verify-archived-resets']
+def evaluate_seed(task, root, strata, seed, arms, *, minimum_memory=None, published_s10=False):
+    common = ['--task', task, '--strata', *strata,
+              '--published-s10-resets' if published_s10 else '--verify-archived-resets']
     if task == 'S10':
         common += ['--full-path-audit']
     ordered = [arms[arm] for arm in ('recovery_R1', 'original', 'ppo', 'guided')]
@@ -263,7 +266,7 @@ def evaluate_seed(task, root, strata, seed, arms, *, minimum_memory=None):
     return results
 
 
-def summarize(task, root, strata, runs, studies, *, minimum_memory=None):
+def summarize(task, root, strata, runs, studies, *, minimum_memory=None, published_s10=False):
     protocol_hash = digest(ROOT/task/'protocol.json')
     aggregate = {}
     for stratum in strata:
@@ -277,7 +280,8 @@ def summarize(task, root, strata, runs, studies, *, minimum_memory=None):
             aggregate[stratum][arm] = scores
     arms = next(iter(runs.values()))
     reference = root/'heldout_reference'
-    common = ['--task', task, '--strata', *strata, '--verify-archived-resets']
+    common = ['--task', task, '--strata', *strata,
+              '--published-s10-resets' if published_s10 else '--verify-archived-resets']
     if task == 'S10':
         common += ['--full-path-audit']
     wait_for_memory(minimum_memory, task)
@@ -304,7 +308,11 @@ def main():
     mode.add_argument('--audit-only', action='store_true')
     mode.add_argument('--report-only', type=Path, metavar='OUTPUT')
     parser.add_argument('--minimum-memory-kib', type=int)
+    parser.add_argument('--published-s10-history', action='store_true',
+                        help='Check released physical records and enforce byte-identical prior S10 CPU cases')
     args = parser.parse_args()
+    if args.published_s10_history and args.task != 'S10':
+        parser.error('Published S10 history requires --task S10')
     if args.minimum_memory_kib is not None and args.minimum_memory_kib <= 0:
         parser.error('Available memory threshold must be positive')
     task = args.task
@@ -318,16 +326,22 @@ def main():
     if args.report_only:
         report_progress(task, root, strata, seeds, dev_seeds, args.report_only)
         return
-    archive = historical(task, protocol, strata, seeds, dev_seeds)
+    if args.published_s10_history:
+        from s19_s10_release_history import published_history
+        archive = published_history(protocol)
+    else:
+        archive = historical(task, protocol, strata, seeds, dev_seeds)
     print(task, 'audited archive panels', sum(len(row) for row in archive['test'].values()), flush=True)
     if args.audit_only:
         return
-    freeze(root/'archive.json', archive)
+    freeze(root/('published_archive.json' if args.published_s10_history else 'archive.json'), archive)
     runs, studies = {}, {}
     for seed in seeds:
         runs[seed] = train(task, root, protocol, [seed], dev_seeds, minimum_memory=args.minimum_memory_kib)[seed]
-        studies[seed] = evaluate_seed(task, root, strata, seed, runs[seed], minimum_memory=args.minimum_memory_kib)
-    freeze(root/'complete.json', summarize(task, root, strata, runs, studies, minimum_memory=args.minimum_memory_kib))
+        studies[seed] = evaluate_seed(task, root, strata, seed, runs[seed], minimum_memory=args.minimum_memory_kib,
+                                     published_s10=args.published_s10_history)
+    freeze(root/'complete.json', summarize(task, root, strata, runs, studies, minimum_memory=args.minimum_memory_kib,
+                                        published_s10=args.published_s10_history))
 
 
 if __name__ == '__main__':
