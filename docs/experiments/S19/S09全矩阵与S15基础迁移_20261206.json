@@ -1,0 +1,1177 @@
+{
+  "task": "S09 fixed-base cylinder with randomized orientation",
+  "training_seeds": [
+    9101,
+    9102,
+    9103
+  ],
+  "steps": [
+    0,
+    40960,
+    81920,
+    122880,
+    163840
+  ],
+  "verified_training": 12,
+  "formal_panels": 300,
+  "formal_episodes": 15360,
+  "groups": {
+    "uniform": {
+      "cases_per_panel": 128,
+      "arms": {
+        "recovery_R1": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                44,
+                49,
+                44,
+                42,
+                47
+              ],
+              "normalized_auc": 0.3525390625,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                44,
+                46,
+                47,
+                45,
+                47
+              ],
+              "normalized_auc": 0.3583984375,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                44,
+                45,
+                46,
+                54,
+                52
+              ],
+              "normalized_auc": 0.376953125,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.34375,
+            0.3645833333333333,
+            0.3567708333333333,
+            0.3671875,
+            0.3802083333333333
+          ],
+          "mean_auc": 0.3626302083333333
+        },
+        "original": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                61,
+                54,
+                53,
+                52,
+                51
+              ],
+              "normalized_auc": 0.419921875,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                61,
+                56,
+                51,
+                47,
+                43
+              ],
+              "normalized_auc": 0.40234375,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                61,
+                57,
+                52,
+                45,
+                44
+              ],
+              "normalized_auc": 0.4033203125,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.4765625,
+            0.4348958333333333,
+            0.40625,
+            0.375,
+            0.359375
+          ],
+          "mean_auc": 0.4085286458333333
+        },
+        "ppo": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                2,
+                10
+              ],
+              "normalized_auc": 0.013671875,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                7,
+                13
+              ],
+              "normalized_auc": 0.0263671875,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                38
+              ],
+              "normalized_auc": 0.037109375,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0234375,
+            0.15885416666666666
+          ],
+          "mean_auc": 0.025716145833333332
+        },
+        "guided": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                9,
+                0,
+                0,
+                3,
+                1
+              ],
+              "normalized_auc": 0.015625,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                3,
+                1,
+                0,
+                20,
+                24
+              ],
+              "normalized_auc": 0.0673828125,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                7,
+                4,
+                2,
+                2
+              ],
+              "normalized_auc": 0.02734375,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.03125,
+            0.020833333333333332,
+            0.010416666666666666,
+            0.06510416666666667,
+            0.0703125
+          ],
+          "mean_auc": 0.036783854166666664
+        }
+      }
+    },
+    "web": {
+      "cases_per_panel": 32,
+      "arms": {
+        "recovery_R1": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9102": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9103": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            }
+          },
+          "mean_rates": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean_auc": 1.0
+        },
+        "original": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                32,
+                31,
+                32,
+                32,
+                31
+              ],
+              "normalized_auc": 0.98828125,
+              "threshold_confirmation": 40960
+            },
+            "9102": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9103": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            }
+          },
+          "mean_rates": [
+            1.0,
+            0.9895833333333334,
+            1.0,
+            1.0,
+            0.9895833333333334
+          ],
+          "mean_auc": 0.99609375
+        },
+        "ppo": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_auc": 0.0
+        },
+        "guided": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                4,
+                0
+              ],
+              "normalized_auc": 0.03125,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                13,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.1015625,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.13541666666666666,
+            0.0,
+            0.041666666666666664,
+            0.0
+          ],
+          "mean_auc": 0.044270833333333336
+        }
+      }
+    },
+    "x": {
+      "cases_per_panel": 32,
+      "arms": {
+        "recovery_R1": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9102": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9103": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            }
+          },
+          "mean_rates": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean_auc": 1.0
+        },
+        "original": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9102": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            },
+            "9103": {
+              "successes": [
+                32,
+                32,
+                32,
+                32,
+                32
+              ],
+              "normalized_auc": 1.0,
+              "threshold_confirmation": 40960
+            }
+          },
+          "mean_rates": [
+            1.0,
+            1.0,
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mean_auc": 1.0
+        },
+        "ppo": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_auc": 0.0
+        },
+        "guided": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                2,
+                12,
+                0
+              ],
+              "normalized_auc": 0.109375,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                1,
+                0,
+                3
+              ],
+              "normalized_auc": 0.01953125,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                4,
+                5,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0703125,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.041666666666666664,
+            0.08333333333333333,
+            0.125,
+            0.03125
+          ],
+          "mean_auc": 0.06640625
+        }
+      }
+    },
+    "y": {
+      "cases_per_panel": 32,
+      "arms": {
+        "recovery_R1": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                19,
+                10,
+                11,
+                17,
+                15
+              ],
+              "normalized_auc": 0.4296875,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                19,
+                9,
+                9,
+                9,
+                15
+              ],
+              "normalized_auc": 0.34375,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                19,
+                14,
+                11,
+                13,
+                17
+              ],
+              "normalized_auc": 0.4375,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.59375,
+            0.34375,
+            0.3229166666666667,
+            0.40625,
+            0.4895833333333333
+          ],
+          "mean_auc": 0.4036458333333333
+        },
+        "original": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                26,
+                29,
+                30,
+                31,
+                32
+              ],
+              "normalized_auc": 0.9296875,
+              "threshold_confirmation": 40960
+            },
+            "9102": {
+              "successes": [
+                26,
+                30,
+                30,
+                30,
+                28
+              ],
+              "normalized_auc": 0.9140625,
+              "threshold_confirmation": 40960
+            },
+            "9103": {
+              "successes": [
+                26,
+                31,
+                29,
+                29,
+                23
+              ],
+              "normalized_auc": 0.88671875,
+              "threshold_confirmation": 40960
+            }
+          },
+          "mean_rates": [
+            0.8125,
+            0.9375,
+            0.9270833333333334,
+            0.9375,
+            0.8645833333333334
+          ],
+          "mean_auc": 0.91015625
+        },
+        "ppo": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                1
+              ],
+              "normalized_auc": 0.00390625,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                27,
+                0
+              ],
+              "normalized_auc": 0.2109375,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                28
+              ],
+              "normalized_auc": 0.109375,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.28125,
+            0.3020833333333333
+          ],
+          "mean_auc": 0.10807291666666667
+        },
+        "guided": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                3,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.01171875,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.03125,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_auc": 0.00390625
+        }
+      }
+    },
+    "z": {
+      "cases_per_panel": 32,
+      "arms": {
+        "recovery_R1": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_auc": 0.0
+        },
+        "original": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                1,
+                0,
+                0,
+                0,
+                2
+              ],
+              "normalized_auc": 0.01171875,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                1,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.00390625,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                1,
+                0,
+                1,
+                0,
+                0
+              ],
+              "normalized_auc": 0.01171875,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.03125,
+            0.0,
+            0.010416666666666666,
+            0.0,
+            0.020833333333333332
+          ],
+          "mean_auc": 0.009114583333333334
+        },
+        "ppo": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                0,
+                0
+              ],
+              "normalized_auc": 0.0,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean_auc": 0.0
+        },
+        "guided": {
+          "training_seeds": {
+            "9101": {
+              "successes": [
+                4,
+                0,
+                0,
+                0,
+                15
+              ],
+              "normalized_auc": 0.07421875,
+              "threshold_confirmation": null
+            },
+            "9102": {
+              "successes": [
+                0,
+                1,
+                0,
+                16,
+                5
+              ],
+              "normalized_auc": 0.15234375,
+              "threshold_confirmation": null
+            },
+            "9103": {
+              "successes": [
+                0,
+                0,
+                0,
+                29,
+                4
+              ],
+              "normalized_auc": 0.2421875,
+              "threshold_confirmation": null
+            }
+          },
+          "mean_rates": [
+            0.041666666666666664,
+            0.010416666666666666,
+            0.0,
+            0.46875,
+            0.25
+          ],
+          "mean_auc": 0.15625
+        }
+      }
+    }
+  },
+  "reference_only": {
+    "uniform": {
+      "original": {
+        "success30": 61,
+        "cases": 128,
+        "mean_hold_sec": 21.746875121607445,
+        "forbidden_count": 0,
+        "evaluation_sha256": "1035dd22d44351e482e71851d59f86f56d1c331d4008a8cb7b3f019722d44bb8",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 1.1920928955078125e-07
+      },
+      "recovery_R1": {
+        "success30": 43,
+        "cases": 128,
+        "mean_hold_sec": 17.104687621525954,
+        "forbidden_count": 0,
+        "evaluation_sha256": "6050b73b31d830d3d33c759800273970606d5d65846db7a4ae8789bfc0784505",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 1.1920928955078125e-07
+      }
+    },
+    "web": {
+      "original": {
+        "success30": 32,
+        "cases": 32,
+        "mean_hold_sec": 37.0,
+        "forbidden_count": 0,
+        "evaluation_sha256": "7440a64f59957172077c298b6cfa18073e932c5d8bde9626eb0fd47504376c6d",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      },
+      "recovery_R1": {
+        "success30": 32,
+        "cases": 32,
+        "mean_hold_sec": 37.0,
+        "forbidden_count": 0,
+        "evaluation_sha256": "e3c308f695de1f6af53bcbd1c164cdb35559eec130033938ff8149449ab76787",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      }
+    },
+    "x": {
+      "original": {
+        "success30": 32,
+        "cases": 32,
+        "mean_hold_sec": 37.0,
+        "forbidden_count": 0,
+        "evaluation_sha256": "3dc6d45056c73fc3d1e0f739368ccbf2cf974491be603e48ddc5980bea3847cb",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      },
+      "recovery_R1": {
+        "success30": 32,
+        "cases": 32,
+        "mean_hold_sec": 37.0,
+        "forbidden_count": 0,
+        "evaluation_sha256": "ec727fff7e0afd7de971b513ce1260ff517786b99f32f2e0ba8c629ead01890c",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      }
+    },
+    "y": {
+      "original": {
+        "success30": 26,
+        "cases": 32,
+        "mean_hold_sec": 33.21250003576279,
+        "forbidden_count": 0,
+        "evaluation_sha256": "9b4c98d49022f8fc9d8bb8c948f9edd7ed4206a21be6514dcf71ca26f5c7f05a",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      },
+      "recovery_R1": {
+        "success30": 18,
+        "cases": 32,
+        "mean_hold_sec": 26.870312646962702,
+        "forbidden_count": 0,
+        "evaluation_sha256": "a37443caa0a769164fd43a8dca0e2aec6b9507f65540281d3a3d00c7c042b75b",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      }
+    },
+    "z": {
+      "original": {
+        "success30": 1,
+        "cases": 32,
+        "mean_hold_sec": 12.37500019185245,
+        "forbidden_count": 0,
+        "evaluation_sha256": "d3f6d90ecb212712dcc33d899044890865550f5ea1c2d5b62dd6a9815db8abf4",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      },
+      "recovery_R1": {
+        "success30": 0,
+        "cases": 32,
+        "mean_hold_sec": 1.964062524959445,
+        "forbidden_count": 0,
+        "evaluation_sha256": "3354083e011df3522041d6ff6808684c4104f46113bed4b8829791474a08a041",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2",
+        "max_archived_qpos_delta": 0.0
+      }
+    }
+  },
+  "reference_source_runs": {
+    "original": "original_s9103",
+    "recovery_R1": "recovery_R1_s9103"
+  },
+  "official_summary_sha256": "1e240a1743f3dda0c1055713157d394d2bdf6c6206e83b835b7011b1fb183044",
+  "official_progress_sha256": "686598bf48ed583a79f8b96ac503f80cfe0869b675b3eef0400be9ce7066c09f",
+  "S15_base_transfer": {
+    "step": 163840,
+    "heldout_cases": 64,
+    "pulses": [
+      [
+        160,
+        4,
+        [
+          6.0,
+          0.0,
+          0.0
+        ]
+      ],
+      [
+        320,
+        4,
+        [
+          0.0,
+          6.0,
+          0.0
+        ]
+      ],
+      [
+        480,
+        4,
+        [
+          -6.0,
+          0.0,
+          0.0
+        ]
+      ]
+    ],
+    "fully_applied": [
+      64,
+      64,
+      64
+    ],
+    "counts": {
+      "clean_multi_event_success": 64,
+      "success30": 62,
+      "success15": 64,
+      "forbidden": 0
+    },
+    "config_sha256": "9ce30647edc4d3ad2afd2e8fb6f98aa955d6e6b7ab821f166b12d189b3117e68",
+    "weights_sha256": "b39fd698dd83c2813f6d079830ca97e7df634ea4bd0bee24d346bebe04431818",
+    "episodes_sha256": "510ed8c6bae820a134513eaf400a1493c18c921bb2523ce9d1fa511b2cb64a50",
+    "trace_receipt_sha256": "62f033b784bcfa1d98863034bbdc2339d546fa393dce01d203a541b4d68d67af",
+    "trajectory_sha256_text": "6c2868e8c8b4eafa8a4788ea131aee5214bc1ca0a8fc91efc93f658527c95c8f"
+  },
+  "scope": "Stratum-specific descriptive means over three training seeds sharing the same held-out resets.",
+  "attachment": {
+    "name": "s19-20261206-s09-complete-s15-base-transfer.tar.gz",
+    "sha256": "d6e8bb35dd32a8c89b4087cd0205c80e11091bf4cd355bd778e54b8755e8c485",
+    "manifest_sha256": "4396667d2564b9d72cd753d0d39af988209f38c9d5ec2afd08b41f20e2ec82b1"
+  },
+  "reference_vs_zero_policy": {
+    "original": {
+      "uniform": {
+        "zero_policy": 61,
+        "reference_only": 61,
+        "discordant": []
+      },
+      "web": {
+        "zero_policy": 32,
+        "reference_only": 32,
+        "discordant": []
+      },
+      "x": {
+        "zero_policy": 32,
+        "reference_only": 32,
+        "discordant": []
+      },
+      "y": {
+        "zero_policy": 26,
+        "reference_only": 26,
+        "discordant": []
+      },
+      "z": {
+        "zero_policy": 1,
+        "reference_only": 1,
+        "discordant": []
+      }
+    },
+    "recovery_R1": {
+      "uniform": {
+        "zero_policy": 44,
+        "reference_only": 43,
+        "discordant": [
+          {
+            "seed": 93064,
+            "zero_policy": true,
+            "reference_only": false
+          }
+        ]
+      },
+      "web": {
+        "zero_policy": 32,
+        "reference_only": 32,
+        "discordant": []
+      },
+      "x": {
+        "zero_policy": 32,
+        "reference_only": 32,
+        "discordant": []
+      },
+      "y": {
+        "zero_policy": 19,
+        "reference_only": 18,
+        "discordant": [
+          {
+            "seed": 96012,
+            "zero_policy": true,
+            "reference_only": false
+          }
+        ]
+      },
+      "z": {
+        "zero_policy": 0,
+        "reference_only": 0,
+        "discordant": []
+      }
+    }
+  },
+  "new_machine_panel_process_seconds": 15365.0
+}
