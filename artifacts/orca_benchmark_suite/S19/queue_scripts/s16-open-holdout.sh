@@ -22,7 +22,14 @@ evaluate() {
   "$python_cpu" scripts/replay_s19_s16_holdout.py "$@"
 }
 
-plan=$("$python_cpu" "$reporter" --print-missing-replay-plan)
+read_plan() {
+  "$python_cpu" "$reporter" "$@" | awk '
+    /^Failed to import (warp|mujoco_warp): / { print > "/dev/stderr"; next }
+    { print }
+  '
+}
+
+plan=$(read_plan --print-missing-replay-plan)
 pending=()
 if [[ -n "$plan" ]]; then mapfile -t pending <<< "$plan"; fi
 status=0
@@ -31,7 +38,7 @@ while ((${#pending[@]})); do
   for job in "${pending[@]}"; do
     IFS=$'\t' read -r arm series stage summary <<< "$job"
     if [[ -s "$summary" ]]; then
-      checkpoints=$("$python_cpu" "$reporter" --print-checkpoint-plan "$arm" "$series" "$stage")
+      checkpoints=$(read_plan --print-checkpoint-plan "$arm" "$series" "$stage")
       while IFS=$'\t' read -r condition budget_line; do
         [[ -n "$condition" ]] || continue
         read -ra budgets <<< "$budget_line"
@@ -57,7 +64,7 @@ while ((${#pending[@]})); do
   if ((${#pending[@]})); then sleep 30; fi
 done
 "$python_cpu" "$reporter"
-remaining=$("$python_cpu" "$reporter" --print-missing-replay-plan)
+remaining=$(read_plan --print-missing-replay-plan)
 if [[ -n "$remaining" ]]; then
   printf '%s INCOMPLETE verified replay stages:\n%s\n' "$(date -Is)" "$remaining"
   status=1
