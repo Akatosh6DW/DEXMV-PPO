@@ -1,0 +1,102 @@
+{
+  "release": "s19-snapshot-2026-12-04",
+  "core": {
+    "s13-s18-core": {
+      "manifest_sha256": "11e914992ff661ab27bd88f332d5e3b2a721cf466ddcb797bb7df55039997357",
+      "entries": 21095
+    },
+    "s19-core": {
+      "manifest_sha256": "11e914992ff661ab27bd88f332d5e3b2a721cf466ddcb797bb7df55039997357",
+      "entries": 319932
+    }
+  },
+  "S09": {
+    "reference_files": {
+      "original": {
+        "candidate_ids": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "sha256": "64ae10e20c074a043e65d6af7cca23c28e6c85acd548cada2aaab5a8d9784497"
+      },
+      "fixed": {
+        "candidate_ids": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sha256": "b08945278551a26a406478ae2fd0090c92e5c0899b3672acf6cad11b6ba522fc"
+      },
+      "nominal": {
+        "candidate_ids": [
+          0,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sha256": "1f490196d11bed651cca36f2a424f1a9205d9195ad5fbd6217a4e6d10842f1df"
+      },
+      "recovery": {
+        "candidate_ids": [
+          4,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "sha256": "b4bdb70cc40037b9e54fb3f2d08e955bd2b72acbd8578aff25b36533afc6ff87"
+      }
+    },
+    "archived_gpu_reset_files": {
+      "uniform": {
+        "expected": "68bb3599f07ea8f79c43abc642b954e0e3d66374d4ca58560bc0f8480307ea05",
+        "observed": "68bb3599f07ea8f79c43abc642b954e0e3d66374d4ca58560bc0f8480307ea05",
+        "count": 128,
+        "match": true
+      },
+      "web": {
+        "expected": "8987b6c4e41882d5877104ec60ee970e2c0150eb98013ab1719ecfe01b97d6d1",
+        "observed": "8987b6c4e41882d5877104ec60ee970e2c0150eb98013ab1719ecfe01b97d6d1",
+        "count": 32,
+        "match": true
+      },
+      "x": {
+        "expected": "9dda6e43db3ce44a0f437262c41eb42aa753bb929d437a6a12827b20a2ba8066",
+        "observed": "9dda6e43db3ce44a0f437262c41eb42aa753bb929d437a6a12827b20a2ba8066",
+        "count": 32,
+        "match": true
+      },
+      "y": {
+        "expected": "cb7acdea86ba30a630a359d286a7a3a8afc68075155d58314bc12c5f8849ff16",
+        "observed": "cb7acdea86ba30a630a359d286a7a3a8afc68075155d58314bc12c5f8849ff16",
+        "count": 32,
+        "match": true
+      },
+      "z": {
+        "expected": "2bff1fb0c3bfc3a3e465bb2bc848dde8a46ba4560f991a016a959223a1416f57",
+        "observed": "2bff1fb0c3bfc3a3e465bb2bc848dde8a46ba4560f991a016a959223a1416f57",
+        "count": 32,
+        "match": true
+      }
+    },
+    "cpu_resume_archive_sha256": "cd4eb8f623f83715c9ead4d854c63375908acf73a1cdf32390cf6fc2ed51025b",
+    "historical_final_weights_verified": 9,
+    "historical_intermediate_gpu_weights_reverified": false
+  },
+  "S16": {
+    "verified_panels": 168,
+    "shared_boundaries": 48,
+    "command": "scripts/report_s19_s16_curriculum_progress.py",
+    "new_physical_panels": 0
+  }
+}
