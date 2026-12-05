@@ -1,4 +1,4 @@
-"""Compare native S15 worker counts at the same frozen checkpoint and 128 held-out episodes."""
+"""Compare native S15 worker counts at the same frozen checkpoint on the frozen held-out episodes."""
 from argparse import ArgumentParser
 import fcntl
 import json
@@ -16,7 +16,7 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
-def qualify(out):
+def qualify(out, task):
     if (jax.default_backend() != 'cpu' or jax.config.jax_default_matmul_precision != 'highest'
             or jax.config.jax_pmap_shmap_merge):
         raise ValueError('Use the registered CPU evaluator environment')
@@ -27,8 +27,8 @@ def qualify(out):
         tag = f'step_{step:09d}'
         name = 'base_residual_s16011'
         root = OUTPUT/'repeats/r1/recovery'
-        single = root/'heldout/base'/tag
-        other = out/'two_workers'
+        single = root/'heldout/base'/(tag if task == 'curves' else 'transfer')
+        other = out/('two_workers' if task == 'curves' else 'two_workers_transfer')
         if single.resolve() == other.resolve():
             raise ValueError('The qualification needs its own directory')
         archive, history_lock = locked_history()
@@ -40,17 +40,18 @@ def qualify(out):
                 or study['comparisons']['r1/recovery'][name] != binding):
             raise ValueError('S15 reference bindings changed')
         manifest = dict(binding, lock_sha256=digest(frozen_path))
-        if not completed(single, manifest, step, 'curves', study['seeds']):
+        if not completed(single, manifest, step, task, study['seeds']):
             raise ValueError('Missing full one-worker comparison')
-        evaluate(root/'base', name, job, manifest, other, step, 'curves', study['seeds'], 2)
+        evaluate(root/'base', name, job, manifest, other, step, task, study['seeds'], 2)
         if read(single/'summary.json') != read(other/'summary.json'):
             raise ValueError('S15 outcome metrics differ across worker counts')
         configurations = [read(p/'config.json') for p in (single, other)]
         if [cfg.pop('native_workers') for cfg in configurations] != [1, 2] or configurations[0] != configurations[1]:
             raise ValueError('S15 checkpoint or evaluation conditions differ')
         checks = {}
-        for condition in ('nominal', 'push960'):
-            a, b = (p/tag/condition for p in (single, other))
+        conditions = {'nominal': Path(tag)/'nominal', 'push960': Path(tag)/'push960'} if task == 'curves' else {'triple6': Path('.')}
+        for condition, relative in conditions.items():
+            a, b = (p/relative for p in (single, other))
             if digest(a/'episodes.json') != digest(b/'episodes.json'):
                 raise ValueError(f'Per-episode results differ for {condition}')
             with np.load(a/'initial_states.npz', allow_pickle=False) as left, np.load(b/'initial_states.npz', allow_pickle=False) as right:
@@ -69,13 +70,16 @@ def qualify(out):
         proof = dict(step=step, registered_checkpoint_sha256=manifest['checkpoint_sha256'][str(step)],
                      conditions=checks, evaluator_config_to_summary_seconds=dict(zip(('one', 'two'), seconds)),
                      elapsed_ratio_two_over_one=seconds[1]/seconds[0])
-        temp = out/'qualification.tmp'
+        receipt = out/('qualification.json' if task == 'curves' else 'transfer_qualification.json')
+        temp = receipt.with_suffix('.tmp')
         temp.write_text(json.dumps(proof, indent=2)+'\n')
-        temp.replace(out/'qualification.json')
+        temp.replace(receipt)
         print(json.dumps(proof), flush=True)
 
 
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, required=True)
-    qualify(parser.parse_args().output)
+    parser.add_argument('--task', choices=('curves', 'transfer'), default='curves')
+    args = parser.parse_args()
+    qualify(args.output, args.task)
