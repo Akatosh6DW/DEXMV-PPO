@@ -4,14 +4,21 @@ from pathlib import Path
 from subprocess import CalledProcessError
 
 from run_s19_pad_history import ROOT, SUITE, digest, read, rerun, save
+from restore_s19_pad_sources import published
 
 
 SOURCES = {
-    'S05': {'archive.json': ('T07_pad_residual',), 'guided_archive.json': ('T09_pad_guided',),
+    'S05': {'archive.json': ('T07_pad_residual', 'T01_residual_probe', 'T02_residual_std03',
+                             'T03_source_up_residual', 'T04_height_feedback'), 'guided_archive.json': ('T09_pad_guided',),
             'additional_guided_archive.json': ('T10_pad_guided_long',)},
-    'S06': {'archive.json': ('T08_residual_implicit',),
+    'S06': {'archive.json': ('T08_residual_implicit', 'T03_residual_solver', 'T05_residual_lr3e5'),
             'guided_archive.json': ('T09_guided_implicit','T11_guided_bc20k',
                                     'T12_guided_lr1e5','T13_guided_std01')},
+}
+EARLY_RECIPES = {
+    'S05': {'T01_residual_probe': 'P09_long_refinement', 'T02_residual_std03': 'P09_long_refinement',
+            'T03_source_up_residual': 'P12_refinement_bound40', 'T04_height_feedback': 'P12_refinement_bound40'},
+    'S06': {'T03_residual_solver': 'P06_probe_retry', 'T05_residual_lr3e5': 'P06_probe_retry'},
 }
 PUBLISHED_HASHES = {
     "release/developer_manifest.json": "99b639c768b554ef075adc654d9664dd697e1d1e1825ff8aeca4cb7f6ec71016",
@@ -40,6 +47,7 @@ def recoverable(task, released):
     fit = read(fitted)
     mapped = fitted.with_name('recovery_reference.npz')
     checked(mapped, fit['methods']['recovery']['ref_sha256'])
+    early = published(task, 'early_reference_replay' if task == 'S05' else 'solver_reference_replay')
     entries = {}
     for name, experiments in SOURCES[task].items():
         archive = history/name
@@ -48,8 +56,25 @@ def recoverable(task, released):
         for label in experiments:
             row = settings[label]
             model, reference = Path(row['model']), Path(row['reference'])
-            inputs = dict(model=checked(model,fit['model_sha256']), reference=checked(reference,fit['source_sha256']),
-                          mapped_reference=digest(mapped), fit_sha256=digest(fitted))
+            if label in EARLY_RECIPES[task]:
+                case = early['cases'][EARLY_RECIPES[task][label]]
+                if (str(model), str(reference)) != (case['model'], case['source']):
+                    raise ValueError(f'Archived case and recipe disagree at {label}')
+                inputs = dict(model=checked(model, case['model_sha256']),
+                              reference=checked(reference, case.get('source_sha256', fit['source_sha256'])))
+                if task == 'S05':
+                    from hashlib import sha256
+                    key = sha256(f"{inputs['model']}:{inputs['reference']}".encode()).hexdigest()
+                    original_fit = history/'mapping'/key/'fit/fit.json'
+                    prior = read(original_fit)
+                    if (prior['task'], prior['model_sha256'], prior['source_sha256']) != (task, inputs['model'], inputs['reference']):
+                        raise ValueError(f'Historical R1 fit differs at {original_fit}')
+                    inputs['fit_sha256'] = digest(original_fit)
+                    inputs['mapped_reference'] = checked(original_fit.with_name('recovery_reference.npz'),
+                                                         prior['methods']['recovery']['ref_sha256'])
+            else:
+                inputs = dict(model=checked(model,fit['model_sha256']), reference=checked(reference,fit['source_sha256']),
+                              mapped_reference=digest(mapped), fit_sha256=digest(fitted))
             config = SUITE/task/label/'run_config.json'
             if config.is_file():
                 inputs['retained_original_config'] = checked(config,row['archive_config_sha256'])
@@ -89,7 +114,7 @@ def main():
             if args.check_inputs:
                 continue
             try:
-                folder = output/name
+                folder = output/'handoff_reruns'/name if name in EARLY_RECIPES[task] else output/name
                 result = rerun(task,folder,record,args.minimum_memory_kib)
                 save(folder/'comparison_handoff.json',dict(comparison=result,bindings=bindings,
                      historical_source='Frozen S19 recipe and historical development counts',
