@@ -1,0 +1,128 @@
+{
+  "S05": {
+    "archive_config_sha256": "4b19bd4e0c59cf2cd9cf6ae575caa07d6df64a9fd277ebb53ebb5fef75066855",
+    "recipe": {
+      "seed": 5101,
+      "steps": 40960,
+      "eval_count": 4,
+      "eval_start": 51000,
+      "std": 0.1,
+      "learning_rate": 0.0001,
+      "pad_shaping": 2.0,
+      "height_weight": 5.0,
+      "checkpoint_interval": 20480
+    },
+    "archival_curve": {
+      "steps": [
+        0,
+        20480,
+        40960
+      ],
+      "counts": [
+        4,
+        4,
+        4
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "n_checkpoints": 3,
+        "auc": 1.0
+      }
+    },
+    "model": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P20_impratio_narrow/impratio_2.2/model.xml",
+    "reference": "/home/ll/SRTP/DEXMV-PPO/artifacts/orca_benchmark_suite/S05/P20_impratio_narrow/impratio_2.2/reference.npz",
+    "fit_sha256": "6a6e7bec47291193bf0045d3c4474c7569fdc3339b8a4e9a078a20a91b46baeb",
+    "status": "completed",
+    "same_development_initial_states": true,
+    "curves": {
+      "original": {
+        "steps": [
+          0,
+          20480,
+          40960
+        ],
+        "counts": [
+          4,
+          4,
+          4
+        ],
+        "episodes": 4,
+        "convergence": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "first_threshold_step": 0,
+          "sustained_onset_step": 0,
+          "confirmation_step": 20480,
+          "first_step_sustained_to_end": 0,
+          "confirmation_step_sustained_to_end": 20480,
+          "n_checkpoints": 3,
+          "auc": 1.0
+        }
+      },
+      "recovery": {
+        "steps": [
+          0,
+          20480,
+          40960
+        ],
+        "counts": [
+          4,
+          4,
+          4
+        ],
+        "episodes": 4,
+        "convergence": {
+          "first": 1.0,
+          "last": 1.0,
+          "max": 1.0,
+          "best_step": 0,
+          "first_confirmed_step": 0,
+          "first_threshold_step": 0,
+          "sustained_onset_step": 0,
+          "confirmation_step": 20480,
+          "first_step_sustained_to_end": 0,
+          "confirmation_step_sustained_to_end": 20480,
+          "n_checkpoints": 3,
+          "auc": 1.0
+        }
+      }
+    }
+  },
+  "S15": {
+    "nominal": {
+      "episodes": 64,
+      "counts": {
+        "success30": 64
+      },
+      "episodes_sha256": "11745ec786924f70d5fe864400e1bee75274a6b4b122b697130714c59c163fe1",
+      "reset_sha256": "3e4473b86eaacb310c00e1707c28d067d14639ee132bb5e69ea6707ec622f1fa",
+      "trace_receipt_sha256": "90db14ab89485f215c23e6f3283e3a172584cfe72e97ce4b3efe524e97b9ba14"
+    },
+    "push960": {
+      "episodes": 64,
+      "counts": {
+        "success30": 61,
+        "maintained": 61,
+        "clean_sustained_recovery": 3,
+        "clean_sustained_post_event_success": 64
+      },
+      "episodes_sha256": "b20ca7bfb1cc2a1d324eb62a25a67897923650b4585cd4146c5794769b2c16da",
+      "reset_sha256": "3e4473b86eaacb310c00e1707c28d067d14639ee132bb5e69ea6707ec622f1fa",
+      "trace_receipt_sha256": "eaaa2ce38f4c3fd264441e2aa9b3d34868802a48053e8611c5926edfdeeb12ff"
+    }
+  },
+  "S09_verified_panels": 250,
+  "attachment": {
+    "file": "s19-20261206-s09-reference-pair-s05-t07-s15-base-81920.tar.gz",
+    "sha256": "4a82b9388991884d609b7c6cb9288c303829126ff2e5e05324c670f7951265c6",
+    "manifest_sha256": "c24de86fa921fb16e28af9cefb4939239fdbcb3a56cdece0ff31e22a30887be4"
+  }
+}
