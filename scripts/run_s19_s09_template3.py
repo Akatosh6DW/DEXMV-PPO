@@ -7,6 +7,7 @@ from pathlib import Path
 import numpy as np
 
 from evaluate_s19_pose import ROOT, digest, evaluate
+from s19_handoff_provenance import freeze_sources
 from report_s19_cube import convergence
 from report_s19_pose import STEPS, verify_episodes
 from run_s09_study import check_protocol, jobs
@@ -125,7 +126,10 @@ def compare(runs, reset):
                                     lost=int(((baseline==1)&(treated==0)).sum()),
                                     paired_difference=float((treated-baseline).mean()) if mask.any() else None)
         results[seed] = dict(curves=curves,final_by_template=strata)
+    primary = {seed:results[seed]['final_by_template']['3']['paired_difference'] for seed in runs}
+    mean_effect = float(np.mean(list(primary.values()))) if all(v is not None for v in primary.values()) else None
     return dict(training_seeds=SEEDS,test_seeds=TEST,steps=STEPS,primary_subset_index=3,
+                primary_paired_difference_by_training_seed=primary, primary_mean_training_seed_difference=mean_effect,
                 results=results,reset_fingerprints=reset[0][0],template_indices=reset[0][1])
 
 
@@ -138,6 +142,8 @@ def main():
     if args.prepare_only:
         print('Prepared and verified the six deployed control arrays:',digest(fit),flush=True)
         return
+    freeze_sources(OUT, ('run_s19_s09_template3.py', 'run_s19_pose_matrix.py', 'train_s19_pose.py',
+                         'evaluate_s19_pose.py', 'orca_s09_env.py', 'report_s19_pose.py', 'report_s19_cube.py'))
     runs = {seed:policies(seed,fit,protocol) for seed in SEEDS}
     args = Namespace(task='S09',steps=list(STEPS),verify_archived_resets=False,reference_only=False,
                      full_path_audit=False,output=OUT/'heldout')

@@ -11,6 +11,7 @@ import numpy as np
 from evaluate_s19_pose import ROOT, digest
 from report_s19_cube import convergence, paired
 from run_s19_pose_matrix import freeze, load
+from s19_handoff_provenance import freeze_sources
 from s19_fixed_tasks import fixed_env, fixed_evaluator, fixed_scores
 from train_orca_matched import initialize_matched
 import jax
@@ -87,6 +88,22 @@ def panel(task, benchmark, reference, training_seed, case_seeds, weights, direct
     return rows
 
 
+def physical_failures(task, rows):
+    counts = dict(hold_short=sum(row['pad_hold_sec'] < 30 for row in rows),
+                  invalid_at_end=sum(not row['final_valid'] for row in rows),
+                  forbidden_contact=sum(bool(row['forbidden']) for row in rows),
+                  penetration=sum(row['penetration_m'] > .003 for row in rows))
+    if task == 'S08':
+        counts['initial_penetration'] = sum(row['initial_penetration_m'] > .001 for row in rows)
+    for row in rows:
+        success = (row['pad_hold_sec'] >= 30 and row['final_valid'] and not row['forbidden']
+                   and row['penetration_m'] <= .003
+                   and (task != 'S08' or row['initial_penetration_m'] <= .001))
+        if bool(row['success30']) != success:
+            raise ValueError(f'Physical records disagree with the {task} success label for seed {row["seed"]}')
+    return counts
+
+
 def screen():
     choices = []
     results = {}
@@ -141,6 +158,9 @@ def main():
     if args.check_inputs:
         print('Both frozen pad-grasp tasks and reference pairs are available.')
         return
+    freeze_sources(OUT, ('run_s19_aligned_convergence.py', 'train_s19_cube.py', 's19_fixed_tasks.py',
+                         'orca_s07_env.py', 'orca_s08_env.py', 'orca_s06_env.py', 'run_s05_job.py',
+                         'run_s08_job.py', 's15_controllers.py', 's19_ppo_resume.py', 'report_s19_cube.py'))
     selected = screen()
     if args.screen_only:
         return
@@ -149,7 +169,6 @@ def main():
     test = list(range(2741000,2741064))
     results = {}
     gain = {}
-    start_aligned = {}
     anchor = None
     for seed in SEEDS:
         by_rate = {}
@@ -170,16 +189,22 @@ def main():
                     outcomes[arm][step] = {r['seed']:int(r['success30']) for r in rows}
                     points[step] = dict(success=sum(r['success30'] for r in rows),cases=len(rows),
                         applied_rms_rad=float(np.mean([r['applied_rms_rad'] for r in rows])),
-                        applied_max_rad=max(r['applied_max_rad'] for r in rows))
+                        applied_max_rad=max(r['applied_max_rad'] for r in rows),
+                        physical_failures=physical_failures(task, rows))
                 y = np.asarray([v['success']/v['cases'] for v in points.values()])
                 metrics[arm] = dict(points=points,convergence=convergence(np.asarray(GRID),y,.75),
                     normalized_auc=float(np.trapezoid(y,GRID)/GRID[-1]),
                     zero_adjusted_auc=float(np.trapezoid(y-y[0],GRID)/GRID[-1]))
             metrics['paired_cases'] = {step:paired(outcomes['recovery'][step],outcomes['original'][step])
                                        for step in (0,20480)}
+            crossing = {arm:metrics[arm]['convergence']['confirmation_step'] for arm in refs}
+            both = all(step is not None for step in crossing.values())
+            metrics['steps_to_confirm_75_percent'] = dict(
+                original=crossing['original'], recovery=crossing['recovery'],
+                recovery_minus_original=crossing['recovery']-crossing['original'] if both else None)
             metrics['normalized_auc_difference'] = metrics['recovery']['normalized_auc']-metrics['original']['normalized_auc']
             metrics['zero_adjusted_auc_difference'] = metrics['recovery']['zero_adjusted_auc']-metrics['original']['zero_adjusted_auc']
-            start_aligned[str(seed)] = abs(metrics['paired_cases'][0]['net_difference']) <= .0625
+            metrics['formal_zero_aligned'] = abs(metrics['paired_cases'][0]['net_difference']) <= .0625
             metrics['online_training'] = {arm:dict(control_steps=20480,
                 elapsed_seconds=load(OUT/'train'/task/arm/f'lr_{rate}_s{seed}'/'summary.json')['elapsed_sec'])
                 for arm in refs}
@@ -203,7 +228,7 @@ def main():
     contrasts = {str(rate):{s:results[s][str(rate)]['zero_adjusted_auc_difference'] for s in results} for rate in (.0001,.0003)}
     zeros = dict.fromkeys(results,0.)
     freeze(OUT/'report.json',dict(task=task,benchmark=condition,screening_selected=selected,training_seeds=SEEDS,
-           test_seeds=test,steps=GRID,formal_zero_alignment_by_seed=start_aligned,per_seed=results,
+           test_seeds=test,steps=GRID,per_seed=results,
            rate_by_reference_interaction=gain,interaction_training_seed_bootstrap=paired(gain,zeros),
            zero_adjusted_auc_by_training_seed={rate:paired(values,zeros) for rate,values in contrasts.items()},
            label_costs=labels,reference_fit_seconds=fit['elapsed_sec'],replay_costs=costs))

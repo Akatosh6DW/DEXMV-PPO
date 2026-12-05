@@ -8,8 +8,10 @@ import sys
 from probe_s17_ball import load_plan, replay
 from report_s19_cube import paired
 from run_s19_pose_matrix import freeze, load
+from s17_ball import MAX_FORCE, MAX_PENETRATION, MAX_STRAIN
 from s17_formal_control import MATERIAL, grade
 from s17_formal_replay import condition_args, load_layers, native_policy
+from s19_handoff_provenance import freeze_sources
 from s19_ball_worker import make_sim
 from screen_s19_soft_phase_strain import MAPPINGS, OUT, PLAN, SOURCE, SUITE, digest, phase_peaks
 
@@ -79,7 +81,8 @@ def formal_panel(repeat, arm, step, weight, mapping):
                         reset[field] = sha256(getattr(current.data,field).tobytes()).hexdigest()
                 return native(current)
             def score(samples):
-                return dict(grade(samples,()),strain_by_phase=phase_peaks(samples))
+                return dict(grade(samples,()), strain_by_phase=phase_peaks(samples),
+                            peak_forbidden_force_n=max(row['forbidden_force_n'] for row in samples))
             episode,_ = replay(sim,seed,jitter=.002,preload=MATERIAL['soft']['preload'],course=1.,
                                policy=target,grader=score)
             serial = json.loads(json.dumps(episode,default=lambda value:value.tolist(),allow_nan=False))
@@ -91,7 +94,30 @@ def formal_panel(repeat, arm, step, weight, mapping):
     return rows
 
 
+def physical_failures(rows):
+    counts = dict(force=0, penetration=0, strain=0, forbidden_contact=0, low_volume=0)
+    phases = {name: dict(exceeded=0, incomplete=0) for name in ('approach', 'closure', 'withdrawal')}
+    for row in rows:
+        failures = dict(force=row['peak_force_n'] > MAX_FORCE,
+                        penetration=row['peak_penetration_m'] > MAX_PENETRATION,
+                        strain=row['peak_strain'] > MAX_STRAIN,
+                        forbidden_contact=row['peak_forbidden_force_n'] >= .02,
+                        low_volume=row['min_volume_ratio'] <= .05)
+        if bool(row['full_quality']) != (not any(failures.values())):
+            raise ValueError(f'Physical records disagree with the S17 quality label for seed {row["seed"]}')
+        for name, failed in failures.items():
+            counts[name] += int(failed)
+        for name, phase in row['strain_by_phase'].items():
+            phases[name]['exceeded'] += int(phase['peak'] is not None and phase['peak'] > MAX_STRAIN)
+            phases[name]['incomplete'] += int(not phase['complete'])
+    return dict(whole_episode=counts, presupport_strain=phases)
+
+
 def main():
+    freeze_sources(OUT, ('screen_s19_soft_phase_strain.py', 'run_s19_soft_phase_strain.py',
+                         'train_s19_ball.py', 'probe_s17_ball.py', 's17_ball.py', 's17_formal_control.py',
+                         's17_formal_replay.py', 's19_ball_worker.py', 's19_ball_timing.py',
+                         's19_ball_recovery_labels.py', 's18_physics.py', 'report_s19_cube.py'))
     decision = load(OUT/'selection.json')
     if not decision['qualified_for_training']:
         freeze(OUT/'report.json',dict(qualified_for_training=False,chosen=decision['chosen'],
@@ -117,8 +143,7 @@ def main():
                     failed_physical_quality=sum(not row['full_quality'] for row in rows),
                     invalid_physics=sum(not row['numerical_ok'] for row in rows),
                     max_strain=max(row['peak_strain'] for row in rows),
-                    phase_exceedance_counts={phase:sum((row['strain_by_phase'][phase]['peak'] or 0)>.30 for row in rows)
-                                             for phase in ('approach','closure','withdrawal')})
+                    physical_failures=physical_failures(rows))
             summary[step] = dict(arms=counts,constrained_vs_r1=paired(by_arm['constrained'],by_arm['recovery']),
                                  constrained_vs_original=paired(by_arm['constrained'],by_arm['original']))
         results[repeat] = summary
