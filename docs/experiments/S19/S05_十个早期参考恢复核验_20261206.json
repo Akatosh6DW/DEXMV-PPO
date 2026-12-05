@@ -1,0 +1,75 @@
+{
+  "cases": {
+    "P01_pad_ik": {
+      "native_generation": "historical_mismatch",
+      "exact_reference_available": false,
+      "generated_reference_sha256": "06baa1c44ef61f5d43d958c9a8a338068d774b84bc2b7b7da0fac3964ca91b28",
+      "registered_reference_sha256": "dad50f72cc56de8b42466347094f633f7897728c9511dced9ca1c6777fa1cf1e",
+      "native_calibration_cases": null
+    },
+    "P02_full_rotation": {
+      "native_generation": "historical_mismatch",
+      "exact_reference_available": true,
+      "generated_reference_sha256": "1586d1da5090b104f5f807dba474bc7a381f9e1a95374b188582e681223a1144",
+      "registered_reference_sha256": "e50b616ff05d5d2f9c5c40de98677ba72d15680f951d7cecde713abeb228cdc1",
+      "native_calibration_cases": 4
+    },
+    "P03_source_x_up": {
+      "native_generation": "historical_mismatch",
+      "exact_reference_available": false,
+      "generated_reference_sha256": "fdfe834c11ce35e3d1327cb1627980d116b0bcd436f8f4e5de413eb927ecc9f3",
+      "registered_reference_sha256": "0e3cd42d2d25da2cef13edd6cbedce5c3506c067a317c47a056f9371523045fc",
+      "native_calibration_cases": null
+    },
+    "P04_source_negative_y": {
+      "native_generation": "historical_mismatch",
+      "exact_reference_available": false,
+      "generated_reference_sha256": "bfaa46b2e89406f06d17b50b862ed64158df7da766de9c8dc3a613c5abd9fcf0",
+      "registered_reference_sha256": "e9a1f16c6b6cbf0848e32f51f1e1d4efbad9a5990d246f64e9403e5d03b4e375",
+      "native_calibration_cases": null
+    },
+    "P13_free_wrist": {
+      "native_generation": "historical_mismatch",
+      "exact_reference_available": false,
+      "generated_reference_sha256": "835d5993ff5eb027c0f42a5f0fa0e384e4cd2670dbf3d950a625b6b226d10140",
+      "registered_reference_sha256": "c5c884afcd32a3cda3c354289ed925e5df487e3910b4edb02c2ae147bd45ece7",
+      "native_calibration_cases": null
+    },
+    "P14_free_wrist_workspace": {
+      "native_generation": "historical_mismatch",
+      "exact_reference_available": false,
+      "generated_reference_sha256": "da2f4b883545810522f4203a798f9794757289ac40373d159f781400f90d0560",
+      "registered_reference_sha256": "1f5e4a59be5012c3d2e09b89d7ad1ae5fa7bd119ce596d230f4b628b3a1ce411",
+      "native_calibration_cases": null
+    },
+    "P15_original_mount_baseline": {
+      "native_generation": "missing_parent",
+      "exact_reference_available": false,
+      "generated_reference_sha256": null,
+      "registered_reference_sha256": "c8942372e442407cfdd094182e2da5e610e590c6c3aef921272589afb17cb61a",
+      "native_calibration_cases": null
+    },
+    "P07_bounded_refinement": {
+      "native_generation": "verified",
+      "exact_reference_available": true,
+      "generated_reference_sha256": "d36809e952fe4577a263af59bb1ca0cc2620c2a1a1508fd4880fd750505db29b",
+      "registered_reference_sha256": "d36809e952fe4577a263af59bb1ca0cc2620c2a1a1508fd4880fd750505db29b",
+      "native_calibration_cases": 8
+    },
+    "P08_refinement_bound24": {
+      "native_generation": "verified",
+      "exact_reference_available": true,
+      "generated_reference_sha256": "23fa2038f7df4e8fc14e29edfb9780909b78e1464097a561ccb0e18a911fa680",
+      "registered_reference_sha256": "23fa2038f7df4e8fc14e29edfb9780909b78e1464097a561ccb0e18a911fa680",
+      "native_calibration_cases": 8
+    },
+    "P11_source_up_refinement": {
+      "native_generation": "verified",
+      "exact_reference_available": true,
+      "generated_reference_sha256": "1a5e8d43d719a6a68391878a5de293869c81a296be6ce7b02f8ecc5937a2e59f",
+      "registered_reference_sha256": "1a5e8d43d719a6a68391878a5de293869c81a296be6ce7b02f8ecc5937a2e59f",
+      "native_calibration_cases": 8
+    }
+  },
+  "P02_source": "Exact original reference recovered from two independent archived mounting transforms. All four original episodes matched when replayed."
+}
