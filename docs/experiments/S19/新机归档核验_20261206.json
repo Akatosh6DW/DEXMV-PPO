@@ -98,5 +98,24 @@
     "shared_boundaries": 48,
     "command": "scripts/report_s19_s16_curriculum_progress.py",
     "new_physical_panels": 0
+  },
+  "cross_host_S19": {
+    "source": "artifacts/orca_benchmark_suite/S19/S15/S16_repeats/open_holdout/residual/curriculum/p2/push960/step_000010240/episodes.json",
+    "cases": 64,
+    "expected_sha256": "0028f005d5efeaa2d27341b13ae8e904f4c6fb22c8462fad8e31ba2a5a6a941c",
+    "observed_sha256": "0028f005d5efeaa2d27341b13ae8e904f4c6fb22c8462fad8e31ba2a5a6a941c",
+    "all_fields_equal": true,
+    "binding_equal": true,
+    "initial_qpos_equal": true,
+    "episode_differences": [],
+    "elapsed_seconds": 771.5,
+    "peak_rss_kib": 1144464
+  },
+  "S12": {
+    "archived_panels": 65,
+    "archived_episodes": 1560,
+    "verified_current_panels": 54,
+    "expected_current_panels": 142,
+    "verified_position_starts": 2
   }
 }
