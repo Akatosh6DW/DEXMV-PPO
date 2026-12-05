@@ -1,0 +1,75 @@
+{
+  "task": "S19 raw RGB cylinder, R1, one seed; development only",
+  "parity": {
+    "development_cases": 16,
+    "original_episode_fields": [
+      "seed",
+      "success30",
+      "success15",
+      "longest_hold_sec",
+      "final_valid",
+      "acquisition_sec",
+      "finger_peak_n",
+      "forbidden",
+      "max_penetration_m",
+      "post_release_penetration_m",
+      "substep_forbidden",
+      "substep_force_peak_n",
+      "clean_success30",
+      "residual_rms_rad",
+      "valid_before_push",
+      "valid_one_second_after_push",
+      "whole_episode_clean_success30",
+      "drop"
+    ],
+    "original_runner_sha256": "fc77a025f7391b6b2103efea65c5828ef348ecaa0f9a07d8d27b3158d2e62dc9",
+    "current_runner_sha256": "9c251e36560ab88f475591b75d903f0a0f0fff749ed0e669c96b42bae9b4ba41",
+    "ppo_implementation_sha256": "b38770b22f9752e7e9a3b4ab438e2af17815a7f0d343a645a2658edf0cc7dc96",
+    "source_step": 163840,
+    "source_state_sha256": "ab9911060a24ca9306b71b48b77897c4cd472db7dac9cb2a9e180a9d23101543",
+    "source_checkpoint_sha256": "3476bbe68d7812b8ef5f447fd27c9d4f51aa853a877ccc95c1e8365088b61dd3",
+    "source_config_sha256": "85eb3ac324e19e6c799ac5880a69e6ad18704720ce8367bc0d6196ea491cb51f"
+  },
+  "completion": {
+    "train_seed": 51001,
+    "resumed_from": 163840,
+    "final_step": 655360,
+    "new_steps": 491520,
+    "development_cases_per_point": 16,
+    "development_points": {
+      "0": {
+        "successes": 0,
+        "weight_sha256": "b965b056ea9745629f6189422c39a61be95ad37db1d27679b3afb87c88d7f517"
+      },
+      "163840": {
+        "successes": 0,
+        "weight_sha256": "3476bbe68d7812b8ef5f447fd27c9d4f51aa853a877ccc95c1e8365088b61dd3"
+      },
+      "327680": {
+        "successes": 0,
+        "weight_sha256": "32572f9e072cfe2c9a5a45526a16eece64e349b3b9659ef112d5625642d511dd"
+      },
+      "491520": {
+        "successes": 0,
+        "weight_sha256": "99d418254d2e047e6150658473bab348358d2cb84e0071046d80d85690f5669a"
+      },
+      "655360": {
+        "successes": 0,
+        "weight_sha256": "743994fd7b474f7cadf23928b066dc57397a895a4776f08edd39044ddf27222b"
+      }
+    },
+    "final_state_sha256": "9614a885ba51c45a92e387ac79803fe0ea837828d32b7179ccf7195a7efa9589"
+  },
+  "timing": {
+    "continuation_elapsed_seconds": 941.3180765969992,
+    "three_development_evaluations_seconds": 66.08176433000153,
+    "elapsed_minus_development_evaluation_seconds": 875.2363122669976,
+    "scope": "Trainer elapsed minus timed development evaluation includes JAX compilation and checkpoint overhead."
+  },
+  "attachment": {
+    "file": "s19-20261206-raw-cylinder-r1-s51001-finish.tar.gz",
+    "bytes": 2213777,
+    "sha256": "500fa06b59567a632d1c07ac2f7fee9e102f05edf4ae80200a3f4ddabe3f3838",
+    "manifest_sha256": "82fda88e908810d466b5172b7fb99b1a0b1d75bf145e82fac949e3610b23cabf"
+  }
+}
