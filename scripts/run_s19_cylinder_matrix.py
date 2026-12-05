@@ -79,7 +79,7 @@ def expected_panels(jobs, seeds, steps):
     return points
 
 
-def archived_results(jobs, cases):
+def archived_results(jobs, cases, *, released_resets=None):
     outcome, resets = {}, {}
     for job, expected in jobs:
         run = ROOT/job['output']
@@ -95,12 +95,18 @@ def archived_results(jobs, cases):
         scores = case_scores(step/'episodes.json', cases)
         if not np.isclose(scores.mean(), summary['last']):
             raise ValueError(f'Archived case scores differ from the archived summary: {run}')
+        outcome[job['output']] = int(scores.sum())
+        if released_resets is not None and not (step/'initial_states.npz').is_file():
+            continue
         with np.load(step/'initial_states.npz', allow_pickle=False) as data:
             qpos = data['qpos']
             condition = job['benchmark']
             if data['seeds'].tolist() != cases or not np.array_equal(resets.setdefault(condition, qpos), qpos):
                 raise ValueError(f'Historical initial states differ within the same condition: {run}')
-        outcome[job['output']] = int(scores.sum())
+    if released_resets is not None:
+        for condition, old in resets.items():
+            np.testing.assert_allclose(old, released_resets[condition], atol=1e-7, rtol=0)
+        resets = released_resets
     return outcome, resets
 
 
@@ -197,7 +203,7 @@ def training_progress(root, study, seeds):
     return results
 
 
-def report(root, study, points, cases, steps, seeds, archive, archived_resets):
+def report(root, study, points, cases, steps, seeds, archive, archived_resets, *, exact_cpu_starts=False):
     result, observed, rates, cpu_resets = {}, {}, {}, {}
     for (seed, arm, gain), needed in points.items():
         run_root = root/'repeats'/f's{seed}'
@@ -218,7 +224,7 @@ def report(root, study, points, cases, steps, seeds, archive, archived_resets):
                 with np.load(directory/f'{condition}_step_{step:09d}_initial.npz', allow_pickle=False) as data:
                     initial = data['qpos']
                     initial_error = np.max(np.abs(initial - archived_resets[condition]))
-                    if data['seeds'].tolist() != cases or initial_error > 1e-7 or not np.isfinite(initial_error):
+                    if data['seeds'].tolist() != cases or initial_error > (0 if exact_cpu_starts else 1e-7) or not np.isfinite(initial_error):
                         raise ValueError(f'Initial state differs from archived pairing: {directory}')
                     np.testing.assert_array_equal(initial, cpu_resets.setdefault(condition, initial))
                 episodes = read(directory/f'{condition}_step_{step:09d}.json')
@@ -314,14 +320,24 @@ def main():
     parser.add_argument('--study', choices=tuple(STUDIES), required=True)
     parser.add_argument('--audit-only', action='store_true', help='Validate the archive and record existing coverage')
     parser.add_argument('--minimum-memory-kib', type=int)
+    parser.add_argument('--published-history', action='store_true',
+                        help='Use original physical episodes and GPU-cross-checked December 4 CPU reset arrays')
     args = parser.parse_args()
+    if args.published_history and args.study != 'cylinder_s02':
+        parser.error('The published reset comparison covers cylinder_s02 only')
     if args.minimum_memory_kib is not None and args.minimum_memory_kib <= 0:
         parser.error('Available memory threshold must be positive')
     root = SUITE/'S19'/args.study
     root.mkdir(parents=True, exist_ok=True)
     seeds, cases, steps, jobs = frozen(args.study)
     points = expected_panels(jobs, seeds, steps)
-    archive, archived_resets = archived_results(jobs, cases)
+    released = None
+    if args.published_history:
+        from s19_published_history import EVIDENCE, cpu_anchors
+        released = cpu_anchors(args.study)
+    archive, archived_resets = archived_results(jobs, cases, released_resets=released)
+    if released is not None and archive != read(EVIDENCE)['tasks'][args.study]['historical_counts']:
+        raise ValueError('Historical per-case outcomes disagree with the December 4 audit')
     failed = []
     for seed in ([None] if args.audit_only else seeds):
         if seed is not None:
@@ -330,7 +346,10 @@ def main():
             except (OSError, RuntimeError, ValueError, subprocess.CalledProcessError) as error:
                 print(f'INCOMPLETE {args.study} seed {seed}: {error}', flush=True)
                 failed.append(seed)
-        summary = report(root, args.study, points, cases, steps, seeds, archive, archived_resets)
+        summary = report(root, args.study, points, cases, steps, seeds, archive, archived_resets,
+                         exact_cpu_starts=args.published_history)
+        if args.published_history:
+            summary['historical_source'] = 'original physical episodes and GPU-cross-checked December 4 CPU resets'
         path = root/'matched_matrix.json'
         temporary = path.with_suffix('.tmp')
         temporary.write_text(json.dumps(summary, indent=2)+'\n')
