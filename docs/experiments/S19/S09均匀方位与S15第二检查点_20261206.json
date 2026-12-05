@@ -1,0 +1,75 @@
+{
+  "S09": {
+    "train_seed": 9103,
+    "arm": "recovery_R1",
+    "stratum": "uniform",
+    "independent_initial_states": 128,
+    "uniform_points": {
+      "0": {
+        "success30": 44,
+        "count": 128,
+        "episode_file_sha256": "05c102c77fb16e313d29136d2e9495ce742a7f9e2e24d9e9dbc1fb5f0dd2c839",
+        "checkpoint_sha256": "dafe2fa514493932d042ba4b7623c159451652971bcc1cd9ad7c5322b2e708a2"
+      },
+      "40960": {
+        "success30": 45,
+        "count": 128,
+        "episode_file_sha256": "9f91542bf69bde1e1fceb0142142cd5b857615c9c3e2b296a576fcd6ec5af61d",
+        "checkpoint_sha256": "83cb788023267538d22873a4b8c8c3667b93d4a1f5a18e77d835bdac37240fcf"
+      },
+      "81920": {
+        "success30": 46,
+        "count": 128,
+        "episode_file_sha256": "521d2755dd328d1b73d2b061fc1a838c147e9bf089fa9f6d569e8533f974efc4",
+        "checkpoint_sha256": "4c18c77d3c232d92cb4d10720df59e203b8fdbad82e8a9f0681e36c2bf39072f"
+      },
+      "122880": {
+        "success30": 54,
+        "count": 128,
+        "episode_file_sha256": "b7b46a106401f031f98c5bfe3f1f626d45c808700a16d2f8e8a4c5d1365a20a5",
+        "checkpoint_sha256": "68d90b14ab664160d483475c055bbcc3f9cd38b73fe73646418e8060efe76854"
+      },
+      "163840": {
+        "success30": 52,
+        "count": 128,
+        "episode_file_sha256": "f2df0f435ac5dc6e3f4f13bca9fb2052bdf7b7c9685cc6f6319f224806ce3b98",
+        "checkpoint_sha256": "94dc1844700067bb3658bbeb18a77e576d969a7e709c8d869e6e4a2ab2775359"
+      }
+    },
+    "formal_panels_at_audit": 205,
+    "expected_formal_panels": 300
+  },
+  "S15": {
+    "group": "r1/recovery",
+    "stage": "base",
+    "step": 10240,
+    "conditions": {
+      "nominal": {
+        "episodes": 64,
+        "counts": {
+          "success30": 64
+        },
+        "episodes_sha256": "bd7a17459c544a766f9773bc39f3c476ff9a1a19a128ff3e83e73d4a9277c90d",
+        "reset_sha256": "3e4473b86eaacb310c00e1707c28d067d14639ee132bb5e69ea6707ec622f1fa",
+        "trace_receipt_sha256": "663b24744d26037b4ab74ddbb66e57ddf239a37d35543304b08f2457a701faa1"
+      },
+      "push960": {
+        "episodes": 64,
+        "counts": {
+          "success30": 53,
+          "maintained": 53,
+          "clean_sustained_recovery": 11,
+          "clean_sustained_post_event_success": 64
+        },
+        "episodes_sha256": "85619d038aa05bfbc10a9bd84cc555537fc2aa116cf4d4d141edeb11fa137395",
+        "reset_sha256": "3e4473b86eaacb310c00e1707c28d067d14639ee132bb5e69ea6707ec622f1fa",
+        "trace_receipt_sha256": "1c97a967c7b96a2f9d8a92cb480bda871dabad0b16658ee9fd9d533c74076fdf"
+      }
+    }
+  },
+  "release": {
+    "file": "s19-20261206-s09-r1-uniform-s9103-s15-base-10240.tar.gz",
+    "sha256": "826222fd0c4cb23207881acd18d1c72e1bd2e072cbbfd92f6e56512022a60d8a",
+    "manifest_sha256": "11984fa24fda7a37a846ddef3e1e25ccdce54e60e33c6f1f6ca7b47a640c7e91"
+  }
+}
