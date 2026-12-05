@@ -2,6 +2,7 @@
 from argparse import ArgumentParser
 from hashlib import sha256
 from io import BytesIO
+from itertools import product
 from pathlib import Path
 from xml.etree import ElementTree as ET
 
@@ -95,6 +96,38 @@ def cube_motion(motion, duration, bounds, refined=False):
     return archive(dict(base, ctrl=ctrl, time=times))
 
 
+def before_mount(motions, expected):
+    first, second = motions
+    transform = 'mount_world_transform'
+    rotation = first[transform].T @ first['object_to_world_rotation']
+    np.testing.assert_array_equal(rotation, second[transform].T @ second['object_to_world_rotation'])
+    for key in ('raw_ik_ctrl', 'source_time', 'source_local_tips', 'initial_ctrl'):
+        np.testing.assert_array_equal(first[key], second[key])
+    data = {key: value for key, value in first.items() if not key.startswith(('mount_', 'refinement_'))}
+    t = np.arange(61)*.05
+    data.update(ctrl=interpolate(t/3., data['source_time']/data['source_time'][-1], data['raw_ik_ctrl']),
+                time=t, object_to_world_rotation=rotation, object_quaternion=Rotation.from_matrix(rotation).as_quat()[[3,0,1,2]])
+    # Reversing the stored translation rounds the three position coordinates. Filter the
+    # neighboring floats through both original forward transforms, then check the published bytes.
+    xyz = np.linalg.solve(first[transform], first['object_position']-first['mount_world_translation'])
+    choices = []
+    for coordinate in xyz:
+        nearby = {coordinate}
+        for direction in (-np.inf, np.inf):
+            candidate = coordinate
+            for _ in range(8):
+                candidate = np.nextafter(candidate, direction)
+                nearby.add(candidate)
+        choices.append(sorted(nearby))
+    for candidate in product(*choices):
+        position = np.array(candidate)
+        if all(np.array_equal(m['object_position']-m[transform]@position, m['mount_world_translation']) for m in motions):
+            raw = archive(dict(data, object_position=position))
+            if sha256(raw).hexdigest() == expected:
+                return raw
+    raise ValueError('The recovered pre-mount motion does not match the published hash')
+
+
 def early_sources(task, plan, base):
     if task == 'S06':
         aligned = Path(plan['cases']['P02_probe']['source'])
@@ -119,6 +152,7 @@ def early_sources(task, plan, base):
         'P12_refinement_bound40': [('P10_negative_y_mount', 1.5, False), ('P12_refinement_bound40', 1.5, True)],
         'P09_long_refinement': [('P05_mount_alignment', 3., False), ('P06_close_before_release', 1.5, False),
                                 ('P09_long_refinement', 1.5, True)]}
+    mounted_inputs = []
     for representative, cases in source_groups.items():
         item = plan['cases'][representative]
         # P17 was mapped at the P19 solver setting. The original P17 reference also survives.
@@ -133,12 +167,16 @@ def early_sources(task, plan, base):
                 raise ValueError(f'Original reference bank changed at {file}')
         motion = packet(file)
         if 'mount_world_transform' in motion:
+            mounted_inputs.append((file, motion))
             model_bytes = mounted_model(base, motion)
             for name, row in plan['cases'].items():
                 if row['model_sha256'] == item['model_sha256']:
                     yield name, 'model', model_bytes, [base, file]
         for name, duration, refined in cases:
             yield name, 'source', cube_motion(motion, duration, bounds, refined), [base, file]
+    files, motions = zip(*mounted_inputs, strict=True)
+    target = 'P02_full_rotation'
+    yield target, 'source', before_mount(motions, plan['cases'][target]['source_sha256']), list(files)
 
 
 def restore(task, write):
