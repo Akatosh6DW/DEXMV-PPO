@@ -1,0 +1,41 @@
+{
+  "training_seed": 401,
+  "method": "recovery_R1",
+  "condition": "nominal",
+  "weights_sha256": {
+    "0": "d6dee1f8180809e1e56edf47b844e2f6a0412ec8617a0110eeddc2b462a43809",
+    "81920": "d8fe09b0682d14f26abb7e80f09cc93a381bee0f28fb53eec5f8ea6b6830c198",
+    "163840": "130f6d285cdcbef6d47ce1ec3787d09c08dda5fda9a12e917885cdb9e6aa7110",
+    "245760": "6d9790778ab857edd8cdda03517e7e00fe85d7e467ef9e9824e802125d8d2307",
+    "327680": "99b4715146aa37ce8f234a46625ccb009df7ba7a27c3d6de09029f799ef6c039",
+    "409600": "1b3b29792553f7762dffe2fda40b61f9d4b94ad6d12ea5153f81fc342f9d5812",
+    "491520": "5effbce9bc59ccc18c7fa6fd8234a2494ed029700f19121917904ef107d38923",
+    "573440": "dbae4516330658ea5e0de02f76391e703b5f234a7660b4a3981df04d143212e3",
+    "655360": "d05116afab5b73707a1c866c39f722bcdbd971c1c010f7e708b6565047fe68e5"
+  },
+  "source_training_sha256": "1cbbd95e5c2326f98d3b8332f9f535a72c3b169704ebc54451df11bc1d38d1d2",
+  "mapping_reference_sha256": "2e233f1f71bb2f8c3473b2e2a6e2fa47a97ee505120d6042beda63b96873ad65",
+  "published_progress_sha256": "99cd5cd0ce359519bd28b08e589339df21c622b1fd7df989fc3b577f9564429a",
+  "panels": {
+    "0": {
+      "tested_cases": 64,
+      "complete_success": 0,
+      "released": 0,
+      "full_traces_rechecked": 2,
+      "report_sha256": "e87d986190b3792adb8f5e6a485c4a1e27d88378bbf30ca1ddf880bdc907f283",
+      "trace_sha256": "fe4727999bbf301fbef595818f3842504fa427d47df7215424edc3b4ea5b6f21",
+      "resets_sha256": "6857a7bca4184ca0eded287c3f0e84456df1a3c191f871fed3ff827256267975"
+    },
+    "81920": {
+      "tested_cases": 64,
+      "complete_success": 0,
+      "released": 0,
+      "full_traces_rechecked": 2,
+      "report_sha256": "95f252dc52d4050e410fa2731deb8d842fa74c1bc50c2caefef6491d95280d66",
+      "trace_sha256": "c839f1daffb5568fd68bf827ee40e251af2bbdaf1494eb0a5a9f296cfc20e7b8",
+      "resets_sha256": "6857a7bca4184ca0eded287c3f0e84456df1a3c191f871fed3ff827256267975"
+    }
+  },
+  "scope": "Snapshot audit of recorded labels and retained full traces. No additional held-out cases.",
+  "required_for_original_full_audit": "6597f15485d79242c84636a27a1006533f937eb3bfe26b9fdb8766e9c51cfab9"
+}
