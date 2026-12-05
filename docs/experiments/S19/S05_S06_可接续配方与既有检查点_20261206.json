@@ -1,0 +1,154 @@
+{
+  "eligible_training": {
+    "S05": [
+      "T07_pad_residual",
+      "T09_pad_guided",
+      "T10_pad_guided_long"
+    ],
+    "S06": [
+      "T08_residual_implicit",
+      "T09_guided_implicit",
+      "T11_guided_bc20k",
+      "T12_guided_lr1e5",
+      "T13_guided_std01"
+    ]
+  },
+  "retained_checkpoint_audit": {
+    "S05/T05_original_mount_residual": {
+      "arms": {
+        "original": {
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "strict_counts": [
+            1,
+            0,
+            0
+          ],
+          "cases": 4,
+          "model_sha256": "dbdd14487fc9ca3b248493b2edc25bc0e68f17a55235a364072eff62780eb53a",
+          "reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "45ed7fe042ae935826997188db6b20b55d1da1087cc76df34f4ef77ca15c2101",
+            "945e7e7c97158cd5c3efc1fcefc09a6306c1d150a03f92bb2066aa172ed362fe"
+          ]
+        },
+        "recovery": {
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "strict_counts": [
+            3,
+            3,
+            1
+          ],
+          "cases": 4,
+          "model_sha256": "dbdd14487fc9ca3b248493b2edc25bc0e68f17a55235a364072eff62780eb53a",
+          "reference_sha256": "7983203ca9f8217755cc8221d90c7a1d22f75ca82b9f6376b11089ab08d93985",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "3a83d71ccd058a18e12432a5b00a4a710ed4945fa923d389938324d58ec7b8b8",
+            "bec86bcf31f2d507fc8dc18f20b77cc9067a1883a07e015bcd4abaa390874aa4"
+          ]
+        }
+      },
+      "source_comparison_sha256": "d364a8fe111159ac69baf5719c9994341735d15e631ba8f34e7017fdfa9cfb71"
+    },
+    "S05/T06_learning_rate": {
+      "arms": {
+        "original": {
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "strict_counts": [
+            1,
+            1,
+            1
+          ],
+          "cases": 4,
+          "model_sha256": "dbdd14487fc9ca3b248493b2edc25bc0e68f17a55235a364072eff62780eb53a",
+          "reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "2ebc6567cfd8e5f25e028ae29dfbb1ebdbeb72baa5cd1ed11790b3bb51d0454a",
+            "2aa849fe9173ab90f8432fe3d26eb2e7744db01029c7f816504f387578df9658"
+          ]
+        },
+        "recovery": {
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "strict_counts": [
+            3,
+            3,
+            2
+          ],
+          "cases": 4,
+          "model_sha256": "dbdd14487fc9ca3b248493b2edc25bc0e68f17a55235a364072eff62780eb53a",
+          "reference_sha256": "7983203ca9f8217755cc8221d90c7a1d22f75ca82b9f6376b11089ab08d93985",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "bc18b4c10c45d8a7f34c09f0f2faa96119dab8c451bf4d915355588422d04f06",
+            "a318773b2f09195d29309954f1a15bc92569b5e792c595539ad097fbb497b6e5"
+          ]
+        }
+      },
+      "source_comparison_sha256": "1aeaeeb14c15cb67dae669d5906a1085a625c52cb5713a39488600476f10087f"
+    },
+    "S06/T02_residual_probe_retry": {
+      "arms": {
+        "original": {
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "strict_counts": [
+            0,
+            0,
+            0
+          ],
+          "cases": 4,
+          "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+          "reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "b4a971eae28d6d83c13bd4e222de9f5e9661c7d32b9f918d01ade5aa39f00b8b",
+            "7db58e77eae5cd81efc32a974006165235cc12b7e846c6a70d0519029b7b7726"
+          ]
+        },
+        "recovery": {
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "strict_counts": [
+            0,
+            0,
+            0
+          ],
+          "cases": 4,
+          "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+          "reference_sha256": "a37530efb25f804ed629f28982a502752357f6a5503d187471b2f5e1bf65a220",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "0e5174dad22372873d3a821c1ea75fe6b875b2a83e4322ac4bc454399aa07e17",
+            "6ddb860e07dbfb6863cf0586417d4dbff62025849381a2597121fdc19706ae70"
+          ]
+        }
+      },
+      "source_comparison_sha256": "c02da986079b6de46d21d2503c2a331009126e1035f30f067b67d142cc17f6c4"
+    }
+  },
+  "scope": "Raw inputs and old S19 recipes verified for eight paired CPU development runs. Original E01 selection and historical source episodes remain a separate audit."
+}
