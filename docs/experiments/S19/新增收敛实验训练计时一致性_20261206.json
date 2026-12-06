@@ -1,0 +1,39 @@
+{
+  "task": "S07",
+  "purpose": "Engineering-only timing parity; outside the preregistered training and test seeds.",
+  "training_seed": 27811,
+  "development_seed": 2789900,
+  "checkpoints": {
+    "0": {
+      "policy_sha256": "8f46b891bc5ab341276ae8c00ff19ac375bf0ac428abf6b01d521682e6ebfe8a",
+      "cases_sha256": "81d2d26d749802bd97762af77622cafc819b56e93a3909729e560058aecd3cb5"
+    },
+    "2560": {
+      "policy_sha256": "54924c497cb18a156212fdfad4671704e9cd4a770ebf282cd08e4a89b6029600",
+      "cases_sha256": "f9c3337ad769263f1d1ce375f894b5872d53ae1b42c7b16c8b9014adc3fd866b"
+    }
+  },
+  "optimizer_and_environment_state_arrays": 180,
+  "timed": {
+    "control_steps": 2560,
+    "ppo_training_seconds": 28.167651414871216,
+    "epoch_training_seconds": {
+      "2560": 28.167651414871216
+    },
+    "missing_epoch_clocks": [],
+    "development_replay_seconds": 12.038758219998272,
+    "trainer_elapsed_seconds": 50.75087829700351
+  },
+  "baseline": {
+    "control_steps": 2560,
+    "ppo_training_seconds": null,
+    "epoch_training_seconds": {},
+    "missing_epoch_clocks": [
+      2560
+    ],
+    "development_replay_seconds": 11.188580635993276,
+    "trainer_elapsed_seconds": 51.04971188899799
+  },
+  "baseline_trainer_sha256": "9c251e36560ab88f475591b75d903f0a0f0fff749ed0e669c96b42bae9b4ba41",
+  "timed_trainer_sha256": "4a4ed439c4635aa98eadde8e6ee98e51a90c9499c3e7ed012f68280eec13eaa7"
+}

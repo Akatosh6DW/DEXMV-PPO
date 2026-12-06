@@ -1,5 +1,6 @@
 """Paired S07/S08 zero-start and learning-rate experiments on preregistered resets."""
 from argparse import ArgumentParser
+import csv
 from hashlib import sha256
 from pathlib import Path
 import pickle
@@ -133,7 +134,7 @@ def train(task, arm, rate, seed):
                    '--seed',str(seed),'--steps','20480','--checkpoint-interval','2560',
                    '--eval-start',str(protocol['dev_seeds'][0]),'--eval-count','8','--std','0.1',
                    '--learning-rate',str(rate),'--shaping','1','--pad-shaping','2','--height-weight','5',
-                   '--output',str(run)]
+                   '--output',str(run),'--record-training-time']
         if (run/'run_config.json').exists():
             command.append('--resume')
         with run.with_name(run.name+'.train.log').open('a') as log:
@@ -144,6 +145,29 @@ def train(task, arm, rate, seed):
             or cfg['checkpoint_interval']!=2560 or load(run/'summary.json')['final_step']!=20480):
         raise ValueError(f'Unverified registered training: {run}')
     return run
+
+
+def training_cost(run):
+    with (run/'metrics.csv').open() as stream:
+        development = list(csv.DictReader(stream))
+    if [int(row['step']) for row in development] != list(GRID):
+        raise ValueError(f'Incomplete development schedule for {run}')
+    epochs = {}
+    missing = []
+    for step in GRID[1:]:
+        path = run/f'step_{step:09d}/ppo_time.json'
+        if not path.exists():
+            missing.append(step)
+            continue
+        receipt = load(path)
+        seconds = receipt['epoch_training_seconds']
+        if receipt['end_step'] != step or not np.isfinite(seconds) or seconds <= 0:
+            raise ValueError(f'Invalid Brax clock at {path}')
+        epochs[step] = seconds
+    return dict(control_steps=GRID[-1], ppo_training_seconds=sum(epochs.values()) if not missing else None,
+                epoch_training_seconds=epochs, missing_epoch_clocks=missing,
+                development_replay_seconds=sum(float(row['evaluation_sec']) for row in development),
+                trainer_elapsed_seconds=load(run/'summary.json')['elapsed_sec'])
 
 
 def main():
@@ -205,9 +229,8 @@ def main():
             metrics['normalized_auc_difference'] = metrics['recovery']['normalized_auc']-metrics['original']['normalized_auc']
             metrics['zero_adjusted_auc_difference'] = metrics['recovery']['zero_adjusted_auc']-metrics['original']['zero_adjusted_auc']
             metrics['formal_zero_aligned'] = abs(metrics['paired_cases'][0]['net_difference']) <= .0625
-            metrics['online_training'] = {arm:dict(control_steps=20480,
-                elapsed_seconds=load(OUT/'train'/task/arm/f'lr_{rate}_s{seed}'/'summary.json')['elapsed_sec'])
-                for arm in refs}
+            metrics['online_training'] = {
+                arm:training_cost(OUT/'train'/task/arm/f'lr_{rate}_s{seed}') for arm in refs}
             by_rate[str(rate)] = metrics
         results[str(seed)] = by_rate
         contrasts = [v['recovery']['zero_adjusted_auc']-v['original']['zero_adjusted_auc'] for v in by_rate.values()]
