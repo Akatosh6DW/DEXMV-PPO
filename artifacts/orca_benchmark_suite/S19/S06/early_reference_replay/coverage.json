@@ -1,9 +1,55 @@
 {
-  "complete": false,
-  "verified_cases": 0,
+  "complete": true,
+  "verified_cases": 3,
   "expected_cases": 3,
-  "case_summaries": {},
-  "physical_rollouts": 0,
+  "case_summaries": {
+    "P01_probe": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "6546db56f8c1f16add628fc815c88f93e008de6bcf11fbc5bff8a00e38a980c9",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    },
+    "P02_probe": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "f64a82e0add07884714f92566895f40070fb99c48c6a774b8c71e5cd111026f5",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.05
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    },
+    "P04_probe": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "e867a58a1a3794efb0657e407a27986d1cf94477a1e95cf9cae6a37682cb3628",
+      "hold_metric": "hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0,
+      "strict_successes": [
+        0,
+        0
+      ]
+    }
+  },
+  "physical_rollouts": 24,
   "original_calibrations": {
     "P01_probe": {
       "cases": 4,
