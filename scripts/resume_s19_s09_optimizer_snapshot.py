@@ -1,6 +1,7 @@
 """Resume the four published optimizer comparisons with intact native configurations and metrics."""
 from argparse import ArgumentParser
 import csv
+import fcntl
 from pathlib import Path
 import subprocess
 import sys
@@ -84,6 +85,19 @@ def compare(job, output, minimum):
     study.save(folder/'independent.json',report)
 
 
+def run_jobs(output, minimum):
+    failures = {}
+    for job in JOBS:
+        source_recipe(job)
+        try:
+            compare(job, output, minimum)
+        except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
+            failures[job] = str(error)
+            print(job, 'incomplete', error, flush=True)
+    if failures:
+        raise RuntimeError(f'Unfinished optimizer comparisons: {failures}')
+
+
 if __name__ == '__main__':
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--check-inputs',action='store_true')
@@ -92,17 +106,13 @@ if __name__ == '__main__':
     if args.minimum_memory_kib < 1:
         parser.error('Positive memory threshold required')
     checked(archived_reset_file('S09','uniform'),EXPECTED_UNIFORM_SHA)
-    output = PILOT/'handoff_20261206'
-    failures = {}
-    for job in JOBS:
-        source_recipe(job)
-        if args.check_inputs:
-            print(job,'original recipe, source and complete old metrics verified',flush=True)
-        else:
-            try:
-                compare(job,output,args.minimum_memory_kib)
-            except (OSError, ValueError, RuntimeError, subprocess.CalledProcessError) as error:
-                failures[job] = str(error)
-                print(job,'incomplete',error,flush=True)
-    if failures:
-        raise RuntimeError(f'Unfinished optimizer comparisons: {failures}')
+    if args.check_inputs:
+        for job in JOBS:
+            source_recipe(job)
+            print(job, 'original recipe, source and complete old metrics verified', flush=True)
+    else:
+        output = PILOT/'handoff_20261206'
+        output.mkdir(parents=True, exist_ok=True)
+        with (output/'.run.lock').open('a') as lock:
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            run_jobs(output, args.minimum_memory_kib)
