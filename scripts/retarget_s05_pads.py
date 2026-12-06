@@ -18,7 +18,7 @@ MODEL = ROOT / "artifacts/orca_collision_refit/O20_hic53_elliptic/cube.xml"
 SOURCE = ROOT / "artifacts/orca_collision_refit/O01_hic53_source_object/source_correspondence.npz"
 
 
-def main(*, motion_packet=None):
+def main(*, motion_packet=None, pre_p16_contact=False):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--starts", type=int, default=16)
@@ -92,7 +92,8 @@ def main(*, motion_packet=None):
             if cube in (c.geom1, c.geom2):
                 other = c.geom2 if c.geom1 == cube else c.geom1
                 if model.geom_contype[other] == 1:
-                    clearance = args.nonpad_clearance if other not in allowed else -.0008
+                    # P01-P14 used the same 0.8 mm allowance for all hand geometry.
+                    clearance = -.0008 if pre_p16_contact or other in allowed else args.nonpad_clearance
                     depths[other] = max(depths[other], -c.dist + clearance)
         return 8 * depths
 

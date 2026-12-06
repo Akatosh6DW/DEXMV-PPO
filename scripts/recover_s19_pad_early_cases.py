@@ -1,9 +1,10 @@
 """Run the documented early S05 recipes and restore only byte-exact verified references."""
 from argparse import ArgumentParser
 from pathlib import Path
+import os
 import subprocess
 import sys
-from tempfile import mkdtemp
+from tempfile import NamedTemporaryFile, mkdtemp
 
 import numpy as np
 
@@ -11,6 +12,7 @@ from restore_s19_pad_sources import published
 from run_s19_pad_physics import ROOT, SUITE, digest, packet, read, save, wait_for_memory
 
 
+IK_CONTACT = 'pre-P16 uniform 0.8 mm'
 IK = {
     'P01_pad_ik': ['--starts', '12'],
     'P02_full_rotation': ['--starts', '16', '--full-rotation'],
@@ -52,8 +54,13 @@ def bind(path, source, expected):
         raise ValueError(f'Regenerated SHA-256 differs: {source.name}')
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
-        with path.open('xb') as file:
-            file.write(source.read_bytes())
+        with NamedTemporaryFile(dir=path.parent) as temporary:
+            temporary.write(source.read_bytes())
+            temporary.flush()
+            try:
+                os.link(temporary.name, path)
+            except FileExistsError:
+                pass
     if digest(path) != expected:
         raise ValueError(f'Destination SHA-256 differs: {path}')
 
@@ -80,7 +87,7 @@ def regenerate(output, plan, name, original, minimum):
     if name in IK:
         command = [sys.executable, '-u', '-c',
                    'import sys; from pathlib import Path; from retarget_s05_pads import main; '
-                   'main(motion_packet=Path(sys.argv.pop(1)))', str(original)]
+                   'main(motion_packet=Path(sys.argv.pop(1)), pre_p16_contact=True)', str(original)]
     else:
         input_dir = attempt/'input'
         input_dir.mkdir()
@@ -91,6 +98,8 @@ def regenerate(output, plan, name, original, minimum):
     with (attempt/'run.log').open('x') as log:
         launched = subprocess.run(command, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT)
     result = dict(attempt=attempt.name, recipe=options, exit=launched.returncode)
+    if name in IK:
+        result['ik_contact_objective'] = IK_CONTACT
     if launched.returncode:
         return dict(result, status='program_failed')
     ref = candidate/'reference.npz'
@@ -126,7 +135,11 @@ if __name__ == '__main__':
     progress = args.output/'progress.json'
     results = read(progress) if progress.exists() else {}
     for name in (*IK,*REFINED):
-        if results.get(name,{}).get('status') in ('verified','historical_mismatch'):
+        previous = results.get(name, {})
+        if previous.get('status') == 'verified':
+            continue
+        if previous.get('status') == 'historical_mismatch' and (
+                name not in IK or previous.get('ik_contact_objective') == IK_CONTACT):
             continue
         results[name] = regenerate(args.output,plan,name,source,args.minimum_memory_kib)
         save(progress,results)
