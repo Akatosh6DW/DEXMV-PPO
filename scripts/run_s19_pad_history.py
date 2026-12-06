@@ -22,7 +22,10 @@ SUITE = ROOT/'artifacts/orca_benchmark_suite'
 MODES = ('original', 'recovery')
 SETTINGS = ('seed', 'steps', 'eval_count', 'eval_start', 'std', 'learning_rate', 'pad_shaping')
 ARCHIVE_CONVERGENCE_FIELDS = ('first', 'last', 'max', 'best_step', 'first_confirmed_step', 'n_checkpoints', 'auc')
-S06_NUMERICAL_GUARD_MAPPING = '4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072'
+S06_NUMERICAL_GUARD_MAPPINGS = {
+    '4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072',  # P03 refinement
+    'd0b37a1d4f12ead576ed4c87b4a789f8f335d5d144ce5f12a9fad3db327e6cc3',  # P06 solver
+}
 STUDIES = {
     'S05': (40960, ('T01_residual_probe', 'T02_residual_std03', 'T03_source_up_residual',
                    'T04_height_feedback', 'T05_original_mount_residual', 'T06_learning_rate',
@@ -169,7 +172,7 @@ def prepare_labels(task, model, source, path, template, minimum, *, split_compil
         manifest = path/'protocol.json'
         if not (path/'complete.json').is_file():
             collector = 's19_cube_retarget.py'
-            registered_guard = task == 'S06' and root.name == S06_NUMERICAL_GUARD_MAPPING
+            registered_guard = task == 'S06' and root.name in S06_NUMERICAL_GUARD_MAPPINGS
             if guard_s06 or registered_guard or guard.is_file():
                 if task != 'S06' or split_compilation:
                     raise ValueError('The numerical branch guard only applies to the S06 label evaluator')

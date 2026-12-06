@@ -98,8 +98,12 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--check-inputs', action='store_true')
     parser.add_argument('--task', choices=tuple(SOURCES))
+    parser.add_argument('--recipe', action='append', help='Run a selected registered recipe from --task. May be repeated.')
     parser.add_argument('--minimum-memory-kib', type=int, default=6000000)
     args = parser.parse_args()
+    if args.recipe and (not args.task or set(args.recipe).difference(
+            name for group in SOURCES[args.task].values() for name in group)):
+        parser.error('--recipe requires a matching registered --task and recipe name')
     if args.minimum_memory_kib < 1:
         parser.error('A positive memory threshold is required')
     release = ROOT/'release/developer_manifest.json'
@@ -110,6 +114,8 @@ def main():
         entries = recoverable(task,released)
         output = SUITE/'S19'/task/'development_history'
         for name,(record,bindings) in entries.items():
+            if args.recipe and name not in args.recipe:
+                continue
             print(task,name,'verified published recipe and native inputs',flush=True)
             if args.check_inputs:
                 continue

@@ -1,0 +1,196 @@
+{
+  "T08_development": {
+    "original": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        3,
+        1,
+        2
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.75,
+        "last": 0.5,
+        "max": 0.75,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": 0,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.4375
+      }
+    },
+    "recovery": {
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "counts": [
+        1,
+        1,
+        0
+      ],
+      "episodes": 4,
+      "convergence": {
+        "first": 0.25,
+        "last": 0.0,
+        "max": 0.25,
+        "best_step": 0,
+        "first_confirmed_step": null,
+        "first_threshold_step": null,
+        "sustained_onset_step": null,
+        "confirmation_step": null,
+        "first_step_sustained_to_end": null,
+        "confirmation_step_sustained_to_end": null,
+        "n_checkpoints": 3,
+        "auc": 0.1875
+      }
+    }
+  },
+  "T08_receipt_sha256": "c6ab12c205e4c1e0e01f0e6d5ce3ccf43780cbd4e033871e221c58f02bdb9981",
+  "guided_demos": {
+    "T09_guided_implicit": {
+      "candidates": 24,
+      "original": [
+        61200,
+        61202,
+        61203,
+        61207,
+        61208,
+        61209,
+        61212,
+        61218,
+        61219,
+        61220,
+        61223
+      ],
+      "recovery": [
+        61202,
+        61205,
+        61207,
+        61216
+      ],
+      "common": [
+        61202,
+        61207
+      ],
+      "sha256": "c5d22916458044220e844a0ffa17532067c4723c93268912e14dee8f33db0342",
+      "status": "insufficient_paired_demonstrations"
+    },
+    "T11_guided_bc20k": {
+      "candidates": 24,
+      "original": [
+        61200,
+        61202,
+        61203,
+        61207,
+        61208,
+        61209,
+        61212,
+        61218,
+        61219,
+        61220,
+        61223
+      ],
+      "recovery": [
+        61202,
+        61205,
+        61207,
+        61216
+      ],
+      "common": [
+        61202,
+        61207
+      ],
+      "sha256": "f305c85f90d0277635a3f0e8fca27ec16c93eeca42beb184bbec273ae44786ac",
+      "status": "insufficient_paired_demonstrations"
+    },
+    "T12_guided_lr1e5": {
+      "candidates": 24,
+      "original": [
+        61200,
+        61202,
+        61203,
+        61207,
+        61208,
+        61209,
+        61212,
+        61218,
+        61219,
+        61220,
+        61223
+      ],
+      "recovery": [
+        61202,
+        61205,
+        61207,
+        61216
+      ],
+      "common": [
+        61202,
+        61207
+      ],
+      "sha256": "988c789fa6a605153c631a201ce770478f51d6d94467112bde6c18a632a2c541",
+      "status": "insufficient_paired_demonstrations"
+    },
+    "T13_guided_std01": {
+      "candidates": 24,
+      "original": [
+        61200,
+        61202,
+        61203,
+        61207,
+        61208,
+        61209,
+        61212,
+        61218,
+        61219,
+        61220,
+        61223
+      ],
+      "recovery": [
+        61202,
+        61205,
+        61207,
+        61216
+      ],
+      "common": [
+        61202,
+        61207
+      ],
+      "sha256": "cffed00f69c7c2236ae7d04ab11f3ec03685b3ab2d3aa8fd0f869880e1384dc6",
+      "status": "insufficient_paired_demonstrations"
+    }
+  },
+  "P06_mapping": {
+    "key": "d0b37a1d4f12ead576ed4c87b4a789f8f335d5d144ce5f12a9fad3db327e6cc3",
+    "runs": [
+      "T03_residual_solver",
+      "T05_residual_lr3e5"
+    ],
+    "original_warning": "WARNING: Nan, Inf or huge value in QACC at DOF 22. The simulation is unstable. Time = 2.0700.",
+    "failed_attempts": 2,
+    "guard_smoke": {
+      "physical_model_sha256": "230152aecc75d5bc20ff88e5a93e844761b6a2dcc4534393b70aec0725fe19f4",
+      "registered_collector_sha256": "7953a4f6393de5d261631a3a3a9ae1bb2f639c7721a4c2f2c574f67e4b5fcebc",
+      "guard_source_sha256": "3ee78e2716a48e1d77dab56969202601f69db43fa036097c9e85cf14e8b6f26a",
+      "shape": "2 reset slots x 2 correction branches x 2 solver callbacks",
+      "healthy_branches_equal": 3,
+      "source_fields_equal": 13,
+      "synthetic_warning_record_once": true,
+      "failure_batch_index": [
+        1,
+        0
+      ],
+      "jax_version": "0.9.0.1"
+    }
+  }
+}
