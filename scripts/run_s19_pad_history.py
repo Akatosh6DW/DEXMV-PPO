@@ -4,6 +4,7 @@ from argparse import ArgumentParser
 import csv
 from fcntl import LOCK_EX, flock
 from hashlib import sha256
+from os import environ
 from pathlib import Path
 import subprocess
 import sys
@@ -146,8 +147,8 @@ def archive_recipes(task, method='residual', *, additional=False):
     return result
 
 
-def run(script, *options):
-    subprocess.run([sys.executable, '-u', ROOT/'scripts'/script, *map(str, options)], cwd=ROOT, check=True)
+def run(script, *options, python=None):
+    subprocess.run([python or sys.executable, '-u', ROOT/'scripts'/script, *map(str, options)], cwd=ROOT, check=True)
 
 
 def label_options(protocol):
@@ -207,13 +208,21 @@ def mapped_reference(task, model, source, minimum):
         for split in ('train', 'valid'):
             template = read(output.parent/f'labels_{split}'/'protocol.json')
             prepare_labels(task, model, source, root/split, template, minimum)
-        prepared = (fitted/'reference_bank.json').is_file()
-        if fitted.exists() and not prepared:
-            fitted.rename(fitted.with_name(f'fit.interrupted.{time_ns()}'))
-        wait_for_memory(minimum, f'{task} fit')
-        phase = ('--phase', 'rank') if prepared else ()
-        run('fit_s19_cube_retarget.py', '--task', task, '--model', model, '--reference', source,
-            '--output', fitted, '--train', root/'train', '--valid', root/'valid', *phase)
+        with (root/'.fit.lock').open('a') as lock:
+            flock(lock, LOCK_EX)
+            if not (fitted/'fit.json').is_file():
+                prepared = (fitted/'reference_bank.json').is_file()
+                if fitted.exists() and not prepared:
+                    fitted.rename(fitted.with_name(f'fit.interrupted.{time_ns()}'))
+                wait_for_memory(minimum, f'{task} fit')
+                options = ('--task', task, '--model', model, '--reference', source,
+                           '--output', fitted, '--train', root/'train', '--valid', root/'valid')
+                rank_python = environ.get('S19_PAD_RANK_PYTHON')
+                if rank_python and not prepared:
+                    run('fit_s19_cube_retarget.py', *options, '--phase', 'geometry')
+                    prepared = True
+                phase = ('--phase', 'rank') if prepared else ()
+                run('fit_s19_cube_retarget.py', *options, *phase, python=rank_python)
     fit = read(fitted/'fit.json')
     mapped = fitted/'recovery_reference.npz'
     if ((fit['task'], fit['model_sha256'], fit['source_sha256']) != (task, model_hash, source_hash)
