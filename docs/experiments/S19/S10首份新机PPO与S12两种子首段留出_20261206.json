@@ -1,0 +1,167 @@
+{
+  "S10": {
+    "training_seed": 22101,
+    "development_seeds": [
+      211000,
+      211001,
+      211002,
+      211003,
+      211004,
+      211005,
+      211006,
+      211007,
+      211008,
+      211009,
+      211010,
+      211011,
+      211012,
+      211013,
+      211014,
+      211015
+    ],
+    "development": {
+      "0": {
+        "strict": 0,
+        "cases": 16,
+        "max_hold_sec": 0.0,
+        "sum_hold_sec": 0.0,
+        "episodes_sha256": "ed7bc48100d27fb32be393d527881c6e0ff591f72e0e969aac4bf91f3b045ea1",
+        "initial_states_sha256": "082a8b3490082d80ba6ee057666e19f7585787a682e8e3217e75a3fa3aaa4285",
+        "weights_sha256": "adf6e77cff31874398f29340517ed364b5df0ba9b1981bfb92ccb39975c727f1"
+      },
+      "40960": {
+        "strict": 0,
+        "cases": 16,
+        "max_hold_sec": 0.0,
+        "sum_hold_sec": 0.0,
+        "episodes_sha256": "93a7988a63d8bfb5056c7c09a33fff5fd26e71896bc4e0c3f17731b6184583e7",
+        "initial_states_sha256": "082a8b3490082d80ba6ee057666e19f7585787a682e8e3217e75a3fa3aaa4285",
+        "weights_sha256": "35ca34834cc96db94f92ff215a163cb349f25fcac3a39947334ccd7fbc133da2"
+      },
+      "81920": {
+        "strict": 0,
+        "cases": 16,
+        "max_hold_sec": 0.0,
+        "sum_hold_sec": 0.0,
+        "episodes_sha256": "b03da7771283812136024b74c9ab361c501ced60ecda8c376578e10a6c917ca6",
+        "initial_states_sha256": "082a8b3490082d80ba6ee057666e19f7585787a682e8e3217e75a3fa3aaa4285",
+        "weights_sha256": "84aa870aa7b1b647c475b2bb4e53e62e4e1ac4bb971199e3f192953bcb9bf89c"
+      },
+      "122880": {
+        "strict": 0,
+        "cases": 16,
+        "max_hold_sec": 2.299999952316284,
+        "sum_hold_sec": 2.299999952316284,
+        "episodes_sha256": "f36f19a02aeee7d14eefc5bab46608b360c7b6e068a98ff35e71a67941763dd0",
+        "initial_states_sha256": "082a8b3490082d80ba6ee057666e19f7585787a682e8e3217e75a3fa3aaa4285",
+        "weights_sha256": "45fbaa468e03b69de9e693f586ee366c379da59a95df4c7dff9d9ff17e6512ed"
+      },
+      "163840": {
+        "strict": 0,
+        "cases": 16,
+        "max_hold_sec": 11.15000057220459,
+        "sum_hold_sec": 27.450000621378422,
+        "episodes_sha256": "558b6d0cf80e92ed928366f0aaccc124147aaf67b97730507bceca5c8f43b35b",
+        "initial_states_sha256": "082a8b3490082d80ba6ee057666e19f7585787a682e8e3217e75a3fa3aaa4285",
+        "weights_sha256": "5a28f9f95141de5ff3b5c512a5456e7bf168c9c2c9f9c64278da214bf1d60e60"
+      }
+    },
+    "protocol_sha256": "049817d2ce066a0e71b80604b6ed7c7df11db0880b167a61b2483d8579bd2c08",
+    "historic_recipe_sha256": "5109596228fd0e757b8abdd02e4edc8c2e9a472764b3ddf43971a785e4c7ee23",
+    "cpu_config_sha256": "4b3124592b495a616c52c6bf26276ec5ac9470b1febc63ea7fb1e3a11f25f189",
+    "anchor_qpos_sha256": "cebfde2d3caab12560ccb559306e88f7c07b889ed65a0fee988d365a96bc2f65",
+    "frozen_selection_sha256": "117f83e3376148fd660477b66bc8d86b6bf12168b9eb723e7bcdefe4a4117368",
+    "online_training_seconds": 1488.438171863556,
+    "elapsed_including_development": 2017.1292003660055
+  },
+  "S12": {
+    "snapshot_covered": 60,
+    "snapshot_planned": 142,
+    "seed_25212": {
+      "nominal/0/recovery_R1_s25212": {
+        "strict": 51,
+        "cases": 64,
+        "physical": 64,
+        "episodes_sha256": "3aa6488027f75ceee9d1af3171c249211f460f3542bb0d76264939bbf987cfa5",
+        "weights_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236"
+      },
+      "nominal/0/residual_s25212": {
+        "strict": 32,
+        "cases": 64,
+        "physical": 64,
+        "episodes_sha256": "86233c0c63e270d6cfbfe1892b6db7c46e690017b5c4f6c9b6abbd7d7a3cdff4",
+        "weights_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236"
+      },
+      "nominal/0/guided_s25212": {
+        "strict": 62,
+        "cases": 64,
+        "physical": 64,
+        "episodes_sha256": "3420d55f1fc622b293edcafbbc32da1cdd23621db5bb4da416c7c8fc0a5d0610",
+        "weights_sha256": "e686f299a605b0a94ae7dce2ee32b74ae6995cee073ac72c917963e36880c003"
+      },
+      "nominal/0/ppo_s25212": {
+        "strict": 0,
+        "cases": 64,
+        "physical": 0,
+        "episodes_sha256": "ad183fb24094202f41ae2a1245961c2a64addf179ee3dcc561b8fed391c9d33b",
+        "weights_sha256": "f0104aa773e07528f4b2f6b88d3c774a035aedadfc0abb567dfa99983c966788"
+      },
+      "paired/0": {
+        "gain": 19,
+        "loss": 0,
+        "cases": 64
+      },
+      "nominal/10240/recovery_R1_s25212": {
+        "strict": 51,
+        "cases": 64,
+        "physical": 64,
+        "episodes_sha256": "facecd8fb33a0c672f81cab4e1acf0b0b1af5b27c3ad4ffca125e5fe6979fe2e",
+        "weights_sha256": "563ee00a5a6f064805b8581e123b21197e0d496ca2a2ab62949f982c332a4917"
+      },
+      "nominal/10240/residual_s25212": {
+        "strict": 31,
+        "cases": 64,
+        "physical": 64,
+        "episodes_sha256": "c7eb18a83ffb71a625b3f82d5c0ad085bc67608e728a5829b818be40304da3e5",
+        "weights_sha256": "cabeb4cb38f2d99e5ae7ada881a8adb0d7d9a37d6b48619a785f3c1b572e6576"
+      },
+      "paired/10240": {
+        "gain": 20,
+        "loss": 0,
+        "cases": 64
+      }
+    },
+    "two_seed_10240": {
+      "seeds": [
+        25211,
+        25212
+      ],
+      "difference": 0.3125,
+      "crossed_bootstrap_95": [
+        0.203125,
+        0.421875
+      ],
+      "case_bootstrap_95": null,
+      "gain_from_step_zero": {
+        "training_seeds": [
+          25211,
+          25212
+        ],
+        "cases_per_seed": 64,
+        "mapped_gain": 0.0,
+        "comparator_gain": -0.015625,
+        "difference": 0.015625,
+        "crossed_bootstrap_95": [
+          0.0,
+          0.046875
+        ],
+        "case_bootstrap_95": null
+      }
+    }
+  },
+  "attachment": {
+    "file": "s19-20261206-s10-first-cpu-ppo-s12-second-seed.tar.gz",
+    "sha256": "f8497631e2537b70e436234a932d072de89829479ed10d617e99f874adaa699e",
+    "manifest_sha256": "764640f520855cc4844d87ca5767c36b996c40c74bff067d40eb209fef22e2e6"
+  }
+}

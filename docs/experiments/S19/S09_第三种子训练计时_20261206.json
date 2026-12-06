@@ -1,0 +1,47 @@
+{
+  "training_verified": 12,
+  "training_registered": 12,
+  "third_seed_runs": {
+    "ppo": {
+      "steps": 163840,
+      "ppo_walltime_seconds": 461.78063225746155,
+      "elapsed_to_last_development_point_seconds": 551.6708840700003,
+      "ppo_metrics_sha256": "2211e858d25d16d6826c232b530b563375868d0715db1197d9c07ae0709f5387",
+      "audit_sha256": "e70b07c673fc15fb83759f656ff67f15b2fc79b64ba1428251880cb4f083c45d",
+      "final_weight_sha256": "bccec938b9c0c41bdc23e1faa60b254e004d3dfcbe70798d3a9eff3cee5b1367"
+    },
+    "guided": {
+      "steps": 163840,
+      "ppo_walltime_seconds": 511.7719757556915,
+      "elapsed_to_last_development_point_seconds": 603.1952924479992,
+      "ppo_metrics_sha256": "20a94c7e229e25f97e1af0998b25def84854b6539de11b1fa2e1e065c08360aa",
+      "audit_sha256": "2f170b3cdb79690a5f480e4d6a5f248d5e9aa9f198b8f3ac93afbb856a1ea368",
+      "final_weight_sha256": "2dac010cb7f08303af7785269863ea53cdda0e1ae29e2c4af5cbf227ad00fe28"
+    },
+    "original": {
+      "steps": 163840,
+      "ppo_walltime_seconds": 575.2735421657562,
+      "elapsed_to_last_development_point_seconds": 681.926200115,
+      "ppo_metrics_sha256": "c261ed99d1cb2a9170301dbba772b10328f2676c3910d99680b30b88cbab707b",
+      "audit_sha256": "072438cfd211fc12d7e2e4b5c72f18d2336ac3751fdcdebe368a4de6a054b598",
+      "final_weight_sha256": "6c72872cd2edadfaf5c6d94ae7210782365cc7c3f3caeef5e2ef6ae3d47d3d1a"
+    },
+    "recovery_R1": {
+      "steps": 163840,
+      "ppo_walltime_seconds": 571.1535532474518,
+      "elapsed_to_last_development_point_seconds": 678.1026195260001,
+      "ppo_metrics_sha256": "9da65391fa9117bd100b9e2b85d297554b9a21d6d05013ab34c756b0182d037f",
+      "audit_sha256": "0547a7f5a4009a83246bf82382efbf1fea13d7879cdb7efb9e5234714872cfa4",
+      "final_weight_sha256": "94dc1844700067bb3658bbeb18a77e576d969a7e709c8d869e6e4a2ab2775359"
+    }
+  },
+  "sum_online_ppo_walltime_seconds": 2119.979703426361,
+  "total_training_process_walltime_seconds": 2541.45,
+  "scope": "Four S09 third-seed training jobs. Includes no independent holdout in either timer. Process timer also includes setup, BC where applicable, development evaluations and saves.",
+  "reevaluated_frozen_seed1_reports_original_fields_equal": true,
+  "previously_observed_panels_per_seed": {
+    "9101": 100,
+    "9102": 100
+  },
+  "seed2_current_paired_report_sha256": "b0cc4770e11edbb9722e794e4fc3ee798a2c863d60f754f6c453790ca0469ab1"
+}

@@ -6,6 +6,8 @@ out="$suite/S19"
 python_cpu="$suite/S17/F01_registered/reproduction/python_cpu"
 producer=dexmv-s19-disturbance-curriculum.service
 exec >>"$out/queue_s16_push_and_wide_approach.log" 2>&1
+exec 9>"$out/.s16-push-and-wide.lock"
+flock 9
 
 wait_for_output() {
   local path="$1"

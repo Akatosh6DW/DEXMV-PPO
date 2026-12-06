@@ -1,0 +1,3407 @@
+{
+  "S09": {
+    "scope": "Frozen recovery versus nominal supervision, changed template index 0. This is separate from the new index-3 experiment. The bootstrap enumerates resamples of three paired training seeds; small-sample intervals are descriptive.",
+    "train_seeds": [
+      9101,
+      9102,
+      9103
+    ],
+    "protocol_sha256": "529f0e8e24f3886b5bc270b7b3d0f0616fcdc5f8a97452e9cdb153429a4f797c",
+    "changed_templates": [
+      0
+    ],
+    "paired_by_stratum": {
+      "uniform": {
+        "final": {
+          "by_training_seed": [
+            0.0,
+            0.0234375,
+            0.0625
+          ],
+          "mean": 0.028645833333333332,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0625
+          ]
+        },
+        "zero_adjusted_auc": {
+          "by_training_seed": [
+            -0.021484375,
+            -0.0009765625,
+            0.025390625
+          ],
+          "mean": 0.0009765625,
+          "percentile_bootstrap_95": [
+            -0.021484375,
+            0.025390625
+          ]
+        },
+        "changed": {
+          "by_training_seed": [
+            0.058823529411764705,
+            0.0,
+            -0.029411764705882353
+          ],
+          "mean": 0.00980392156862745,
+          "percentile_bootstrap_95": [
+            -0.02941176470588235,
+            0.0588235294117647
+          ]
+        },
+        "unchanged": {
+          "by_training_seed": [
+            -0.02127659574468085,
+            0.031914893617021274,
+            0.09574468085106383
+          ],
+          "mean": 0.03546099290780142,
+          "percentile_bootstrap_95": [
+            -0.02127659574468085,
+            0.09574468085106384
+          ]
+        }
+      },
+      "web": {
+        "final": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_adjusted_auc": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0078125
+          ],
+          "mean": 0.0026041666666666665,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0078125
+          ]
+        },
+        "changed": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unchanged": {
+          "by_training_seed": [
+            null,
+            null,
+            null
+          ],
+          "mean": null
+        }
+      },
+      "x": {
+        "final": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_adjusted_auc": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "changed": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "unchanged": {
+          "by_training_seed": [
+            null,
+            null,
+            null
+          ],
+          "mean": null
+        }
+      },
+      "y": {
+        "final": {
+          "by_training_seed": [
+            0.09375,
+            0.125,
+            0.15625
+          ],
+          "mean": 0.125,
+          "percentile_bootstrap_95": [
+            0.09375,
+            0.15625
+          ]
+        },
+        "zero_adjusted_auc": {
+          "by_training_seed": [
+            -0.03515625,
+            0.0,
+            -0.02734375
+          ],
+          "mean": -0.020833333333333332,
+          "percentile_bootstrap_95": [
+            -0.03515625,
+            0.0
+          ]
+        },
+        "changed": {
+          "by_training_seed": [
+            null,
+            null,
+            null
+          ],
+          "mean": null
+        },
+        "unchanged": {
+          "by_training_seed": [
+            0.09375,
+            0.125,
+            0.15625
+          ],
+          "mean": 0.125,
+          "percentile_bootstrap_95": [
+            0.09375,
+            0.15625
+          ]
+        }
+      },
+      "z": {
+        "final": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        },
+        "zero_adjusted_auc": {
+          "by_training_seed": [
+            -0.0078125,
+            -0.015625,
+            0.0
+          ],
+          "mean": -0.0078125,
+          "percentile_bootstrap_95": [
+            -0.015625,
+            0.0
+          ]
+        },
+        "changed": {
+          "by_training_seed": [
+            null,
+            null,
+            null
+          ],
+          "mean": null
+        },
+        "unchanged": {
+          "by_training_seed": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mean": 0.0,
+          "percentile_bootstrap_95": [
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "checkpoints_by_training_seed": {
+      "9101": {
+        "uniform": {
+          "0": {
+            "n": 128,
+            "recovery": 44,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 34,
+                "gained": [],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 10,
+                "nominal": 10,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 128,
+            "recovery": 49,
+            "nominal": 50,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 33,
+                "nominal": 32,
+                "gained": [
+                  93063,
+                  93111
+                ],
+                "lost": [
+                  93050
+                ]
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 16,
+                "nominal": 18,
+                "gained": [
+                  93008,
+                  93011,
+                  93022,
+                  93059,
+                  93064,
+                  93071
+                ],
+                "lost": [
+                  93024,
+                  93026,
+                  93044,
+                  93066,
+                  93083,
+                  93091,
+                  93097,
+                  93104
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 128,
+            "recovery": 44,
+            "nominal": 46,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 34,
+                "gained": [],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 10,
+                "nominal": 12,
+                "gained": [
+                  93051,
+                  93061,
+                  93097
+                ],
+                "lost": [
+                  93044,
+                  93064,
+                  93066,
+                  93074,
+                  93091
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 128,
+            "recovery": 42,
+            "nominal": 50,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 33,
+                "gained": [
+                  93004
+                ],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 8,
+                "nominal": 17,
+                "gained": [
+                  93018,
+                  93097
+                ],
+                "lost": [
+                  93008,
+                  93044,
+                  93051,
+                  93061,
+                  93064,
+                  93071,
+                  93074,
+                  93091,
+                  93102,
+                  93104,
+                  93107
+                ]
+              }
+            }
+          },
+          "163840": {
+            "n": 128,
+            "recovery": 47,
+            "nominal": 47,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 32,
+                "gained": [
+                  93004,
+                  93035
+                ],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 13,
+                "nominal": 15,
+                "gained": [
+                  93022,
+                  93028,
+                  93097
+                ],
+                "lost": [
+                  93044,
+                  93061,
+                  93066,
+                  93096,
+                  93118
+                ]
+              }
+            }
+          }
+        },
+        "web": {
+          "0": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        },
+        "x": {
+          "0": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        },
+        "y": {
+          "0": {
+            "n": 32,
+            "recovery": 19,
+            "nominal": 19,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 19,
+                "nominal": 19,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 10,
+            "nominal": 16,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 10,
+                "nominal": 16,
+                "gained": [
+                  96013,
+                  96014,
+                  96031
+                ],
+                "lost": [
+                  96001,
+                  96003,
+                  96004,
+                  96006,
+                  96016,
+                  96017,
+                  96022,
+                  96024,
+                  96028
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 11,
+            "nominal": 16,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 11,
+                "nominal": 16,
+                "gained": [
+                  96017,
+                  96021,
+                  96022,
+                  96024,
+                  96025,
+                  96026,
+                  96029
+                ],
+                "lost": [
+                  96000,
+                  96002,
+                  96003,
+                  96005,
+                  96009,
+                  96011,
+                  96012,
+                  96013,
+                  96015,
+                  96018,
+                  96023,
+                  96030
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 17,
+            "nominal": 12,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 17,
+                "nominal": 12,
+                "gained": [
+                  96002,
+                  96003,
+                  96008,
+                  96014,
+                  96015,
+                  96017,
+                  96021,
+                  96025,
+                  96026,
+                  96029,
+                  96030
+                ],
+                "lost": [
+                  96000,
+                  96005,
+                  96007,
+                  96011,
+                  96020,
+                  96031
+                ]
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 15,
+            "nominal": 12,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 15,
+                "nominal": 12,
+                "gained": [
+                  96000,
+                  96003,
+                  96009,
+                  96013,
+                  96019,
+                  96022,
+                  96023,
+                  96031
+                ],
+                "lost": [
+                  96004,
+                  96005,
+                  96010,
+                  96024,
+                  96025
+                ]
+              }
+            }
+          }
+        },
+        "z": {
+          "0": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 1,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 1,
+                "gained": [],
+                "lost": [
+                  97005
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        }
+      },
+      "9102": {
+        "uniform": {
+          "0": {
+            "n": 128,
+            "recovery": 44,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 34,
+                "gained": [],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 10,
+                "nominal": 10,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 128,
+            "recovery": 46,
+            "nominal": 48,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 32,
+                "nominal": 34,
+                "gained": [],
+                "lost": [
+                  93035,
+                  93116
+                ]
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 14,
+                "nominal": 14,
+                "gained": [
+                  93044,
+                  93061,
+                  93064
+                ],
+                "lost": [
+                  93071,
+                  93096,
+                  93097
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 128,
+            "recovery": 47,
+            "nominal": 48,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 34,
+                "gained": [],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 13,
+                "nominal": 14,
+                "gained": [
+                  93022,
+                  93044,
+                  93066,
+                  93071,
+                  93074,
+                  93091
+                ],
+                "lost": [
+                  93028,
+                  93031,
+                  93061,
+                  93087,
+                  93088,
+                  93096,
+                  93122
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 128,
+            "recovery": 45,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 33,
+                "nominal": 34,
+                "gained": [],
+                "lost": [
+                  93035
+                ]
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 12,
+                "nominal": 10,
+                "gained": [
+                  93018,
+                  93066,
+                  93071,
+                  93074,
+                  93097
+                ],
+                "lost": [
+                  93061,
+                  93096,
+                  93122
+                ]
+              }
+            }
+          },
+          "163840": {
+            "n": 128,
+            "recovery": 47,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 33,
+                "nominal": 33,
+                "gained": [],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 14,
+                "nominal": 11,
+                "gained": [
+                  93011,
+                  93022,
+                  93074,
+                  93077,
+                  93091,
+                  93120
+                ],
+                "lost": [
+                  93061,
+                  93087,
+                  93096
+                ]
+              }
+            }
+          }
+        },
+        "web": {
+          "0": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        },
+        "x": {
+          "0": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        },
+        "y": {
+          "0": {
+            "n": 32,
+            "recovery": 19,
+            "nominal": 19,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 19,
+                "nominal": 19,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 9,
+            "nominal": 14,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 9,
+                "nominal": 14,
+                "gained": [
+                  96005,
+                  96031
+                ],
+                "lost": [
+                  96001,
+                  96003,
+                  96004,
+                  96011,
+                  96016,
+                  96019,
+                  96021
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 9,
+            "nominal": 7,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 9,
+                "nominal": 7,
+                "gained": [
+                  96009,
+                  96010,
+                  96011,
+                  96013,
+                  96020,
+                  96023,
+                  96030
+                ],
+                "lost": [
+                  96006,
+                  96014,
+                  96019,
+                  96024,
+                  96029
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 9,
+            "nominal": 8,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 9,
+                "nominal": 8,
+                "gained": [
+                  96010,
+                  96014,
+                  96020,
+                  96021,
+                  96023,
+                  96028
+                ],
+                "lost": [
+                  96008,
+                  96013,
+                  96017,
+                  96024,
+                  96027
+                ]
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 15,
+            "nominal": 11,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 15,
+                "nominal": 11,
+                "gained": [
+                  96007,
+                  96018,
+                  96020,
+                  96021,
+                  96026,
+                  96027,
+                  96030
+                ],
+                "lost": [
+                  96008,
+                  96015,
+                  96019
+                ]
+              }
+            }
+          }
+        },
+        "z": {
+          "0": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 2,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 2,
+                "gained": [],
+                "lost": [
+                  97000,
+                  97006
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        }
+      },
+      "9103": {
+        "uniform": {
+          "0": {
+            "n": 128,
+            "recovery": 44,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 34,
+                "gained": [],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 10,
+                "nominal": 10,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 128,
+            "recovery": 45,
+            "nominal": 49,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 33,
+                "nominal": 34,
+                "gained": [],
+                "lost": [
+                  93050
+                ]
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 12,
+                "nominal": 15,
+                "gained": [
+                  93122
+                ],
+                "lost": [
+                  93036,
+                  93074,
+                  93088,
+                  93107
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 128,
+            "recovery": 46,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 32,
+                "gained": [
+                  93035,
+                  93050
+                ],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 12,
+                "nominal": 12,
+                "gained": [
+                  93047,
+                  93096
+                ],
+                "lost": [
+                  93011,
+                  93099
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 128,
+            "recovery": 54,
+            "nominal": 43,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 34,
+                "nominal": 31,
+                "gained": [
+                  93004,
+                  93035,
+                  93111
+                ],
+                "lost": []
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 20,
+                "nominal": 12,
+                "gained": [
+                  93018,
+                  93024,
+                  93030,
+                  93044,
+                  93047,
+                  93051,
+                  93080,
+                  93091,
+                  93096,
+                  93117,
+                  93122
+                ],
+                "lost": [
+                  93031,
+                  93061,
+                  93093
+                ]
+              }
+            }
+          },
+          "163840": {
+            "n": 128,
+            "recovery": 52,
+            "nominal": 44,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 34,
+                "recovery": 33,
+                "nominal": 34,
+                "gained": [],
+                "lost": [
+                  93111
+                ]
+              },
+              "unchanged": {
+                "n": 94,
+                "recovery": 19,
+                "nominal": 10,
+                "gained": [
+                  93008,
+                  93011,
+                  93022,
+                  93024,
+                  93031,
+                  93051,
+                  93066,
+                  93091,
+                  93099,
+                  93102,
+                  93107,
+                  93117
+                ],
+                "lost": [
+                  93018,
+                  93071,
+                  93097
+                ]
+              }
+            }
+          }
+        },
+        "web": {
+          "0": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 31,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 31,
+                "gained": [
+                  94008
+                ],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        },
+        "x": {
+          "0": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 32,
+            "nominal": 32,
+            "changed_and_unchanged": {
+              "changed": {
+                "n": 32,
+                "recovery": 32,
+                "nominal": 32,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        },
+        "y": {
+          "0": {
+            "n": 32,
+            "recovery": 19,
+            "nominal": 19,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 19,
+                "nominal": 19,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 14,
+            "nominal": 18,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 14,
+                "nominal": 18,
+                "gained": [
+                  96000,
+                  96014
+                ],
+                "lost": [
+                  96005,
+                  96006,
+                  96012,
+                  96020,
+                  96021,
+                  96026
+                ]
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 11,
+            "nominal": 11,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 11,
+                "nominal": 11,
+                "gained": [
+                  96003,
+                  96016
+                ],
+                "lost": [
+                  96001,
+                  96029
+                ]
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 13,
+            "nominal": 15,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 13,
+                "nominal": 15,
+                "gained": [
+                  96000,
+                  96004,
+                  96006,
+                  96007,
+                  96021,
+                  96023,
+                  96024,
+                  96031
+                ],
+                "lost": [
+                  96001,
+                  96005,
+                  96008,
+                  96014,
+                  96016,
+                  96017,
+                  96019,
+                  96025,
+                  96026,
+                  96027
+                ]
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 17,
+            "nominal": 12,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 17,
+                "nominal": 12,
+                "gained": [
+                  96004,
+                  96005,
+                  96006,
+                  96007,
+                  96012,
+                  96014,
+                  96017,
+                  96028,
+                  96029,
+                  96031
+                ],
+                "lost": [
+                  96009,
+                  96010,
+                  96011,
+                  96023,
+                  96025
+                ]
+              }
+            }
+          }
+        },
+        "z": {
+          "0": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "40960": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "81920": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "122880": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          },
+          "163840": {
+            "n": 32,
+            "recovery": 0,
+            "nominal": 0,
+            "changed_and_unchanged": {
+              "unchanged": {
+                "n": 32,
+                "recovery": 0,
+                "nominal": 0,
+                "gained": [],
+                "lost": []
+              }
+            }
+          }
+        }
+      }
+    },
+    "per_seed_protocol_audit": {
+      "9101": {
+        "paired_sha256": "d98decce0a03870ac06f36ae6527918ad3f3a58be407f50b968685a375c1a2f8",
+        "nominal_training_seconds": 554.4251596927643,
+        "nominal_training_and_development_seconds": 652.4128297360003
+      },
+      "9102": {
+        "paired_sha256": "f4f21bc3fa0abf628a467a7b5a20e5b2c86a478307e9eedcf0166aa2997314b5",
+        "nominal_training_seconds": 1379.5562171936035,
+        "nominal_training_and_development_seconds": 1624.662235806998
+      },
+      "9103": {
+        "paired_sha256": "790b606fe6287d6413adc89c6b3d3e8729f478d5d49960f0bc50ab6042f94f9d",
+        "nominal_training_seconds": 1445.8743925094604,
+        "nominal_training_and_development_seconds": 1706.4692133520002
+      }
+    }
+  },
+  "S12": {
+    "three_residual_pairs": {
+      "scope": "Eight fixed development resets, strict 15 s and physical indicators. First-preview pre-action observations and offsets match in each pair. Independent held-out tests are separate.",
+      "scheduled_steps": [
+        0,
+        10240,
+        20480,
+        30720,
+        40960,
+        51200
+      ],
+      "threshold": 0.75,
+      "training_seeds": {
+        "25211": {
+          "arms": {
+            "recovery_R1": {
+              "config_sha256": "388a5024f0bc7da86aa30eeacf6d4d9647833435f7dc2059060b027423511b80",
+              "reference_sha256": "78076defe97eda2269c81603ff22c95ef753ee78529285b6c50aebea0ba86a8f",
+              "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+              "method": "residual",
+              "seed": 25211,
+              "learning_rate": 3e-05,
+              "std": 0.05,
+              "reward_version": "S12-R0",
+              "actor_dim": 93,
+              "critic_dim": 113,
+              "backend": "cpu",
+              "convergence": {
+                "first": 0.75,
+                "last": 0.75,
+                "max": 0.75,
+                "best_step": 0,
+                "first_confirmed_step": 0,
+                "first_threshold_step": 0,
+                "sustained_onset_step": 0,
+                "confirmation_step": 10240,
+                "first_step_sustained_to_end": 0,
+                "confirmation_step_sustained_to_end": 10240,
+                "n_checkpoints": 6,
+                "auc": 0.75
+              },
+              "training_seconds": 3655.96967959404,
+              "training_and_development_seconds": 5399.887473677
+            },
+            "residual": {
+              "config_sha256": "b4be35d3411e438e29c75cc06036ca70cde26a2a39ada08ed46753eaf1fed62d",
+              "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+              "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+              "method": "residual",
+              "seed": 25211,
+              "learning_rate": 3e-05,
+              "std": 0.05,
+              "reward_version": "S12-R0",
+              "actor_dim": 93,
+              "critic_dim": 113,
+              "backend": "cpu",
+              "convergence": {
+                "first": 0.5,
+                "last": 0.5,
+                "max": 0.5,
+                "best_step": 0,
+                "first_confirmed_step": null,
+                "first_threshold_step": null,
+                "sustained_onset_step": null,
+                "confirmation_step": null,
+                "first_step_sustained_to_end": null,
+                "confirmation_step_sustained_to_end": null,
+                "n_checkpoints": 6,
+                "auc": 0.5
+              },
+              "training_seconds": 4475.372550487518,
+              "training_and_development_seconds": 6652.351586371999
+            }
+          },
+          "paired": [
+            {
+              "step": 0,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "26351d22df370f7f73ff2216eca1ca0cf1dc04e32ccbc8e8d38ae024ce8225b2",
+                  "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+                  "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "26351d22df370f7f73ff2216eca1ca0cf1dc04e32ccbc8e8d38ae024ce8225b2",
+                  "episodes_sha256": "810d3a3622f6b10c73cd2ae2171d810c133e52e045835d4141fcb809731d9227",
+                  "preview_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 10240,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "5eb7ae35baa8002570bbcce0c4ce7890471828ab8a4af806800af0e67ee04f62",
+                  "episodes_sha256": "3b7db32e3d91d3f4fbbc4849a22244ecc6d5c75562004f6be1f8ad279da01788",
+                  "preview_sha256": "c46ae1dea90618591db0d33accda607c37eb1b78cd6eea8fb843d8aacdfd7289"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "5e1d8a9e43397e1c3c3bbe7a73bb261967ab0e2026a726561ed021b6eebb2397",
+                  "episodes_sha256": "d20b43ec989cfe740ecf8aba9b5b6757046aa620882250a9ee6fb74f5e17994a",
+                  "preview_sha256": "f037a9f701a471c467081bdb317c579273c6010efe0403d2f1211a46614bcd49"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 20480,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "203262ed348fc7be41d34f1231e1a24b05c4cf8879748da6ba4325f95ed5704c",
+                  "episodes_sha256": "f5ea5139ea058dc2719d3804a229cf7732af13963381358819754697afab432c",
+                  "preview_sha256": "cc31c1c2de3e874af8efd28d6ee9872bb1eb3c893a30bcd17b8ce74df8e67a8a"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "e4a6254da7a42b57779fd716e79e517769e661fe991500dc4dc1a35658715122",
+                  "episodes_sha256": "37afa5a2a8b1c0ad737676435f44b15a52232895d27654dcdfd8e9866175dd89",
+                  "preview_sha256": "21fcd67ef1f57a80413c717995ddb4714f6978a2e016e1964a54ed3cf11a7fb5"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 30720,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "69a8e9323bbbe04aa79908fd2ee81dfd4d019299a264d800dfe533a6c5e76827",
+                  "episodes_sha256": "715ba2ab5f6d0046036b694a4306826c391c90078d1d34d6bf01a451439d91e7",
+                  "preview_sha256": "9ab01616dc77484d3c8fe659fb8959cf40bcddd7fc8d37d2ceb76d20961a9969"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "2d4d2c042e2d2c351ed520af65988770bace1cb2f5ce6bdfa8cea71e29b4e7af",
+                  "episodes_sha256": "7795467c0c46cce64d221d2d61f59469234fb45277bdd1528294cc7bdd5f51ca",
+                  "preview_sha256": "236c51dcda8bdf6bf1fb8e1be35b6725e10916087f2772a0ed0d420b68a1b842"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 40960,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "8eb34ab20f2bff7dd500b95d835cb45a9fd3f544d18ca6a6e8cdd6ab449eec25",
+                  "episodes_sha256": "e4d1baa55c7cd13b8b1d0f0985b637e804ab056d86155e83ad4478a684b17b8b",
+                  "preview_sha256": "002e577e2bcc9983eaf6cb4d110f6eb0a003297420a85f904eba27a09b8180c2"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "de6e2ebf30c1bf985ccc480e0dfd179a011d71526a90d543db820a2d09a25390",
+                  "episodes_sha256": "872b40e753323641d2e884f90a1b5f1be958982750e2a273a2772c17efb7f6ff",
+                  "preview_sha256": "47a79d397ec1d69e64ea67070c40708e8eabc76db58bab6fdff4db4ffa29b693"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 51200,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "c41781a629b556f41ebccb8c5ff47258398e790d29b90abfb2e83d907a05607c",
+                  "episodes_sha256": "744c80efd08014a8120a221f7514003e89f19ad00a1ece7b392e76f7de909ace",
+                  "preview_sha256": "399d70394ebb84a168db2e7cfa14cb10f0ba1ff7c049fe913dcf2e1df3a12f5f"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "6fd84b57aaae57fb44995bb7cff325be41a8d72c8645bc2d4478d69682ae8819",
+                  "episodes_sha256": "06716aeca2a0b90bd5c2b1bdfc8deb2233434f4885fab8fdf673975c353a328f",
+                  "preview_sha256": "33b8fce111ff39977e0913c14463a46de69fae1680103bc453187e0d28f57f84"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            }
+          ],
+          "development_seeds": [
+            251010,
+            251011,
+            251012,
+            251013,
+            251014,
+            251015,
+            251016,
+            251017
+          ],
+          "zero_adjusted_auc_difference": 0.0
+        },
+        "25212": {
+          "arms": {
+            "recovery_R1": {
+              "config_sha256": "09a09e3acd1845eb42a6c87069f95ed41b02f0a836434dd9104e9359b9ef72a0",
+              "reference_sha256": "78076defe97eda2269c81603ff22c95ef753ee78529285b6c50aebea0ba86a8f",
+              "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+              "method": "residual",
+              "seed": 25212,
+              "learning_rate": 3e-05,
+              "std": 0.05,
+              "reward_version": "S12-R0",
+              "actor_dim": 93,
+              "critic_dim": 113,
+              "backend": "cpu",
+              "convergence": {
+                "first": 0.75,
+                "last": 0.75,
+                "max": 0.75,
+                "best_step": 0,
+                "first_confirmed_step": 0,
+                "first_threshold_step": 0,
+                "sustained_onset_step": 0,
+                "confirmation_step": 10240,
+                "first_step_sustained_to_end": 0,
+                "confirmation_step_sustained_to_end": 10240,
+                "n_checkpoints": 6,
+                "auc": 0.75
+              },
+              "training_seconds": 2874.2894520759583,
+              "training_and_development_seconds": 4163.334492337999
+            },
+            "residual": {
+              "config_sha256": "773804ce619d366a82b176ccdd413f981a05c2520b1c49ce48006d784d05651f",
+              "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+              "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+              "method": "residual",
+              "seed": 25212,
+              "learning_rate": 3e-05,
+              "std": 0.05,
+              "reward_version": "S12-R0",
+              "actor_dim": 93,
+              "critic_dim": 113,
+              "backend": "cpu",
+              "convergence": {
+                "first": 0.5,
+                "last": 0.5,
+                "max": 0.5,
+                "best_step": 0,
+                "first_confirmed_step": null,
+                "first_threshold_step": null,
+                "sustained_onset_step": null,
+                "confirmation_step": null,
+                "first_step_sustained_to_end": null,
+                "confirmation_step_sustained_to_end": null,
+                "n_checkpoints": 6,
+                "auc": 0.5
+              },
+              "training_seconds": 2980.689924478531,
+              "training_and_development_seconds": 4227.368505670998
+            }
+          },
+          "paired": [
+            {
+              "step": 0,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236",
+                  "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+                  "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236",
+                  "episodes_sha256": "810d3a3622f6b10c73cd2ae2171d810c133e52e045835d4141fcb809731d9227",
+                  "preview_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 10240,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "563ee00a5a6f064805b8581e123b21197e0d496ca2a2ab62949f982c332a4917",
+                  "episodes_sha256": "9805f3303b2be944d3d9bfd1f63cab139fc1ec887f8eb749539383fe77afaacf",
+                  "preview_sha256": "443a66eba1cefaf744ec3d816929ed81ace66decc85b596487c15eb7dbc91d88"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "cabeb4cb38f2d99e5ae7ada881a8adb0d7d9a37d6b48619a785f3c1b572e6576",
+                  "episodes_sha256": "b0d6ca7b7afd8f3a17f0a4466588a38ecae999448428a7aa524e0dbb1751fa27",
+                  "preview_sha256": "d760e15c775115da7e1041b57a746174193230e62d9da961b95bb81f8ee488db"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 20480,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "b8cac2844a0f0a9e4add14742f23ec632915bb8d979114639b3fb78a3f346fbc",
+                  "episodes_sha256": "95ac89c9fab33db52bd137555043d0b4a20119bdc01b5b88a8934c62a71bf535",
+                  "preview_sha256": "086e85f63e160b670f47e9ea8cbdb44f3003e32ba5b93166b06f48ad5624e5b8"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "a92bef5dc5b29f3edd5570cf83ddbfba6079ab5b48d8b1a8d33e9127e2eddd2c",
+                  "episodes_sha256": "05c0ef046e989552d41a08fbbee764f75e04f2832bea959ca0f097f8146f98ae",
+                  "preview_sha256": "f4e725eba8c82dc8e395eb46c7a772e7c44dc5aad62d55ff5ebcf89de1771310"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 30720,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "740d4115713ea84d249aadaa0909e92b4bacde18e91024a52e38822b918da2ea",
+                  "episodes_sha256": "dd68d140c2d720971022562d92284c6858538a4d6d707f372da0fb74c10b672b",
+                  "preview_sha256": "fd61cc6f6d7aeafac6b0983df52538488f60756a85b1c464f082ebfe9d1610de"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "548cdb0ce86a32f21bbd0f7e5386326950108328f9734c2fd26b6cd4a486ffaf",
+                  "episodes_sha256": "d80ff1c24a3ea050f7958b56560cbb8e464af6b7fa43834e34da0ee9a61cc60f",
+                  "preview_sha256": "cdc5ccb1a076c6de5c446325b025fb49cc97b677a47d9e9ccb612377c5f10040"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 40960,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "6c4f909d8e0ab9eb7a51a34a90de0c31d4472c3676fef685344ee32234559b47",
+                  "episodes_sha256": "6f02b9bb2b6176f418b4bb2aa1347fc728a1997da45a8a308376aa1b9e859730",
+                  "preview_sha256": "c2aad840b854e64217bf865c2ec1f52f8b2c9679f18d7c2892648a206d47eb56"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "eab9a42246f838a4fbdcc250437347bfe7d41fc32b2bff9e8498a1a72b0ca028",
+                  "episodes_sha256": "ada59143768964e36be23b5efcb7e2577fec1f02a60b486cefad06539dd4625a",
+                  "preview_sha256": "4bc5f5788854c0c8f9b49da448614db0e7e82fed0df29bc00bfe4f87430df3ec"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 51200,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "fc4df8c098fbb2f23183d28a06e0a521592f776ee02330a04d7fdeab0fca4e34",
+                  "episodes_sha256": "7e4714cb2b66a9dc823521cf25fef41ed77c59787a31e222a8f743e8fcad8113",
+                  "preview_sha256": "2213bf4675966645c5fca6a5083d2600653b67bd032c9d160aef9425e8b82460"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "bf930c2d445ea1e83cecf095a9899769a2994e0048bd492093296db87c9779b3",
+                  "episodes_sha256": "0213076bcdda6ade9877fa636c4979da352d6896a449563e0642ae41e25c3ab4",
+                  "preview_sha256": "7b22c994a4020a53d7445802b6121a4f128e7d082db181a351d4b22777fecff4"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            }
+          ],
+          "development_seeds": [
+            251010,
+            251011,
+            251012,
+            251013,
+            251014,
+            251015,
+            251016,
+            251017
+          ],
+          "zero_adjusted_auc_difference": 0.0
+        },
+        "25213": {
+          "arms": {
+            "recovery_R1": {
+              "config_sha256": "e95e25260a092b310a3ec17547738c6f5942383bc9054031820c10d2c4659cb7",
+              "reference_sha256": "78076defe97eda2269c81603ff22c95ef753ee78529285b6c50aebea0ba86a8f",
+              "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+              "method": "residual",
+              "seed": 25213,
+              "learning_rate": 3e-05,
+              "std": 0.05,
+              "reward_version": "S12-R0",
+              "actor_dim": 93,
+              "critic_dim": 113,
+              "backend": "cpu",
+              "convergence": {
+                "first": 0.75,
+                "last": 0.75,
+                "max": 0.75,
+                "best_step": 0,
+                "first_confirmed_step": 0,
+                "first_threshold_step": 0,
+                "sustained_onset_step": 0,
+                "confirmation_step": 10240,
+                "first_step_sustained_to_end": 0,
+                "confirmation_step_sustained_to_end": 10240,
+                "n_checkpoints": 6,
+                "auc": 0.75
+              },
+              "training_seconds": 6472.2454307079315,
+              "training_and_development_seconds": 9359.772942134001
+            },
+            "residual": {
+              "config_sha256": "2ce9de71d9101fd6d541c8bd1c8e69961a8c9f69201201c3401fb125ecac02e8",
+              "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+              "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+              "method": "residual",
+              "seed": 25213,
+              "learning_rate": 3e-05,
+              "std": 0.05,
+              "reward_version": "S12-R0",
+              "actor_dim": 93,
+              "critic_dim": 113,
+              "backend": "cpu",
+              "convergence": {
+                "first": 0.5,
+                "last": 0.5,
+                "max": 0.5,
+                "best_step": 0,
+                "first_confirmed_step": null,
+                "first_threshold_step": null,
+                "sustained_onset_step": null,
+                "confirmation_step": null,
+                "first_step_sustained_to_end": null,
+                "confirmation_step_sustained_to_end": null,
+                "n_checkpoints": 6,
+                "auc": 0.5
+              },
+              "training_seconds": 13507.012159109116,
+              "training_and_development_seconds": 18807.889634148003
+            }
+          },
+          "paired": [
+            {
+              "step": 0,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "5804fe583f79422533c995786c5c6a8af1ad18888f5a41bb5591a0a7c0ba7d2c",
+                  "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+                  "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "5804fe583f79422533c995786c5c6a8af1ad18888f5a41bb5591a0a7c0ba7d2c",
+                  "episodes_sha256": "810d3a3622f6b10c73cd2ae2171d810c133e52e045835d4141fcb809731d9227",
+                  "preview_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 10240,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "d4ab428c236d09d16b347125741aadec532a0deda7735a0e7a6c35e252c60bf0",
+                  "episodes_sha256": "c3b727ad2f3570c07c10f0fe85fc1a886a128ec2e2a9bf4ff9999a0cc727d3f4",
+                  "preview_sha256": "4c6e591064ba2af225aa9adf1cf0db67018632a3d511f6d3b3b2ea6a9e40180a"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "d7d15424f801fa1af4321e7993515de7fd6f9ee3864d458af95c7c4657d80a2a",
+                  "episodes_sha256": "9a5ae65384b3405836154e68ab3b6e583ecd399cc403a60a1afda566333eb659",
+                  "preview_sha256": "a55f46e1e95c9672c8f4c9c097ed5757b4b73bf26d58484f2d068c6dc1aab51a"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 20480,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "ca7e52dcfc0be4022a19e50be1fddc2ff795a863c01bbbdb3778de3016ecfb72",
+                  "episodes_sha256": "3358b377ba9302679f262a090aa1a6beb3c5c83676260de5aacee78423944777",
+                  "preview_sha256": "4aaa00043e287d3af39d15a74d90c5d364685ac6aaefae13ae2a452d8e077d4c"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "0cae99a00e8558ca5cb320e6c2cfa45f390e7162d4f8dda50b74fe4b0f1cfe6a",
+                  "episodes_sha256": "72dacca1c4bf10ee27b8db73cb5b5baf6ed659573e89b06dbac01791aab57469",
+                  "preview_sha256": "fdbbd04379bbabac29ddb7ab5e007a00e7c2f8002637caa277828f77f554ffa4"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 30720,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "1264f315bb68adbf66f847a3af6b60ba9aa2976484263e00cc5dcec5d5ca6d50",
+                  "episodes_sha256": "ea9cd6395b7e61b048c5797ea92edab7550b70746f6fe76a483f14bd8b556190",
+                  "preview_sha256": "248959cdf0b4f21f15f86b0fbe2a0355ff11ada6a6b998493e956778a68298fe"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "e1dfb912b49f02cd1e7d0648c64706f751c1e37be4f5e63aff1f070c7d33ec63",
+                  "episodes_sha256": "85e6a4584e8fe4dbfdc6a911e6d70bedb0d4304cb271a75ca640fe9e1befde95",
+                  "preview_sha256": "eaf267faf45b50a05b12b73ae7a2cfb558443bbd1c223e16e2c8c38fb0eca56c"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 40960,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "c079b1898261bd4e2a52a6ac4af02f06a03107e28f3aad29bf9c5737f496bc95",
+                  "episodes_sha256": "a3e966740010209a7a2b4179ebcc1303ead9822610cc7f4b6438b618946bd128",
+                  "preview_sha256": "a5fed8cddaf80e38d0b91952d40a535e44aaba70ded0460f68856bbc2c5e6129"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "69b31c8595821924dd6deb849021f612f01040ef2f3fb15d52c0ac164652478c",
+                  "episodes_sha256": "f1b12bf6dced6a93a74497a61eb7b0b12d00ed4e047124adb89a1a4642900efa",
+                  "preview_sha256": "bd3cab99fdce08876211685cc567655a6adc4a892f02cd3f9c56284e573193ca"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            {
+              "step": 51200,
+              "arms": {
+                "recovery_R1": {
+                  "strict": 6,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "79922a553de2003536eb5c2c67641cb824b54c9fcbbd1656be08aff07e7263c8",
+                  "episodes_sha256": "4ef86b2632fe8600e0b2bc904f1860eca5c01f6e9d97439843c6cefe070f7984",
+                  "preview_sha256": "219a136d4208088737663a58b7d16cf94d319703988f35379551f01809470692"
+                },
+                "residual": {
+                  "strict": 4,
+                  "physical": 8,
+                  "ended_before_lift": 0,
+                  "strict_failures": [
+                    251010,
+                    251012,
+                    251013,
+                    251015
+                  ],
+                  "checkpoint_sha256": "e0cfe5e289fbe20e23e8325bb2796106b5f04fa6fc084a5df81ab48b322d8cd8",
+                  "episodes_sha256": "09467bc171503fdc9be2385fbd5fb25f6521f88b13d9d29adc98b3dbec92ae84",
+                  "preview_sha256": "a90b2a8e708439703bf455ca4e4e22ef348d8e4139e612d9545489c1829c614b"
+                }
+              },
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            }
+          ],
+          "development_seeds": [
+            251010,
+            251011,
+            251012,
+            251013,
+            251014,
+            251015,
+            251016,
+            251017
+          ],
+          "zero_adjusted_auc_difference": 0.0
+        }
+      }
+    },
+    "development_preview": {
+      "scope": "The single retained development trajectory per checkpoint (reset 251010).",
+      "runs": {
+        "25211": {
+          "recovery_R1": {
+            "0": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488240122795105,
+              "minimum_volume_ratio": 0.913923442363739,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1",
+              "peak_forbidden_force_n": 0.0
+            },
+            "10240": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.548883318901062,
+              "minimum_volume_ratio": 0.91302490234375,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "c46ae1dea90618591db0d33accda607c37eb1b78cd6eea8fb843d8aacdfd7289",
+              "peak_forbidden_force_n": 0.0
+            },
+            "20480": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488816499710083,
+              "minimum_volume_ratio": 0.9130733013153076,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "cc31c1c2de3e874af8efd28d6ee9872bb1eb3c893a30bcd17b8ce74df8e67a8a",
+              "peak_forbidden_force_n": 0.0
+            },
+            "30720": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.54886394739151,
+              "minimum_volume_ratio": 0.9126748442649841,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "9ab01616dc77484d3c8fe659fb8959cf40bcddd7fc8d37d2ceb76d20961a9969",
+              "peak_forbidden_force_n": 0.0
+            },
+            "40960": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487743020057678,
+              "minimum_volume_ratio": 0.9156520366668701,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "002e577e2bcc9983eaf6cb4d110f6eb0a003297420a85f904eba27a09b8180c2",
+              "peak_forbidden_force_n": 0.0
+            },
+            "51200": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5486519932746887,
+              "minimum_volume_ratio": 0.9185295104980469,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "399d70394ebb84a168db2e7cfa14cb10f0ba1ff7c049fe913dcf2e1df3a12f5f",
+              "peak_forbidden_force_n": 0.0
+            }
+          },
+          "residual": {
+            "0": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488906502723694,
+              "minimum_volume_ratio": 0.8466952443122864,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.8500000000000005,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 143,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151",
+              "peak_forbidden_force_n": 0.09000607579946518
+            },
+            "10240": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487352609634399,
+              "minimum_volume_ratio": 0.8459529876708984,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 8.1,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 142,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "f037a9f701a471c467081bdb317c579273c6010efe0403d2f1211a46614bcd49",
+              "peak_forbidden_force_n": 0.09003531187772751
+            },
+            "20480": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5484272837638855,
+              "minimum_volume_ratio": 0.8449144959449768,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 8.3,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 139,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "21fcd67ef1f57a80413c717995ddb4714f6978a2e016e1964a54ed3cf11a7fb5",
+              "peak_forbidden_force_n": 0.08918649703264236
+            },
+            "30720": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.548774778842926,
+              "minimum_volume_ratio": 0.8451283574104309,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.95,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 143,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "236c51dcda8bdf6bf1fb8e1be35b6725e10916087f2772a0ed0d420b68a1b842",
+              "peak_forbidden_force_n": 0.08899833261966705
+            },
+            "40960": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5484537482261658,
+              "minimum_volume_ratio": 0.8440654873847961,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 8.65,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 141,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "47a79d397ec1d69e64ea67070c40708e8eabc76db58bab6fdff4db4ffa29b693",
+              "peak_forbidden_force_n": 0.0870581716299057
+            },
+            "51200": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5483704209327698,
+              "minimum_volume_ratio": 0.8434754014015198,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 8.55,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 138,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "33b8fce111ff39977e0913c14463a46de69fae1680103bc453187e0d28f57f84",
+              "peak_forbidden_force_n": 0.08605456352233887
+            }
+          }
+        },
+        "25212": {
+          "recovery_R1": {
+            "0": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488240122795105,
+              "minimum_volume_ratio": 0.913923442363739,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1",
+              "peak_forbidden_force_n": 0.0
+            },
+            "10240": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488927960395813,
+              "minimum_volume_ratio": 0.9114862084388733,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "443a66eba1cefaf744ec3d816929ed81ace66decc85b596487c15eb7dbc91d88",
+              "peak_forbidden_force_n": 0.0
+            },
+            "20480": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5489367246627808,
+              "minimum_volume_ratio": 0.9106463193893433,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "086e85f63e160b670f47e9ea8cbdb44f3003e32ba5b93166b06f48ad5624e5b8",
+              "peak_forbidden_force_n": 0.0
+            },
+            "30720": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5490012764930725,
+              "minimum_volume_ratio": 0.9077122807502747,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "fd61cc6f6d7aeafac6b0983df52538488f60756a85b1c464f082ebfe9d1610de",
+              "peak_forbidden_force_n": 0.0
+            },
+            "40960": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5490337014198303,
+              "minimum_volume_ratio": 0.9066942930221558,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "c2aad840b854e64217bf865c2ec1f52f8b2c9679f18d7c2892648a206d47eb56",
+              "peak_forbidden_force_n": 0.0
+            },
+            "51200": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5489380955696106,
+              "minimum_volume_ratio": 0.9098110198974609,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "2213bf4675966645c5fca6a5083d2600653b67bd032c9d160aef9425e8b82460",
+              "peak_forbidden_force_n": 0.0
+            }
+          },
+          "residual": {
+            "0": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488906502723694,
+              "minimum_volume_ratio": 0.8466952443122864,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.8500000000000005,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 143,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151",
+              "peak_forbidden_force_n": 0.09000607579946518
+            },
+            "10240": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487664937973022,
+              "minimum_volume_ratio": 0.8521364331245422,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.1000000000000005,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 134,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "d760e15c775115da7e1041b57a746174193230e62d9da961b95bb81f8ee488db",
+              "peak_forbidden_force_n": 0.0892801582813263
+            },
+            "20480": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488717555999756,
+              "minimum_volume_ratio": 0.8505786061286926,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.4,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 139,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "f4e725eba8c82dc8e395eb46c7a772e7c44dc5aad62d55ff5ebcf89de1771310",
+              "peak_forbidden_force_n": 0.09052401781082153
+            },
+            "30720": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487756729125977,
+              "minimum_volume_ratio": 0.8537272214889526,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.2,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 134,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "cdc5ccb1a076c6de5c446325b025fb49cc97b677a47d9e9ccb612377c5f10040",
+              "peak_forbidden_force_n": 0.09016360342502594
+            },
+            "40960": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5486963987350464,
+              "minimum_volume_ratio": 0.8531115055084229,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.15,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 133,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "4bc5f5788854c0c8f9b49da448614db0e7e82fed0df29bc00bfe4f87430df3ec",
+              "peak_forbidden_force_n": 0.08953508734703064
+            },
+            "51200": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5483203530311584,
+              "minimum_volume_ratio": 0.8580729365348816,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 6.800000000000001,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 115,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "7b22c994a4020a53d7445802b6121a4f128e7d082db181a351d4b22777fecff4",
+              "peak_forbidden_force_n": 0.08930078148841858
+            }
+          }
+        },
+        "25213": {
+          "recovery_R1": {
+            "0": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488240122795105,
+              "minimum_volume_ratio": 0.913923442363739,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1",
+              "peak_forbidden_force_n": 0.0
+            },
+            "10240": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488312840461731,
+              "minimum_volume_ratio": 0.9134447574615479,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "4c6e591064ba2af225aa9adf1cf0db67018632a3d511f6d3b3b2ea6a9e40180a",
+              "peak_forbidden_force_n": 0.0
+            },
+            "20480": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487831830978394,
+              "minimum_volume_ratio": 0.9127730131149292,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "4aaa00043e287d3af39d15a74d90c5d364685ac6aaefae13ae2a452d8e077d4c",
+              "peak_forbidden_force_n": 0.0
+            },
+            "30720": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487298965454102,
+              "minimum_volume_ratio": 0.9131975173950195,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "248959cdf0b4f21f15f86b0fbe2a0355ff11ada6a6b998493e956778a68298fe",
+              "peak_forbidden_force_n": 0.0
+            },
+            "40960": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.548788845539093,
+              "minimum_volume_ratio": 0.9131901264190674,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "a5fed8cddaf80e38d0b91952d40a535e44aaba70ded0460f68856bbc2c5e6129",
+              "peak_forbidden_force_n": 0.0
+            },
+            "51200": {
+              "strict_success": true,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.548821210861206,
+              "minimum_volume_ratio": 0.9120250940322876,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": null,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 0,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "219a136d4208088737663a58b7d16cf94d319703988f35379551f01809470692",
+              "peak_forbidden_force_n": 0.0
+            }
+          },
+          "residual": {
+            "0": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5488906502723694,
+              "minimum_volume_ratio": 0.8466952443122864,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.8500000000000005,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 143,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151",
+              "peak_forbidden_force_n": 0.09000607579946518
+            },
+            "10240": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5489751100540161,
+              "minimum_volume_ratio": 0.8469510674476624,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.9,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 145,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "a55f46e1e95c9672c8f4c9c097ed5757b4b73bf26d58484f2d068c6dc1aab51a",
+              "peak_forbidden_force_n": 0.09033273160457611
+            },
+            "20480": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5489429831504822,
+              "minimum_volume_ratio": 0.8482583165168762,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.7,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 143,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "fdbbd04379bbabac29ddb7ab5e007a00e7c2f8002637caa277828f77f554ffa4",
+              "peak_forbidden_force_n": 0.09070444852113724
+            },
+            "30720": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487961173057556,
+              "minimum_volume_ratio": 0.8493190407752991,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.550000000000001,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 141,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "eaf267faf45b50a05b12b73ae7a2cfb558443bbd1c223e16e2c8c38fb0eca56c",
+              "peak_forbidden_force_n": 0.09155625849962234
+            },
+            "40960": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5487374067306519,
+              "minimum_volume_ratio": 0.8495273590087891,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.5,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 140,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "bd3cab99fdce08876211685cc567655a6adc4a892f02cd3f9c56284e573193ca",
+              "peak_forbidden_force_n": 0.09135361760854721
+            },
+            "51200": {
+              "strict_success": false,
+              "physical_success": true,
+              "duration_sec": 24.0,
+              "last_center_z_m": 0.5485459566116333,
+              "minimum_volume_ratio": 0.8516565561294556,
+              "paired_contact_intervals_during_withdrawal": 10,
+              "paired_contact_intervals_after_release": 371,
+              "post_release_forbidden_first_sec": 7.15,
+              "forbidden_intervals_before_release": 0,
+              "forbidden_intervals_after_release": 133,
+              "other_post_release_quality_violations": {
+                "max_principal_strain": 0,
+                "penetration_m": 0,
+                "peak_force_n": 0
+              },
+              "trajectory_sha256": "a90b2a8e708439703bf455ca4e4e22ef348d8e4139e612d9545489c1829c614b",
+              "peak_forbidden_force_n": 0.0903635323047638
+            }
+          }
+        }
+      }
+    }
+  },
+  "attachment": {
+    "name": "s19-20261206-s09-full-supervision-ablation-s12-three-development-pairs.tar.gz",
+    "sha256": "64c4d007bf6ba921297a0dbe5c46b2b76599ae01e0522ef2a8b9ab58ccdd7ded",
+    "manifest_sha256": "8b63c0681b1b7830af3543227a8c7fda1bdf9a3757f49da106b21eb2bdc7b123"
+  }
+}

@@ -5,6 +5,7 @@ from argparse import ArgumentParser
 import numpy as np
 
 from report_s19_cube import paired
+from s19_pose_report_history import freeze_pose_report_sidecar
 import run_s09_study as study
 from run_s19_pose_matrix import ROOT, STEPS, audit, digest, freeze, load, script, training_evidence
 
@@ -114,7 +115,15 @@ def main():
     report = audit(heldout, 'S09', [recovery.name, nominal.name], strata)
     report['effects_by_template'] = effects_by_template(heldout, recovery, nominal, strata, changed)
     suffix = '' if set(strata) == set(protocol['test_strata']) else '_'+'_'.join(strata)
-    freeze(OUTPUT/f'paired_s{args.seed}{suffix}.json', report)
+    output = OUTPUT/f'paired_s{args.seed}{suffix}.json'
+    published = {
+        'paired_s9101.json': 'fa5a6a31991eda2217ce64d9963ef7f50ff4d4672a8753166a0ea79e0e82c24f',
+        'paired_s9101_uniform.json': '36bc2c538e336dccea987eb2a5a6af302faf9222cbc825c3df716e1d4b7d7bdc',
+    }
+    if output.name in published and output.is_file() and digest(output) == published[output.name]:
+        freeze_pose_report_sidecar(output, report, published[output.name])
+    else:
+        freeze(output, report)
 
 
 if __name__ == '__main__':

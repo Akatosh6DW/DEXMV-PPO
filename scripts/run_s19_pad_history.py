@@ -4,6 +4,7 @@ from argparse import ArgumentParser
 import csv
 from fcntl import LOCK_EX, flock
 from hashlib import sha256
+from os import environ
 from pathlib import Path
 import subprocess
 import sys
@@ -22,7 +23,13 @@ SUITE = ROOT/'artifacts/orca_benchmark_suite'
 MODES = ('original', 'recovery')
 SETTINGS = ('seed', 'steps', 'eval_count', 'eval_start', 'std', 'learning_rate', 'pad_shaping')
 ARCHIVE_CONVERGENCE_FIELDS = ('first', 'last', 'max', 'best_step', 'first_confirmed_step', 'n_checkpoints', 'auc')
-S06_NUMERICAL_GUARD_MAPPING = '4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072'
+S06_NUMERICAL_GUARD_MAPPINGS = {
+    '4092bdad65e1149d57b6bcb8ce88fd62f3aed4e79af6f9749d5f5b00fa502f30',  # P01_probe early reference
+    'eb37f109ad2ae38e1641c9b464942ce7579f15b479ac576fb78824b0cb396b07',  # P02_probe early reference
+    '96b2a2b3de0e1bdb38e125805d1cada639e7925a60a2567f3075c9ae6017d936',  # P04_probe early reference
+    '4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072',  # P03 refinement
+    'd0b37a1d4f12ead576ed4c87b4a789f8f335d5d144ce5f12a9fad3db327e6cc3',  # P06 solver
+}
 STUDIES = {
     'S05': (40960, ('T01_residual_probe', 'T02_residual_std03', 'T03_source_up_residual',
                    'T04_height_feedback', 'T05_original_mount_residual', 'T06_learning_rate',
@@ -143,8 +150,8 @@ def archive_recipes(task, method='residual', *, additional=False):
     return result
 
 
-def run(script, *options):
-    subprocess.run([sys.executable, '-u', ROOT/'scripts'/script, *map(str, options)], cwd=ROOT, check=True)
+def run(script, *options, python=None):
+    subprocess.run([python or sys.executable, '-u', ROOT/'scripts'/script, *map(str, options)], cwd=ROOT, check=True)
 
 
 def label_options(protocol):
@@ -169,7 +176,7 @@ def prepare_labels(task, model, source, path, template, minimum, *, split_compil
         manifest = path/'protocol.json'
         if not (path/'complete.json').is_file():
             collector = 's19_cube_retarget.py'
-            registered_guard = task == 'S06' and root.name == S06_NUMERICAL_GUARD_MAPPING
+            registered_guard = task == 'S06' and root.name in S06_NUMERICAL_GUARD_MAPPINGS
             if guard_s06 or registered_guard or guard.is_file():
                 if task != 'S06' or split_compilation:
                     raise ValueError('The numerical branch guard only applies to the S06 label evaluator')
@@ -204,13 +211,21 @@ def mapped_reference(task, model, source, minimum):
         for split in ('train', 'valid'):
             template = read(output.parent/f'labels_{split}'/'protocol.json')
             prepare_labels(task, model, source, root/split, template, minimum)
-        prepared = (fitted/'reference_bank.json').is_file()
-        if fitted.exists() and not prepared:
-            fitted.rename(fitted.with_name(f'fit.interrupted.{time_ns()}'))
-        wait_for_memory(minimum, f'{task} fit')
-        phase = ('--phase', 'rank') if prepared else ()
-        run('fit_s19_cube_retarget.py', '--task', task, '--model', model, '--reference', source,
-            '--output', fitted, '--train', root/'train', '--valid', root/'valid', *phase)
+        with (root/'.fit.lock').open('a') as lock:
+            flock(lock, LOCK_EX)
+            if not (fitted/'fit.json').is_file():
+                prepared = (fitted/'reference_bank.json').is_file()
+                if fitted.exists() and not prepared:
+                    fitted.rename(fitted.with_name(f'fit.interrupted.{time_ns()}'))
+                wait_for_memory(minimum, f'{task} fit')
+                options = ('--task', task, '--model', model, '--reference', source,
+                           '--output', fitted, '--train', root/'train', '--valid', root/'valid')
+                rank_python = environ.get('S19_PAD_RANK_PYTHON')
+                if rank_python and not prepared:
+                    run('fit_s19_cube_retarget.py', *options, '--phase', 'geometry')
+                    prepared = True
+                phase = ('--phase', 'rank') if prepared else ()
+                run('fit_s19_cube_retarget.py', *options, *phase, python=rank_python)
     fit = read(fitted/'fit.json')
     mapped = fitted/'recovery_reference.npz'
     if ((fit['task'], fit['model_sha256'], fit['source_sha256']) != (task, model_hash, source_hash)

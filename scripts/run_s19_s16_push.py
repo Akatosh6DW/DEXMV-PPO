@@ -83,6 +83,20 @@ def archived_panels():
         yield directory, seeds, force, protocol.get('adaptation_checkpoint_step'), controllers, initial
 
 
+def archived_push_recipe(source, config):
+    recipe = read(source/'random_push_config.json')
+    if recipe != config['random_push']:
+        raise ValueError(f'Random-push metadata differs between archived copies: {source}')
+    if 'training_friction_scale' in recipe:
+        return recipe
+    # A01 used the original scene friction before the friction-scale option existed.
+    legacy_source = 'b9127bf0ac791b587e3a52b68db621bee4d3ce372e8ee567732f71f37c744328'
+    if (source.name != 'S16_A01_random_push_s16021' or recipe['source_sha256'] != legacy_source
+            or digest(source/'sources/run_s16_random_push.py') != legacy_source):
+        raise ValueError(f'Unknown archived friction setting: {source}')
+    return dict(recipe, training_friction_scale=1.0)
+
+
 def bind_variants():
     parent = REGISTERED/'base/step_000163840/params.pkl'
     if not (REGISTERED/'adapt/summary.json').is_file():
@@ -91,7 +105,7 @@ def bind_variants():
         name = next(archive for archive, arm in CONTROLS.items() if arm == role)
         source = SUITE/'S15'/name
         old = read(source/'run_config.json')
-        random = read(source/'random_push_config.json')
+        random = archived_push_recipe(source, old)
         if random['training_friction_scale'] != friction or random['onset_steps'] != [100, 500]:
             raise ValueError(f'Timing or friction archive changed: {source}')
         output = OUTPUT/role

@@ -122,7 +122,7 @@ def training_summary(run, arm, recipe, steps, fit):
     return dict(development=rows, selected_step=int(choice['step']), checkpoints=hashes)
 
 
-def evaluate(run, out, steps, conditions, seeds, initial, gain=1., *, task='S07', minimum_memory=None):
+def evaluate(run, out, steps, conditions, seeds, initial, gain=1., *, task='S07', minimum_memory=None, exact_cpu_starts=False):
     saved = out/'protocol.json'
     run_arg = load(saved)['run'] if saved.is_file() else str(run)
     if (ROOT/run_arg).resolve() != run.resolve():
@@ -139,7 +139,7 @@ def evaluate(run, out, steps, conditions, seeds, initial, gain=1., *, task='S07'
         for step in steps:
             prefix = out/f'{bench}_step_{step:09d}'
             states = qpos(prefix.with_name(f'{prefix.name}_initial.npz'), seeds)
-            np.testing.assert_allclose(states, initial[bench], atol=1e-7, rtol=0)
+            np.testing.assert_allclose(states, initial[bench], atol=0 if exact_cpu_starts else 1e-7, rtol=0)
             data[bench][str(step)] = counts(prefix.with_suffix('.json'), seeds, task)
     return data
 
@@ -179,6 +179,8 @@ def main():
     parser.add_argument('--task', choices=('S07', 'S08'), default='S07')
     parser.add_argument('--output', type=Path)
     parser.add_argument('--minimum-memory-kib', type=int)
+    parser.add_argument('--published-history', action='store_true',
+                        help='Use released per-case reports and the frozen, GPU-cross-checked CPU resets')
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--audit-only', action='store_true')
     mode.add_argument('--freeze-only', action='store_true')
@@ -188,7 +190,11 @@ def main():
     archive, study = SUITE/args.task, SUITE/'S19'/args.task
     args.output = args.output or study/'formal'
     protocol = load(archive/'protocol.json')
-    initial, archived = historical(protocol, archive)
+    if args.published_history:
+        from s19_published_history import historical_pad
+        initial, archived = historical_pad(protocol, archive)
+    else:
+        initial, archived = historical(protocol, archive)
     print(f'Archived {args.task} panels audited:', sum(map(len, archived.values())), flush=True)
     if args.audit_only:
         return
@@ -234,7 +240,7 @@ def main():
     nominal, *perturbations = protocol['benchmarks']
     seeds = protocol['test_seeds']
     report = {}
-    settings = dict(task=args.task, minimum_memory=args.minimum_memory_kib)
+    settings = dict(task=args.task, minimum_memory=args.minimum_memory_kib, exact_cpu_starts=args.published_history)
     for name, (arm, run) in runs.items():
         print('TEST', name, flush=True)
         if digest(selection_path) != split:
@@ -272,7 +278,8 @@ def main():
         reference_only[arm] = {nominal: report[name]['gain_controls']['0.0'],
                                **{bench: points['0'] for bench, points in reference_panels.items()}}
     aggregate = summarize_by_arm(report, protocol['training_seeds'], steps, perturbations)
-    freeze(args.output/'complete.json', dict(steps=steps, select_sha256=split, archive=archived,
+    provenance = {'historical_source': 'released per-case reports and GPU-cross-checked December 4 CPU resets'} if args.published_history else {}
+    freeze(args.output/'complete.json', dict(**provenance, steps=steps, select_sha256=split, archive=archived,
                                              cpu=report, averages=aggregate, reference_only=reference_only))
 
 

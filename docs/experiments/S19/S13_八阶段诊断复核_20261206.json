@@ -1,0 +1,95 @@
+{
+  "source": "S19 registered S13 diagnostic continuation",
+  "stages": {
+    "E0": {
+      "summary_sha256": "0ccb54d72d6715af5bf3195151282f629dbe2c00b4fbde2aa9a2a5cded9441ab",
+      "status": "passed",
+      "controller_plan_sha256": "c40e97ef1535c71d5158bd29337e992cce2df778f38023d0a5c6225498ba3ee3",
+      "verified": true
+    },
+    "E1": {
+      "summary_sha256": "30a9490cabd53101562efc77c710e1ada33758a59d5a5b48c6d2d98c3ea32563",
+      "status": "grid_complete_not_protocol_selected",
+      "controller_plan_sha256": "61278e1ed8d31dbe0cfe1583168b0c23ed3b1d8b61bfd4d8a75f8c46bc9f2330",
+      "paired_report_sha256": "ebf206db3903f6431e75bfd53d97b6a28a4f641dc0fec961dac37d299b3b3620",
+      "verified": true
+    },
+    "E1_push_extension": {
+      "summary_sha256": "3d1f2fb6b0cd391191fa8c52f309c04735a9e1b4309625900a7bbe005368bf18",
+      "status": "complete",
+      "controller_plan_sha256": "5bf103bb4f7134f7ec60b0dc130b1090d6bb7f06f8aa78b2b85dcb355aa06c2a",
+      "paired_report_sha256": "f247991f37cb564269315847379624510ad447702437174e8eb0710835259007",
+      "verified": true
+    },
+    "E1_push_extension2": {
+      "summary_sha256": "240e76310c290d17784d0b395c69936a279404dc787e51ec21f00f75970b5134",
+      "status": "complete",
+      "controller_plan_sha256": "9b45ddd0739c9f2b54ef0dbbfce149831f84efbe6170dedb270e418c1b830612",
+      "paired_report_sha256": "0e6e213fccab6545bef7637b4253f4b887297d0447199e29c171a2de5c4d8076",
+      "verified": true
+    },
+    "E1_push_extension3": {
+      "summary_sha256": "e543dbe048861c156bc6bdd233005d195f08e50e0a103a3b3265612340feecae",
+      "status": "complete",
+      "controller_plan_sha256": "da08429b401a3e65d58bb207de68a56d606a2388aab3b6cd88df466fe521a136",
+      "paired_report_sha256": "0f5c3b2dce09b6ba3ef36b4d590f5707839879a873544cb1fa6391da1328f620",
+      "verified": true
+    },
+    "E1_push_extension4": {
+      "summary_sha256": "45c6212b48c9e1989d53ede97fc1c8f56e30edc6fbd22f10c90aaa6a4880f6f6",
+      "status": "complete",
+      "controller_plan_sha256": "613aeeebdd41057e28f0d31bafb8ddf0a607f4754843d17dae6754900945522d",
+      "paired_report_sha256": "61ef996089a9e3087438b4141da8b4e4bd4cc4e217a05d3995e99283fce95122",
+      "verified": true
+    },
+    "E2": {
+      "summary_sha256": "79ab9f19dc12dc8032020215a1866cff345d635294364de5c5206e4b00230fda",
+      "status": "probes_complete_analysis_pending",
+      "controller_plan_sha256": "5f721cd303de64a22a3fe61fe9d9490c8968ebb4a91bfe9a39bcbc5f24be5de6",
+      "verified": true
+    },
+    "E2_validation": {
+      "summary_sha256": "0bcfaa617bfe523821612118fdfac9927de36502580307853c1e51b26c26dd91",
+      "status": "complete",
+      "controller_plan_sha256": "e6bbf2d19d98b4fb2215a64ac584cced0f5da28cae35b385c796fa559cb50b93",
+      "verified": true
+    },
+    "combined_directional_analysis": {
+      "hashes_match": {
+        "gate_decision.json": true,
+        "independent_predictions.csv": true,
+        "common_snapshot_branch_outcomes.csv": true,
+        "cost_summary.csv": true,
+        "grouped_cv.csv": true
+      },
+      "verified": true,
+      "gate_sha256": "4e155f4f4c61351bc2a304cbe499c6dafeaeab0eade2642591f8cf5c9d642699"
+    }
+  },
+  "analysis_overlay": {
+    "pandas": {
+      "version": "2.3.3",
+      "sha256": "b98560e98cb334799c0b07ca7967ac361a47326e9b4e5a7dfb5ab2b1c9d35a1b"
+    },
+    "pytz": {
+      "version": "2025.2",
+      "sha256": "5ddf76296dd8c44c26eb8f4b6f35488f3ccbf6fbbd7adee0b7262d43f0ec2f00"
+    },
+    "tzdata": {
+      "version": "2025.2",
+      "sha256": "1a403fada01ff9221ca8044d701868fa132215d84beb92242d9acd2147f667a8"
+    }
+  },
+  "analysis_wheels_scope": "New-machine analysis environment only; five outputs compared byte-for-byte with the archived results.",
+  "directional_decision": {
+    "S07": "not_yet_supported",
+    "S08": "not_yet_supported"
+  },
+  "comparison_files": {
+    "gate_decision.json": "4e155f4f4c61351bc2a304cbe499c6dafeaeab0eade2642591f8cf5c9d642699",
+    "independent_predictions.csv": "f1de08a6155f5fd9d5158d4ff4ef1f6b53bbeba8e5b23992079e3fecc0429fc8",
+    "common_snapshot_branch_outcomes.csv": "be9ec6e79cab4da324d1f2ec557c861e9410ec8f8ada254b5d6f400951e48a34",
+    "cost_summary.csv": "6922972737decab1d741a095f1fe910416ca655d4b02fb21e3b71c8ca1bc37a0",
+    "grouped_cv.csv": "42db1b5b54e4e7eea6258e823df188a08505a0ecc4c91cff64f890ef3b02cda6"
+  }
+}

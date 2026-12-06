@@ -1,0 +1,252 @@
+{
+  "result": {
+    "group": "r1/recovery",
+    "cases_per_condition": 64,
+    "logical_groups": 15,
+    "distinct_simulation_groups": 12,
+    "scope": "Projected from first complete single-worker group at that time. Later group times depend on methods, load and admitted worker count.",
+    "verified_group_wall_seconds": 22764.74,
+    "reported_maxrss_kib": 1476316,
+    "curves_seconds": 20680.245391607285,
+    "transfer_seconds": 2080.576187610626,
+    "other_seconds": 3.918420782090834,
+    "projected_group_seconds_with_two_workers": 15936.959068312599,
+    "remaining_hours_after_first_group": {
+      "all_single_workers": 69.55892777777778,
+      "all_double_workers": 48.69626381984405
+    },
+    "comparison_sha256": "0d2d66b3887e03f81c74c09cd43e4fa6f29b9dedf9c12f7110e737aa45a3efd3",
+    "stages": {
+      "base": {
+        "points": [
+          {
+            "step": 0,
+            "weight_sha256": "81faa445bcb34a78ee94b1f674bf4764b73d30099685dca6ce3783cbe6c319f6",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "d4d306789f819f845e6c94ab820f0e34b1686ebb9fc3b6b99f26fc11e0f04eaa"
+            },
+            "push960": {
+              "counts": {
+                "success30": 56,
+                "maintained": 56,
+                "recovered": 8,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "7b905003356c10aa8bb63afb1d0bcaec90f33fb2e0a138f81ff0db9a248583aa"
+            }
+          },
+          {
+            "step": 10240,
+            "weight_sha256": "2d74a2795c2ccf01817fa407d93d58f4df396bd908f3742e18e7d878ad4ca292",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "bd7a17459c544a766f9773bc39f3c476ff9a1a19a128ff3e83e73d4a9277c90d"
+            },
+            "push960": {
+              "counts": {
+                "success30": 53,
+                "maintained": 53,
+                "recovered": 11,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "85619d038aa05bfbc10a9bd84cc555537fc2aa116cf4d4d141edeb11fa137395"
+            }
+          },
+          {
+            "step": 20480,
+            "weight_sha256": "f781c9bdb485c8c693c1bcf638549df02a5cad65a0643a9d68553c1dd013f776",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "b1c3b8ee1a2b1e66383d6f9603400c3a3e6fb52e8f9b62e0dd5699fafb396181"
+            },
+            "push960": {
+              "counts": {
+                "success30": 55,
+                "maintained": 55,
+                "recovered": 9,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "075b6f61789144b32a3efb2ed417b4c11d3bedb6fdd584efc69fd9e6d0f16d68"
+            }
+          },
+          {
+            "step": 40960,
+            "weight_sha256": "cb68cc857473b64d909ec555e8d4ad97595c23748840bb634c9a7d796a667fec",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "cbb2535475fc09be3c3ebccb11639c9f1cd74750c5de9814afe3ceb5e2ecf708"
+            },
+            "push960": {
+              "counts": {
+                "success30": 58,
+                "maintained": 58,
+                "recovered": 6,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "1e0e3551d100d79c7f7906e7c4abbe7e1b3c5c48e4d79509f2fe21ffeacd95e8"
+            }
+          },
+          {
+            "step": 81920,
+            "weight_sha256": "55aa736120c6aa64e0202f22829fe348d8ac58fd1b5d1a694bceae4de9d0be58",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "11745ec786924f70d5fe864400e1bee75274a6b4b122b697130714c59c163fe1"
+            },
+            "push960": {
+              "counts": {
+                "success30": 61,
+                "maintained": 61,
+                "recovered": 3,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "b20ca7bfb1cc2a1d324eb62a25a67897923650b4585cd4146c5794769b2c16da"
+            }
+          },
+          {
+            "step": 163840,
+            "weight_sha256": "b39fd698dd83c2813f6d079830ca97e7df634ea4bd0bee24d346bebe04431818",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "7d4c97bb9461301a5e8058565a34c8320837a116abb7fd16a084e846f9a05cd9"
+            },
+            "push960": {
+              "counts": {
+                "success30": 62,
+                "maintained": 62,
+                "recovered": 2,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "75624479764ce1e6a51add39f5045e78e6bd858220ad5043ffdbe348f928d1c0"
+            }
+          }
+        ],
+        "transfer": {
+          "episodes_sha256": "510ed8c6bae820a134513eaf400a1493c18c921bb2523ce9d1fa511b2cb64a50",
+          "cases": 64,
+          "clean_multi_event_success": 64,
+          "success30": 62,
+          "fully_applied": [
+            64,
+            64,
+            64
+          ]
+        }
+      },
+      "adapt": {
+        "points": [
+          {
+            "step": 0,
+            "weight_sha256": "a08ffeaac050ffae3392a0a02c3a0deb02707043d13908f36b82235705fb5339",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90"
+            },
+            "push960": {
+              "counts": {
+                "success30": 62,
+                "maintained": 62,
+                "recovered": 2,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "50ffe0dbe37ecf30e4e11513ccf0221570c9e3b6e40405df085b984c35aae27d"
+            }
+          },
+          {
+            "step": 20480,
+            "weight_sha256": "1c039065e58d9c95a89bef8d9b8ca2a95a696e4c52f4066f38f4263439d254a6",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90"
+            },
+            "push960": {
+              "counts": {
+                "success30": 62,
+                "maintained": 62,
+                "recovered": 2,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "6a118cd6222878f57049cbabf9ac28e775ea013b7c45fe4f3240b3a0f22932ca"
+            }
+          },
+          {
+            "step": 40960,
+            "weight_sha256": "49933b9edc2b2c06474143d318e6733c68c46be848cc17761639cf43c444bfaf",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90"
+            },
+            "push960": {
+              "counts": {
+                "success30": 61,
+                "maintained": 61,
+                "recovered": 3,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "fe9edeb6bdd9cbba08e1d7491204f6a11907db5d7665956958cf4d2a1b69af9f"
+            }
+          },
+          {
+            "step": 61440,
+            "weight_sha256": "765644b0934b660ef2b7809cab92bc76f9a570f35f040b7673b7e2401577481b",
+            "nominal": {
+              "counts": {
+                "success30": 64
+              },
+              "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90"
+            },
+            "push960": {
+              "counts": {
+                "success30": 61,
+                "maintained": 61,
+                "recovered": 3,
+                "clean_sustained_post_event_success": 64
+              },
+              "episodes_sha256": "956beea0fb90d069f1effdb73ca0eddbc0a7babaf06e28b5cf42479f2e0bc06d"
+            }
+          }
+        ],
+        "transfer": {
+          "episodes_sha256": "ccf9870c10c2bdfe5ab8dd8769f71cc2d9ec35ba2430f25bdb1142ef23e8c278",
+          "cases": 64,
+          "clean_multi_event_success": 64,
+          "success30": 64,
+          "fully_applied": [
+            64,
+            64,
+            64
+          ]
+        }
+      }
+    }
+  },
+  "logical_receipts": {
+    "r1_recovery": "elapsed_seconds=22764.74 peak_rss_kib=1476316 exit=0",
+    "r1_nominal": "elapsed_seconds=3.32 peak_rss_kib=633820 exit=0"
+  },
+  "S06_summary_sha256": "e1cf1098c79a88bdc574e3a81ba4c9616b328b9551c176008c093cb3dfbd1f24",
+  "attachment": {
+    "name": "s19-20261206-s15-first-group-s06-p06.tar.gz",
+    "sha256": "af8a5250100687342989a4e95fca2a460d4128b54408c485b46403ccfa68fbec",
+    "manifest_sha256": "b9d46e2334d2719e4c17d73316710a406da49758e1ac541a98fa4c1352c3b0da"
+  }
+}

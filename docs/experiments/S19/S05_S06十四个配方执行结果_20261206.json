@@ -1,0 +1,513 @@
+{
+  "planned_paired_recipes": 14,
+  "completed_paired_training": 10,
+  "insufficient_paired_demonstrations": 4,
+  "development_only": true,
+  "all_recipe_receipts": {
+    "S05/development_history/T07_pad_residual": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "dd74f12c21055e0a34873ea561d7c7abb42672ab43e46b0e401b94f6b7d7ab97",
+            "5048803747f869003a7ceb580ea6246dfbd29279e13e9276c5915bacbc0b4e31"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            4,
+            4,
+            4
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "0da7ede0fc6cfd530c7d04fc630be2b6a4d3244b5082824467f0f31dd679e3f4",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "8d437f808263b63929f5e3c08bdd61beb6f038a77c93253ce8212405f2eb955a",
+            "18ddd58cb34b6b2d24dfd01386cca1cd887cea793b6464bcbb2e5e23cf09da5d"
+          ]
+        }
+      },
+      "receipt_sha256": "24a49e56add5cf9a55dcbfa21c6bb546ea09ecc81acabfec754224bb2a645b19"
+    },
+    "S05/development_history/T09_pad_guided": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            1,
+            4,
+            4
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "81d661ba07b7ba1142acb4d3b31a6b251b2416155b3c36f6cf6dda92f4dbf83e",
+            "92712618e37f270802f2af2530491d274918125327a3ce30662dbc0250a71772",
+            "c7a7d9f19a28ecd1153da159d7df43a53e4dfe593b5d8afcb6f86f41d153eb07"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "0da7ede0fc6cfd530c7d04fc630be2b6a4d3244b5082824467f0f31dd679e3f4",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "909f4606990c05cbdd4b303159fe866dcfebe7210efff7d5a7961977517a8ef6",
+            "9b7a374a27e532f22a31da49ec8b0d23b1792c087f14ce1c749c225776d0b860",
+            "fd7da82c2e3bcc79266979ebed2961d5450fde4b8ed9fac258818ab142a40905"
+          ]
+        }
+      },
+      "receipt_sha256": "5c8cafae737c5572a09ebf0b1d0ccd5e93ef94f03793c9a8464f65a03ee5e7c5"
+    },
+    "S05/development_history/T10_pad_guided_long": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            1,
+            4,
+            4,
+            4,
+            4
+          ],
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ],
+          "cases": 4,
+          "source_reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "81d661ba07b7ba1142acb4d3b31a6b251b2416155b3c36f6cf6dda92f4dbf83e",
+            "d29ab8088a0c1834c4a3282257ab5dbf520f46d44a8d24fffee56fdced07414e",
+            "b7dea79c399d9efb8e6700510949438166a0421faa567c56646af6daa7fea796",
+            "daca982e2382ed12321103f90aff31ec05d68f7b5b1f5f52dcc53233c04b0ce7",
+            "ec8186bfd9b09cbbc9b9b387886bac4891f80c0d1e74799f9c2554f9d6c1b29b"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ],
+          "cases": 4,
+          "source_reference_sha256": "0da7ede0fc6cfd530c7d04fc630be2b6a4d3244b5082824467f0f31dd679e3f4",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "909f4606990c05cbdd4b303159fe866dcfebe7210efff7d5a7961977517a8ef6",
+            "56cef56fa39aa5b719fb8e2edf7b05346597e2db4336c97dd226c2b485421ed8",
+            "17a9580a2c974f1dc079f0623d64836988ae28b423b53eb55a7bca288bfa70e7",
+            "73eb4be0ffd889cb9571c64b83b8c043267e2a89189bf830c3aebc3408ebee3c",
+            "544822b4dc0c74c058511edc227e7370ca738bb5a6f69cb688cf5d90893aa4c6"
+          ]
+        }
+      },
+      "receipt_sha256": "9a38a7aea0236b1b922679c0bf034b2414b84552d73ad230dbc209812a334787"
+    },
+    "S05/development_history/handoff_reruns/T01_residual_probe": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "bd6d3968a2b4f5f5029972e89577fa42ef7320a3f3c2c37d64e481fa42045de5",
+          "model_sha256": "d27273fa3f0f04fbe14987128628d041b6d8742adc26dd9137d8a9e5d1a09936",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "f0634b802cacf7d3c088c72f22d55e53d5f8297c57697797080c27c5912dd8f4",
+            "fccbb811eeefae6c0b423d72e8c4fbcd5975a23fece770d5d1a5695c57f5a19f"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "3d449005c5e618c4e80f038317f2cf4cfca355771e82f1190d659b654f9ec5db",
+          "model_sha256": "d27273fa3f0f04fbe14987128628d041b6d8742adc26dd9137d8a9e5d1a09936",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "8c65de7cc20716f3b5ba970917f135fca4583956ef23a2ef93e467b17b5afab0",
+            "8b2c9bf29f412d250cfbda0b0bfa57bb86f0fc10dcd565c515fce71e677cd021"
+          ]
+        }
+      },
+      "receipt_sha256": "dff45fe9d760ece78d3f3315c84728a1c48adc9c6a17b9b4c034ec735e77e469"
+    },
+    "S05/development_history/handoff_reruns/T02_residual_std03": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "bd6d3968a2b4f5f5029972e89577fa42ef7320a3f3c2c37d64e481fa42045de5",
+          "model_sha256": "d27273fa3f0f04fbe14987128628d041b6d8742adc26dd9137d8a9e5d1a09936",
+          "weights_sha256": [
+            "2dafaf53a733af805a15f9bba5f07098fbf04f601fb4add8c5112b3e5e6b3e35",
+            "554184fbcd2a0da49cff77885230015a5580f8ffaa2cc186306e0d48d64e67fd",
+            "fe5ed38121c08d601014a849ee45012e4543647b4be7c92640983e537ed1b91a"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "3d449005c5e618c4e80f038317f2cf4cfca355771e82f1190d659b654f9ec5db",
+          "model_sha256": "d27273fa3f0f04fbe14987128628d041b6d8742adc26dd9137d8a9e5d1a09936",
+          "weights_sha256": [
+            "2dafaf53a733af805a15f9bba5f07098fbf04f601fb4add8c5112b3e5e6b3e35",
+            "d870ff93fcd22d7786e2fed51d32e9557140897d4212c03a38810d0195349fa7",
+            "82a9055ab2c74c8c7ddfec61f922fb2abb2c9bfd4b31fba4c2f78dcf1c86c3d9"
+          ]
+        }
+      },
+      "receipt_sha256": "812565195f09644cce41a2c241f62d2b9f6ef77917cdd68a1229bf1219baf4ee"
+    },
+    "S05/development_history/handoff_reruns/T03_source_up_residual": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "d2cce958c5b2ce20c1fb6c9a293b32594003a0f0062e552b395fc92c37a65ede",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "212294ed3ce968f353d1f0a89b0417b7cba28a53d96fc51b8d07de88ae79eeb2",
+            "d8869e40d4d54dcf65165d40d5216390475444f2aae8f21c9663b2b4ce1ca090"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "6d14cd985a841f7d8ec72ca663d75ba157c917c2ad9fa2961c691d33865cc8da",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "63f20bd6cd94a24afcfacc2ee4222c6b7cc2010d2dac34642c73b4dd58d9b87c",
+            "791f7f2cab09cff3ce3b5401beb93c5e15bd1b024a1ebfe4c473b15e7f95a267"
+          ]
+        }
+      },
+      "receipt_sha256": "f82383bc5be10080957467a38a81e5f3dd801c73a4a907546fe41d5752f3b0e6"
+    },
+    "S05/development_history/handoff_reruns/T04_height_feedback": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "d2cce958c5b2ce20c1fb6c9a293b32594003a0f0062e552b395fc92c37a65ede",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "169633adf40dfaa0b40742edad76ac104299caef4af22d59446b1064042d5690",
+            "65c44b18b27112ab5a5db0a8b604ef31821da710915bfbdaff30db58876b3ace"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "6d14cd985a841f7d8ec72ca663d75ba157c917c2ad9fa2961c691d33865cc8da",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "a61cfb9c6912fb2c145a4d66b618692ca69b177573d0a4881b61bf0253506511",
+            "f085bcd865c0d623174e321a90d8b959208d510d574106fd59fdb68204d30bc0"
+          ]
+        }
+      },
+      "receipt_sha256": "fc4ecd146a5abd7264dbc1c6ef781c8c4acb1b9c5ef2adbfed805e26fab14867"
+    },
+    "S06/development_history/T08_residual_implicit": {
+      "status": "completed",
+      "seed": 6101,
+      "arms": {
+        "original": {
+          "counts": [
+            3,
+            1,
+            2
+          ],
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "cases": 4,
+          "source_reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+          "model_sha256": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "60815b1802ad7b569d87bbe54986c80a2966f7f81d6e04953c8c83a55ca3e7da",
+            "f530f4ea95fbab8838f1568b3cec76712932bcc09461bcb5cccc0cd350be2d9c"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            1,
+            0
+          ],
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "cases": 4,
+          "source_reference_sha256": "9f013fc77c1790812d4b28e39a5460041e908a4b11ba36ff8fbe74939997b8f9",
+          "model_sha256": "4d7a1611ef740eb3f13e900de483ca4ccb4b9a4bf6f6752cca24e79e55791ce8",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "bc4e53e004ca4d25c7fdef6790051a544b5d8e148608ccac78cb57af39775fff",
+            "78f2f783f2cb5c83cbe44e50f5c4092d091c81c5b1fcbd02068242191506d980"
+          ]
+        }
+      },
+      "receipt_sha256": "c6ab12c205e4c1e0e01f0e6d5ce3ccf43780cbd4e033871e221c58f02bdb9981"
+    },
+    "S06/development_history/T09_guided_implicit": {
+      "status": "insufficient_paired_demonstrations",
+      "receipt_sha256": "c5d22916458044220e844a0ffa17532067c4723c93268912e14dee8f33db0342"
+    },
+    "S06/development_history/T11_guided_bc20k": {
+      "status": "insufficient_paired_demonstrations",
+      "receipt_sha256": "f305c85f90d0277635a3f0e8fca27ec16c93eeca42beb184bbec273ae44786ac"
+    },
+    "S06/development_history/T12_guided_lr1e5": {
+      "status": "insufficient_paired_demonstrations",
+      "receipt_sha256": "988c789fa6a605153c631a201ce770478f51d6d94467112bde6c18a632a2c541"
+    },
+    "S06/development_history/T13_guided_std01": {
+      "status": "insufficient_paired_demonstrations",
+      "receipt_sha256": "cffed00f69c7c2236ae7d04ab11f3ec03685b3ab2d3aa8fd0f869880e1384dc6"
+    },
+    "S06/development_history/handoff_reruns/T03_residual_solver": {
+      "status": "completed",
+      "seed": 6101,
+      "arms": {
+        "original": {
+          "counts": [
+            2,
+            3,
+            2
+          ],
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "cases": 4,
+          "source_reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+          "model_sha256": "230152aecc75d5bc20ff88e5a93e844761b6a2dcc4534393b70aec0725fe19f4",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "5e5f8adb2545b12cc284e62e22c9e7d1d5cc776aba1e707a71b0f60f67e27d9a",
+            "2864c03e499912000990f7a297978f9f9520ad468b28213544c6bc7a2c6633c6"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "cases": 4,
+          "source_reference_sha256": "9f013fc77c1790812d4b28e39a5460041e908a4b11ba36ff8fbe74939997b8f9",
+          "model_sha256": "230152aecc75d5bc20ff88e5a93e844761b6a2dcc4534393b70aec0725fe19f4",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "16535076b6eda34018a2afed95b6fea564c246177c14173c4019f0ab21f4c93f",
+            "5f212fa28742056e25e69c2da35ea22231bfdaecef9beff0f6aa3355069c2096"
+          ]
+        }
+      },
+      "receipt_sha256": "92a736a409e262ccace59642ef7619e983839d60692e50cc7989b0708c3ca8d8"
+    },
+    "S06/development_history/handoff_reruns/T05_residual_lr3e5": {
+      "status": "completed",
+      "seed": 6101,
+      "arms": {
+        "original": {
+          "counts": [
+            2,
+            3,
+            4
+          ],
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "cases": 4,
+          "source_reference_sha256": "ca5d243ae0995600b608cd797b126d38bd59c7ecad29048afcac57e5d4d96d99",
+          "model_sha256": "230152aecc75d5bc20ff88e5a93e844761b6a2dcc4534393b70aec0725fe19f4",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "e48575b6abd9b73c18db2276e3533b679de456ae4e87327fb9fbc2b5a9a9feef",
+            "f6ebe7b812c523644b854bf8f454c23a31b2416a501cee9b534ac771248efb5a"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "steps": [
+            0,
+            10240,
+            20480
+          ],
+          "cases": 4,
+          "source_reference_sha256": "9f013fc77c1790812d4b28e39a5460041e908a4b11ba36ff8fbe74939997b8f9",
+          "model_sha256": "230152aecc75d5bc20ff88e5a93e844761b6a2dcc4534393b70aec0725fe19f4",
+          "weights_sha256": [
+            "d2ff64ccee0d742410ac3e976541fdf49d0b0d6da4e9247e390a6adb7b01002f",
+            "025ad8d02c68ca8b8117321e7fdca8572373e82f08d5b2b7949fc50fc00ff45d",
+            "3b45b80a7af5eb16207bd6b3d29490755fa0fb80b0b9170a541b564f5d82a66c"
+          ]
+        }
+      },
+      "receipt_sha256": "9375051176f57d73908e89989eea5eb7c00c286bbe69e92ac1937e89135e0913"
+    }
+  },
+  "P06_fit_sha256": "f0eaaa7a10d6a11da3ef9700c511cd9921c0b5e815350b600224110c996f8cb6",
+  "P06_candidates": {
+    "original": 0,
+    "fixed": 4,
+    "nominal": 6,
+    "recovery": 6
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "s17_r01": {
+    "paired_verified": 14,
+    "expected": 14,
+    "incomplete": {},
+    "per_mode": {
+      "original": 14,
+      "recovery": 14
+    },
+    "protocol_sha256": "28209c256ee4ec692dc08ce63adae8e50ea2a3563be51801387686a1cc38f4a8",
+    "progress_sha256": "fd6ba62f393b950b9d74b7a7b1c781cde939034726836ec517ff02f1fa474baa",
+    "original_report_values_all_equal": true,
+    "added_fields_in_progress": {
+      "confirmation_step_sustained_to_end": 24,
+      "first_step_sustained_to_end": 24
+    },
+    "official_process_seconds": 6.59,
+    "reused_complete_jobs": 28
+  },
+  "s09_current_host_training": {
+    "ppo_s9103": {
+      "online_steps": 163840,
+      "ppo_training_walltime_seconds": 461.78063225746155,
+      "run_elapsed_to_last_development_point_seconds": 551.6708840700003,
+      "metrics_sha256": "2211e858d25d16d6826c232b530b563375868d0715db1197d9c07ae0709f5387",
+      "training_audit_sha256": "e70b07c673fc15fb83759f656ff67f15b2fc79b64ba1428251880cb4f083c45d"
+    },
+    "guided_s9103": {
+      "online_steps": 163840,
+      "ppo_training_walltime_seconds": 511.7719757556915,
+      "run_elapsed_to_last_development_point_seconds": 603.1952924479992,
+      "metrics_sha256": "20a94c7e229e25f97e1af0998b25def84854b6539de11b1fa2e1e065c08360aa",
+      "training_audit_sha256": "2f170b3cdb79690a5f480e4d6a5f248d5e9aa9f198b8f3ac93afbb856a1ea368"
+    }
+  },
+  "s19_npz_archive_verified_entries": 17192,
+  "historical_cylinder_s02": {
+    "groups": 388,
+    "episodes": 77600,
+    "original_protocol_sha256": "53284796cbf32e6bc0ee827be4f1dc60e9bc3ac7cb249ea29cadc449de747678",
+    "local_archive_manifest_sha256": "d6d23c7d09ab4d5e18cdeea9bdf301e66956a3e1c4486196189617d598b24a0c",
+    "matched_cpu_panels_existing": 112,
+    "expected_cpu_panels": 694
+  },
+  "historical_pad": {
+    "S07": {
+      "verified_physical_panels": 86,
+      "verified_physical_episodes": 3424,
+      "verified_selected_cpu_runs": 12
+    },
+    "S08": {
+      "verified_physical_panels": 86,
+      "verified_physical_episodes": 3424,
+      "verified_selected_cpu_runs": 12
+    }
+  },
+  "new_training_outcomes_reported": false
+}

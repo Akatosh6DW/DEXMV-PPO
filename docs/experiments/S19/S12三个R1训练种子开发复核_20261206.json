@@ -1,0 +1,266 @@
+{
+  "development_seeds": [
+    251010,
+    251011,
+    251012,
+    251013,
+    251014,
+    251015,
+    251016,
+    251017
+  ],
+  "steps": [
+    0,
+    10240,
+    20480,
+    30720,
+    40960,
+    51200
+  ],
+  "training_seeds": {
+    "25211": {
+      "run_source": "December 4 snapshot",
+      "training_seconds": 3655.96967959404,
+      "training_and_development_seconds": 5399.887473677,
+      "config_sha256": "388a5024f0bc7da86aa30eeacf6d4d9647833435f7dc2059060b027423511b80",
+      "ppo_metrics_sha256": "1c587e1b0fed1c61499178baafc9cc1c57d374f19d63ffcaf19f9eaba5b51579",
+      "points": {
+        "0": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "26351d22df370f7f73ff2216eca1ca0cf1dc04e32ccbc8e8d38ae024ce8225b2",
+          "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+          "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+        },
+        "10240": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "5eb7ae35baa8002570bbcce0c4ce7890471828ab8a4af806800af0e67ee04f62",
+          "episodes_sha256": "3b7db32e3d91d3f4fbbc4849a22244ecc6d5c75562004f6be1f8ad279da01788",
+          "preview_sha256": "c46ae1dea90618591db0d33accda607c37eb1b78cd6eea8fb843d8aacdfd7289"
+        },
+        "20480": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "203262ed348fc7be41d34f1231e1a24b05c4cf8879748da6ba4325f95ed5704c",
+          "episodes_sha256": "f5ea5139ea058dc2719d3804a229cf7732af13963381358819754697afab432c",
+          "preview_sha256": "cc31c1c2de3e874af8efd28d6ee9872bb1eb3c893a30bcd17b8ce74df8e67a8a"
+        },
+        "30720": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "69a8e9323bbbe04aa79908fd2ee81dfd4d019299a264d800dfe533a6c5e76827",
+          "episodes_sha256": "715ba2ab5f6d0046036b694a4306826c391c90078d1d34d6bf01a451439d91e7",
+          "preview_sha256": "9ab01616dc77484d3c8fe659fb8959cf40bcddd7fc8d37d2ceb76d20961a9969"
+        },
+        "40960": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "8eb34ab20f2bff7dd500b95d835cb45a9fd3f544d18ca6a6e8cdd6ab449eec25",
+          "episodes_sha256": "e4d1baa55c7cd13b8b1d0f0985b637e804ab056d86155e83ad4478a684b17b8b",
+          "preview_sha256": "002e577e2bcc9983eaf6cb4d110f6eb0a003297420a85f904eba27a09b8180c2"
+        },
+        "51200": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "c41781a629b556f41ebccb8c5ff47258398e790d29b90abfb2e83d907a05607c",
+          "episodes_sha256": "744c80efd08014a8120a221f7514003e89f19ad00a1ece7b392e76f7de909ace",
+          "preview_sha256": "399d70394ebb84a168db2e7cfa14cb10f0ba1ff7c049fe913dcf2e1df3a12f5f"
+        }
+      }
+    },
+    "25212": {
+      "run_source": "current handoff host",
+      "training_seconds": 2874.2894520759583,
+      "training_and_development_seconds": 4163.334492337999,
+      "config_sha256": "09a09e3acd1845eb42a6c87069f95ed41b02f0a836434dd9104e9359b9ef72a0",
+      "ppo_metrics_sha256": "1061f48391853ac5112be2605b31a5c756ca394990326855075577302ffe0c1e",
+      "points": {
+        "0": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236",
+          "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+          "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+        },
+        "10240": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "563ee00a5a6f064805b8581e123b21197e0d496ca2a2ab62949f982c332a4917",
+          "episodes_sha256": "9805f3303b2be944d3d9bfd1f63cab139fc1ec887f8eb749539383fe77afaacf",
+          "preview_sha256": "443a66eba1cefaf744ec3d816929ed81ace66decc85b596487c15eb7dbc91d88"
+        },
+        "20480": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "b8cac2844a0f0a9e4add14742f23ec632915bb8d979114639b3fb78a3f346fbc",
+          "episodes_sha256": "95ac89c9fab33db52bd137555043d0b4a20119bdc01b5b88a8934c62a71bf535",
+          "preview_sha256": "086e85f63e160b670f47e9ea8cbdb44f3003e32ba5b93166b06f48ad5624e5b8"
+        },
+        "30720": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "740d4115713ea84d249aadaa0909e92b4bacde18e91024a52e38822b918da2ea",
+          "episodes_sha256": "dd68d140c2d720971022562d92284c6858538a4d6d707f372da0fb74c10b672b",
+          "preview_sha256": "fd61cc6f6d7aeafac6b0983df52538488f60756a85b1c464f082ebfe9d1610de"
+        },
+        "40960": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "6c4f909d8e0ab9eb7a51a34a90de0c31d4472c3676fef685344ee32234559b47",
+          "episodes_sha256": "6f02b9bb2b6176f418b4bb2aa1347fc728a1997da45a8a308376aa1b9e859730",
+          "preview_sha256": "c2aad840b854e64217bf865c2ec1f52f8b2c9679f18d7c2892648a206d47eb56"
+        },
+        "51200": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "fc4df8c098fbb2f23183d28a06e0a521592f776ee02330a04d7fdeab0fca4e34",
+          "episodes_sha256": "7e4714cb2b66a9dc823521cf25fef41ed77c59787a31e222a8f743e8fcad8113",
+          "preview_sha256": "2213bf4675966645c5fca6a5083d2600653b67bd032c9d160aef9425e8b82460"
+        }
+      }
+    },
+    "25213": {
+      "run_source": "current handoff host",
+      "training_seconds": 6472.2454307079315,
+      "training_and_development_seconds": 9359.772942134001,
+      "config_sha256": "e95e25260a092b310a3ec17547738c6f5942383bc9054031820c10d2c4659cb7",
+      "ppo_metrics_sha256": "ce032ffc8682841804be6f1808d83c564c2824de965bdf4d7632b5b8cb54c456",
+      "points": {
+        "0": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "5804fe583f79422533c995786c5c6a8af1ad18888f5a41bb5591a0a7c0ba7d2c",
+          "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+          "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+        },
+        "10240": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "d4ab428c236d09d16b347125741aadec532a0deda7735a0e7a6c35e252c60bf0",
+          "episodes_sha256": "c3b727ad2f3570c07c10f0fe85fc1a886a128ec2e2a9bf4ff9999a0cc727d3f4",
+          "preview_sha256": "4c6e591064ba2af225aa9adf1cf0db67018632a3d511f6d3b3b2ea6a9e40180a"
+        },
+        "20480": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "ca7e52dcfc0be4022a19e50be1fddc2ff795a863c01bbbdb3778de3016ecfb72",
+          "episodes_sha256": "3358b377ba9302679f262a090aa1a6beb3c5c83676260de5aacee78423944777",
+          "preview_sha256": "4aaa00043e287d3af39d15a74d90c5d364685ac6aaefae13ae2a452d8e077d4c"
+        },
+        "30720": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "1264f315bb68adbf66f847a3af6b60ba9aa2976484263e00cc5dcec5d5ca6d50",
+          "episodes_sha256": "ea9cd6395b7e61b048c5797ea92edab7550b70746f6fe76a483f14bd8b556190",
+          "preview_sha256": "248959cdf0b4f21f15f86b0fbe2a0355ff11ada6a6b998493e956778a68298fe"
+        },
+        "40960": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "c079b1898261bd4e2a52a6ac4af02f06a03107e28f3aad29bf9c5737f496bc95",
+          "episodes_sha256": "a3e966740010209a7a2b4179ebcc1303ead9822610cc7f4b6438b618946bd128",
+          "preview_sha256": "a5fed8cddaf80e38d0b91952d40a535e44aaba70ded0460f68856bbc2c5e6129"
+        },
+        "51200": {
+          "strict": 6,
+          "physical": 8,
+          "ended_before_lift": 0,
+          "strict_failures": [
+            251013,
+            251015
+          ],
+          "checkpoint_sha256": "79922a553de2003536eb5c2c67641cb824b54c9fcbbd1656be08aff07e7263c8",
+          "episodes_sha256": "4ef86b2632fe8600e0b2bc904f1860eca5c01f6e9d97439843c6cefe070f7984",
+          "preview_sha256": "219a136d4208088737663a58b7d16cf94d319703988f35379551f01809470692"
+        }
+      }
+    }
+  },
+  "scope": "Six fixed development points per training seed, common initial actor observation and reset offset for the first preview, with per-case outcomes. Independent holdout panels are reported separately."
+}

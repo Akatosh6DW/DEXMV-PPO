@@ -1,0 +1,1789 @@
+{
+  "S12": {
+    "scope": "Development only. Six fixed checkpoints and eight common initial seeds per arm. The detailed preview covers only the first development initial state. For guided runs the recorded trainer clock starts after BC.",
+    "grid": [
+      0,
+      10240,
+      20480,
+      30720,
+      40960,
+      51200
+    ],
+    "training_seeds": {
+      "25211": {
+        "arms": {
+          "recovery_R1": {
+            "config_sha256": "388a5024f0bc7da86aa30eeacf6d4d9647833435f7dc2059060b027423511b80",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "78076defe97eda2269c81603ff22c95ef753ee78529285b6c50aebea0ba86a8f",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "26351d22df370f7f73ff2216eca1ca0cf1dc04e32ccbc8e8d38ae024ce8225b2",
+                "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+                "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+              },
+              {
+                "step": 10240,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "5eb7ae35baa8002570bbcce0c4ce7890471828ab8a4af806800af0e67ee04f62",
+                "episodes_sha256": "3b7db32e3d91d3f4fbbc4849a22244ecc6d5c75562004f6be1f8ad279da01788",
+                "preview_sha256": "c46ae1dea90618591db0d33accda607c37eb1b78cd6eea8fb843d8aacdfd7289"
+              },
+              {
+                "step": 20480,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "203262ed348fc7be41d34f1231e1a24b05c4cf8879748da6ba4325f95ed5704c",
+                "episodes_sha256": "f5ea5139ea058dc2719d3804a229cf7732af13963381358819754697afab432c",
+                "preview_sha256": "cc31c1c2de3e874af8efd28d6ee9872bb1eb3c893a30bcd17b8ce74df8e67a8a"
+              },
+              {
+                "step": 30720,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "69a8e9323bbbe04aa79908fd2ee81dfd4d019299a264d800dfe533a6c5e76827",
+                "episodes_sha256": "715ba2ab5f6d0046036b694a4306826c391c90078d1d34d6bf01a451439d91e7",
+                "preview_sha256": "9ab01616dc77484d3c8fe659fb8959cf40bcddd7fc8d37d2ceb76d20961a9969"
+              },
+              {
+                "step": 40960,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "8eb34ab20f2bff7dd500b95d835cb45a9fd3f544d18ca6a6e8cdd6ab449eec25",
+                "episodes_sha256": "e4d1baa55c7cd13b8b1d0f0985b637e804ab056d86155e83ad4478a684b17b8b",
+                "preview_sha256": "002e577e2bcc9983eaf6cb4d110f6eb0a003297420a85f904eba27a09b8180c2"
+              },
+              {
+                "step": 51200,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "c41781a629b556f41ebccb8c5ff47258398e790d29b90abfb2e83d907a05607c",
+                "episodes_sha256": "744c80efd08014a8120a221f7514003e89f19ad00a1ece7b392e76f7de909ace",
+                "preview_sha256": "399d70394ebb84a168db2e7cfa14cb10f0ba1ff7c049fe913dcf2e1df3a12f5f"
+              }
+            ],
+            "convergence": {
+              "first": 0.75,
+              "last": 0.75,
+              "max": 0.75,
+              "best_step": 0,
+              "first_confirmed_step": 0,
+              "first_threshold_step": 0,
+              "sustained_onset_step": 0,
+              "confirmation_step": 10240,
+              "first_step_sustained_to_end": 0,
+              "confirmation_step_sustained_to_end": 10240,
+              "n_checkpoints": 6,
+              "auc": 0.75
+            },
+            "pure_online_seconds": 3655.96967959404,
+            "post_initialization_training_and_development_seconds": 5399.887473677,
+            "supervised_updates": 0,
+            "bc_dataset_sha256": null
+          },
+          "residual": {
+            "config_sha256": "b4be35d3411e438e29c75cc06036ca70cde26a2a39ada08ed46753eaf1fed62d",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "26351d22df370f7f73ff2216eca1ca0cf1dc04e32ccbc8e8d38ae024ce8225b2",
+                "episodes_sha256": "810d3a3622f6b10c73cd2ae2171d810c133e52e045835d4141fcb809731d9227",
+                "preview_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151"
+              },
+              {
+                "step": 10240,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "5e1d8a9e43397e1c3c3bbe7a73bb261967ab0e2026a726561ed021b6eebb2397",
+                "episodes_sha256": "d20b43ec989cfe740ecf8aba9b5b6757046aa620882250a9ee6fb74f5e17994a",
+                "preview_sha256": "f037a9f701a471c467081bdb317c579273c6010efe0403d2f1211a46614bcd49"
+              },
+              {
+                "step": 20480,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "e4a6254da7a42b57779fd716e79e517769e661fe991500dc4dc1a35658715122",
+                "episodes_sha256": "37afa5a2a8b1c0ad737676435f44b15a52232895d27654dcdfd8e9866175dd89",
+                "preview_sha256": "21fcd67ef1f57a80413c717995ddb4714f6978a2e016e1964a54ed3cf11a7fb5"
+              },
+              {
+                "step": 30720,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "2d4d2c042e2d2c351ed520af65988770bace1cb2f5ce6bdfa8cea71e29b4e7af",
+                "episodes_sha256": "7795467c0c46cce64d221d2d61f59469234fb45277bdd1528294cc7bdd5f51ca",
+                "preview_sha256": "236c51dcda8bdf6bf1fb8e1be35b6725e10916087f2772a0ed0d420b68a1b842"
+              },
+              {
+                "step": 40960,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "de6e2ebf30c1bf985ccc480e0dfd179a011d71526a90d543db820a2d09a25390",
+                "episodes_sha256": "872b40e753323641d2e884f90a1b5f1be958982750e2a273a2772c17efb7f6ff",
+                "preview_sha256": "47a79d397ec1d69e64ea67070c40708e8eabc76db58bab6fdff4db4ffa29b693"
+              },
+              {
+                "step": 51200,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "6fd84b57aaae57fb44995bb7cff325be41a8d72c8645bc2d4478d69682ae8819",
+                "episodes_sha256": "06716aeca2a0b90bd5c2b1bdfc8deb2233434f4885fab8fdf673975c353a328f",
+                "preview_sha256": "33b8fce111ff39977e0913c14463a46de69fae1680103bc453187e0d28f57f84"
+              }
+            ],
+            "convergence": {
+              "first": 0.5,
+              "last": 0.5,
+              "max": 0.5,
+              "best_step": 0,
+              "first_confirmed_step": null,
+              "first_threshold_step": null,
+              "sustained_onset_step": null,
+              "confirmation_step": null,
+              "first_step_sustained_to_end": null,
+              "confirmation_step_sustained_to_end": null,
+              "n_checkpoints": 6,
+              "auc": 0.5
+            },
+            "pure_online_seconds": 4475.372550487518,
+            "post_initialization_training_and_development_seconds": 6652.351586371999,
+            "supervised_updates": 0,
+            "bc_dataset_sha256": null
+          },
+          "guided": {
+            "config_sha256": "e1b195ccca16b55bdedde23c9e8c162ffeb9da97252048b68b3da681503af039",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "8a19192aa6db069a4df535a048fe02447352c603d3f2028485f85bd8892ad40e",
+                "episodes_sha256": "56259ce06ebb0ec51ed7944f9e316f94dcf8bb236736601ba229a44b853bdf8b",
+                "preview_sha256": "91a4fee6ae39ba5a2614476345eef88d5522c46f9379bb86a23b34cca162cb7f"
+              },
+              {
+                "step": 10240,
+                "strict": [
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "57325db81c6ac4e91844ecd983b426550aab867f77001e5bd3c7b7ac2259296f",
+                "episodes_sha256": "9049a3004afe96b2b03402111c39bf2d796f04e96623c5c5be9e069e76f9943e",
+                "preview_sha256": "3987e1a79f4e8ca6e9eb2cd064256d75632e93c7150ce4a382412b353e46fcf8"
+              },
+              {
+                "step": 20480,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "7971fedc4d83bab50080ae592c2d28422bf88a6171fb77a9dcc5f1b8f5b09f46",
+                "episodes_sha256": "1d8388e24cd000a4f2e8a68197713403bda188babea154eb49ad3fd1aab6961d",
+                "preview_sha256": "9d55783e98f5ec0adc341488a879275c6ef702bb1d9f6524400390d8c706ea12"
+              },
+              {
+                "step": 30720,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "49034c9cf55a0145b61634a7dc8b9d3c774dd3b7c001ac3a5f451a6110cb08eb",
+                "episodes_sha256": "13f8b569325ea73a4d70389f827f8ff3c7459d89955f50ae095b52deb809f9e1",
+                "preview_sha256": "264e6a2b56194db8e503399c23300a71d889422daa34355d3bf56271b7c34a3b"
+              },
+              {
+                "step": 40960,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "94fe431e3af7e610d8a346837ef61a701b3a17d05bb2cf6b06445462a7c764bf",
+                "episodes_sha256": "734f981e3119f052a115277fe3f87cac93cb26e146a7b7f6b0b344bc7bd7bdd5",
+                "preview_sha256": "8f5c6fc44244222daf72f591685e4e6800153c88be78d04e833781cf92015033"
+              },
+              {
+                "step": 51200,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "1366dbdb8a186094635476495ea28d274fee9ab3716c4fb3b1d2c7d6a0a97e84",
+                "episodes_sha256": "f864ce45135717d34a3eb39df0aba0544bfd61fb7ac3dd04ecd35470377e7871",
+                "preview_sha256": "452b0dcfb4ba6f5261267c1f2bbbad6be4fddbf40d0247efa2b9dd19a952d0cd"
+              }
+            ],
+            "convergence": {
+              "first": 1.0,
+              "last": 1.0,
+              "max": 1.0,
+              "best_step": 0,
+              "first_confirmed_step": 0,
+              "first_threshold_step": 0,
+              "sustained_onset_step": 0,
+              "confirmation_step": 10240,
+              "first_step_sustained_to_end": 0,
+              "confirmation_step_sustained_to_end": 10240,
+              "n_checkpoints": 6,
+              "auc": 0.975
+            },
+            "pure_online_seconds": 4447.54749417305,
+            "post_initialization_training_and_development_seconds": 6287.851829911997,
+            "supervised_updates": 10000,
+            "bc_dataset_sha256": "aadabca9c475e7eff987e59b546a445b4d1b5076ddcc69274ffb7a44b8beb59a"
+          },
+          "ppo": {
+            "config_sha256": "98663e9579cff367fc7c7cc0ecd8c04a88b256cb6a2be8ae0ba26b1f0be5968a",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "ce4c5937b430cdf136e76f9744dd8adae27a1c5519a4fcb9c9e2cb5e87dd364e",
+                "episodes_sha256": "81df834e58f0e5d22e285befd3b3e141c4819c0002824967d85a33b796e3c14b",
+                "preview_sha256": "eb3208d3dbfe39dea8c96861e172bb22d4d71215ebdd101e8b7294aafc7ea173"
+              },
+              {
+                "step": 10240,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "38456997b7dc69e743e770dfdc380fdea01f7eecd076bd50e7b37e6c199cb542",
+                "episodes_sha256": "e7ff36257d5378b5517778a3a394810b3d1a3a77a712ddd2ba10bc85ad31255a",
+                "preview_sha256": "381cffa5bc86138b5c18cd522512306657e0b1f37eed9c875c6d49136944dce3"
+              },
+              {
+                "step": 20480,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "9a6bdbe5539ad884d0fd2190302e0ae960f1077d615a9cb3ca43a8cd564ce130",
+                "episodes_sha256": "50c112269447f97aa7899c6368042f3225eef5aad7dd2a7dfd56afd83e584f7e",
+                "preview_sha256": "d152d7ddbec9f5407b4f23f360f81399cbac15bbf709ebb1ddfbb3f5561b760a"
+              },
+              {
+                "step": 30720,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "eed6503d50c647b0206e0e4a61b3177eafa7fb079ad5f4c2eec4920c2408cb02",
+                "episodes_sha256": "a2ce4d302ed3b8b9bb9b5256f99d294e7fc014335e32fce46cd39c96043ccb07",
+                "preview_sha256": "5490f45deb47ea234e2d10cc09056473d6f5b6139f8297f34eba2a00be92500e"
+              },
+              {
+                "step": 40960,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "5020bf9b16ca096203936a8d297d8b5cd957f9218f050b624ebfe45485b7685b",
+                "episodes_sha256": "d8db84ff0dad7796551adb50d1d2e9820e07b79f516f77f73becca03c2130d05",
+                "preview_sha256": "c67257a0810b6050af5dcb0a6f9dd1a66abeb99182768d5ba20ce05e2f621454"
+              },
+              {
+                "step": 51200,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "e884ba3aa2f4549786c8d2498de724eeb9ee3a7a99d3159009cf5b8c01008bd5",
+                "episodes_sha256": "1a757fa0e2bba30b1a98814a34d91a0a424e38828ba680b04b153e289d8944a4",
+                "preview_sha256": "327df82058f9035098e98e8765afd2dc3dc8082560040b6a416dc748b6a3b2b4"
+              }
+            ],
+            "convergence": {
+              "first": 0.0,
+              "last": 0.0,
+              "max": 0.0,
+              "best_step": 0,
+              "first_confirmed_step": null,
+              "first_threshold_step": null,
+              "sustained_onset_step": null,
+              "confirmation_step": null,
+              "first_step_sustained_to_end": null,
+              "confirmation_step_sustained_to_end": null,
+              "n_checkpoints": 6,
+              "auc": 0.0
+            },
+            "pure_online_seconds": 2568.0306124687195,
+            "post_initialization_training_and_development_seconds": 2872.2167024010014,
+            "supervised_updates": 0,
+            "bc_dataset_sha256": null
+          }
+        },
+        "strict_R1_minus_each_control": {
+          "0": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "10240": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [
+                251010
+              ],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "20480": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "30720": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "40960": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "51200": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          }
+        }
+      },
+      "25212": {
+        "arms": {
+          "recovery_R1": {
+            "config_sha256": "09a09e3acd1845eb42a6c87069f95ed41b02f0a836434dd9104e9359b9ef72a0",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "78076defe97eda2269c81603ff22c95ef753ee78529285b6c50aebea0ba86a8f",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236",
+                "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+                "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+              },
+              {
+                "step": 10240,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "563ee00a5a6f064805b8581e123b21197e0d496ca2a2ab62949f982c332a4917",
+                "episodes_sha256": "9805f3303b2be944d3d9bfd1f63cab139fc1ec887f8eb749539383fe77afaacf",
+                "preview_sha256": "443a66eba1cefaf744ec3d816929ed81ace66decc85b596487c15eb7dbc91d88"
+              },
+              {
+                "step": 20480,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "b8cac2844a0f0a9e4add14742f23ec632915bb8d979114639b3fb78a3f346fbc",
+                "episodes_sha256": "95ac89c9fab33db52bd137555043d0b4a20119bdc01b5b88a8934c62a71bf535",
+                "preview_sha256": "086e85f63e160b670f47e9ea8cbdb44f3003e32ba5b93166b06f48ad5624e5b8"
+              },
+              {
+                "step": 30720,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "740d4115713ea84d249aadaa0909e92b4bacde18e91024a52e38822b918da2ea",
+                "episodes_sha256": "dd68d140c2d720971022562d92284c6858538a4d6d707f372da0fb74c10b672b",
+                "preview_sha256": "fd61cc6f6d7aeafac6b0983df52538488f60756a85b1c464f082ebfe9d1610de"
+              },
+              {
+                "step": 40960,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "6c4f909d8e0ab9eb7a51a34a90de0c31d4472c3676fef685344ee32234559b47",
+                "episodes_sha256": "6f02b9bb2b6176f418b4bb2aa1347fc728a1997da45a8a308376aa1b9e859730",
+                "preview_sha256": "c2aad840b854e64217bf865c2ec1f52f8b2c9679f18d7c2892648a206d47eb56"
+              },
+              {
+                "step": 51200,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "fc4df8c098fbb2f23183d28a06e0a521592f776ee02330a04d7fdeab0fca4e34",
+                "episodes_sha256": "7e4714cb2b66a9dc823521cf25fef41ed77c59787a31e222a8f743e8fcad8113",
+                "preview_sha256": "2213bf4675966645c5fca6a5083d2600653b67bd032c9d160aef9425e8b82460"
+              }
+            ],
+            "convergence": {
+              "first": 0.75,
+              "last": 0.75,
+              "max": 0.75,
+              "best_step": 0,
+              "first_confirmed_step": 0,
+              "first_threshold_step": 0,
+              "sustained_onset_step": 0,
+              "confirmation_step": 10240,
+              "first_step_sustained_to_end": 0,
+              "confirmation_step_sustained_to_end": 10240,
+              "n_checkpoints": 6,
+              "auc": 0.75
+            },
+            "pure_online_seconds": 2874.2894520759583,
+            "post_initialization_training_and_development_seconds": 4163.334492337999,
+            "supervised_updates": 0,
+            "bc_dataset_sha256": null
+          },
+          "residual": {
+            "config_sha256": "773804ce619d366a82b176ccdd413f981a05c2520b1c49ce48006d784d05651f",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "416925342b3a53315d512ac375be8642fe195db94e09fd2a24ad1c536431d236",
+                "episodes_sha256": "810d3a3622f6b10c73cd2ae2171d810c133e52e045835d4141fcb809731d9227",
+                "preview_sha256": "0673c0848a131d1ac55a2bc98d6bd1dd2944e7a03c9e16ab3b9ddb43219f6151"
+              },
+              {
+                "step": 10240,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "cabeb4cb38f2d99e5ae7ada881a8adb0d7d9a37d6b48619a785f3c1b572e6576",
+                "episodes_sha256": "b0d6ca7b7afd8f3a17f0a4466588a38ecae999448428a7aa524e0dbb1751fa27",
+                "preview_sha256": "d760e15c775115da7e1041b57a746174193230e62d9da961b95bb81f8ee488db"
+              },
+              {
+                "step": 20480,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "a92bef5dc5b29f3edd5570cf83ddbfba6079ab5b48d8b1a8d33e9127e2eddd2c",
+                "episodes_sha256": "05c0ef046e989552d41a08fbbee764f75e04f2832bea959ca0f097f8146f98ae",
+                "preview_sha256": "f4e725eba8c82dc8e395eb46c7a772e7c44dc5aad62d55ff5ebcf89de1771310"
+              },
+              {
+                "step": 30720,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "548cdb0ce86a32f21bbd0f7e5386326950108328f9734c2fd26b6cd4a486ffaf",
+                "episodes_sha256": "d80ff1c24a3ea050f7958b56560cbb8e464af6b7fa43834e34da0ee9a61cc60f",
+                "preview_sha256": "cdc5ccb1a076c6de5c446325b025fb49cc97b677a47d9e9ccb612377c5f10040"
+              },
+              {
+                "step": 40960,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "eab9a42246f838a4fbdcc250437347bfe7d41fc32b2bff9e8498a1a72b0ca028",
+                "episodes_sha256": "ada59143768964e36be23b5efcb7e2577fec1f02a60b486cefad06539dd4625a",
+                "preview_sha256": "4bc5f5788854c0c8f9b49da448614db0e7e82fed0df29bc00bfe4f87430df3ec"
+              },
+              {
+                "step": 51200,
+                "strict": [
+                  251011,
+                  251014,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "bf930c2d445ea1e83cecf095a9899769a2994e0048bd492093296db87c9779b3",
+                "episodes_sha256": "0213076bcdda6ade9877fa636c4979da352d6896a449563e0642ae41e25c3ab4",
+                "preview_sha256": "7b22c994a4020a53d7445802b6121a4f128e7d082db181a351d4b22777fecff4"
+              }
+            ],
+            "convergence": {
+              "first": 0.5,
+              "last": 0.5,
+              "max": 0.5,
+              "best_step": 0,
+              "first_confirmed_step": null,
+              "first_threshold_step": null,
+              "sustained_onset_step": null,
+              "confirmation_step": null,
+              "first_step_sustained_to_end": null,
+              "confirmation_step_sustained_to_end": null,
+              "n_checkpoints": 6,
+              "auc": 0.5
+            },
+            "pure_online_seconds": 2980.689924478531,
+            "post_initialization_training_and_development_seconds": 4227.368505670998,
+            "supervised_updates": 0,
+            "bc_dataset_sha256": null
+          },
+          "guided": {
+            "config_sha256": "5c8353654008d14a95ad00c9e9515991125574cb56b9b05ae6267469344db247",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "e686f299a605b0a94ae7dce2ee32b74ae6995cee073ac72c917963e36880c003",
+                "episodes_sha256": "370984ca35d04ace78ddfdc666fda3c09cf9fe32738d415dc6cba7344045058e",
+                "preview_sha256": "917e38244e52a05493714f302d9730e6fde85220023f705acf43000d9a73abef"
+              },
+              {
+                "step": 10240,
+                "strict": [
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 1,
+                "checkpoint_sha256": "1ea6e669206a8157f86d98b7a721c9a25dd198342d9c3b2b0da5610b2e5c94ec",
+                "episodes_sha256": "79b1b9ab90988e454782f5c543ce2e42d667812f0571477607ad86047c1224cd",
+                "preview_sha256": "3b0529c806cd01eec8fd6eefadb3ed512054220f3cd00534c2c88927a6ce2080"
+              },
+              {
+                "step": 20480,
+                "strict": [
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "c6bf61bb70a693e0f383327ffb780800f14550a25c0036bb19745d23b398e65a",
+                "episodes_sha256": "ec1957d8ffec322307116a49974040472e17327498a7f20465211424c36a14ab",
+                "preview_sha256": "181d2319a426070850963db87916186fa8bd59635eee68f1bccf24377742dbc0"
+              },
+              {
+                "step": 30720,
+                "strict": [
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "ff7f819a28d4d2eee5d00b310a453c5fc12c2b69080e5f12ec20f65eca024d85",
+                "episodes_sha256": "f49b710828b279946ab7bfd31ed4a8d9a3d70bad282ea127b2ef66efcd589775",
+                "preview_sha256": "65aaf4d2b137b85f4239a358b23869a8e1ea94b3cea3a35d9cda9b60488e759c"
+              },
+              {
+                "step": 40960,
+                "strict": [
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016
+                ],
+                "physical": [
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "d8e20b4bfdc4125d22d94b7b6b2ec183dcc837309ef43f410316afd5ef22e4ac",
+                "episodes_sha256": "76ceb35e8856d4c87f46bd4212d459e05e282ca05fb3fe605274d11d806f49aa",
+                "preview_sha256": "09b061987c129716e353c4671e3c4eb05a35b6b11e2a314a22c394d4ecba6723"
+              },
+              {
+                "step": 51200,
+                "strict": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251017
+                ],
+                "physical": [
+                  251010,
+                  251011,
+                  251012,
+                  251013,
+                  251014,
+                  251015,
+                  251016,
+                  251017
+                ],
+                "early_termination_before_lift": 0,
+                "checkpoint_sha256": "fde59bcffd73ae32853b801af7db91fa153ca2ef5ad9b87b23c5a0c42813bf40",
+                "episodes_sha256": "7eda0d2d7a4ab522ff5eb13923c718f4c1045b7bdd6f2af786322b4d069f5e39",
+                "preview_sha256": "defabf57819d9e110e650dc4b35d9a93e36458ee5a60c2d2d3c05c1b97b84a76"
+              }
+            ],
+            "convergence": {
+              "first": 1.0,
+              "last": 0.875,
+              "max": 1.0,
+              "best_step": 0,
+              "first_confirmed_step": 0,
+              "first_threshold_step": 0,
+              "sustained_onset_step": 0,
+              "confirmation_step": 10240,
+              "first_step_sustained_to_end": null,
+              "confirmation_step_sustained_to_end": null,
+              "n_checkpoints": 6,
+              "auc": 0.8375
+            },
+            "pure_online_seconds": 3567.1394770145416,
+            "post_initialization_training_and_development_seconds": 4844.876156066002,
+            "supervised_updates": 10000,
+            "bc_dataset_sha256": "aadabca9c475e7eff987e59b546a445b4d1b5076ddcc69274ffb7a44b8beb59a"
+          },
+          "ppo": {
+            "config_sha256": "9f7394767f12d8cade7f5dde570275b893e962b169034c188464d4b49cf4c196",
+            "model_sha256": "4b474cd43e3181c70ee30cf514c9c712f6d90053174c11a05ab4280c7318d2a5",
+            "reference_sha256": "0ff89e8be0c9ef4a0299bf13b5cc397e39cce6877b1b59beadde6a61b48a8468",
+            "development_initial_states": [
+              251010,
+              251011,
+              251012,
+              251013,
+              251014,
+              251015,
+              251016,
+              251017
+            ],
+            "checkpoints": [
+              {
+                "step": 0,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "f0104aa773e07528f4b2f6b88d3c774a035aedadfc0abb567dfa99983c966788",
+                "episodes_sha256": "81df834e58f0e5d22e285befd3b3e141c4819c0002824967d85a33b796e3c14b",
+                "preview_sha256": "eb3208d3dbfe39dea8c96861e172bb22d4d71215ebdd101e8b7294aafc7ea173"
+              },
+              {
+                "step": 10240,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "47f63059150e7314722d2972e6f3b82f468dc9d34bffb7b2cdd5d479db3c3376",
+                "episodes_sha256": "61e86468b5d76043113221857592efcc592b7083472f1f96d0db83ba7f6ff2a3",
+                "preview_sha256": "177f01edb04c2bdae1cf8aee95f7b3d904f15674ad95289614b1b35233d3632e"
+              },
+              {
+                "step": 20480,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "74847c1371467d5643d6916768cafb6c61775ea0bc8208670965f9a3562da1cd",
+                "episodes_sha256": "7209da470372be556e86be08f2499690543e4f2c71a3e833e11afb65aed62d24",
+                "preview_sha256": "eab1f31476a450fc6febd9bb902f7dc6c45fbce05c9da203c390789c7a6257e0"
+              },
+              {
+                "step": 30720,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "c33ca2f68f74cc02025642b07cfecc001508816b96d6ee09e02291387bc5166e",
+                "episodes_sha256": "512d33894281c425ad16384ef09edbca0d4a73b5eba5196cd42cdf9711dcad99",
+                "preview_sha256": "bf2b7be9787e50aa81a7cbce96a8a36f6f5e2014958f2cce24e7d6b923d7dfa9"
+              },
+              {
+                "step": 40960,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "ded3cb8c61a64cb9fd006a781ae5f19d952d717b1ec2d9e9dbea984793f42d5c",
+                "episodes_sha256": "9cb68f301474dbe2d2bfa129cee4272cb4fb29805df7c760f37e8bc7b6542c23",
+                "preview_sha256": "b957cb4aabba734e7c12529e90c6e7cad6283e33282fafc2598f9fec3e6ea76a"
+              },
+              {
+                "step": 51200,
+                "strict": [],
+                "physical": [],
+                "early_termination_before_lift": 8,
+                "checkpoint_sha256": "8b60df34bd4f855e5b93f93511dbae15178a2213002ced3290f58a0dd71a6f5a",
+                "episodes_sha256": "8ca2db4a960a6b408bca4bd4f8ec6e50383720fde87c6ef4fdaee3514e5a871d",
+                "preview_sha256": "9c2f4e8808fdf39d7b1f6770bc7d7f02daea64da7c8094dcbec46b194d30270d"
+              }
+            ],
+            "convergence": {
+              "first": 0.0,
+              "last": 0.0,
+              "max": 0.0,
+              "best_step": 0,
+              "first_confirmed_step": null,
+              "first_threshold_step": null,
+              "sustained_onset_step": null,
+              "confirmation_step": null,
+              "first_step_sustained_to_end": null,
+              "confirmation_step_sustained_to_end": null,
+              "n_checkpoints": 6,
+              "auc": 0.0
+            },
+            "pure_online_seconds": 1767.3138620853424,
+            "post_initialization_training_and_development_seconds": 1958.790841093003,
+            "supervised_updates": 0,
+            "bc_dataset_sha256": null
+          }
+        },
+        "strict_R1_minus_each_control": {
+          "0": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "10240": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [
+                251010
+              ],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "20480": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [
+                251010
+              ],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "30720": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [
+                251010
+              ],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "40960": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [
+                251010,
+                251011,
+                251017
+              ],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          },
+          "51200": {
+            "residual": {
+              "gained": [
+                251010,
+                251012
+              ],
+              "lost": []
+            },
+            "guided": {
+              "gained": [
+                251016
+              ],
+              "lost": [
+                251013,
+                251015
+              ]
+            },
+            "ppo": {
+              "gained": [
+                251010,
+                251011,
+                251012,
+                251014,
+                251016,
+                251017
+              ],
+              "lost": []
+            }
+          }
+        }
+      }
+    }
+  },
+  "S05": {
+    "total_reference_cases": 17,
+    "paired_settings": 14,
+    "paired_seed_condition_entries": 84,
+    "new_settings": {
+      "P13_free_wrist": {
+        "n": 4,
+        "seeds": [
+          5001,
+          5002,
+          5003,
+          5004
+        ],
+        "duration_sec": 8.0,
+        "metric": "best_hold_sec",
+        "original_sec": 0.0,
+        "recovery_sec": 5.050000000000001,
+        "fit_sha256": "e90308f0b3fb7050deede8c9fc65a0a57542e102e0db1df8fd5301ba14af5332",
+        "comparison_sha256": "4e61c73652df94762669d2124d36b57aae5073aa07d9abb248c89dfb643001d7",
+        "nominal_and_recovery": {
+          "nominal": {
+            "candidate": 6,
+            "ref_sha256": "6c6bce73eeadac07a8dcf972459876b239dd5b91b9405e7aa0c2fbbaccf2420f"
+          },
+          "recovery": {
+            "candidate": 6,
+            "ref_sha256": "6c6bce73eeadac07a8dcf972459876b239dd5b91b9405e7aa0c2fbbaccf2420f"
+          }
+        }
+      },
+      "P14_free_wrist_workspace": {
+        "n": 4,
+        "seeds": [
+          5001,
+          5002,
+          5003,
+          5004
+        ],
+        "duration_sec": 8.0,
+        "metric": "best_hold_sec",
+        "original_sec": 5.050000000000001,
+        "recovery_sec": 5.050000000000001,
+        "fit_sha256": "da2604b6d472fd945332d7a3340b208979719bce9eb9b8843697b21baa4ebdfe",
+        "comparison_sha256": "80a04c84d8c7b01ac341ec89c36bcf946afb8af928fdd70757a842ec40a9ef42",
+        "nominal_and_recovery": {
+          "nominal": {
+            "candidate": 6,
+            "ref_sha256": "feb97479fa46f264727333c64da7278b15b29f749e155b19359cde63f44e5534"
+          },
+          "recovery": {
+            "candidate": 6,
+            "ref_sha256": "feb97479fa46f264727333c64da7278b15b29f749e155b19359cde63f44e5534"
+          }
+        }
+      },
+      "P15_original_mount_baseline": {
+        "n": 8,
+        "seeds": [
+          5020,
+          5021,
+          5022,
+          5023,
+          5024,
+          5025,
+          5026,
+          5027
+        ],
+        "duration_sec": 40,
+        "metric": "pad_hold_sec",
+        "original_sec": 0.30000000000000004,
+        "recovery_sec": 0.0,
+        "fit_sha256": "1cdb90ad245cba73a64301f92c0db90d61f8b0174d7ce17c0d4a32084e99c705",
+        "comparison_sha256": "4d4fb459428f3d04f48f3581c3bf8d2915d9589c5bdc7c69501ab25c15e9a44b",
+        "nominal_and_recovery": {
+          "nominal": {
+            "candidate": 6,
+            "ref_sha256": "69bfde972f4cb4a652c05f6379d89df9aac17ef02b9495305f2f256a7fe8e6dc"
+          },
+          "recovery": {
+            "candidate": 6,
+            "ref_sha256": "69bfde972f4cb4a652c05f6379d89df9aac17ef02b9495305f2f256a7fe8e6dc"
+          }
+        }
+      },
+      "P16_nonpad_clearance": {
+        "n": 4,
+        "seeds": [
+          5001,
+          5002,
+          5003,
+          5004
+        ],
+        "duration_sec": 8.0,
+        "metric": "best_hold_sec",
+        "original_sec": 0.0,
+        "recovery_sec": 5.050000000000001,
+        "fit_sha256": "72bc250727a0358062514d3756eca8f5d7e6821862be91f8048e24cce9f8ac32",
+        "comparison_sha256": "7e84e8e2936ada135ab3781da9b0f2477dde98dc855f8ec0f7a01710e725cbba",
+        "nominal_and_recovery": {
+          "nominal": {
+            "candidate": 6,
+            "ref_sha256": "94fb03acf3f48387cc8deac943bb1c5369060fe68c4c2f0564a7c3064e97cc85"
+          },
+          "recovery": {
+            "candidate": 6,
+            "ref_sha256": "94fb03acf3f48387cc8deac943bb1c5369060fe68c4c2f0564a7c3064e97cc85"
+          }
+        }
+      },
+      "P17_original_mount_refinement": {
+        "n": 8,
+        "seeds": [
+          5020,
+          5021,
+          5022,
+          5023,
+          5024,
+          5025,
+          5026,
+          5027
+        ],
+        "duration_sec": 40,
+        "metric": "pad_hold_sec",
+        "original_sec": 18.675,
+        "recovery_sec": 19.2875,
+        "fit_sha256": "22090fc286fd73ad36f77d33e3dffad6cd1f12e0d055eb8b97e0366e257dc138",
+        "comparison_sha256": "d6927481dccded3e53199e962bf6fb192157f23507075ba752f06e7ba1c75842",
+        "nominal_and_recovery": {
+          "nominal": {
+            "candidate": 6,
+            "ref_sha256": "d96e94d913749b854ced4a7e9069585973c1f9a4f9fc868751cff0bb214b98d5"
+          },
+          "recovery": {
+            "candidate": 1,
+            "ref_sha256": "8d6695fd3f664fd7e1edcb6697c05bc9ea1392c665dffb48ee3f6ac9ca9af3dd"
+          }
+        }
+      }
+    },
+    "historical_scope": "Paired development replays, using the scorer and episode horizon of each historical setting. No policy training during these reference comparisons."
+  },
+  "attachment": {
+    "name": "s19-20261206-s12-four-arm-pair-s05-five-reference-replays.tar.gz",
+    "sha256": "788446398af0e35aa87982c0f811796408bc5c79147dc0da0576fe3382347d29",
+    "manifest_sha256": "84a498ff13d5b2f61dde366cabd8ba73c13aa0efc8a54910896585af84fc4cbc"
+  }
+}

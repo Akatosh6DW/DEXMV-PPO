@@ -1,0 +1,155 @@
+{
+  "early_cases": {
+    "P01_probe": {
+      "splits": {
+        "train": {
+          "labels": 72,
+          "labels_with_numerical_events": 17,
+          "individually_verified_event_states": 119,
+          "labels_sha256": "61916160f4ce54543107993844c065faefa8782aa3583c12cbfd9a4e53cf6621",
+          "complete_sha256": "352c7e6f36f0cbd46421ab9b32d0841686c63fc6f744318c273a541f0175cc37"
+        },
+        "valid": {
+          "labels": 72,
+          "labels_with_numerical_events": 18,
+          "individually_verified_event_states": 126,
+          "labels_sha256": "6d0c18c26678b2f85fd991e72c7e876db55bd8a98e19fca91c8f7c3f77a82bdc",
+          "complete_sha256": "0ad1ec16f5e16c11e2aa06f8cd8cc324368d515426c55d32c61e73008af27085"
+        }
+      },
+      "canonical": {
+        "paired_seeds": 4,
+        "paired_controls": 0,
+        "comparison_sha256": "6546db56f8c1f16add628fc815c88f93e008de6bcf11fbc5bff8a00e38a980c9",
+        "hold_metric": "hold_sec",
+        "mean_hold_seconds": [
+          0.0,
+          0.0
+        ],
+        "archived_hold_replay_max_delta_sec": 0.0,
+        "strict_successes": [
+          0,
+          0
+        ]
+      },
+      "fit_sha256": "10f43215224d47d0c7b63e0835e6e806053995afd0793a9b31c0dc879658b5b3",
+      "mapped_sha256": "ca80bf4c1f939b3a78dadb78f1a42f543966706d1a7738fdecaacdb598634914"
+    },
+    "P02_probe": {
+      "splits": {
+        "train": {
+          "labels": 72,
+          "labels_with_numerical_events": 18,
+          "individually_verified_event_states": 98,
+          "labels_sha256": "eb33c77a006238e9534ed78b65d9e6dc43cd23b75ba0f499a61bee30cfd1778a",
+          "complete_sha256": "4663526ee800f943aa4c04729c906c8c93f839a1d7417f04234083082432b4df"
+        },
+        "valid": {
+          "labels": 72,
+          "labels_with_numerical_events": 14,
+          "individually_verified_event_states": 81,
+          "labels_sha256": "44f3796df5d4db40e392ced7bc1e0c815a83ea7939ead186455b61fd0c3752e0",
+          "complete_sha256": "5636932cc0050451a18d3cc1b8c93fe01069fcae3408570a99fe8b96b4f47e8c"
+        }
+      },
+      "canonical": {
+        "paired_seeds": 4,
+        "paired_controls": 0,
+        "comparison_sha256": "f64a82e0add07884714f92566895f40070fb99c48c6a774b8c71e5cd111026f5",
+        "hold_metric": "hold_sec",
+        "mean_hold_seconds": [
+          0.0,
+          0.05
+        ],
+        "archived_hold_replay_max_delta_sec": 0.0,
+        "strict_successes": [
+          0,
+          0
+        ]
+      },
+      "fit_sha256": "af89215d5d15b97327d9efaaae74d69eadb7eed20a58f42566a5838e5381a1df",
+      "mapped_sha256": "c1c9464c06b167d01b4654060a4923f7947775879b9587f07c58bba1b0e88f28"
+    },
+    "P04_probe": {
+      "splits": {
+        "train": {
+          "labels": 72,
+          "labels_with_numerical_events": 12,
+          "individually_verified_event_states": 64,
+          "labels_sha256": "86cc079007874c81a84bc1cd9cb442e85942416b25e51dda7b0c9d7fcbd48db8",
+          "complete_sha256": "48f56b621cc65636909cae90c0705579170261c2a1fb674909d8d25d4c414604"
+        },
+        "valid": {
+          "labels": 72,
+          "labels_with_numerical_events": 12,
+          "individually_verified_event_states": 54,
+          "labels_sha256": "d62dcedfdbdf5294bc437f42a68b91acfa1bc8a6897f85a089ae0da45dcbf922",
+          "complete_sha256": "0e332d3d29e05de2b0fad7f12af997635b7fc2bf2500fab0d3b77436b048ff8a"
+        }
+      },
+      "canonical": {
+        "paired_seeds": 4,
+        "paired_controls": 0,
+        "comparison_sha256": "e867a58a1a3794efb0657e407a27986d1cf94477a1e95cf9cae6a37682cb3628",
+        "hold_metric": "hold_sec",
+        "mean_hold_seconds": [
+          0.0,
+          0.0
+        ],
+        "archived_hold_replay_max_delta_sec": 0.0,
+        "strict_successes": [
+          0,
+          0
+        ]
+      },
+      "fit_sha256": "5a400b7f1065b54c956cbdd78b5aea5ea257193018f67435dc3154d3ae587e02",
+      "mapped_sha256": "195c46465a242bc96023c239de75005d2bf1a4112b75f3181fc5c9fa8234ebd1"
+    }
+  },
+  "physical_rollouts": 24,
+  "shared_model_guard_test": {
+    "engineering_branch_test": {
+      "physical_model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+      "registered_collector_sha256": "7953a4f6393de5d261631a3a3a9ae1bb2f639c7721a4c2f2c574f67e4b5fcebc",
+      "guard_source_sha256": "3ee78e2716a48e1d77dab56969202601f69db43fa036097c9e85cf14e8b6f26a",
+      "shape": "2 reset slots x 2 correction branches x 2 solver callbacks",
+      "healthy_branches_equal": 3,
+      "source_fields_equal": 13,
+      "synthetic_warning_record_once": true,
+      "failure_batch_index": [
+        1,
+        0
+      ],
+      "jax_version": "0.9.0.1"
+    },
+    "cases": {
+      "P01_probe": {
+        "mapping_key": "4092bdad65e1149d57b6bcb8ce88fd62f3aed4e79af6f9749d5f5b00fa502f30",
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "1c5b8d457eff450b9e6bf1f8ab8f0842479e85a664e463e7c3043f97f316a397",
+        "unguarded_warning_simulation_seconds": 10.995,
+        "unguarded_warning_dof": 20
+      },
+      "P02_probe": {
+        "mapping_key": "eb37f109ad2ae38e1641c9b464942ce7579f15b479ac576fb78824b0cb396b07",
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "ba7deb4bd9b01a9e77da065c75501c17d239b0ebe417df6810dba72a94b8ba77",
+        "unguarded_warning_simulation_seconds": 10.905,
+        "unguarded_warning_dof": 22
+      },
+      "P04_probe": {
+        "mapping_key": "96b2a2b3de0e1bdb38e125805d1cada639e7925a60a2567f3075c9ae6017d936",
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "653092466e5eb46bfd63dc03215f924bf3648126737d288afd46920b7ece6880",
+        "unguarded_warning_simulation_seconds": 11.985,
+        "unguarded_warning_dof": 20
+      }
+    },
+    "prior_runs": "Original collectors aborted on native QACC warnings. Reruns preserve each invalid branch with its last valid input, and do not attribute a successful correction to an invalid branch."
+  },
+  "attachment": {
+    "name": "s19-20261206-s06-three-early-reference-physical-replays.tar.gz",
+    "sha256": "250232808f7a6b0225580b13798fff696079e11c5b58d6ba401bec6ad460b6f3",
+    "manifest_sha256": "7da8789b65d4063cda1bafa5b66c54243523825a54e13c9612affd02005e5b4a"
+  }
+}

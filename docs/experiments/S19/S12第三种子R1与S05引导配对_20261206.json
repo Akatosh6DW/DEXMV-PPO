@@ -1,0 +1,330 @@
+{
+  "S12_training_seed": 25213,
+  "S12_R1_development": {
+    "complete": true,
+    "config_sha256": "e95e25260a092b310a3ec17547738c6f5942383bc9054031820c10d2c4659cb7",
+    "development_seeds": [
+      251010,
+      251011,
+      251012,
+      251013,
+      251014,
+      251015,
+      251016,
+      251017
+    ],
+    "checkpoints": {
+      "0": {
+        "strict": 6,
+        "physical": 8,
+        "ended_before_lift": 0,
+        "strict_failures": [
+          251013,
+          251015
+        ],
+        "checkpoint_sha256": "5804fe583f79422533c995786c5c6a8af1ad18888f5a41bb5591a0a7c0ba7d2c",
+        "episodes_sha256": "2a74f79dd35d0863b876392aac6c45f59fb0b6cd61b180f9405628ef3be5fbb6",
+        "preview_sha256": "cf6d7c61c9e9b7b7b415e33dbe2e5db3ea4bfeaad6478cc6c1a2a4e9b1f2b6a1"
+      },
+      "10240": {
+        "strict": 6,
+        "physical": 8,
+        "ended_before_lift": 0,
+        "strict_failures": [
+          251013,
+          251015
+        ],
+        "checkpoint_sha256": "d4ab428c236d09d16b347125741aadec532a0deda7735a0e7a6c35e252c60bf0",
+        "episodes_sha256": "c3b727ad2f3570c07c10f0fe85fc1a886a128ec2e2a9bf4ff9999a0cc727d3f4",
+        "preview_sha256": "4c6e591064ba2af225aa9adf1cf0db67018632a3d511f6d3b3b2ea6a9e40180a"
+      },
+      "20480": {
+        "strict": 6,
+        "physical": 8,
+        "ended_before_lift": 0,
+        "strict_failures": [
+          251013,
+          251015
+        ],
+        "checkpoint_sha256": "ca7e52dcfc0be4022a19e50be1fddc2ff795a863c01bbbdb3778de3016ecfb72",
+        "episodes_sha256": "3358b377ba9302679f262a090aa1a6beb3c5c83676260de5aacee78423944777",
+        "preview_sha256": "4aaa00043e287d3af39d15a74d90c5d364685ac6aaefae13ae2a452d8e077d4c"
+      },
+      "30720": {
+        "strict": 6,
+        "physical": 8,
+        "ended_before_lift": 0,
+        "strict_failures": [
+          251013,
+          251015
+        ],
+        "checkpoint_sha256": "1264f315bb68adbf66f847a3af6b60ba9aa2976484263e00cc5dcec5d5ca6d50",
+        "episodes_sha256": "ea9cd6395b7e61b048c5797ea92edab7550b70746f6fe76a483f14bd8b556190",
+        "preview_sha256": "248959cdf0b4f21f15f86b0fbe2a0355ff11ada6a6b998493e956778a68298fe"
+      },
+      "40960": {
+        "strict": 6,
+        "physical": 8,
+        "ended_before_lift": 0,
+        "strict_failures": [
+          251013,
+          251015
+        ],
+        "checkpoint_sha256": "c079b1898261bd4e2a52a6ac4af02f06a03107e28f3aad29bf9c5737f496bc95",
+        "episodes_sha256": "a3e966740010209a7a2b4179ebcc1303ead9822610cc7f4b6438b618946bd128",
+        "preview_sha256": "a5fed8cddaf80e38d0b91952d40a535e44aaba70ded0460f68856bbc2c5e6129"
+      },
+      "51200": {
+        "strict": 6,
+        "physical": 8,
+        "ended_before_lift": 0,
+        "strict_failures": [
+          251013,
+          251015
+        ],
+        "checkpoint_sha256": "79922a553de2003536eb5c2c67641cb824b54c9fcbbd1656be08aff07e7263c8",
+        "episodes_sha256": "4ef86b2632fe8600e0b2bc904f1860eca5c01f6e9d97439843c6cefe070f7984",
+        "preview_sha256": "219a136d4208088737663a58b7d16cf94d319703988f35379551f01809470692"
+      }
+    },
+    "convergence": {
+      "first": 0.75,
+      "last": 0.75,
+      "max": 0.75,
+      "best_step": 0,
+      "first_confirmed_step": 0,
+      "first_threshold_step": 0,
+      "sustained_onset_step": 0,
+      "confirmation_step": 10240,
+      "first_step_sustained_to_end": 0,
+      "confirmation_step_sustained_to_end": 10240,
+      "n_checkpoints": 6,
+      "auc": 0.75
+    }
+  },
+  "timing": {
+    "steps": [
+      10240,
+      20480,
+      30720,
+      40960,
+      51200
+    ],
+    "brax_cumulative_training_seconds": [
+      1278.1593141555786,
+      2593.2716479301453,
+      3923.1302876472473,
+      5223.829281806946,
+      6472.2454307079315
+    ],
+    "training_and_development_seconds": 9359.772942134001,
+    "scope": "Brax times blocked PPO epochs including simulated rollouts. The run clock also includes fixed development evaluations and checkpoint I/O."
+  },
+  "S05_paired_development": {
+    "S05/development_history/T09_pad_guided": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            1,
+            4,
+            4
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "81d661ba07b7ba1142acb4d3b31a6b251b2416155b3c36f6cf6dda92f4dbf83e",
+            "92712618e37f270802f2af2530491d274918125327a3ce30662dbc0250a71772",
+            "c7a7d9f19a28ecd1153da159d7df43a53e4dfe593b5d8afcb6f86f41d153eb07"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            0,
+            1
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "0da7ede0fc6cfd530c7d04fc630be2b6a4d3244b5082824467f0f31dd679e3f4",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "909f4606990c05cbdd4b303159fe866dcfebe7210efff7d5a7961977517a8ef6",
+            "9b7a374a27e532f22a31da49ec8b0d23b1792c087f14ce1c749c225776d0b860",
+            "fd7da82c2e3bcc79266979ebed2961d5450fde4b8ed9fac258818ab142a40905"
+          ]
+        }
+      },
+      "receipt_sha256": "5c8cafae737c5572a09ebf0b1d0ccd5e93ef94f03793c9a8464f65a03ee5e7c5"
+    },
+    "S05/development_history/T10_pad_guided_long": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            1,
+            4,
+            4,
+            4,
+            4
+          ],
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ],
+          "cases": 4,
+          "source_reference_sha256": "82bd50de5a4306cb952bc40468caf9bb55d4e1defad2d29d23ff5ecba3ad2b69",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "81d661ba07b7ba1142acb4d3b31a6b251b2416155b3c36f6cf6dda92f4dbf83e",
+            "d29ab8088a0c1834c4a3282257ab5dbf520f46d44a8d24fffee56fdced07414e",
+            "b7dea79c399d9efb8e6700510949438166a0421faa567c56646af6daa7fea796",
+            "daca982e2382ed12321103f90aff31ec05d68f7b5b1f5f52dcc53233c04b0ce7",
+            "ec8186bfd9b09cbbc9b9b387886bac4891f80c0d1e74799f9c2554f9d6c1b29b"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            1,
+            0,
+            0,
+            1,
+            1
+          ],
+          "steps": [
+            0,
+            40960,
+            81920,
+            122880,
+            163840
+          ],
+          "cases": 4,
+          "source_reference_sha256": "0da7ede0fc6cfd530c7d04fc630be2b6a4d3244b5082824467f0f31dd679e3f4",
+          "model_sha256": "7a01342494a717f0ca1ee76646298d5a48e40a17a2003db5037f36ea9a86a295",
+          "weights_sha256": [
+            "909f4606990c05cbdd4b303159fe866dcfebe7210efff7d5a7961977517a8ef6",
+            "56cef56fa39aa5b719fb8e2edf7b05346597e2db4336c97dd226c2b485421ed8",
+            "17a9580a2c974f1dc079f0623d64836988ae28b423b53eb55a7bca288bfa70e7",
+            "73eb4be0ffd889cb9571c64b83b8c043267e2a89189bf830c3aebc3408ebee3c",
+            "544822b4dc0c74c058511edc227e7370ca738bb5a6f69cb688cf5d90893aa4c6"
+          ]
+        }
+      },
+      "receipt_sha256": "9a38a7aea0236b1b922679c0bf034b2414b84552d73ad230dbc209812a334787"
+    },
+    "S05/development_history/handoff_reruns/T03_source_up_residual": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "d2cce958c5b2ce20c1fb6c9a293b32594003a0f0062e552b395fc92c37a65ede",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "212294ed3ce968f353d1f0a89b0417b7cba28a53d96fc51b8d07de88ae79eeb2",
+            "d8869e40d4d54dcf65165d40d5216390475444f2aae8f21c9663b2b4ce1ca090"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "6d14cd985a841f7d8ec72ca663d75ba157c917c2ad9fa2961c691d33865cc8da",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "63f20bd6cd94a24afcfacc2ee4222c6b7cc2010d2dac34642c73b4dd58d9b87c",
+            "791f7f2cab09cff3ce3b5401beb93c5e15bd1b024a1ebfe4c473b15e7f95a267"
+          ]
+        }
+      },
+      "receipt_sha256": "f82383bc5be10080957467a38a81e5f3dd801c73a4a907546fe41d5752f3b0e6"
+    },
+    "S05/development_history/handoff_reruns/T04_height_feedback": {
+      "status": "completed",
+      "seed": 5101,
+      "arms": {
+        "original": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "d2cce958c5b2ce20c1fb6c9a293b32594003a0f0062e552b395fc92c37a65ede",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "169633adf40dfaa0b40742edad76ac104299caef4af22d59446b1064042d5690",
+            "65c44b18b27112ab5a5db0a8b604ef31821da710915bfbdaff30db58876b3ace"
+          ]
+        },
+        "recovery": {
+          "counts": [
+            0,
+            0,
+            0
+          ],
+          "steps": [
+            0,
+            20480,
+            40960
+          ],
+          "cases": 4,
+          "source_reference_sha256": "6d14cd985a841f7d8ec72ca663d75ba157c917c2ad9fa2961c691d33865cc8da",
+          "model_sha256": "6165c9fcffd932907bcec87f72578e93351cb16489f0658eed307a399e765300",
+          "weights_sha256": [
+            "0f642537d72f445984cc726e36f6586b58b037a3c5d92198f5061071e41bb603",
+            "a61cfb9c6912fb2c145a4d66b618692ca69b177573d0a4881b61bf0253506511",
+            "f085bcd865c0d623174e321a90d8b959208d510d574106fd59fdb68204d30bc0"
+          ]
+        }
+      },
+      "receipt_sha256": "fc4ecd146a5abd7264dbc1c6ef781c8c4acb1b9c5ef2adbfed805e26fab14867"
+    }
+  },
+  "attachment": {
+    "name": "s19-20261206-s12-r1-s25213-s05-guidance.tar.gz",
+    "sha256": "79e9d07937ae85b57bc6fa778cd12d389b1bca2d044f52a4c393e9c51b77d919",
+    "manifest_sha256": "83ca636c3df14e57efd9577957b1f0b8833629b29a635665336f88b4b299a086"
+  }
+}

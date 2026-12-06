@@ -1,0 +1,221 @@
+{
+  "published_curve_file_sha256": "58e3ef5ec0fc35bb691bca0e10425f6e5dd09ce5f565a6e0b231cbd3bc1dc4d7",
+  "registered_jobs": 24,
+  "archived_config_and_metrics": [
+    "E11_residual_scaled_noise_lr",
+    "E43_residual_temporal80",
+    "E52_residual_temporal_s14102",
+    "E54_residual_temporal_s14103"
+  ],
+  "recovered_exact_config_without_original_csv": [
+    "E03_residual_g099",
+    "E04_residual_g0999",
+    "E06_residual_persistence",
+    "E10_residual_low_noise",
+    "E12_residual_low_lr_only",
+    "E17_residual_transition",
+    "E20_residual_fast_critic",
+    "E21_residual_teacher",
+    "E23_residual_contact_margin",
+    "E35_residual_low_noise_fast_critic",
+    "E37_residual_contact_break",
+    "E40_residual_contact_break_long",
+    "E45_residual_temporal_long",
+    "E47_residual_valid_motion",
+    "E49_residual_valid_motion_long",
+    "E57_residual_acquisition_exploration",
+    "E61_residual_long_credit",
+    "E64_residual_training_jitter5"
+  ],
+  "config_and_parent_checkpoint_unavailable": [
+    "E26_residual_best_continue",
+    "E28_residual_annealed_continue"
+  ],
+  "parent_required_by_both": "E12_residual_low_lr_only/step_000020480/params.pkl",
+  "unique_verified_source_versions": 37,
+  "source_file_index_sha256": "b75e658561473b9d5208d7ee55201792255e5376ae4fa4f1d9e52dc2a1bc85d9",
+  "native_check_inputs_passed": [
+    "E11_residual_scaled_noise_lr",
+    "E43_residual_temporal80",
+    "E52_residual_temporal_s14102",
+    "E54_residual_temporal_s14103"
+  ],
+  "historical_metrics_csv_found": 4,
+  "source_search": {
+    "source_sha256": "58e3ef5ec0fc35bb691bca0e10425f6e5dd09ce5f565a6e0b231cbd3bc1dc4d7",
+    "registered_jobs": 24,
+    "release_paths": 9156,
+    "restored_records": 9853,
+    "git_blobs": 7620,
+    "git_size_limit": 65536
+  },
+  "file_checks": {
+    "E03_residual_g099": {
+      "config_sha256": "bf139b85d6524c2c73ce8fe8848f947fcca92535a455b5cba46492b40e309242",
+      "metrics_sha256": "582d65e3975048bb69ae1ec9afa24423d7219a89e3a647fe0ed8b7e8140e615e",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "E11 source manifest before the documented initial-std addition"
+    },
+    "E04_residual_g0999": {
+      "config_sha256": "60ac9ecf90a78d5d722231968c87f9ee8645e2089107f44dd4e0ebc3345e989a",
+      "metrics_sha256": "6e9e1bd6cec9138830038a4b03ff2f6c8499b95b185ef8ac170c26f3079f3756",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "E11 source manifest before the documented initial-std addition"
+    },
+    "E10_residual_low_noise": {
+      "config_sha256": "f136d766db44a6571d704bc3e5998d072d04466521a3b501189bd59e024e6129",
+      "metrics_sha256": "7d7d0decde5f8001900cb707d466b2b26791f0a718a320806b179d76ba671e2d",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E11_residual_scaled_noise_lr/run_config.json"
+    },
+    "E11_residual_scaled_noise_lr": {
+      "config_sha256": "d6ec2551249961fb3e665d93d5fd816c1f7539c891b031cb854cf9d2307d41d5",
+      "metrics_sha256": "684ebdcd679c9494356b3dd06f59bed36926e64a334317ac18bab52576f6a7bd",
+      "original_metrics_found": true,
+      "status": "original"
+    },
+    "E12_residual_low_lr_only": {
+      "config_sha256": "b661b4abff673e6a560759964349dd35091c7f1be00fe904081ef24e16610799",
+      "metrics_sha256": "cc424fd470927ace6bc6cd57e40bd9c8fe23ac76d81968aecbdbd8677ea4f799",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E11_residual_scaled_noise_lr/run_config.json"
+    },
+    "E35_residual_low_noise_fast_critic": {
+      "config_sha256": "5a424c75a60b4e276dbe7a95d205bc679a19e5bd3b9979bdb75730451a519644",
+      "metrics_sha256": "f4c9305da5c254b91787a94d5e8f976bc5ceddd3bdae870e5a13f48a8adc27f2",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json"
+    },
+    "E17_residual_transition": {
+      "config_sha256": "078e50db0b0ac185c552e911a6f67570116390e90e09a4a2b348044e6d8087e5",
+      "metrics_sha256": "ee4f0be5f1f0ae49251aaa27985540ca00e86713a48e92fa31f739a21677aeab",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_transition_ppo.py"
+    },
+    "E20_residual_fast_critic": {
+      "config_sha256": "982330dd4404c3f3022769e8a1f74f8fb3d3e7d1dc3d68f0632d926eadd2fecb",
+      "metrics_sha256": "fba5cd6b423931bbb734f71943bba3f72f9619f107440a439c3ac766a9c8678f",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_transition_ppo.py"
+    },
+    "E26_residual_best_continue": {
+      "config_sha256": "326591a0419bb0a900f8ab2155f5dae33e6d7c9f2730a5358ec9b881d986d119",
+      "metrics_sha256": "bd1b0e87c6eaae29b0452f9c79a24393d31f762d485eb58f8f19371972543e55",
+      "original_metrics_found": false,
+      "status": "not recovered"
+    },
+    "E28_residual_annealed_continue": {
+      "config_sha256": "791a8f1fc0e3f4af66b007b453d7f6643baeb8cb897e2034f356559644f458b0",
+      "metrics_sha256": "0ec394e921b409a07e3fabe02cf3e4e8845316145a8fd39eaf75241ec248f324",
+      "original_metrics_found": false,
+      "status": "not recovered"
+    },
+    "E43_residual_temporal80": {
+      "config_sha256": "334b7ce4ff228f92491b7744fce12d30ff7f44d3d47de18a8153e52c62542fdd",
+      "metrics_sha256": "e82a23df0fb9c9673276cd9f16d1ea586487f7a9d0cfdde6663a6819c9a2636a",
+      "original_metrics_found": true,
+      "status": "original"
+    },
+    "E45_residual_temporal_long": {
+      "config_sha256": "feb434b14e7cb51e7ef7aa23649999ffd2ea44fb0fe67d8e4ef69cbae1e3f249",
+      "metrics_sha256": "dd07e70d9f7c258d6989cd84d1db642da826dd5d38d772dba0523c6d89dcc754",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80/run_config.json"
+    },
+    "E52_residual_temporal_s14102": {
+      "config_sha256": "46cfa752c1eb11018f7a0eabba41f8f1c41abb8aeb7db75b56e26147e5c8fc8c",
+      "metrics_sha256": "35bdbeda965eecd757d4d923ddba971ba5812402502957725791d133e165e8d4",
+      "original_metrics_found": true,
+      "status": "original"
+    },
+    "E54_residual_temporal_s14103": {
+      "config_sha256": "38df2e6f26cdcff7482083cb1997ec2dfd4d08827bdaf2912e722ed7ffaf73ab",
+      "metrics_sha256": "d2092ab086823106df2192121c964fc806e6e7ddcc6de11d40d3186fca763a82",
+      "original_metrics_found": true,
+      "status": "original"
+    },
+    "E06_residual_persistence": {
+      "config_sha256": "ab34b7670914bdfb53ef5a418175e187fd92c5366586a1d438ce26e5812d029f",
+      "metrics_sha256": "085768d7461b5925efd058ed9410c9c65306641ec288d1f1661734311653ef79",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "E11 source manifest before the documented initial-std addition -> run_s09_persistent_reward.py"
+    },
+    "E23_residual_contact_margin": {
+      "config_sha256": "caa7c599ddc797f58124c1cbf378d5c8b0507e47a74d25288bec701e6aa01ef7",
+      "metrics_sha256": "906f042ff617eebde001cd6091bd8ed269f4f4efa6d79762e9ef5904e6fe4af7",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_transition_ppo.py -> run_s09_contact_margin.py"
+    },
+    "E37_residual_contact_break": {
+      "config_sha256": "7634ab4c0123a126dcb525a33c9fe8a21a45eb7a3e62a3b23fa36782b120eabd",
+      "metrics_sha256": "3f108684a9e842f8d376a68e1fd7649329075d9db287c3570b6dd1997ee94dc0",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_contact_break.py"
+    },
+    "E40_residual_contact_break_long": {
+      "config_sha256": "e394033b1583fa51c6d2114fd836ce3398eeb515955ac2243629dd052a00447a",
+      "metrics_sha256": "83186ca9adffabf8cfe71982d2f7846319a319468dd8c27df93e53f46fb12e66",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_contact_break.py"
+    },
+    "E47_residual_valid_motion": {
+      "config_sha256": "d6cee1eb9beead3602e6fb2635159bdf7ece41ac0f220376f367d7995dd6651c",
+      "metrics_sha256": "19bc6c40bcb8eaeef12e22f2fb0be86024f259a996ff26eaf3edda1033cffc75",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_motion_reward.py"
+    },
+    "E49_residual_valid_motion_long": {
+      "config_sha256": "58c3f31fc21b5917fae124413ee558921e9e6d289e8c85680e56a7e06eb0b10e",
+      "metrics_sha256": "0d568e5f844c4f012674dcbb85873766646e2c7eab9b3df9f5d8bdbe226d5074",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_motion_reward.py"
+    },
+    "E21_residual_teacher": {
+      "config_sha256": "082e05194f37b320cfebded517c98b0bb98b4619f7b7eb0eca42c701bcf74c89",
+      "metrics_sha256": "b56a21d5be703851d57085ceb1b0f516c74a374a674830e03fac5cb2c90e7fa2",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E24_bc_fast_critic_continue/run_config.json -> run_s09_transition_ppo.py"
+    },
+    "E57_residual_acquisition_exploration": {
+      "config_sha256": "d1831d405d8532abcdb4d303804dc6fe3e403fe15ffc43193d0810bcdb670a4d",
+      "metrics_sha256": "b23dd2219216a2e44ee42fa3cbd2ed750e0734c3fc13b64be79c974a6aa25691",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80/run_config.json -> run_s09_residual_acquisition_noise.py"
+    },
+    "E61_residual_long_credit": {
+      "config_sha256": "3ee3848897aef8d82ebab6d8bf0190e6fa763fce410094bd64c5370804b371f3",
+      "metrics_sha256": "ef409d367fd2985dc45ef129b39f08c6830aebad7678d0f7cec2501809cb744b",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80/run_config.json -> run_s09_long_credit_ppo.py"
+    },
+    "E64_residual_training_jitter5": {
+      "config_sha256": "f2573db3fffee0142e7c318cf537ca007b819a17e1067627370e1692cab506b9",
+      "metrics_sha256": "ff453a609434a4cb3f03a02c01c850918cfae4fba7b502903a8d697a8a9eaba4",
+      "original_metrics_found": false,
+      "status": "reconstructed exact bytes",
+      "source_manifest": "artifacts/orca_benchmark_suite/S09/bc_repair/ppo_improvement_20261018/E43_residual_temporal80/run_config.json -> run_s09_training_jitter.py"
+    }
+  },
+  "attachment": {
+    "name": "s19-20261206-s09-historical-config-recovery.tar.gz",
+    "sha256": "0f2d368ff14aff3be1c86d837164891c4b78eb73670c66c923765c193be7e60a",
+    "manifest_sha256": "458fb65dd47cfe194ad660930aa66f3499e18956f5ca5e2b00eb2111e32594ab"
+  }
+}

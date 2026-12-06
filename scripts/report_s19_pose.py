@@ -93,6 +93,12 @@ def read_checkpoint(directory, run_name, step, task, stratum, seeds, archived_ha
                   evaluation_sha256=digest(path), checkpoint_sha256=spec['checkpoint_sha256'])
     if reused is not None:
         result['zero_replay_source'] = reused
+    if 's10_cpu_case_file_sha256' in spec:
+        from s19_s10_release_history import CASE_FILE_SHA, fingerprints as published_fingerprints
+        if (task != 'S10' or spec['s10_cpu_case_file_sha256'] != CASE_FILE_SHA
+                or fingerprints != published_fingerprints(seeds)):
+            raise ValueError(f'S10 CPU reset fingerprints differ from the release: {path}')
+        result['s10_cpu_case_file_sha256'] = CASE_FILE_SHA
     if 'archived_initial_qpos_sha256' in spec:
         if (digest(archived_reset_file(task, stratum)) != spec['archived_initial_qpos_sha256']
                 or not 0. <= data['max_archived_qpos_delta'] <= 2e-7):

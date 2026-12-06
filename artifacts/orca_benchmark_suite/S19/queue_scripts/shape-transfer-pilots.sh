@@ -18,7 +18,7 @@ for task in S05 S06; do
 done
 for task in S05 S06; do
   printf '%s START %s earlier reference comparison\n' "$(date -Is)" "$task"
-  if ! "$runner" scripts/run_s19_pad_physics.py --task "$task" --early-reference \
+  if ! "$runner" scripts/run_s19_pad_physics.py --task "$task" --early-reference --published-protocol \
     --minimum-memory-kib "$reference_memory_kib"; then
     printf '%s INCOMPLETE %s earlier reference comparison\n' "$(date -Is)" "$task"
     status=1

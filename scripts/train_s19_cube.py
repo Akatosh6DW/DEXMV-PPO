@@ -49,6 +49,8 @@ def main():
     parser.add_argument('--push-train', action='store_true')
     parser.add_argument('--base-checkpoint', type=Path, help='Train a separate correction PPO on a frozen PPO')
     parser.add_argument('--resume', action='store_true')
+    parser.add_argument('--record-training-time', action='store_true',
+                        help='Save Brax rollout and PPO time separately for each completed training epoch.')
     parser.add_argument('--until-step', type=int, help='Save the full state and stop at this checkpoint')
     args = parser.parse_args()
     pad_task = args.task in PAD_TASKS
@@ -81,7 +83,7 @@ def main():
     seeds = list(range(args.eval_start, args.eval_start + args.eval_count))
     run, implementation_sha = implementation()
     recipe = {name: str(value) if isinstance(value, Path) else value for name, value in vars(args).items()
-              if name not in ('resume', 'until_step') and (name != 'raw_reference' or value is not None)}
+              if name not in ('resume', 'until_step', 'record_training_time') and (name != 'raw_reference' or value is not None)}
     recipe.update(implementation_sha256=implementation_sha, model_sha256=digest(args.model),
                   reference_sha256=digest(args.reference))
     if args.task in SHAPE_TASKS:
@@ -173,6 +175,23 @@ def main():
         if step == args.until_step and step < args.steps:
             raise YieldAtCheckpoint
 
+    previous_training_seconds = 0.
+
+    def record_epoch_seconds(step, metrics):
+        nonlocal previous_training_seconds
+        if step == 0 or not args.record_training_time:
+            return
+        cumulative = float(metrics['training/walltime'])
+        seconds = cumulative - previous_training_seconds
+        if not np.isfinite(seconds) or seconds <= 0:
+            raise ValueError(f'Invalid Brax epoch timer at step {step}: {seconds}')
+        # Brax resets the cumulative timer in each process, including on resume.
+        previous_training_seconds = cumulative
+        receipt = args.output / f'step_{step:09d}' / 'ppo_time.json'
+        temporary = receipt.with_suffix('.tmp')
+        temporary.write_text(json.dumps(dict(end_step=step, epoch_training_seconds=seconds)) + '\n')
+        temporary.replace(receipt)
+
     try:
         if args.until_step == 0:
             # Brax passes the restored normalizer, policy and value to the first callback.
@@ -187,6 +206,7 @@ def main():
                 wrap_env_fn=partial(wrapper.wrap_for_brax_training, full_reset=True),
                 seed=args.seed, num_evals=args.steps // args.checkpoint_interval + 1,
                 run_evals=False, restore_params=params, restore_value_fn=True, policy_params_fn=callback,
+                progress_fn=record_epoch_seconds,
                 s19_restore=prior, s19_commit=store.save)
     except YieldAtCheckpoint:
         return

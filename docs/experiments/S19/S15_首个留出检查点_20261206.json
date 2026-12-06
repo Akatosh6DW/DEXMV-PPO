@@ -1,0 +1,27 @@
+{
+  "run": "S15/r1/recovery/base",
+  "step": 0,
+  "training_updates": 0,
+  "weight_sha256": "81faa445bcb34a78ee94b1f674bf4764b73d30099685dca6ce3783cbe6c319f6",
+  "same_case_qpos": true,
+  "protocol_sha256": "0d2d66b3887e03f81c74c09cd43e4fa6f29b9dedf9c12f7110e737aa45a3efd3",
+  "conditions": {
+    "nominal": {
+      "cases": 64,
+      "success30": 64,
+      "episodes_sha256": "d4d306789f819f845e6c94ab820f0e34b1686ebb9fc3b6b99f26fc11e0f04eaa",
+      "initial_states_sha256": "3e4473b86eaacb310c00e1707c28d067d14639ee132bb5e69ea6707ec622f1fa",
+      "trajectory_receipt_sha256": "448e9f3521fbadc067ffd5b1a4462355967998b50de87c0fb6fe45b65ed77c81"
+    },
+    "push960": {
+      "cases": 64,
+      "success30": 56,
+      "maintained": 56,
+      "clean_sustained_recovery": 8,
+      "clean_sustained_post_event_success": 64,
+      "episodes_sha256": "7b905003356c10aa8bb63afb1d0bcaec90f33fb2e0a138f81ff0db9a248583aa",
+      "initial_states_sha256": "3e4473b86eaacb310c00e1707c28d067d14639ee132bb5e69ea6707ec622f1fa",
+      "trajectory_receipt_sha256": "edf945a865f4bcc517a0f9b5eda1b732c9d0025ba35f1efad27fbfe2a09f0415"
+    }
+  }
+}

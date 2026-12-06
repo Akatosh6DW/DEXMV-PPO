@@ -1,0 +1,93 @@
+{
+  "scope": "Frozen reference availability and original MuJoCo calibration, before the recovery-supervised paired replays.",
+  "independent_anchors": [
+    "P02_full_rotation",
+    "P16_nonpad_clearance"
+  ],
+  "newly_available": [
+    "P01_pad_ik",
+    "P03_source_x_up",
+    "P04_source_negative_y",
+    "P13_free_wrist",
+    "P14_free_wrist_workspace",
+    "P15_original_mount_baseline"
+  ],
+  "recovered_cases": 28,
+  "changed_ik_objective": "Uniform 0.8 mm penetration tolerance in the original pre-P16 inverse-kinematics fits. The P16 non-pad margin is 2 mm.",
+  "availability": {
+    "S05": {
+      "available": 17,
+      "total": 17,
+      "protocol_sha256": "b635cf56354dafc3897e2c8dd90d373fcc2f6c8ef3931c29ccde191bb961ef0b"
+    },
+    "S06": {
+      "available": 3,
+      "total": 3,
+      "protocol_sha256": "4fe98affbf47bba5c88eb7fd7f2e226205a834b43c7d4df220c5328e8787c93f"
+    }
+  },
+  "records": {
+    "P01_pad_ik": {
+      "source_sha256": "dad50f72cc56de8b42466347094f633f7897728c9511dced9ca1c6777fa1cf1e",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P01_pad_ik/reference.npz",
+      "calibration_sha256": "61b58e3f213ab1b2fd6f3ff9d9c98db840483b998740926090f480294c7f7b69",
+      "cases": 4,
+      "role": "recovered missing reference"
+    },
+    "P03_source_x_up": {
+      "source_sha256": "0e3cd42d2d25da2cef13edd6cbedce5c3506c067a317c47a056f9371523045fc",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P03_source_x_up/reference.npz",
+      "calibration_sha256": "0708f9af765facd205b4733ed7032594abb3cc4e1591bb89299c91d682eed2b7",
+      "cases": 4,
+      "role": "recovered missing reference"
+    },
+    "P04_source_negative_y": {
+      "source_sha256": "e9a1f16c6b6cbf0848e32f51f1e1d4efbad9a5990d246f64e9403e5d03b4e375",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P04_source_negative_y/reference.npz",
+      "calibration_sha256": "1f84e782711fc253b59b91600ac2b8216cdf1bcacaca126e81161537b0551715",
+      "cases": 4,
+      "role": "recovered missing reference"
+    },
+    "P13_free_wrist": {
+      "source_sha256": "c5c884afcd32a3cda3c354289ed925e5df487e3910b4edb02c2ae147bd45ece7",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P13_free_wrist/reference.npz",
+      "calibration_sha256": "d8e27a389b2c8765f54d8e7279c9500a86b3f20824b2104728ade2fc81f3cd5a",
+      "cases": 4,
+      "role": "recovered missing reference"
+    },
+    "P14_free_wrist_workspace": {
+      "source_sha256": "1f5e4a59be5012c3d2e09b89d7ad1ae5fa7bd119ce596d230f4b628b3a1ce411",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P14_free_wrist_workspace/reference.npz",
+      "calibration_sha256": "48415adee186aeed983c4d1a79666654bf9d54fc38e97f8b01b0c5b6f19d0acd",
+      "cases": 4,
+      "role": "recovered missing reference"
+    },
+    "P15_original_mount_baseline": {
+      "source_sha256": "c8942372e442407cfdd094182e2da5e610e590c6c3aef921272589afb17cb61a",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P15_original_mount_baseline/reference.npz",
+      "calibration_sha256": "6faaeef8dfb87254b2cac9cf96f47693c7c0cd945aa85e3915528910f73e0425",
+      "cases": 8,
+      "role": "recovered missing reference"
+    },
+    "P02_full_rotation": {
+      "source_sha256": "e50b616ff05d5d2f9c5c40de98677ba72d15680f951d7cecde713abeb228cdc1",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P02_full_rotation/reference.npz",
+      "calibration_sha256": "61acd50a5ad47a97eb6936a1e1d498664f221c13bb3818b70bbcfa1b8f37a994",
+      "cases": 4,
+      "role": "independent calibration anchor"
+    },
+    "P16_nonpad_clearance": {
+      "source_sha256": "2be866a64aeefa5510c264583724161b3b52464b4dbd7848558e0b98d0801459",
+      "source_path": "artifacts/orca_benchmark_suite/S05/P16_nonpad_clearance/reference.npz",
+      "calibration_sha256": "59ee181960c678b29aacd589df352a70003ac561c703fdc3201ec8fa7a957f0b",
+      "cases": 4,
+      "role": "independent calibration anchor"
+    }
+  },
+  "trainer_updates": 0,
+  "attachment": {
+    "name": "s19-20261206-s05-early-source-calibrations.tar.gz",
+    "sha256": "ff5b4a437ea9ec1b58a566375eb97df7493d95fd1ed4d3516b2f1c9120b7d4f2",
+    "manifest_sha256": "ef8535264cec2d9813cb324127f01b53c38574bae0ea3fca6244c1e730b003b9"
+  }
+}

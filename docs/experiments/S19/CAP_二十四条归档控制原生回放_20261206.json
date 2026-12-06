@@ -1,0 +1,153 @@
+{
+  "fields": [
+    "qpos",
+    "qvel",
+    "ctrl",
+    "cap_center",
+    "finger_force",
+    "cap_fingers",
+    "floor_contact",
+    "bottle_contact",
+    "hand_penetration",
+    "thread_active"
+  ],
+  "release_evidence_sha256": "6d260825245901dd240574ecc312227e65773634119fa3f95da33ff7f95e4d5e",
+  "initial_control_trace_sha256": "6d4d68954574b7b67def8a19a56076861f81df0172a3d119ae0a679617cdf6b0",
+  "compared_cases": 24,
+  "compared_frames": 9600,
+  "results": {
+    "early_development/evaluation_smokes/original/CAP31_auditable_residual_smoke/nominal/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "633ddd3caad6a411a099c9ebca1df73ac1027278a58a96ee53f84e63d44103c4",
+      "model_sha256": "e6b4e31241c18b673233441dc02bf80605a362903dfff0680de9f841bd2381c2"
+    },
+    "early_development/evaluation_smokes/recovery/CAP31_auditable_residual_smoke/nominal/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "e3503ba9351b86b643642fbe358b4062d6e5a90c6b4d74445c761d876f4c0e9f",
+      "model_sha256": "e6b4e31241c18b673233441dc02bf80605a362903dfff0680de9f841bd2381c2"
+    },
+    "early_development/evaluation_smokes/original/CAP31_auditable_residual_smoke/friction07/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "fc2105ae615039d49c464f2613dc7fb93837e3bd0c96f60378ecbf78cdb66aef",
+      "model_sha256": "63b5be5cf106862e28f9c8b010bedc5950fbbdafb6fda9139afd2b41e8fe03b0"
+    },
+    "early_development/evaluation_smokes/recovery/CAP31_auditable_residual_smoke/friction07/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "caceeaf74c28ee07a147fc520a6387ab311a7c6b3c65fd9f62c73e0949e42c35",
+      "model_sha256": "63b5be5cf106862e28f9c8b010bedc5950fbbdafb6fda9139afd2b41e8fe03b0"
+    },
+    "early_development/evaluation_smokes/original/CAP31_auditable_residual_smoke/friction13/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "cb1e32c0161cfda5d46a19430eebdac076175adab8abfd9a224b8ba9758af127",
+      "model_sha256": "f07ef7662ad96fab6da50d4fd8d0e77f644972c5221cf25f81548230f8b8ba02"
+    },
+    "early_development/evaluation_smokes/recovery/CAP31_auditable_residual_smoke/friction13/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "6d756ed5bf94e668f1333dff28eb1ec4b5aaf94d8d1b12eb3f40839bad11df84",
+      "model_sha256": "f07ef7662ad96fab6da50d4fd8d0e77f644972c5221cf25f81548230f8b8ba02"
+    },
+    "early_development/evaluation_smokes/original/CAP31_auditable_residual_smoke/mass05/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "86d98e6e587b8633afe27f928487dfcb22f96e2f7f5e5f69c9a5e4b4d1328da6",
+      "model_sha256": "008bae9106e98067c6732c855a347fd49d22a2746aa918cbc77d52303e4beaef"
+    },
+    "early_development/evaluation_smokes/recovery/CAP31_auditable_residual_smoke/mass05/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "fc6a74aa54227df45a70813bb47d0180fd17f940afb065327fa188003b31bc9b",
+      "model_sha256": "008bae9106e98067c6732c855a347fd49d22a2746aa918cbc77d52303e4beaef"
+    },
+    "early_development/evaluation_smokes/original/CAP31_auditable_residual_smoke/mass15/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "294c3e1ab67adf8daba50c0512d052de2a6997d037e5c25f0f987629d7cdb683",
+      "model_sha256": "e4c39e80bd29cbb0e5752ddd752335693dc581423cb27a38b76d51c93488248b"
+    },
+    "early_development/evaluation_smokes/recovery/CAP31_auditable_residual_smoke/mass15/policy": {
+      "seeds": [
+        19020,
+        19021
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "a0852c6046b06d80e95568a20187a3c1e70fce3190e2566819cf234f2d11e33f",
+      "model_sha256": "e4c39e80bd29cbb0e5752ddd752335693dc581423cb27a38b76d51c93488248b"
+    },
+    "heldout/recovery_R1_s401/nominal/step_000000000": {
+      "seeds": [
+        28500,
+        28501
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "fe4727999bbf301fbef595818f3842504fa427d47df7215424edc3b4ea5b6f21",
+      "model_sha256": "e6b4e31241c18b673233441dc02bf80605a362903dfff0680de9f841bd2381c2"
+    },
+    "heldout/recovery_R1_s401/nominal/step_000081920": {
+      "seeds": [
+        28500,
+        28501
+      ],
+      "frames_per_case": 400,
+      "substeps_per_frame": 25,
+      "active_frames": 800,
+      "trace_sha256": "c839f1daffb5568fd68bf827ee40e251af2bbdaf1494eb0a5a9f296cfc20e7b8",
+      "model_sha256": "e6b4e31241c18b673233441dc02bf80605a362903dfff0680de9f841bd2381c2"
+    }
+  },
+  "scope": "Native open-loop replay of retained commands. Includes 20 scenario previews and four formal nominal previews."
+}

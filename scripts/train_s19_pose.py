@@ -49,7 +49,8 @@ def main():
     if options.task == 'S09':
         model, source = spec.input/'model.xml', spec.input/'reference.npz'
     elif options.task == 'S10':
-        model, source = run.OUT/'inputs/model.xml', spec.selection
+        model = run.OUT/'inputs/model.xml'
+        source = spec.selection or run.OUT/'inputs/selection_v2.json'
     else:
         from s19_pose_retarget import ROOT
 

@@ -1,0 +1,876 @@
+{
+  "development": {
+    "fixed": {
+      "metric": "clean_sustained_post_event_success",
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 10240,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 10240,
+        "n_checkpoints": 3,
+        "auc": 1.0
+      }
+    },
+    "random": {
+      "metric": "clean_sustained_post_event_success",
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 10240,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 10240,
+        "n_checkpoints": 3,
+        "auc": 1.0
+      }
+    },
+    "random_low": {
+      "metric": "clean_sustained_post_event_success",
+      "steps": [
+        0,
+        10240,
+        20480
+      ],
+      "rates": [
+        1.0,
+        1.0,
+        1.0
+      ],
+      "convergence": {
+        "first": 1.0,
+        "last": 1.0,
+        "max": 1.0,
+        "best_step": 0,
+        "first_confirmed_step": 0,
+        "first_threshold_step": 0,
+        "sustained_onset_step": 0,
+        "confirmation_step": 10240,
+        "first_step_sustained_to_end": 0,
+        "confirmation_step_sustained_to_end": 10240,
+        "n_checkpoints": 3,
+        "auc": 1.0
+      }
+    }
+  },
+  "compounds": {
+    "A00_compound_feasibility": {
+      "cases": 4,
+      "force_n": 6.0,
+      "controllers": {
+        "base_residual_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 3,
+            "clean_multi_event_success": 4
+          },
+          "matched": {
+            "online_step": 163840,
+            "metrics": {
+              "success30": {
+                "mapped": 1,
+                "cases": 4,
+                "net_difference": -0.5,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -1.0,
+                  0.0
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 4,
+                "cases": 4,
+                "net_difference": 0.0,
+                "gained": 0,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "adapt_residual_s16021": {
+          "archived_step": 61440,
+          "archived": {
+            "success30": 3,
+            "clean_multi_event_success": 4
+          },
+          "matched": {
+            "online_step": 61440,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 4,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 1,
+                "case_bootstrap_95": [
+                  -0.75,
+                  0.0
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 4,
+                "cases": 4,
+                "net_difference": 0.0,
+                "gained": 0,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "base_guided_s16013": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 1
+          }
+        },
+        "adapt_guided_s16023": {
+          "archived_step": 61440,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 1
+          }
+        },
+        "base_ppo_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 0
+          }
+        },
+        "adapt_ppo_s16021": {
+          "archived_step": 61440,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 0
+          }
+        }
+      }
+    },
+    "A02_compound_random_vs_fixed": {
+      "cases": 8,
+      "force_n": 8.0,
+      "controllers": {
+        "base_residual_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 163840,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "adapt_residual_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "S16_A01_random_push_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "A03_compound_96N": {
+      "cases": 8,
+      "force_n": 9.6,
+      "controllers": {
+        "base_residual_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 0
+          },
+          "matched": {
+            "online_step": 163840,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": 0.75,
+                "gained": 6,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.375,
+                  1.0
+                ]
+              }
+            }
+          }
+        },
+        "adapt_residual_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 0
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": 0.75,
+                "gained": 6,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.375,
+                  1.0
+                ]
+              }
+            }
+          }
+        },
+        "S16_A01_random_push_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 0
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": 0.75,
+                "gained": 6,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.375,
+                  1.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "A04_compound_88N": {
+      "cases": 8,
+      "force_n": 8.8,
+      "controllers": {
+        "base_residual_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 163840,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "adapt_residual_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "S16_A01_random_push_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "A05_compound_92N": {
+      "cases": 8,
+      "force_n": 9.2,
+      "controllers": {
+        "base_residual_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 6
+          },
+          "matched": {
+            "online_step": 163840,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": 0.0,
+                "gained": 0,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "adapt_residual_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 7
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.125,
+                "gained": 0,
+                "lost": 1,
+                "case_bootstrap_95": [
+                  -0.375,
+                  0.0
+                ]
+              }
+            }
+          }
+        },
+        "S16_A01_random_push_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 6
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": 0.0,
+                "gained": 0,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "A07_low_friction_9.2N": {
+      "cases": 8,
+      "force_n": 9.2,
+      "controllers": {
+        "S16_A06_low_friction_random_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": -0.25,
+                "gained": 0,
+                "lost": 2,
+                "case_bootstrap_95": [
+                  -0.625,
+                  0.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "A07_low_friction_9.6N": {
+      "cases": 8,
+      "force_n": 9.6,
+      "controllers": {
+        "S16_A06_low_friction_random_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 0
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 2,
+                "cases": 8,
+                "net_difference": 0.25,
+                "gained": 2,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 6,
+                "cases": 8,
+                "net_difference": 0.75,
+                "gained": 6,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.375,
+                  1.0
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "A08_low_friction_repeat16": {
+      "cases": 16,
+      "force_n": 9.2,
+      "controllers": {
+        "base_residual_s16011": {
+          "archived_step": 163840,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 7
+          },
+          "matched": {
+            "online_step": 163840,
+            "metrics": {
+              "success30": {
+                "mapped": 3,
+                "cases": 16,
+                "net_difference": 0.1875,
+                "gained": 3,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.375
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 11,
+                "cases": 16,
+                "net_difference": 0.25,
+                "gained": 4,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0625,
+                  0.5
+                ]
+              }
+            }
+          }
+        },
+        "adapt_residual_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "intermediate": {
+            "online_step": 10240,
+            "metrics": {
+              "success30": {
+                "mapped": 3
+              },
+              "clean_multi_event_success": {
+                "mapped": 11
+              }
+            }
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 4,
+                "cases": 16,
+                "net_difference": 0.25,
+                "gained": 4,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0625,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 11,
+                "cases": 16,
+                "net_difference": 0.1875,
+                "gained": 3,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.375
+                ]
+              }
+            }
+          }
+        },
+        "S16_A01_random_push_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "intermediate": {
+            "online_step": 10240,
+            "metrics": {
+              "success30": {
+                "mapped": 3
+              },
+              "clean_multi_event_success": {
+                "mapped": 11
+              }
+            }
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 4,
+                "cases": 16,
+                "net_difference": 0.25,
+                "gained": 4,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0625,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 11,
+                "cases": 16,
+                "net_difference": 0.1875,
+                "gained": 3,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.375
+                ]
+              }
+            }
+          }
+        },
+        "S16_A06_low_friction_random_s16021": {
+          "archived_step": 20480,
+          "archived": {
+            "success30": 0,
+            "clean_multi_event_success": 8
+          },
+          "intermediate": {
+            "online_step": 10240,
+            "metrics": {
+              "success30": {
+                "mapped": 3
+              },
+              "clean_multi_event_success": {
+                "mapped": 11
+              }
+            }
+          },
+          "matched": {
+            "online_step": 20480,
+            "metrics": {
+              "success30": {
+                "mapped": 4,
+                "cases": 16,
+                "net_difference": 0.25,
+                "gained": 4,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0625,
+                  0.5
+                ]
+              },
+              "clean_multi_event_success": {
+                "mapped": 11,
+                "cases": 16,
+                "net_difference": 0.1875,
+                "gained": 3,
+                "lost": 0,
+                "case_bootstrap_95": [
+                  0.0,
+                  0.375
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

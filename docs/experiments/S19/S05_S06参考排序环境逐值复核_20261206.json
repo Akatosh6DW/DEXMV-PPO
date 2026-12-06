@@ -1,0 +1,84 @@
+{
+  "torch": "2.8.0+cpu",
+  "numpy": "2.3.5",
+  "all_exact": true,
+  "controls": {
+    "S05-3fd7580": {
+      "differing_fields": [],
+      "network_arrays_match": {
+        "nominal": true,
+        "recovery": true
+      },
+      "strict_match": true,
+      "source_sha256": "726fd542d62c3cfb5d9de229768d8680cb2ec06dd9747c053c5cf37b352a6740",
+      "regenerated_sha256": "44e0148905550c82d69dad119b824ab24682cf31b5fe82f75e87fb12951e8cca",
+      "selected": {
+        "original": 0,
+        "fixed": 2,
+        "nominal": 3,
+        "recovery": 3
+      }
+    },
+    "S05-8063a4c": {
+      "differing_fields": [],
+      "network_arrays_match": {
+        "nominal": true,
+        "recovery": true
+      },
+      "strict_match": true,
+      "source_sha256": "d1a6a985104e1987bddc802f53a522cb28761d29ed8b1a92dbde8a8026dac89d",
+      "regenerated_sha256": "138c17b6be833feec03356cd3d0413b6de577e1bae3f2a86773cb76946d58329",
+      "selected": {
+        "original": 0,
+        "fixed": 0,
+        "nominal": 6,
+        "recovery": 3
+      }
+    },
+    "S05-918e79c": {
+      "differing_fields": [],
+      "network_arrays_match": {
+        "nominal": true,
+        "recovery": true
+      },
+      "strict_match": true,
+      "source_sha256": "a1328bb2b5713405dbe519e3780d92888041a53bb3e7a063a70a49c9601d13b0",
+      "regenerated_sha256": "def5e4ee40cb87ee7281bfcc267a90dd68ab8b41d956fd398a83d905bea71446",
+      "selected": {
+        "original": 0,
+        "fixed": 0,
+        "nominal": 6,
+        "recovery": 2
+      }
+    },
+    "S06-4ea70cc": {
+      "differing_fields": [],
+      "network_arrays_match": {
+        "nominal": true,
+        "recovery": true
+      },
+      "strict_match": true,
+      "source_sha256": "f5fd64991b74f1c74de507aff6c3eb39c5ae297afe20cfc2f0e8d53d382ef780",
+      "regenerated_sha256": "67a83d360425b96ceea662f692760ad950dc143ad464ccc14573bdfff3201e6b",
+      "selected": {
+        "original": 0,
+        "fixed": 0,
+        "nominal": 6,
+        "recovery": 8
+      }
+    }
+  },
+  "P06_labels": {
+    "train": {
+      "labels": 72,
+      "labels_with_numerical_events": 18,
+      "sha256": "8a87ab3e49f41b6baebea690c49a0a293a2d4d0483c20d8a8ea05c6ab147af49"
+    },
+    "valid": {
+      "labels": 72,
+      "labels_with_numerical_events": 19,
+      "sha256": "9f7904b49e9ce778538730ea402a825947ce145c9f3fdf0953a15c2620c7842b"
+    }
+  },
+  "source_runtime_archive_sha256": "ad6f6ec3c653848b69933837b942e4c930ea99097e82c78d13e111f47ff671d8"
+}
