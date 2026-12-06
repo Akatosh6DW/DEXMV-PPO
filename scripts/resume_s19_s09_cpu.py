@@ -1,14 +1,13 @@
 """Resume the registered CPU matrix from the historical audit saved in the S19 release."""
 import argparse
 import csv
-import copy
-import json
 from pathlib import Path
 
 import numpy as np
 
 from evaluate_s19_pose import ROOT, archived_reset_file, digest
 from run_s09_study import check_protocol
+from s19_pose_report_history import freeze_pose_report_sidecar
 from run_s19_pose_matrix import STEPS, audit, evaluate_seed, freeze, load, report_progress, summarize, train
 
 
@@ -46,22 +45,9 @@ def audit_handoff(protocol):
 
 def published_first_seed(strata, arms):
     original = FORMAL / 'paired_s9101.json'
-    if digest(original) != 'ec3722ab8669a9e75abe3ba3dc0967f6bc43d340208e8015567890d3cca02136':
-        raise ValueError('The original first-seed S09 results changed')
     ordered = [arms[name].name for name in ('recovery_R1','original','ppo','guided')]
     new = audit(FORMAL/'heldout','S09',ordered,list(strata),pool_directions=True)
-    prior_schema = copy.deepcopy(json.loads(json.dumps(new)))
-    added = ('first_threshold_step','sustained_onset_step','confirmation_step',
-             'first_step_sustained_to_end','confirmation_step_sustained_to_end')
-    curves = [model['curve'] for group in prior_schema['strata'].values() for model in group['curves'].values()]
-    curves.extend(prior_schema['fixed_direction_summary']['curves'].values())
-    for curve in curves:
-        for field in added:
-            curve.pop(field)
-    if prior_schema != load(original):
-        raise ValueError('First-seed replay or original convergence statistics differ from the release')
-    freeze(FORMAL/'paired_s9101_handoff.json',new)
-    return new
+    freeze_pose_report_sidecar(original, new, 'ec3722ab8669a9e75abe3ba3dc0967f6bc43d340208e8015567890d3cca02136')
 
 
 def main():
