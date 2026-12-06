@@ -1,0 +1,1205 @@
+{
+  "paired": {
+    "comparison_sha256": "0d2d66b3887e03f81c74c09cd43e4fa6f29b9dedf9c12f7110e737aa45a3efd3",
+    "repeat": 1,
+    "seeds": [
+      162000,
+      162001,
+      162002,
+      162003,
+      162004,
+      162005,
+      162006,
+      162007,
+      162008,
+      162009,
+      162010,
+      162011,
+      162012,
+      162013,
+      162014,
+      162015,
+      162016,
+      162017,
+      162018,
+      162019,
+      162020,
+      162021,
+      162022,
+      162023,
+      162024,
+      162025,
+      162026,
+      162027,
+      162028,
+      162029,
+      162030,
+      162031,
+      162032,
+      162033,
+      162034,
+      162035,
+      162036,
+      162037,
+      162038,
+      162039,
+      162040,
+      162041,
+      162042,
+      162043,
+      162044,
+      162045,
+      162046,
+      162047,
+      162048,
+      162049,
+      162050,
+      162051,
+      162052,
+      162053,
+      162054,
+      162055,
+      162056,
+      162057,
+      162058,
+      162059,
+      162060,
+      162061,
+      162062,
+      162063
+    ],
+    "stages": {
+      "base": {
+        "curves": {
+          "nominal": [
+            {
+              "step": 0,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 63,
+                  "success15": 63,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.015625,
+              "gained": [
+                162050
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "d4d306789f819f845e6c94ab820f0e34b1686ebb9fc3b6b99f26fc11e0f04eaa",
+                  "trajectory_receipt_sha256": "448e9f3521fbadc067ffd5b1a4462355967998b50de87c0fb6fe45b65ed77c81"
+                },
+                "residual": {
+                  "episodes_sha256": "4a68b13344952c7879daeb21193e6daecb2aaaa1614d81a9e31e981d1e48066d",
+                  "trajectory_receipt_sha256": "29631a265c041d12bf5a7d047d1ab348a1f7e79d04e93ea007c3013c7e264ff4"
+                }
+              }
+            },
+            {
+              "step": 10240,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 62,
+                  "success15": 62,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.03125,
+              "gained": [
+                162008,
+                162050
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "bd7a17459c544a766f9773bc39f3c476ff9a1a19a128ff3e83e73d4a9277c90d",
+                  "trajectory_receipt_sha256": "663b24744d26037b4ab74ddbb66e57ddf239a37d35543304b08f2457a701faa1"
+                },
+                "residual": {
+                  "episodes_sha256": "983bb60c684e8e84fa0328b30f8a101a2a08e5ff40b5e3db8bd560ed4e70d3bb",
+                  "trajectory_receipt_sha256": "c337029c0557d42bd9bb374ca06d88710ace6b452bf9eec9926d257f68424f8c"
+                }
+              }
+            },
+            {
+              "step": 20480,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 63,
+                  "success15": 63,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.015625,
+              "gained": [
+                162050
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "b1c3b8ee1a2b1e66383d6f9603400c3a3e6fb52e8f9b62e0dd5699fafb396181",
+                  "trajectory_receipt_sha256": "333a65215842d33d96aa6e1c5adaecdd4dc7cab88372e517e1b4948457418fff"
+                },
+                "residual": {
+                  "episodes_sha256": "f11f00b5fa5acd8dfba1ff8eb50fb26f124cdda2669beff4df2234e12cb045c0",
+                  "trajectory_receipt_sha256": "d36a890bdb02e1e12ddf194a056d13b819c09867906f009a396b34901bab4e50"
+                }
+              }
+            },
+            {
+              "step": 40960,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "cbb2535475fc09be3c3ebccb11639c9f1cd74750c5de9814afe3ceb5e2ecf708",
+                  "trajectory_receipt_sha256": "e51422d7120537d233246f09cf75b338c9ff46504d8fd83d5f69fffa49d7bdee"
+                },
+                "residual": {
+                  "episodes_sha256": "d662a43a4c710eb45159bfaa3db0772e04f0b966ad7d4399d905c595fe62ad55",
+                  "trajectory_receipt_sha256": "745d693066a1a6c2276ca4dff1aebc06b6f1ca1200c5d1dc441deb33519049a3"
+                }
+              }
+            },
+            {
+              "step": 81920,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "11745ec786924f70d5fe864400e1bee75274a6b4b122b697130714c59c163fe1",
+                  "trajectory_receipt_sha256": "90db14ab89485f215c23e6f3283e3a172584cfe72e97ce4b3efe524e97b9ba14"
+                },
+                "residual": {
+                  "episodes_sha256": "59d2565da0d12ff964f9d1a6273db8263681ca0d2ed0221fd4422ec5a1447ff7",
+                  "trajectory_receipt_sha256": "26fee70ae6004935f2e4382ffec6f7440d168ba135783d1bb4f4dcd61747de2e"
+                }
+              }
+            },
+            {
+              "step": 163840,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "7d4c97bb9461301a5e8058565a34c8320837a116abb7fd16a084e846f9a05cd9",
+                  "trajectory_receipt_sha256": "42504d2fd44de61f1c6220e43c2238e2d7ee78cba8645994a18f92925e08cb78"
+                },
+                "residual": {
+                  "episodes_sha256": "e1bcc1f3728e93cf0c0c283abd979b5ee497da8b2df6005601e9cee12261ded1",
+                  "trajectory_receipt_sha256": "0290fce8875f4c6ef0283d00a69c3f038f6fbb2e4c3213ca9aacf908e4f41a71"
+                }
+              }
+            }
+          ],
+          "push960": [
+            {
+              "step": 0,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 56,
+                  "success15": 64,
+                  "maintained": 56,
+                  "recovered": 8,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 31,
+                  "success15": 45,
+                  "maintained": 31,
+                  "recovered": 14,
+                  "clean_sustained_post_event_success": 45,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.296875,
+              "gained": [
+                162003,
+                162004,
+                162009,
+                162019,
+                162020,
+                162021,
+                162024,
+                162025,
+                162033,
+                162038,
+                162040,
+                162042,
+                162044,
+                162049,
+                162050,
+                162053,
+                162058,
+                162059,
+                162063
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "7b905003356c10aa8bb63afb1d0bcaec90f33fb2e0a138f81ff0db9a248583aa",
+                  "trajectory_receipt_sha256": "edf945a865f4bcc517a0f9b5eda1b732c9d0025ba35f1efad27fbfe2a09f0415"
+                },
+                "residual": {
+                  "episodes_sha256": "070afbea4e71c5c3cfedfc88582b30a6cf6ea9c734afdc56cb840cc932639fca",
+                  "trajectory_receipt_sha256": "5eedc494decf6f283462f766a6fefe2439271c17a1538d599150ffb6cfc73025"
+                }
+              }
+            },
+            {
+              "step": 10240,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 53,
+                  "success15": 64,
+                  "maintained": 53,
+                  "recovered": 11,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 30,
+                  "success15": 45,
+                  "maintained": 30,
+                  "recovered": 15,
+                  "clean_sustained_post_event_success": 45,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.296875,
+              "gained": [
+                162003,
+                162004,
+                162008,
+                162009,
+                162019,
+                162020,
+                162021,
+                162024,
+                162025,
+                162038,
+                162040,
+                162042,
+                162044,
+                162049,
+                162050,
+                162053,
+                162058,
+                162059,
+                162063
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "85619d038aa05bfbc10a9bd84cc555537fc2aa116cf4d4d141edeb11fa137395",
+                  "trajectory_receipt_sha256": "1c97a967c7b96a2f9d8a92cb480bda871dabad0b16658ee9fd9d533c74076fdf"
+                },
+                "residual": {
+                  "episodes_sha256": "496b546072d73f89e9f8a68ff08b996c4bce0fb9458f24ad7ef30d6ccf08e461",
+                  "trajectory_receipt_sha256": "8b8fe0e77b7b021474c96ee20a6c5eeaadf0ba7da4c22da047b00f7a4effc81f"
+                }
+              }
+            },
+            {
+              "step": 20480,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 55,
+                  "success15": 64,
+                  "maintained": 55,
+                  "recovered": 9,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 30,
+                  "success15": 46,
+                  "maintained": 30,
+                  "recovered": 16,
+                  "clean_sustained_post_event_success": 46,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.28125,
+              "gained": [
+                162003,
+                162004,
+                162009,
+                162019,
+                162020,
+                162021,
+                162024,
+                162025,
+                162038,
+                162040,
+                162042,
+                162044,
+                162045,
+                162050,
+                162053,
+                162058,
+                162059,
+                162063
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "075b6f61789144b32a3efb2ed417b4c11d3bedb6fdd584efc69fd9e6d0f16d68",
+                  "trajectory_receipt_sha256": "0c133ea76208c0ed0c87a1877b1983ac71db1f92ebf82361559b055923e798b8"
+                },
+                "residual": {
+                  "episodes_sha256": "d218a18925d44d03b614d7700881b694acfc9909cd2cb88227e38cede6deadbd",
+                  "trajectory_receipt_sha256": "dcbdebeb18131183e5a8a6430645350eac0181243adfc212b8fc412e4898a928"
+                }
+              }
+            },
+            {
+              "step": 40960,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 58,
+                  "success15": 64,
+                  "maintained": 58,
+                  "recovered": 6,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 33,
+                  "success15": 49,
+                  "maintained": 33,
+                  "recovered": 16,
+                  "clean_sustained_post_event_success": 49,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.234375,
+              "gained": [
+                162003,
+                162004,
+                162009,
+                162019,
+                162021,
+                162024,
+                162025,
+                162038,
+                162040,
+                162042,
+                162044,
+                162053,
+                162058,
+                162059,
+                162063
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "1e0e3551d100d79c7f7906e7c4abbe7e1b3c5c48e4d79509f2fe21ffeacd95e8",
+                  "trajectory_receipt_sha256": "77fc48ef15f73f98eccd8b206dd3cdfb3a1b525e767fbb9c818d0a3b154be50f"
+                },
+                "residual": {
+                  "episodes_sha256": "b8ee2c97620bcf42d7fed1732be4af693b221cd82f0c183ddd68e862688b1707",
+                  "trajectory_receipt_sha256": "06a7a014c86131aed35af6b6e6d41913e9cfbd49f562aa678aac6709d03c2980"
+                }
+              }
+            },
+            {
+              "step": 81920,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 61,
+                  "success15": 64,
+                  "maintained": 61,
+                  "recovered": 3,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 35,
+                  "success15": 55,
+                  "maintained": 35,
+                  "recovered": 20,
+                  "clean_sustained_post_event_success": 55,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.140625,
+              "gained": [
+                162019,
+                162021,
+                162038,
+                162040,
+                162044,
+                162053,
+                162058,
+                162059,
+                162063
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "b20ca7bfb1cc2a1d324eb62a25a67897923650b4585cd4146c5794769b2c16da",
+                  "trajectory_receipt_sha256": "eaaa2ce38f4c3fd264441e2aa9b3d34868802a48053e8611c5926edfdeeb12ff"
+                },
+                "residual": {
+                  "episodes_sha256": "a0cbe2769fed6b5f67bd76002624dd640ff1dc1d303446afa5d01df2e0a28679",
+                  "trajectory_receipt_sha256": "9779592f04e7b5d75c4f5e51805b4391c49ddbf6a7957af26e7c0f312c4e6e3d"
+                }
+              }
+            },
+            {
+              "step": 163840,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 62,
+                  "success15": 64,
+                  "maintained": 62,
+                  "recovered": 2,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 33,
+                  "success15": 59,
+                  "maintained": 33,
+                  "recovered": 26,
+                  "clean_sustained_post_event_success": 59,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.078125,
+              "gained": [
+                162021,
+                162044,
+                162053,
+                162058,
+                162059
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "75624479764ce1e6a51add39f5045e78e6bd858220ad5043ffdbe348f928d1c0",
+                  "trajectory_receipt_sha256": "4caa6e53b215aa9a7eb3ba754265835652ea3c2e6968de4a977a2e090bb04d56"
+                },
+                "residual": {
+                  "episodes_sha256": "a1113889e5ed4ea91c8b946927a020d07f4d625af4a9d75edc236bba65070381",
+                  "trajectory_receipt_sha256": "165485f9c572be2b1ff4938f96337aebdd46d3d7eaf888f20739be3400bcf513"
+                }
+              }
+            }
+          ]
+        },
+        "transfer": {
+          "step": 163840,
+          "condition": "triple6",
+          "metric": "clean_multi_event_success",
+          "counts": {
+            "recovery": {
+              "success30": 62,
+              "success15": 64,
+              "clean_multi_event_success": 64,
+              "forbidden": 0
+            },
+            "residual": {
+              "success30": 39,
+              "success15": 64,
+              "clean_multi_event_success": 64,
+              "forbidden": 0
+            }
+          },
+          "paired_difference": 0.0,
+          "gained": [],
+          "lost": [],
+          "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+          "sources": {
+            "recovery": {
+              "episodes_sha256": "510ed8c6bae820a134513eaf400a1493c18c921bb2523ce9d1fa511b2cb64a50",
+              "trajectory_receipt_sha256": "62f033b784bcfa1d98863034bbdc2339d546fa393dce01d203a541b4d68d67af"
+            },
+            "residual": {
+              "episodes_sha256": "1a50ee66c21e53444e42f3e5312c504f7a63a662c4bd73e6b4d5c064e93a796e",
+              "trajectory_receipt_sha256": "aec251aa9ffe83db89af77ce04604ff9f8ff587bd63d6304b0e7c84d43306ab8"
+            }
+          }
+        }
+      },
+      "adapt": {
+        "curves": {
+          "nominal": [
+            {
+              "step": 0,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90",
+                  "trajectory_receipt_sha256": "ab2aa981db4d1b54139ab0d7aeac3f9357ce233c0523ebd33fef062b43be7d8c"
+                },
+                "residual": {
+                  "episodes_sha256": "ba56d546ffad4a561b5b08bce7d5e84170b20d6b1a693dc5e9bc95d008a3c865",
+                  "trajectory_receipt_sha256": "97b3a0f8ceb2efceb6f71d5ae8baec9e8fd92cca53fb38343cbe174dbe2c2550"
+                }
+              }
+            },
+            {
+              "step": 20480,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90",
+                  "trajectory_receipt_sha256": "87562178c1e165f8fce34e82e71a40a243d3747da4a642358e0d0479ed3c2307"
+                },
+                "residual": {
+                  "episodes_sha256": "ba56d546ffad4a561b5b08bce7d5e84170b20d6b1a693dc5e9bc95d008a3c865",
+                  "trajectory_receipt_sha256": "e9f81e8e01f17236b91ea958547b9e6fb8da209f0693a886c5cc45fb23354a9d"
+                }
+              }
+            },
+            {
+              "step": 40960,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90",
+                  "trajectory_receipt_sha256": "af24f8d2ee1f85ab4848ecd2b1b208f6a9de3c1ad7f38d34957cc5e44e7684a0"
+                },
+                "residual": {
+                  "episodes_sha256": "ba56d546ffad4a561b5b08bce7d5e84170b20d6b1a693dc5e9bc95d008a3c865",
+                  "trajectory_receipt_sha256": "9f0a0ef28aba79cab66e090bfe963ad32123f7056965875356c5fa4ee8d8dfdc"
+                }
+              }
+            },
+            {
+              "step": 61440,
+              "condition": "nominal",
+              "metric": "success30",
+              "counts": {
+                "recovery": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 64,
+                  "success15": 64,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0,
+              "gained": [],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "fe8527e29b19f613e2dc4391e18d13b33e6ad0d9e88e632ec727e0de04d81f90",
+                  "trajectory_receipt_sha256": "69576894d9f1688e4b5634b4a7b82bf3935c1ae1a5b25bc043c1b1fe1e219567"
+                },
+                "residual": {
+                  "episodes_sha256": "ba56d546ffad4a561b5b08bce7d5e84170b20d6b1a693dc5e9bc95d008a3c865",
+                  "trajectory_receipt_sha256": "44d57fa8a4b09a750e65818eee8c1328a847bf59b3e0f9ffc787000357f10eaa"
+                }
+              }
+            }
+          ],
+          "push960": [
+            {
+              "step": 0,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 62,
+                  "success15": 64,
+                  "maintained": 62,
+                  "recovered": 2,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 32,
+                  "success15": 59,
+                  "maintained": 32,
+                  "recovered": 27,
+                  "clean_sustained_post_event_success": 59,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.078125,
+              "gained": [
+                162021,
+                162044,
+                162053,
+                162058,
+                162059
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "50ffe0dbe37ecf30e4e11513ccf0221570c9e3b6e40405df085b984c35aae27d",
+                  "trajectory_receipt_sha256": "481818290e8ca0747cc1f312928e75cd589dc3356dc45db32977d183725591a8"
+                },
+                "residual": {
+                  "episodes_sha256": "3b0c0fa41d529d84badbf922bd79b6805164dd3eabdc5cb73debfdbe8a6d5659",
+                  "trajectory_receipt_sha256": "1aef53d67b3d7219371dd42f4c8579ff83e53ad574e9ade50dbde2eb4947cf22"
+                }
+              }
+            },
+            {
+              "step": 20480,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 62,
+                  "success15": 64,
+                  "maintained": 62,
+                  "recovered": 2,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 31,
+                  "success15": 60,
+                  "maintained": 31,
+                  "recovered": 29,
+                  "clean_sustained_post_event_success": 60,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0625,
+              "gained": [
+                162021,
+                162044,
+                162058,
+                162059
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "6a118cd6222878f57049cbabf9ac28e775ea013b7c45fe4f3240b3a0f22932ca",
+                  "trajectory_receipt_sha256": "f0fe34a7fbee3a835fafc8c86475e3e9903b10459d74825fba3a1a9335145ece"
+                },
+                "residual": {
+                  "episodes_sha256": "79d1501885b5333349023efb71adb291514c35a93a8328f1cd4ed56d47a682fa",
+                  "trajectory_receipt_sha256": "f23961a1a7fc92cb138c45ffa1f8c70e61703ade671553db6ff9c9408cacc5ca"
+                }
+              }
+            },
+            {
+              "step": 40960,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 61,
+                  "success15": 64,
+                  "maintained": 61,
+                  "recovered": 3,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 31,
+                  "success15": 60,
+                  "maintained": 31,
+                  "recovered": 29,
+                  "clean_sustained_post_event_success": 60,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0625,
+              "gained": [
+                162021,
+                162044,
+                162058,
+                162059
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "fe9edeb6bdd9cbba08e1d7491204f6a11907db5d7665956958cf4d2a1b69af9f",
+                  "trajectory_receipt_sha256": "faca90af5c3bf4da7750744982d986454d76a2025e5b6c7467b433a8c24830e9"
+                },
+                "residual": {
+                  "episodes_sha256": "216fb8c625185cb2bf4f8b5d0fe362bc1e959f6c7f2c749645f01b51871e1891",
+                  "trajectory_receipt_sha256": "1e64d62cec06581e06554c5fe4ac3bcc51daae05d2655768f6eb141cecb0ffe5"
+                }
+              }
+            },
+            {
+              "step": 61440,
+              "condition": "push960",
+              "metric": "clean_sustained_post_event_success",
+              "counts": {
+                "recovery": {
+                  "success30": 61,
+                  "success15": 64,
+                  "maintained": 61,
+                  "recovered": 3,
+                  "clean_sustained_post_event_success": 64,
+                  "forbidden": 0
+                },
+                "residual": {
+                  "success30": 33,
+                  "success15": 60,
+                  "maintained": 33,
+                  "recovered": 27,
+                  "clean_sustained_post_event_success": 60,
+                  "forbidden": 0
+                }
+              },
+              "paired_difference": 0.0625,
+              "gained": [
+                162021,
+                162044,
+                162058,
+                162059
+              ],
+              "lost": [],
+              "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+              "sources": {
+                "recovery": {
+                  "episodes_sha256": "956beea0fb90d069f1effdb73ca0eddbc0a7babaf06e28b5cf42479f2e0bc06d",
+                  "trajectory_receipt_sha256": "9b2864e9d907ea9e54286226b159677f8e252ac691b7a0896dbd9f7aa68081b4"
+                },
+                "residual": {
+                  "episodes_sha256": "bda07e2b381260b33406a0d09b8f52fe31b861a595d0cdb7b9262ad3841c0069",
+                  "trajectory_receipt_sha256": "d792335684652315323b5c3d498cf907256a90e541fb3084fe07383a14462c26"
+                }
+              }
+            }
+          ]
+        },
+        "transfer": {
+          "step": 61440,
+          "condition": "triple6",
+          "metric": "clean_multi_event_success",
+          "counts": {
+            "recovery": {
+              "success30": 64,
+              "success15": 64,
+              "clean_multi_event_success": 64,
+              "forbidden": 0
+            },
+            "residual": {
+              "success30": 43,
+              "success15": 64,
+              "clean_multi_event_success": 64,
+              "forbidden": 0
+            }
+          },
+          "paired_difference": 0.0,
+          "gained": [],
+          "lost": [],
+          "initial_qpos_sha256": "e37735f69bd5d527c693f36854d4b45b19f39d4dbd46301c8982a51653acd621",
+          "sources": {
+            "recovery": {
+              "episodes_sha256": "ccf9870c10c2bdfe5ab8dd8769f71cc2d9ec35ba2430f25bdb1142ef23e8c278",
+              "trajectory_receipt_sha256": "e793ebf43a195dde4d7bbcd003273537614631acde95ee968cbdf181bce463ab"
+            },
+            "residual": {
+              "episodes_sha256": "e43972cc8cc9a2097aa587c1c19902ea4286130fe010532541257c6da1d23112",
+              "trajectory_receipt_sha256": "aee79522a34d059e9eb6e3b222aa4bee5e9c4c2fb82ef37e1ae9e9ad38e8a217"
+            }
+          }
+        }
+      }
+    },
+    "physical_panels_per_arm": 22,
+    "cases_per_arm": 1408,
+    "evaluation_seconds": {
+      "recovery": 22764.74,
+      "residual": 11559.04
+    },
+    "scope": "One paired training repeat, paired formal resets at every frozen checkpoint. Single-push and triple-push primary metrics differ from strict 30-second hold."
+  },
+  "learning_curves": {
+    "base": {
+      "nominal": {
+        "metric": "success30",
+        "arms": {
+          "recovery": {
+            "steps": [
+              0,
+              10240,
+              20480,
+              40960,
+              81920,
+              163840
+            ],
+            "strict_or_clean_counts": [
+              64,
+              64,
+              64,
+              64,
+              64,
+              64
+            ],
+            "normalized_auc": 1.0,
+            "zero_adjusted_auc": 0.0,
+            "onset75": 0,
+            "confirmed75": 10240
+          },
+          "residual": {
+            "steps": [
+              0,
+              10240,
+              20480,
+              40960,
+              81920,
+              163840
+            ],
+            "strict_or_clean_counts": [
+              63,
+              62,
+              63,
+              64,
+              64,
+              64
+            ],
+            "normalized_auc": 0.99609375,
+            "zero_adjusted_auc": 0.01171875,
+            "onset75": 0,
+            "confirmed75": 10240
+          }
+        },
+        "zero_adjusted_auc_difference": -0.01171875
+      },
+      "push960": {
+        "metric": "clean_sustained_post_event_success",
+        "arms": {
+          "recovery": {
+            "steps": [
+              0,
+              10240,
+              20480,
+              40960,
+              81920,
+              163840
+            ],
+            "strict_or_clean_counts": [
+              64,
+              64,
+              64,
+              64,
+              64,
+              64
+            ],
+            "normalized_auc": 1.0,
+            "zero_adjusted_auc": 0.0,
+            "onset75": 0,
+            "confirmed75": 10240
+          },
+          "residual": {
+            "steps": [
+              0,
+              10240,
+              20480,
+              40960,
+              81920,
+              163840
+            ],
+            "strict_or_clean_counts": [
+              45,
+              45,
+              46,
+              49,
+              55,
+              59
+            ],
+            "normalized_auc": 0.82958984375,
+            "zero_adjusted_auc": 0.12646484375,
+            "onset75": 40960,
+            "confirmed75": 81920
+          }
+        },
+        "zero_adjusted_auc_difference": -0.12646484375
+      }
+    },
+    "adapt": {
+      "nominal": {
+        "metric": "success30",
+        "arms": {
+          "recovery": {
+            "steps": [
+              0,
+              20480,
+              40960,
+              61440
+            ],
+            "strict_or_clean_counts": [
+              64,
+              64,
+              64,
+              64
+            ],
+            "normalized_auc": 1.0,
+            "zero_adjusted_auc": 0.0,
+            "onset75": 0,
+            "confirmed75": 20480
+          },
+          "residual": {
+            "steps": [
+              0,
+              20480,
+              40960,
+              61440
+            ],
+            "strict_or_clean_counts": [
+              64,
+              64,
+              64,
+              64
+            ],
+            "normalized_auc": 1.0,
+            "zero_adjusted_auc": 0.0,
+            "onset75": 0,
+            "confirmed75": 20480
+          }
+        },
+        "zero_adjusted_auc_difference": 0.0
+      },
+      "push960": {
+        "metric": "clean_sustained_post_event_success",
+        "arms": {
+          "recovery": {
+            "steps": [
+              0,
+              20480,
+              40960,
+              61440
+            ],
+            "strict_or_clean_counts": [
+              64,
+              64,
+              64,
+              64
+            ],
+            "normalized_auc": 1.0,
+            "zero_adjusted_auc": 0.0,
+            "onset75": 0,
+            "confirmed75": 20480
+          },
+          "residual": {
+            "steps": [
+              0,
+              20480,
+              40960,
+              61440
+            ],
+            "strict_or_clean_counts": [
+              59,
+              60,
+              60,
+              60
+            ],
+            "normalized_auc": 0.9348958333333334,
+            "zero_adjusted_auc": 0.01302083333333337,
+            "onset75": 0,
+            "confirmed75": 20480
+          }
+        },
+        "zero_adjusted_auc_difference": -0.01302083333333337
+      }
+    }
+  },
+  "protocol_logical_groups": 15,
+  "logical_groups_completed_at_first_pair": 3,
+  "distinct_physics_groups_completed_at_first_pair": 2,
+  "total_distinct_physics_groups": 12,
+  "worker_counts": {
+    "recovery": 1,
+    "residual": 2
+  },
+  "S06_early_solver": {
+    "engineering_branch_test": {
+      "physical_model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+      "registered_collector_sha256": "7953a4f6393de5d261631a3a3a9ae1bb2f639c7721a4c2f2c574f67e4b5fcebc",
+      "guard_source_sha256": "3ee78e2716a48e1d77dab56969202601f69db43fa036097c9e85cf14e8b6f26a",
+      "shape": "2 reset slots x 2 correction branches x 2 solver callbacks",
+      "healthy_branches_equal": 3,
+      "source_fields_equal": 13,
+      "synthetic_warning_record_once": true,
+      "failure_batch_index": [
+        1,
+        0
+      ],
+      "jax_version": "0.9.0.1"
+    },
+    "cases": {
+      "P01_probe": {
+        "mapping_key": "4092bdad65e1149d57b6bcb8ce88fd62f3aed4e79af6f9749d5f5b00fa502f30",
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "1c5b8d457eff450b9e6bf1f8ab8f0842479e85a664e463e7c3043f97f316a397",
+        "unguarded_warning_simulation_seconds": 10.995,
+        "unguarded_warning_dof": 20
+      },
+      "P02_probe": {
+        "mapping_key": "eb37f109ad2ae38e1641c9b464942ce7579f15b479ac576fb78824b0cb396b07",
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "ba7deb4bd9b01a9e77da065c75501c17d239b0ebe417df6810dba72a94b8ba77",
+        "unguarded_warning_simulation_seconds": 10.905,
+        "unguarded_warning_dof": 22
+      },
+      "P04_probe": {
+        "mapping_key": "96b2a2b3de0e1bdb38e125805d1cada639e7925a60a2567f3075c9ae6017d936",
+        "model_sha256": "5f88eca517265372eb93ef60f5fd0e35ddc44a72878d41cda62cb4b998be5137",
+        "reference_sha256": "653092466e5eb46bfd63dc03215f924bf3648126737d288afd46920b7ece6880",
+        "unguarded_warning_simulation_seconds": 11.985,
+        "unguarded_warning_dof": 20
+      }
+    },
+    "prior_runs": "Original collectors aborted on native QACC warnings. Reruns preserve each invalid branch with its last valid input, and do not attribute a successful correction to an invalid branch."
+  },
+  "attachment": {
+    "name": "s19-20261206-s15-first-paired-reference-holdout.tar.gz",
+    "sha256": "65558f7c26b3c0b0b685452cfe815b02d6e2f4d3664fb3b3c0bf42e29b02c9a3",
+    "manifest_sha256": "3f1c5740d390d0cc71de07fe112537b955f480e8133c5638491395fbcec85525"
+  }
+}

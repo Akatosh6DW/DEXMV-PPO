@@ -24,6 +24,9 @@ MODES = ('original', 'recovery')
 SETTINGS = ('seed', 'steps', 'eval_count', 'eval_start', 'std', 'learning_rate', 'pad_shaping')
 ARCHIVE_CONVERGENCE_FIELDS = ('first', 'last', 'max', 'best_step', 'first_confirmed_step', 'n_checkpoints', 'auc')
 S06_NUMERICAL_GUARD_MAPPINGS = {
+    '4092bdad65e1149d57b6bcb8ce88fd62f3aed4e79af6f9749d5f5b00fa502f30',  # P01_probe early reference
+    'eb37f109ad2ae38e1641c9b464942ce7579f15b479ac576fb78824b0cb396b07',  # P02_probe early reference
+    '96b2a2b3de0e1bdb38e125805d1cada639e7925a60a2567f3075c9ae6017d936',  # P04_probe early reference
     '4ea70ccfe801f14f437b9c150a2e554c16b1909d471ca8cff43e206aaca1f072',  # P03 refinement
     'd0b37a1d4f12ead576ed4c87b4a789f8f335d5d144ce5f12a9fad3db327e6cc3',  # P06 solver
 }
