@@ -1,9 +1,197 @@
 {
-  "complete": false,
-  "verified_cases": 0,
+  "complete": true,
+  "verified_cases": 17,
   "expected_cases": 17,
-  "case_summaries": {},
-  "physical_rollouts": 0,
+  "case_summaries": {
+    "P01_pad_ik": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "172dd64807cb73bec1c9bce5b3458e9d5a64d2d46825ad2e8095110d479348a2",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        5.050000000000001,
+        5.050000000000001
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P02_full_rotation": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "69a73a3f21c612f6ce866bec127214dd94b73ab1adfe0497277ef058d0426aca",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P03_source_x_up": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "2c8711d6f275ef013861552450b11ff48b9d56cd768b92ab1a0470d9be37b22d",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P04_source_negative_y": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "fbdbd117de07969013837cc9186e6dba6d3638b3dbfe2a50822d56b715c8514d",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P05_mount_alignment": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "a9338f28700adf2777745a42c3bd0db13561240d2c442abca45fbcf095bb1ed7",
+      "hold_metric": "reconstructed_pad_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P06_close_before_release": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "d98474da2e5e3310e26d20053f6bd4ec4978c8cc73f982baf80cd0107a293514",
+      "hold_metric": "reconstructed_pad_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P07_bounded_refinement": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "c1f6fff00fb0cc6c378c236f54fb2363d012cb5f9221a5bd98939812c70d09af",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        2.975,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P08_refinement_bound24": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "0a79766638e5ec023e69ab9c3e58602d3af7420a22e25ee5f21dcc5822779494",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        7.9375,
+        10.6875
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P09_long_refinement": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "2a9bb03a15263394b3a0f530656430e62c708130e7ac4ce4017cf0ddfa27e9ae",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        10.125,
+        10.750000000000002
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P10_negative_y_mount": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "42725244a010365b28b32d91b959971ca08442ec28bc4300a6b3f1d099548b62",
+      "hold_metric": "reconstructed_pad_hold_sec",
+      "mean_hold_seconds": [
+        0.30000000000000004,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P11_source_up_refinement": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "1398e55c63b9a5778725db7d3b47a7d6d16e0dbb9819f13bf1a55d3889473f19",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        13.912500000000001,
+        14.0125
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P12_refinement_bound40": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "2fbb4bf2e931b064a403d23600993b54b9fc056cf1bb342727b49fa7e370c1cf",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        29.4125,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P13_free_wrist": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "0bbc1a6914cd5b3fb3c6fe42a58b304054254235d101897bf775239502801186",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        5.050000000000001
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P14_free_wrist_workspace": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "125e353a2afb650528ea56cdf5ca612874bd99361ee2457dddffab81eccb81e6",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        5.050000000000001,
+        5.050000000000001
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P15_original_mount_baseline": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "d3cec45c844937d14d3fdf23daf86732f651552c56d19bc1640dee403a01cd83",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        0.30000000000000004,
+        0.0
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P16_nonpad_clearance": {
+      "paired_seeds": 4,
+      "paired_controls": 0,
+      "comparison_sha256": "96884ae3b7cb761df128c41e23a4392fb46cc0651963b7b6a3841870e44042b7",
+      "hold_metric": "best_hold_sec",
+      "mean_hold_seconds": [
+        0.0,
+        5.050000000000001
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    },
+    "P17_original_mount_refinement": {
+      "paired_seeds": 8,
+      "paired_controls": 0,
+      "comparison_sha256": "b0c2ef6c606bc75cdf884ef14169491ed604f5e31e6113f2fb34b9da10eaf0ef",
+      "hold_metric": "pad_hold_sec",
+      "mean_hold_seconds": [
+        18.675,
+        19.2875
+      ],
+      "archived_hold_replay_max_delta_sec": 0.0
+    }
+  },
+  "physical_rollouts": 192,
   "original_calibrations": {
     "P01_pad_ik": {
       "cases": 4,

@@ -123,6 +123,25 @@ def cylinder_reference_protocol():
     return dict(task='S06', mapping_scope='fit_each_historical_reference', cases=cases)
 
 
+def published_reference_protocol(task):
+    from restore_s19_pad_sources import published
+
+    plan = published(task, 'early_reference_replay')
+    output = SUITE/'S19'/task/'early_reference_replay'
+    provenance = read(output/'coverage.json')['original_calibrations']
+    for name, item in plan['cases'].items():
+        for field in ('model', 'source'):
+            if digest(Path(item[field])) != item[field+'_sha256']:
+                raise ValueError(f'Published {field} differs for {task}/{name}')
+        path = output/name/'original_calibration.json'
+        calibration = read(path)
+        if (digest(path) != provenance[name]['calibration_sha256'] or not calibration['exact_archive_match']
+                or calibration['binding']['protocol_sha256'] != digest(output/'protocol.json')
+                or calibration['binding']['case'] != name or calibration['episodes'] != item['archival_episodes']):
+            raise ValueError(f'Published original calibration differs at {path}')
+    return plan
+
+
 def packet(path):
     with np.load(path, allow_pickle=False) as frozen:
         return dict(frozen)
@@ -288,6 +307,8 @@ def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument('--task', choices=('S05', 'S06'), required=True)
     parser.add_argument('--early-reference', action='store_true')
+    parser.add_argument('--published-protocol', action='store_true',
+                        help='Use the released early reference protocol, hashes and exact per-case calibration.')
     parser.add_argument('--baseline-only', action='store_true')
     parser.add_argument('--only', nargs='+')
     parser.add_argument('--audit', action='store_true')
@@ -297,7 +318,11 @@ def main():
         parser.error('Baseline-only replay is for the early reference plan')
     if args.minimum_memory_kib < 1:
         parser.error('The available-memory threshold must be positive')
-    if args.early_reference:
+    if args.published_protocol:
+        if not args.early_reference:
+            parser.error('The published protocol applies only to early reference replays')
+        plan = published_reference_protocol(args.task)
+    elif args.early_reference:
         plan = cube_reference_protocol() if args.task == 'S05' else cylinder_reference_protocol()
     else:
         plan = protocol(args.task)
@@ -323,7 +348,10 @@ def main():
         report = folder/'comparison.json'
         binding = dict(protocol_sha256=digest(output/'protocol.json'), case=name)
         if report.is_file():
-            if read(report)['binding'] != binding:
+            cached = read(report)
+            if args.published_protocol and cached['observations']['original']['episodes'] != cases[name]['archival_episodes']:
+                raise ValueError(f'Cached native calibration differs at {report}')
+            if cached['binding'] != binding:
                 raise ValueError(f'Replay has different frozen inputs at {report}')
             continue
         item = cases[name]
@@ -339,6 +367,8 @@ def main():
             else:
                 mapped = plan['mapped']
             result = replay(args.task, item, mapped)
+            if args.published_protocol and result['observations']['original']['episodes'] != item['archival_episodes']:
+                raise ValueError(f'Original native replay differs from published calibration for {name}')
             save(report, dict(binding=binding, **mapping, **result), freeze=True)
             print(f'{args.task} {name} hold {result["mean_hold_original"]:.3f} -> {result["mean_hold_recovery"]:.3f} s',
                   flush=True)
